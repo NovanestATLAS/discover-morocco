@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Add sitemap URL after choosing the permanent domain.
