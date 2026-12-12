@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <!-- layout:head -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https://images.unsplash.com; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.googletagmanager.com; style-src 'self'; img-src 'self' data: https://images.unsplash.com https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#173d35">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -33,7 +33,7 @@
 {"@context":"https://schema.org","@type":"Article","headline":"Already in Morocco? Your pocket guide","description":"On the ground in Morocco? Numbers to tap in an emergency, the taxi meter phrase, trains and coaches, cash or card, SIM cards, common scams and Darija words.","url":"https://godiscovermorocco.com/in-morocco.html","inLanguage":"en","dateModified":"2026-12-12","image":["https://godiscovermorocco.com/assets/photos/og/fes-medina-street.jpg"],"author":{"@type":"Organization","name":"Discover Morocco","url":"https://godiscovermorocco.com/"},"publisher":{"@type":"Organization","name":"Discover Morocco","url":"https://godiscovermorocco.com/","logo":{"@type":"ImageObject","url":"https://godiscovermorocco.com/apple-touch-icon.png"}},"isPartOf":{"@type":"WebSite","name":"Discover Morocco","url":"https://godiscovermorocco.com/"},"about":{"@type":"Country","name":"Morocco"}}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the emergency number in Morocco?","acceptedAnswer":{"@type":"Answer","text":"Call 150 for an ambulance or the fire service, 190 for the police, 177 for the gendarmerie and 141 for a medical emergency (a national toll-free number)."}},{"@type":"Question","name":"How do I get a fair taxi fare in Morocco?","acceptedAnswer":{"@type":"Answer","text":"In a petit taxi, ask for the meter (compteur) before the car moves; if the driver refuses, agree the price first or take another taxi. For grand taxis between towns, agree the fare before you set off."}},{"@type":"Question","name":"Can I travel around Morocco without a car?","acceptedAnswer":{"@type":"Answer","text":"Yes. ONCF trains connect Marrakech with Oujda and the main cities except Agadir and Nador, the Al Boraq high-speed train links Tangier, Kenitra, Rabat and Casablanca, and coaches such as CTM serve more than 100 destinations."}},{"@type":"Question","name":"Should I use cash or card in Morocco?","acceptedAnswer":{"@type":"Answer","text":"Both, but carry cash. Visa and Mastercard are accepted by most hotels and some restaurants, shops and petrol stations, and ATMs are widespread; taxis, markets, small cafés and tips usually need dirhams."}},{"@type":"Question","name":"What are common scams in Morocco?","acceptedAnswer":{"@type":"Answer","text":"People posing as official guides, card fraud and goods swapped for cheaper ones after you pay. In a medina, only use a guide with an official badge."}}]}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the emergency number in Morocco?","acceptedAnswer":{"@type":"Answer","text":"Call 150 for an ambulance or the fire service, 190 for the police, 177 for the gendarmerie and 141 for a medical emergency (a national toll-free number)."}},{"@type":"Question","name":"How do I get a fair taxi fare in Morocco?","acceptedAnswer":{"@type":"Answer","text":"In a petit taxi, ask for the meter (compteur) before the car moves; if the driver refuses, agree the price first or take another taxi. For grand taxis between towns, agree the fare before you set off."}},{"@type":"Question","name":"Can I travel around Morocco without a car?","acceptedAnswer":{"@type":"Answer","text":"Yes. ONCF trains connect Marrakech with Oujda and the main cities except Agadir and Nador, the Al Boraq high-speed train links Tangier, Kenitra, Rabat and Casablanca, and coaches such as CTM serve more than 100 destinations."}},{"@type":"Question","name":"Should I use cash or card in Morocco?","acceptedAnswer":{"@type":"Answer","text":"Both, but carry cash. Visa and Mastercard are accepted by most hotels and some restaurants, shops and petrol stations, and ATMs are widespread; taxis, markets, small cafés and tips usually need dirhams."}},{"@type":"Question","name":"How can I save money in Morocco?","acceptedAnswer":{"@type":"Answer","text":"Take the airport buses (the Aérobus from Casablanca airport to Casa-Port cost 50 dirhams at its December 2025 launch), use trains and coaches between cities, ask for the meter in petit taxis, get dirhams in Morocco and spend them before you leave, and pay only guides with an official badge. Walking the medinas, the main squares and the beaches costs nothing."}},{"@type":"Question","name":"What are common scams in Morocco?","acceptedAnswer":{"@type":"Answer","text":"People posing as official guides, card fraud and goods swapped for cheaper ones after you pay. In a medina, only use a guide with an official badge."}}]}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://godiscovermorocco.com/"},{"@type":"ListItem","position":2,"name":"Travel essentials","item":"https://godiscovermorocco.com/essentials.html"},{"@type":"ListItem","position":3,"name":"In Morocco now","item":"https://godiscovermorocco.com/in-morocco.html"}]}
@@ -56,7 +56,10 @@
       <li><a data-nav="gallery" href="gallery.html">Photos</a></li>
     </ul>
   </nav>
-  <a class="cta" href="planner.html">Plan your trip</a>
+  <div class="top-actions">
+    <a class="search-link" href="search.html"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span class="visually-hidden">Search the guide</span></a>
+    <a class="cta" href="planner.html">Plan your trip</a>
+  </div>
 </header>
 <!-- /layout:header -->
 <main id="main">
@@ -72,7 +75,7 @@
 </header>
 <div class="content wide pocket">
 <nav class="toc" aria-label="On this page"><h2>On this page</h2><ol>
-<li><a href="#emergency">Emergency</a></li><li><a href="#taxis">Taxis</a></li><li><a href="#between-cities">Between cities</a></li><li><a href="#money">Cash &amp; cards</a></li><li><a href="#phone">SIM &amp; Wi-Fi</a></li><li><a href="#scams">Scams &amp; safety</a></li><li><a href="#words">Darija words</a></li><li><a href="#ramadan">Ramadan</a></li>
+<li><a href="#emergency">Emergency</a></li><li><a href="#taxis">Taxis</a></li><li><a href="#between-cities">Between cities</a></li><li><a href="#money">Cash &amp; cards</a></li><li><a href="#save">Save money</a></li><li><a href="#phone">SIM &amp; Wi-Fi</a></li><li><a href="#scams">Scams &amp; safety</a></li><li><a href="#words">Darija words</a></li><li><a href="#ramadan">Ramadan</a></li>
 </ol></nav>
 <p class="fineprint">Tip: bookmark this page or add it to your home screen before you lose signal.</p>
 
@@ -114,7 +117,8 @@
 <div class="grid">
 <article class="card"><h3>Trains</h3><p>ONCF trains connect Marrakech with Oujda and the main cities, except Agadir and Nador. There is no railway to Agadir, Essaouira, Chefchaouen or the Sahara. Tickets are sold at stations and on the <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">ONCF website<span class="visually-hidden"> (opens in a new tab)</span></a>.</p></article>
 <article class="card"><h3>Coaches</h3><p>CTM, Morocco's oldest transport company, runs intercity coaches to more than 100 destinations, and several private companies sell coach tickets online. Check which station your coach leaves from.</p></article>
-<article class="card"><h3>From Casablanca airport</h3><p>Mohammed V airport has its own railway station: ONCF's Al Bidaoui trains link it with Casa-Voyageurs and Casa-Port for onward trains.</p></article>
+<article class="card"><h3>From Casablanca airport</h3><p>The Aérobus runs from terminals 1 and 2 to Casa-Port in the city centre for 50 dirhams (the fare at its December 2025 launch). The airport also has its own railway station: ONCF's Al Bidaoui trains go to Casa-Voyageurs and Casa-Port.</p></article>
+<article class="card"><h3>From Marrakech airport</h3><p>City bus line 19 runs from Menara airport to Gueliz and Jemaa el-Fna. Check the current fare and times at the arrivals desk.</p></article>
 </div>
 <p><a href="getting-around.html">Getting around in detail →</a></p>
 </section>
@@ -126,6 +130,21 @@
 <li>The dirham is a closed currency: change back or spend what you have left before you leave.</li>
 <li>Card fraud and scams are common. Keep your card in sight and be careful at ATMs, where aggressive begging is common.</li>
 <li>To change money at a bank or exchange office, take your passport.</li>
+</ul>
+</section>
+
+<section id="save" aria-labelledby="save-title">
+<h2 id="save-title">How can I save money?</h2>
+<p class="answer">Take the airport buses, use trains and coaches between cities, insist on the meter in petit taxis, change money in Morocco and pay only official guides. Many of the best experiences cost nothing.</p>
+<ul class="checklist">
+<li><strong>Airport to the city:</strong> in Casablanca the Aérobus to Casa-Port costs 50 dirhams; in Marrakech, city bus line 19 goes to Gueliz and Jemaa el-Fna. <a href="getting-around.html#airport">Airport transfers</a></li>
+<li><strong>Petit taxis:</strong> ask for the meter before the car moves (<a href="#taxis">the phrase to use</a>); if the driver refuses, agree the price first or take another taxi.</li>
+<li><strong>Between cities:</strong> trains and coaches rather than a private driver, wherever they go. <a href="getting-around.html#car-free">A route that needs no car</a></li>
+<li><strong>Money:</strong> get dirhams in Morocco, from an ATM or at a bank or exchange office (take your passport). The dirham is a closed currency and is hard to exchange outside the country, so spend or change back the last of it before you fly home.</li>
+<li><strong>Souks:</strong> the tourist office's phrase list has what you need to discuss a price: <i>Bch'hal afak?</i> (How much is this?), <i>Ghali bezaf</i> (That's too expensive!) and <i>Nkass tamane afak</i> (Can you lower the price?).</li>
+<li><strong>Phone:</strong> a local SIM card avoids roaming charges. <a href="#phone">How to get one</a></li>
+<li><strong>Guides:</strong> pay only guides with an official badge, and decline unsolicited offers politely.</li>
+<li><strong>Free to enjoy:</strong> walking the medinas, Jemaa el-Fna square in Marrakech, the blue streets of Chefchaouen, the lanes of the Kasbah of the Udayas in Rabat, and the beaches of Essaouira and Asilah.</li>
 </ul>
 </section>
 
@@ -171,7 +190,8 @@
 <h2 id="sources-title">Sources</h2>
 <ul>
 <li>UK Foreign, Commonwealth &amp; Development Office, <a class="ext" href="https://www.gov.uk/foreign-travel-advice/morocco" target="_blank" rel="noopener">Morocco travel advice<span class="visually-hidden"> (opens in a new tab)</span></a> (updated 19 August 2026): emergency numbers, pharmacies, taxis, money, scams, bogus guides, photography and Ramadan.</li>
-<li>Moroccan National Tourist Office, <a class="ext" href="https://www.visitmorocco.com/en/useful-information" target="_blank" rel="noopener">useful information<span class="visually-hidden"> (opens in a new tab)</span></a>: 141, cards and ATMs, SIM cards, trains.</li>
+<li>Moroccan National Tourist Office, <a class="ext" href="https://www.visitmorocco.com/en/useful-information" target="_blank" rel="noopener">useful information<span class="visually-hidden"> (opens in a new tab)</span></a>: 141, cards and ATMs, SIM cards, trains, shopping phrases.</li>
+<li>ONDA, Mohammed V airport: <a class="ext" href="https://www.aeroportcasablanca.ma/fr/Nos-A%C3%A9roports/A%C3%A9roport-Casablanca-Mohammed-V/Acc%C3%A8s-Facilitations/Par-A%C3%A9robus" target="_blank" rel="noopener">access by Aérobus<span class="visually-hidden"> (opens in a new tab)</span></a>; Médias24, <a class="ext" href="https://medias24.com/2025/12/01/aerobus-une-nouvelle-ligne-de-bus-au-depart-de-laeroport-mohammed-v-1587241/" target="_blank" rel="noopener">launch of the Aérobus line<span class="visually-hidden"> (opens in a new tab)</span></a> (1 December 2025).</li>
 <li>Wikipedia: Mohammed V International Airport (Al Bidaoui train) and CTM (December 2026).</li>
 </ul>
 <p class="fineprint">Last reviewed: December 2026. Information can change; confirm anything important locally.</p>
@@ -193,6 +213,11 @@
         <li><a href="destinations/fes.html">Fes</a></li>
         <li><a href="destinations/chefchaouen.html">Chefchaouen</a></li>
         <li><a href="destinations/essaouira.html">Essaouira</a></li>
+        <li><a href="destinations/rabat.html">Rabat</a></li>
+        <li><a href="destinations/meknes.html">Meknes &amp; Volubilis</a></li>
+        <li><a href="destinations/tangier.html">Tangier &amp; Asilah</a></li>
+        <li><a href="destinations/ouarzazate.html">Ouarzazate &amp; Aït Benhaddou</a></li>
+        <li><a href="destinations/high-atlas.html">Imlil, Toubkal &amp; Ouzoud</a></li>
         <li><a href="destinations/merzouga.html">Merzouga &amp; the Sahara</a></li>
         <li><a href="history.html">History &amp; monuments</a></li>
         <li><a href="gallery.html">Morocco in photos</a></li>
@@ -214,8 +239,11 @@
     <nav aria-label="About this site">
       <h2>About</h2>
       <ul>
+        <li><a href="search.html">Search the guide</a></li>
         <li><a href="about.html">About &amp; editorial policy</a></li>
         <li><a href="privacy.html">Privacy</a></li>
+        <li><button type="button" class="linklike" data-consent-open hidden>Cookie settings</button></li>
+        <li><a href="mailto:support@godiscovermorocco.com">Contact: support@godiscovermorocco.com</a></li>
         <li><a href="gallery.html#credits">Photo credits</a></li>
       </ul>
     </nav>

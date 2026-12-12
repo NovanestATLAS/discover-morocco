@@ -1,0 +1,4 @@
+{
+  "about": "Places shown on the site. Add entries only after reviewing a scripts/top-places.mjs report: Google place ID, the name as written by us, guide slug and category. No ratings or review text are stored here.",
+  "places": []
+}

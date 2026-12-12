@@ -10,7 +10,7 @@ Independent English-language travel discovery and trip-planning website for visi
 | Path | Purpose |
 |---|---|
 | `index.html` | Homepage: photo destinations, themes, route ideas, budget estimator, history and essentials teasers, Darija phrases, tips |
-| `destinations/` | Destination hub (`index.html`, with "More places" photo cards) and guides: Marrakech, Fes, Chefchaouen, Essaouira, Merzouga |
+| `destinations/` | Destination hub (`index.html`, with "More places" photo cards) and guides: Marrakech, Fes, Rabat, Meknes & Volubilis, Tangier & Asilah, Chefchaouen, Essaouira, Ouarzazate & Aït Benhaddou, Imlil, Toubkal & Ouzoud, Merzouga |
 | `itineraries.html` | 3, 7, 10 and 14-day route ideas |
 | `planner.html` | Trip planner: stops, nights, guide-based stay checks, budget, Google Maps route, share/print |
 | `moroccan-food.html`, `travel-tips.html` | Food & culture (dishes, where to eat, apps), practical advice |

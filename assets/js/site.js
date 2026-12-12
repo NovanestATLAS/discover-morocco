@@ -1,4 +1,9 @@
-// Site-wide behaviour: accessible mobile menu and footer year.
+// Site-wide behaviour: accessible mobile menu, footer year and analytics consent.
+
+// Google Tag Manager container ('GTM-…') or Google Analytics 4 Measurement ID ('G-…'). Loaded only
+// after the visitor accepts the consent banner (assets/js/analytics.js). Empty = no analytics, no
+// banner. Google's hosts are allowed in the Content-Security-Policy in partials/head.html.
+const ANALYTICS_ID = 'GTM-PZMXH7X6';
 const menu = document.querySelector('.menu');
 const nav = document.getElementById('site-nav');
 
@@ -21,3 +26,8 @@ if (menu && nav) {
 }
 
 document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = String(new Date().getFullYear()); });
+
+if (ANALYTICS_ID) {
+  const privacy = document.querySelector('a[href$="privacy.html"]')?.getAttribute('href') || 'privacy.html';
+  import('./analytics.js').then((m) => m.init(ANALYTICS_ID, { privacyHref: privacy }));
+}

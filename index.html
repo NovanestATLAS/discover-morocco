@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <!-- layout:head -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https://images.unsplash.com; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.googletagmanager.com; style-src 'self'; img-src 'self' data: https://images.unsplash.com https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#173d35">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -51,7 +51,10 @@
       <li><a data-nav="gallery" href="gallery.html">Photos</a></li>
     </ul>
   </nav>
-  <a class="cta" href="planner.html">Plan your trip</a>
+  <div class="top-actions">
+    <a class="search-link" href="search.html"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span class="visually-hidden">Search the guide</span></a>
+    <a class="cta" href="planner.html">Plan your trip</a>
+  </div>
 </header>
 <!-- /layout:header -->
 <main id="main">
@@ -123,11 +126,11 @@
       <div><small>LIVING HISTORY</small><h3>Fes</h3><p>A medieval medina and craft traditions.</p><a href="destinations/fes.html">Explore Fes</a></div>
     </article>
     <article class="place">
-      <img src="assets/photos/essaouira-market-stall-960.webp" srcset="assets/photos/essaouira-market-stall-480.webp 480w, assets/photos/essaouira-market-stall-960.webp 960w, assets/photos/essaouira-market-stall-1600.webp 1600w, assets/photos/essaouira-market-stall-1920.webp 1920w" sizes="(max-width: 460px) 100vw, (max-width: 700px) 50vw, 30vw" width="1920" height="2701" alt="A market stall hung with colourful bead necklaces in Essaouira" loading="lazy" decoding="async">
+      <img src="assets/photos/essaouira-port-boats-960.webp" srcset="assets/photos/essaouira-port-boats-480.webp 480w, assets/photos/essaouira-port-boats-960.webp 960w, assets/photos/essaouira-port-boats-1600.webp 1600w, assets/photos/essaouira-port-boats-1920.webp 1920w" sizes="(max-width: 460px) 100vw, (max-width: 700px) 50vw, 30vw" width="1920" height="1440" alt="Blue fishing boats moored below the stone sea bastion of Essaouira&#x27;s port" loading="lazy" decoding="async">
       <div><small>ATLANTIC BREEZE</small><h3>Essaouira</h3><p>Sea walls, seafood and creative energy.</p><a href="destinations/essaouira.html">Explore Essaouira</a></div>
     </article>
   </div>
-  <p class="sub">More places to discover: <a href="destinations/#more-places">Rabat, Meknes &amp; Volubilis, Ait Benhaddou, the Todra Gorge, the High Atlas, Ouzoud Falls, Asilah, Tangier and the Atlantic beaches →</a></p>
+  <p class="sub">More guides: <a href="destinations/rabat.html">Rabat</a>, <a href="destinations/meknes.html">Meknes &amp; Volubilis</a>, <a href="destinations/tangier.html">Tangier &amp; Asilah</a>, <a href="destinations/ouarzazate.html">Ouarzazate &amp; Aït Benhaddou</a> and <a href="destinations/high-atlas.html">Imlil, Toubkal &amp; Ouzoud</a> · <a href="destinations/#more-places">more places to discover →</a></p>
 </section>
 
 <section class="wrap" id="themes" aria-labelledby="themes-title">
@@ -326,6 +329,11 @@
         <li><a href="destinations/fes.html">Fes</a></li>
         <li><a href="destinations/chefchaouen.html">Chefchaouen</a></li>
         <li><a href="destinations/essaouira.html">Essaouira</a></li>
+        <li><a href="destinations/rabat.html">Rabat</a></li>
+        <li><a href="destinations/meknes.html">Meknes &amp; Volubilis</a></li>
+        <li><a href="destinations/tangier.html">Tangier &amp; Asilah</a></li>
+        <li><a href="destinations/ouarzazate.html">Ouarzazate &amp; Aït Benhaddou</a></li>
+        <li><a href="destinations/high-atlas.html">Imlil, Toubkal &amp; Ouzoud</a></li>
         <li><a href="destinations/merzouga.html">Merzouga &amp; the Sahara</a></li>
         <li><a href="history.html">History &amp; monuments</a></li>
         <li><a href="gallery.html">Morocco in photos</a></li>
@@ -347,8 +355,11 @@
     <nav aria-label="About this site">
       <h2>About</h2>
       <ul>
+        <li><a href="search.html">Search the guide</a></li>
         <li><a href="about.html">About &amp; editorial policy</a></li>
         <li><a href="privacy.html">Privacy</a></li>
+        <li><button type="button" class="linklike" data-consent-open hidden>Cookie settings</button></li>
+        <li><a href="mailto:support@godiscovermorocco.com">Contact: support@godiscovermorocco.com</a></li>
         <li><a href="gallery.html#credits">Photo credits</a></li>
       </ul>
     </nav>

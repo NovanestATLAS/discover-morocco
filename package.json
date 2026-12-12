@@ -1,16 +1,21 @@
 {
   "name": "discover-morocco",
   "private": true,
-  "description": "Discover Morocco — static travel guide and trip-planning site (GitHub Pages, no build step).",
+  "description": "Discover Morocco \u2014 static travel guide and trip-planning site (GitHub Pages, no build step).",
   "type": "module",
   "scripts": {
     "serve": "node scripts/serve.mjs",
     "sync": "node scripts/sync-layout.mjs",
     "check:layout": "node scripts/sync-layout.mjs --check",
+    "search": "node scripts/build-search.mjs",
+    "check:search": "node scripts/build-search.mjs --check",
     "lint:html": "html-validate \"*.html\" \"destinations/*.html\"",
+    "test:unit": "node --test scripts/test/top-places.test.mjs",
     "test:e2e": "playwright test",
     "test:live": "TEST_BASE_URL=https://godiscovermorocco.com/ playwright test",
-    "test": "npm run check:layout && npm run lint:html && npm run test:e2e"
+    "test": "npm run check:layout && npm run check:search && npm run lint:html && npm run test:unit && npm run test:e2e",
+    "places": "node scripts/top-places.mjs",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.14.1",

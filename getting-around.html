@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <!-- layout:head -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https://images.unsplash.com; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.googletagmanager.com; style-src 'self'; img-src 'self' data: https://images.unsplash.com https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#173d35">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -33,7 +33,7 @@
 {"@context":"https://schema.org","@type":"Article","headline":"Getting around Morocco","description":"Getting around Morocco: airport transfers, ONCF and Al Boraq trains, CTM and other coaches, petit and grand taxis (and the meter phrase), trams and driving.","url":"https://godiscovermorocco.com/getting-around.html","inLanguage":"en","dateModified":"2026-12-12","image":["https://godiscovermorocco.com/assets/photos/og/tizi-n-tichka-pass.jpg"],"author":{"@type":"Organization","name":"Discover Morocco","url":"https://godiscovermorocco.com/"},"publisher":{"@type":"Organization","name":"Discover Morocco","url":"https://godiscovermorocco.com/","logo":{"@type":"ImageObject","url":"https://godiscovermorocco.com/apple-touch-icon.png"}},"isPartOf":{"@type":"WebSite","name":"Discover Morocco","url":"https://godiscovermorocco.com/"}}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I ask a Moroccan taxi driver to use the meter?","acceptedAnswer":{"@type":"Answer","text":"Before the taxi moves, say \"Afak, dir l-compteur\" (please, turn on the meter) or, in French, \"Le compteur, s'il vous plaît\". If the driver refuses, agree the fare first or take another taxi."}},{"@type":"Question","name":"Is there a high-speed train in Morocco?","acceptedAnswer":{"@type":"Answer","text":"Yes. Al Boraq links Tangier, Kenitra, Rabat and Casablanca; Tangier to Casablanca takes about 2 hours 10 minutes. Tickets are sold at stations and on the ONCF website."}},{"@type":"Question","name":"How do I get from the airport to my hotel in Morocco?","acceptedAnswer":{"@type":"Answer","text":"Shuttle buses, taxis and car rental agencies wait at the exit of the airports. For late arrivals or medina hotels, pre-book a transfer through your accommodation; Casablanca airport also has a railway station."}}]}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I ask a Moroccan taxi driver to use the meter?","acceptedAnswer":{"@type":"Answer","text":"Before the taxi moves, say \"Afak, dir l-compteur\" (please, turn on the meter) or, in French, \"Le compteur, s'il vous plaît\". If the driver refuses, agree the fare first or take another taxi."}},{"@type":"Question","name":"Is there a high-speed train in Morocco?","acceptedAnswer":{"@type":"Answer","text":"Yes. Al Boraq links Tangier, Kenitra, Rabat and Casablanca; Tangier to Casablanca takes about 2 hours 10 minutes. Tickets are sold at stations and on the ONCF website."}},{"@type":"Question","name":"Can you travel around Morocco without a car?","acceptedAnswer":{"@type":"Answer","text":"Yes. Trains link Tangier, Rabat, Casablanca, Meknes, Fes and Marrakech; coaches go where the railway does not, such as Essaouira and Chefchaouen; and grand taxis, private drivers or tours cover the mountains and the desert."}},{"@type":"Question","name":"What do I need to rent a car in Morocco?","acceptedAnswer":{"@type":"Answer","text":"Your driving licence, an international driving permit if your country requires one (UK drivers need the 1968 version), and the rental and insurance papers, which you must carry when driving. Hire companies often require a year of driving experience and a higher minimum age."}},{"@type":"Question","name":"How do I get from the airport to my hotel in Morocco?","acceptedAnswer":{"@type":"Answer","text":"Shuttle buses, taxis and car rental agencies wait at the exit of the airports. For late arrivals or medina hotels, pre-book a transfer through your accommodation; Casablanca airport also has a railway station."}}]}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://godiscovermorocco.com/"},{"@type":"ListItem","position":2,"name":"Travel essentials","item":"https://godiscovermorocco.com/essentials.html"},{"@type":"ListItem","position":3,"name":"Getting around","item":"https://godiscovermorocco.com/getting-around.html"}]}
@@ -56,7 +56,10 @@
       <li><a data-nav="gallery" href="gallery.html">Photos</a></li>
     </ul>
   </nav>
-  <a class="cta" href="planner.html">Plan your trip</a>
+  <div class="top-actions">
+    <a class="search-link" href="search.html"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span class="visually-hidden">Search the guide</span></a>
+    <a class="cta" href="planner.html">Plan your trip</a>
+  </div>
 </header>
 <!-- /layout:header -->
 <main id="main">
@@ -72,7 +75,7 @@
 </header>
 <div class="content wide">
 <nav class="toc" aria-label="On this page"><h2>On this page</h2><ol>
-<li><a href="#arriving">Arriving</a></li><li><a href="#airport">Airport to hotel</a></li><li><a href="#trains">Trains</a></li><li><a href="#coaches">Coaches</a></li><li><a href="#taxis">Taxis &amp; the meter</a></li><li><a href="#city">Trams &amp; city transport</a></li><li><a href="#driving">Driving</a></li><li><a href="#which">Which to choose</a></li></ol></nav>
+<li><a href="#arriving">Arriving</a></li><li><a href="#airport">Airport to hotel</a></li><li><a href="#trains">Trains</a></li><li><a href="#coaches">Coaches</a></li><li><a href="#taxis">Taxis &amp; the meter</a></li><li><a href="#city">Trams &amp; city transport</a></li><li><a href="#driving">Driving</a></li><li><a href="#car-free">Without a car</a></li><li><a href="#which">Which to choose</a></li></ol></nav>
 <p class="note"><strong>Already in Morocco?</strong> The <a href="in-morocco.html">pocket guide</a> puts emergency numbers, taxis, trains, cash and common scams on one phone-friendly page.</p>
 
 <section id="arriving" aria-labelledby="arriving-title">
@@ -87,7 +90,8 @@
 <li><strong>Pre-book a transfer</strong> through your riad or hotel if you arrive late or are staying in a medina: cars cannot enter most medina alleys, and someone can meet you at the nearest gate and walk you in.</li>
 <li><strong>Official taxis:</strong> use the official taxi rank. Ask for the fare to your hotel before you get in.</li>
 <li><strong>Airport buses and shuttles:</strong> several airports have bus or shuttle services to the city centre. Routes and fares change, so check at the arrivals information desk or with your hotel.</li>
-<li><strong>Casablanca:</strong> Mohammed V airport has its own railway station. ONCF's Al Bidaoui trains link it with the city's two main stations, Casa-Voyageurs and Casa-Port, for onward connections; check times on the <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">ONCF website<span class="visually-hidden"> (opens in a new tab)</span></a>.</li>
+<li><strong>Casablanca:</strong> the <strong>Aérobus</strong>, run by the airports authority ONDA since December 2025, links terminals 1 and 2 of Mohammed V airport with Casa-Port station in the city centre for a single fare of 50 dirhams (the fare at launch). The airport also has its own railway station: ONCF's Al Bidaoui trains link it with Casa-Voyageurs and Casa-Port for onward connections; check times on the <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">ONCF website<span class="visually-hidden"> (opens in a new tab)</span></a>.</li>
+<li><strong>Marrakech:</strong> city bus line 19 links Menara airport with the centre, including Gueliz and Jemaa el-Fna. We could not find current official fares or times online, so check them at the arrivals information desk before you board.</li>
 <li><strong>Before you land:</strong> have some dirhams or a card ready, your hotel's address saved offline, and the phone number of your accommodation.</li>
 </ul>
 </section>
@@ -145,7 +149,24 @@
 <li>Carry your licence, an international driving permit if your country requires it (the 1968 version for UK drivers), insurance and the rental papers at all times.</li>
 <li>Mountain roads such as the Tizi n'Tichka pass are winding: allow extra time. Poor lighting makes driving at night dangerous, so avoid it where you can.</li>
 <li>On motorways, watch out for overloaded lorries, and for trucks overtaking where there is no hard shoulder.</li>
+<li>Car rental agencies wait at the exit of the airports. Hire companies often have strict requirements, such as a year of driving experience and a higher minimum age: check them before you book.</li>
+<li>Before you drive off, walk round the car with the agent, photograph any existing damage, and make sure you understand what the insurance covers and what you would pay after an accident.</li>
+<li>Drink-driving is a serious offence: any alcohol found in your system brings a fine and possible imprisonment.</li>
+<li>After an accident, complete a <em>constat amiable</em> (accident report form) signed by both drivers. Blank forms are available from tobacconists in all cities.</li>
 </ul>
+</section>
+
+<section id="car-free" aria-labelledby="car-free-title">
+<h2 id="car-free-title">Can you travel around Morocco without a car?</h2>
+<p class="answer">Yes. Trains link Tangier, Rabat, Casablanca, Meknes, Fes and Marrakech; coaches go where the railway does not; and grand taxis, private drivers or tours cover the mountains, kasbah valleys and desert.</p>
+<p>A route that needs no car, using only trains and a coach:</p>
+<ol>
+<li><a href="destinations/tangier.html">Tangier</a> → <a href="destinations/rabat.html">Rabat</a>: Al Boraq high-speed train.</li>
+<li>Rabat → <a href="destinations/meknes.html">Meknes</a> → <a href="destinations/fes.html">Fes</a>: ONCF train (Volubilis by grand taxi from Meknes).</li>
+<li>Fes → <a href="destinations/marrakech.html">Marrakech</a>: ONCF train.</li>
+<li>Marrakech → <a href="destinations/essaouira.html">Essaouira</a>: coach.</li>
+</ol>
+<p>For <a href="destinations/chefchaouen.html">Chefchaouen</a>, take a coach, for example from Fes. For <a href="destinations/ouarzazate.html">Aït Benhaddou</a>, <a href="destinations/high-atlas.html">Imlil</a> and <a href="destinations/merzouga.html">Merzouga</a>, a tour or a private driver is usually simplest. Check current timetables with ONCF and the coach companies before you travel.</p>
 </section>
 
 <section id="which" aria-labelledby="which-title">
@@ -155,8 +176,11 @@
 <tbody>
 <tr><th scope="row">Tangier ↔ Rabat ↔ Casablanca</th><td>High-speed train</td></tr>
 <tr><th scope="row">Casablanca ↔ Marrakech or Fes</th><td>Train</td></tr>
+<tr><th scope="row">Rabat ↔ Meknes ↔ Fes</th><td>Train</td></tr>
 <tr><th scope="row">Marrakech ↔ Essaouira</th><td>Coach or private transfer</td></tr>
 <tr><th scope="row">Fes ↔ Chefchaouen</th><td>Coach or private transfer</td></tr>
+<tr><th scope="row">Marrakech ↔ Ouarzazate and Aït Benhaddou</th><td>Coach, organised tour, private driver or rental car (over the Tizi n'Tichka pass)</td></tr>
+<tr><th scope="row">Marrakech ↔ Imlil or Ouzoud Falls</th><td>Grand taxi, private driver or organised tour</td></tr>
 <tr><th scope="row">Marrakech ↔ Merzouga (Sahara)</th><td>Organised tour, private driver or rental car (a long drive over the Atlas; break the journey)</td></tr>
 <tr><th scope="row">Within a city</th><td>Petit taxi on the meter, tram where available, or on foot</td></tr>
 </tbody></table></section>
@@ -166,6 +190,7 @@
 <section class="sources" aria-labelledby="sources-title">
 <h2 id="sources-title">Sources</h2>
 <ul>
+<li>ONDA, Mohammed V airport: <a class="ext" href="https://www.aeroportcasablanca.ma/fr/Nos-A%C3%A9roports/A%C3%A9roport-Casablanca-Mohammed-V/Acc%C3%A8s-Facilitations/Par-A%C3%A9robus" target="_blank" rel="noopener">access by Aérobus<span class="visually-hidden"> (opens in a new tab)</span></a>; Médias24, <a class="ext" href="https://medias24.com/2025/12/01/aerobus-une-nouvelle-ligne-de-bus-au-depart-de-laeroport-mohammed-v-1587241/" target="_blank" rel="noopener">launch of the Aérobus line<span class="visually-hidden"> (opens in a new tab)</span></a> (1 December 2025).</li>
 <li>Moroccan National Tourist Office: <a class="ext" href="https://www.visitmorocco.com/en/travel-info/getting-around-morocco" target="_blank" rel="noopener">getting around Morocco<span class="visually-hidden"> (opens in a new tab)</span></a> and <a class="ext" href="https://www.visitmorocco.com/en/travel-info/getting-to-morocco" target="_blank" rel="noopener">getting to Morocco<span class="visually-hidden"> (opens in a new tab)</span></a> (high-speed train stations and journey time, taxi colours, trams, airports, ferry ports).</li>
 <li>UK Foreign Office <a class="ext" href="https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security" target="_blank" rel="noopener">travel advice<span class="visually-hidden"> (opens in a new tab)</span></a> (taxis, ride-hailing, driving permits).</li>
 <li>Wikipedia, "Al Boraq" (opening date, top speed).</li>
@@ -189,6 +214,11 @@
         <li><a href="destinations/fes.html">Fes</a></li>
         <li><a href="destinations/chefchaouen.html">Chefchaouen</a></li>
         <li><a href="destinations/essaouira.html">Essaouira</a></li>
+        <li><a href="destinations/rabat.html">Rabat</a></li>
+        <li><a href="destinations/meknes.html">Meknes &amp; Volubilis</a></li>
+        <li><a href="destinations/tangier.html">Tangier &amp; Asilah</a></li>
+        <li><a href="destinations/ouarzazate.html">Ouarzazate &amp; Aït Benhaddou</a></li>
+        <li><a href="destinations/high-atlas.html">Imlil, Toubkal &amp; Ouzoud</a></li>
         <li><a href="destinations/merzouga.html">Merzouga &amp; the Sahara</a></li>
         <li><a href="history.html">History &amp; monuments</a></li>
         <li><a href="gallery.html">Morocco in photos</a></li>
@@ -210,8 +240,11 @@
     <nav aria-label="About this site">
       <h2>About</h2>
       <ul>
+        <li><a href="search.html">Search the guide</a></li>
         <li><a href="about.html">About &amp; editorial policy</a></li>
         <li><a href="privacy.html">Privacy</a></li>
+        <li><button type="button" class="linklike" data-consent-open hidden>Cookie settings</button></li>
+        <li><a href="mailto:support@godiscovermorocco.com">Contact: support@godiscovermorocco.com</a></li>
         <li><a href="gallery.html#credits">Photo credits</a></li>
       </ul>
     </nav>

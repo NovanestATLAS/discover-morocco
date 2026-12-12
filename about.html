@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <!-- layout:head -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https://images.unsplash.com; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.googletagmanager.com; style-src 'self'; img-src 'self' data: https://images.unsplash.com https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#173d35">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -53,7 +53,10 @@
       <li><a data-nav="gallery" href="gallery.html">Photos</a></li>
     </ul>
   </nav>
-  <a class="cta" href="planner.html">Plan your trip</a>
+  <div class="top-actions">
+    <a class="search-link" href="search.html"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span class="visually-hidden">Search the guide</span></a>
+    <a class="cta" href="planner.html">Plan your trip</a>
+  </div>
 </header>
 <!-- /layout:header -->
 <main id="main">
@@ -67,8 +70,8 @@
  <p>Discover Morocco is an independent travel information project for people planning a visit to Morocco. Our aim is to make trip planning clearer through destination guides, route ideas, food explainers, Darija phrases and practical visitor advice.</p>
  <h2>Editorial approach</h2><p>We aim to publish useful, original and clearly written information. Travel details such as prices, opening hours, transport schedules, access rules and safety conditions can change. Readers should verify time-sensitive information with official operators, venues and current local sources before making bookings.</p>
  <h2>Independence and transparency</h2><p>Discover Morocco is not an official government tourism website and is not affiliated with any Moroccan public authority. In the future, some pages may include affiliate links or sponsored placements. If so, these relationships should be clearly disclosed, and commercial relationships will not guarantee a positive recommendation.</p>
- <h2>Contact and corrections</h2><p>We welcome corrections and suggestions. A dedicated contact address has not been published yet. Please do not rely on this site for urgent assistance.</p>
- <h2>Privacy</h2><p>This site uses no cookies, analytics or advertising trackers. Read the <a href="privacy.html">privacy notice</a> for details.</p>
+ <h2>Contact and corrections</h2><p>We welcome corrections, suggestions and photo credit requests: email <a href="mailto:support@godiscovermorocco.com">support@godiscovermorocco.com</a>. We read every message, but this is not an emergency service: in Morocco, call 190 for the police or 150 for an ambulance or the fire service (see <a href="in-morocco.html#emergency">emergency numbers</a>).</p>
+ <h2>Privacy</h2><p>This site has no advertising trackers. It uses Google Analytics, and its cookies, only if you accept them in the banner shown on your first visit. Read the <a href="privacy.html">privacy notice</a> for details.</p>
 </div>
 </main>
 <!-- layout:footer -->
@@ -85,6 +88,11 @@
         <li><a href="destinations/fes.html">Fes</a></li>
         <li><a href="destinations/chefchaouen.html">Chefchaouen</a></li>
         <li><a href="destinations/essaouira.html">Essaouira</a></li>
+        <li><a href="destinations/rabat.html">Rabat</a></li>
+        <li><a href="destinations/meknes.html">Meknes &amp; Volubilis</a></li>
+        <li><a href="destinations/tangier.html">Tangier &amp; Asilah</a></li>
+        <li><a href="destinations/ouarzazate.html">Ouarzazate &amp; Aït Benhaddou</a></li>
+        <li><a href="destinations/high-atlas.html">Imlil, Toubkal &amp; Ouzoud</a></li>
         <li><a href="destinations/merzouga.html">Merzouga &amp; the Sahara</a></li>
         <li><a href="history.html">History &amp; monuments</a></li>
         <li><a href="gallery.html">Morocco in photos</a></li>
@@ -106,8 +114,11 @@
     <nav aria-label="About this site">
       <h2>About</h2>
       <ul>
+        <li><a href="search.html">Search the guide</a></li>
         <li><a href="about.html">About &amp; editorial policy</a></li>
         <li><a href="privacy.html">Privacy</a></li>
+        <li><button type="button" class="linklike" data-consent-open hidden>Cookie settings</button></li>
+        <li><a href="mailto:support@godiscovermorocco.com">Contact: support@godiscovermorocco.com</a></li>
         <li><a href="gallery.html#credits">Photo credits</a></li>
       </ul>
     </nav>

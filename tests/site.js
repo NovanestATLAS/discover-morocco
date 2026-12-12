@@ -7,7 +7,8 @@ export const SITE = CONFIG.baseUrl;
 // Every public page (path relative to the base URL). 404.html is tested separately.
 export const PAGES = [
   '', 'destinations/', 'destinations/marrakech.html', 'destinations/fes.html', 'destinations/chefchaouen.html',
-  'destinations/essaouira.html', 'destinations/merzouga.html', 'itineraries.html', 'planner.html',
+  'destinations/essaouira.html', 'destinations/merzouga.html', 'destinations/rabat.html', 'destinations/meknes.html', 'destinations/tangier.html', 'destinations/ouarzazate.html', 'destinations/high-atlas.html',
+  'itineraries.html', 'planner.html',
   'moroccan-food.html', 'travel-tips.html', 'about.html', 'privacy.html',
   'history.html', 'essentials.html', 'getting-around.html', 'gallery.html', 'in-morocco.html',
 ];

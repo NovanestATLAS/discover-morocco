@@ -1,0 +1,36 @@
+{
+  "about": "Rules for scripts/top-places.mjs. Thresholds are editorial choices; see docs/TOP-PLACES.md.",
+  "minRating": 4.4,
+  "perList": 5,
+  "detailsPerList": 10,
+  "searchPages": 2,
+  "recent": {
+    "windowDays": 60,
+    "lowStars": 3,
+    "maxLowShare": 0.5,
+    "minAverage": 4.0,
+    "minRecent": 1,
+    "requireRecent": true
+  },
+  "categories": {
+    "riad": { "label": "Riads and guesthouses", "query": "riad", "includedType": "lodging", "minReviews": 150 },
+    "hotel": { "label": "Hotels", "query": "hotel", "includedType": "hotel", "minReviews": 300 },
+    "museum": { "label": "Museums", "query": "museum", "includedType": "museum", "minReviews": 300 },
+    "park": { "label": "Gardens and parks", "query": "garden", "includedType": "park", "minReviews": 500 },
+    "sight": { "label": "Monuments and sights", "query": "historic monument", "includedType": "tourist_attraction", "minReviews": 1000 },
+    "restaurant": { "label": "Restaurants", "query": "restaurant", "includedType": "restaurant", "minReviews": 300 },
+    "cafe": { "label": "Cafés", "query": "café", "includedType": "cafe", "minReviews": 200 }
+  },
+  "cities": {
+    "marrakech": { "name": "Marrakech", "where": "Marrakech, Morocco" },
+    "fes": { "name": "Fes", "where": "Fes, Morocco" },
+    "rabat": { "name": "Rabat", "where": "Rabat, Morocco" },
+    "meknes": { "name": "Meknes", "where": "Meknes, Morocco", "scale": 0.5 },
+    "tangier": { "name": "Tangier", "where": "Tangier, Morocco" },
+    "chefchaouen": { "name": "Chefchaouen", "where": "Chefchaouen, Morocco", "scale": 0.5 },
+    "essaouira": { "name": "Essaouira", "where": "Essaouira, Morocco", "scale": 0.5 },
+    "ouarzazate": { "name": "Ouarzazate", "where": "Ouarzazate, Morocco", "scale": 0.4 },
+    "high-atlas": { "name": "Imlil", "where": "Imlil, Morocco", "scale": 0.2, "categories": ["riad", "restaurant", "cafe"] },
+    "merzouga": { "name": "Merzouga", "where": "Merzouga, Morocco", "scale": 0.3, "categories": ["riad", "hotel", "restaurant", "cafe"] }
+  }
+}
