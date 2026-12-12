@@ -1,4 +1,5 @@
 // Shared budget assumptions and maths for the homepage estimator and the trip planner.
+import { t, LOCALE } from './i18n.js';
 //
 // IMPORTANT: these per-person, per-day ranges (MAD) were set by the original site and have
 // no documented source. They are illustrative planning assumptions, not quotes or averages.
@@ -11,7 +12,7 @@ export const STYLES = {
 
 export const LIMITS = { days: { min: 1, max: 60 }, people: { min: 1, max: 12 }, daily: { min: 0, max: 100000 } };
 
-export const fmt = (n) => new Intl.NumberFormat('en-US').format(Math.round(n));
+export const fmt = (n) => new Intl.NumberFormat(LOCALE).format(Math.round(n));
 
 const clampInt = (value, { min, max }) => {
   const n = Math.round(Number(value));
@@ -39,7 +40,9 @@ export function estimate({ days, people, style, customMin, customMax }) {
 
 /** Plain-text sentence for a result (also used for the shareable summary). */
 export function describe(est, unit = 'day') {
-  if (!est) return 'Enter valid numbers to see an estimate.';
+  if (!est) return t('Enter valid numbers to see an estimate.');
   const range = est.low === est.high ? `${fmt(est.low)} MAD` : `${fmt(est.low)}–${fmt(est.high)} MAD`;
-  return `Indicative total: ${range} for ${est.people} traveller${est.people > 1 ? 's' : ''} over ${est.days} ${unit}${est.days > 1 ? 's' : ''}`;
+  const who = t(est.people > 1 ? '{n} travellers' : '{n} traveller', { n: est.people });
+  const span = t(`{n} ${unit}${est.days > 1 ? 's' : ''}`, { n: est.days });
+  return t('Indicative total: {range} for {who} over {span}', { range, who, span });
 }

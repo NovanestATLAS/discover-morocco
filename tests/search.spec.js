@@ -20,6 +20,7 @@ test.describe('site search', () => {
   test('money-saving and airport bus questions lead to the pocket guide and transport page', async ({ page }) => {
     for (const [q, url] of [['cheap', 'in-morocco.html#save'], ['save money', 'in-morocco.html#save'], ['aerobus', 'getting-around.html#airport'], ['bus 19 marrakech airport', 'getting-around.html#airport']]) {
       await page.goto(`search.html?q=${encodeURIComponent(q)}`);
+      await expect(results(page).first()).toBeVisible();
       const hrefs = await results(page).locator('a').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
       expect(hrefs.some((h) => h.startsWith(url)), `${q} → ${url}: ${hrefs.slice(0, 6).join(', ')}`).toBe(true);
     }
@@ -29,6 +30,7 @@ test.describe('site search', () => {
     for (const [q, url] of [['fez', 'destinations/fes.html'], ['Marrakesh', 'destinations/marrakech.html'], ['Fès medina', 'destinations/fes.html']]) {
       await page.goto(`search.html?q=${encodeURIComponent(q)}`);
       await expect(page.locator('#q')).toHaveValue(q);
+      await expect(results(page).first()).toBeVisible();
       const hrefs = await results(page).locator('a').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
       expect(hrefs.some((h) => h.startsWith(url)), `${q} → ${url}`).toBe(true);
     }

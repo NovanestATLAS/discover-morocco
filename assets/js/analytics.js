@@ -2,6 +2,8 @@
 // "Accept". The choice is kept in localStorage and can be changed from the footer ("Cookie
 // settings"). Works with a Google Tag Manager container (GTM-…) or a GA4 Measurement ID (G-…).
 // Loaded by site.js only when an ID is configured there.
+import { t } from './i18n.js';
+
 const KEY = 'dm-analytics-consent';
 
 function stored() {
@@ -45,19 +47,19 @@ function clearCookies() {
 function banner(id, privacyHref) {
   const box = document.createElement('section');
   box.className = 'consent';
-  box.setAttribute('aria-label', 'Cookie choice');
+  box.setAttribute('aria-label', t('Cookie choice'));
   const p = document.createElement('p');
-  p.append('May we use Google Analytics cookies to count visits and see which pages help travellers? Nothing is loaded unless you accept. ');
+  p.append(t('May we use Google Analytics cookies to count visits and see which pages help travellers? Nothing is loaded unless you accept. '));
   const a = document.createElement('a');
   a.href = privacyHref;
-  a.textContent = 'Privacy notice';
+  a.textContent = t('Privacy notice');
   p.append(a);
   const actions = document.createElement('div');
   actions.className = 'consent-actions';
   const yes = document.createElement('button');
-  yes.type = 'button'; yes.className = 'btn'; yes.textContent = 'Accept analytics';
+  yes.type = 'button'; yes.className = 'btn'; yes.textContent = t('Accept analytics');
   const no = document.createElement('button');
-  no.type = 'button'; no.className = 'btn ghost'; no.textContent = 'Decline';
+  no.type = 'button'; no.className = 'btn ghost'; no.textContent = t('Decline');
   actions.append(yes, no);
   box.append(p, actions);
   const close = (choice) => {

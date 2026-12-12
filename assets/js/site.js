@@ -31,3 +31,12 @@ if (ANALYTICS_ID) {
   const privacy = document.querySelector('a[href$="privacy.html"]')?.getAttribute('href') || 'privacy.html';
   import('./analytics.js').then((m) => m.init(ANALYTICS_ID, { privacyHref: privacy }));
 }
+
+// Language menu (<details class="langs">): close it on a click elsewhere or with Escape.
+document.addEventListener('click', (e) => {
+  for (const d of document.querySelectorAll('details.langs[open]')) if (!d.contains(e.target)) d.open = false;
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key !== 'Escape') return;
+  for (const d of document.querySelectorAll('details.langs[open]')) { d.open = false; d.querySelector('summary').focus(); }
+});

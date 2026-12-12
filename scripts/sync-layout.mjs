@@ -10,10 +10,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { LANGS, BASE, langOf, englishOf, isTranslatable, translateHtml, urlPath } from './i18n.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CHECK = process.argv.includes('--check');
-const SKIP_DIRS = new Set(['node_modules', 'partials', 'docs', 'tests', 'scripts', 'test-results', 'playwright-report', '.git', '.github']);
+const SKIP_DIRS = new Set(['node_modules', 'partials', 'docs', 'tests', 'scripts', 'test-results', 'playwright-report', '.git', '.github', 'i18n', 'data', 'reports']);
 
 export function listPages(dir = ROOT) {
   const out = [];
@@ -32,7 +33,52 @@ function currentNav(page) {
   return map[page] ? [map[page], 'page'] : [null, null];
 }
 
+// Languages a page exists in: English always, plus every configured language unless excluded.
+export function versionsOf(page) {
+  const en = englishOf(page);
+  if (en === '404.html') return [];
+  return ['en', ...Object.keys(LANGS).filter(() => isTranslatable(en))];
+}
+const hrefFor = (lang, en) => (lang === 'en' ? en : `${lang}/${en}`);
+
+function alternates(page) {
+  const versions = versionsOf(page);
+  if (versions.length < 2) return '';
+  const en = englishOf(page);
+  const links = versions.map((l) => `<link rel="alternate" hreflang="${l}" href="${BASE}${urlPath(hrefFor(l, en))}">`);
+  links.push(`<link rel="alternate" hreflang="x-default" href="${BASE}${urlPath(en)}">`);
+  return `\n${links.join('\n')}`;
+}
+
+const GLOBE = '<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z" fill="none" stroke="currentColor" stroke-width="2"/></svg>';
+const ENGLISH = { name: 'English', label: 'Language:' };
+function switcher(page) {
+  const versions = versionsOf(page);
+  if (versions.length < 2) return '';
+  const lang = langOf(page);
+  const en = englishOf(page);
+  const here = lang === 'en' ? ENGLISH : LANGS[lang];
+  const from = path.posix.dirname(`/${page}`);
+  const items = versions.map((l) => {
+    const target = `/${urlPath(hrefFor(l, en))}`;
+    let href = path.posix.relative(from, target) || '.';
+    if (target.endsWith('/')) href = href === '.' ? './' : `${href}/`;
+    const info = l === 'en' ? ENGLISH : LANGS[l];
+    const current = l === lang ? ' aria-current="true"' : '';
+    return `<li><a href="${href}" hreflang="${l}" lang="${l}"${current}>${info.name}</a></li>`;
+  });
+  return `<details class="langs"><summary>${GLOBE}<span class="visually-hidden">${here.label} ${here.name}, </span>${lang.toUpperCase()}</summary><ul>${items.join('')}</ul></details>`;
+}
+
 export function render(name, page) {
+  const lang = langOf(page);
+  const en = englishOf(page);
+  let html = renderEnglish(name, en);
+  if (lang !== 'en') html = translateHtml(html, { lang, enPage: en, fragment: true }).html;
+  return html.replace('{{alternates}}', alternates(page)).replace('{{langs}}', switcher(page));
+}
+
+function renderEnglish(name, page) {
   // 404.html is served at arbitrary depths; it uses <base href> so it behaves like a root page.
   const depth = page === '404.html' ? 0 : page.split('/').length - 1;
   const root = '../'.repeat(depth);
@@ -45,17 +91,30 @@ export function render(name, page) {
   return html;
 }
 
+// The partials' sentences that have no translation in a language yet (shared by every page).
+export function layoutMissing(lang) {
+  const missing = new Set();
+  for (const name of ['head', 'header', 'footer']) translateHtml(renderEnglish(name, 'index.html'), { lang, enPage: 'index.html', fragment: true, missing });
+  return [...missing];
+}
+
+// Replaces the content of each layout block of a page with the current partial.
+export function stamp(html, page) {
+  let after = html;
+  for (const name of ['head', 'header', 'footer']) {
+    const re = new RegExp(`(<!-- layout:${name} -->)[\\s\\S]*?(<!-- /layout:${name} -->)`);
+    if (!re.test(after)) { console.error(`✖ ${page}: missing <!-- layout:${name} --> markers`); process.exitCode = 1; continue; }
+    after = after.replace(re, (_, open, close) => `${open}\n${render(name, page)}\n${close}`);
+  }
+  return after;
+}
+
 export function sync({ check = CHECK } = {}) {
   let stale = 0;
   for (const page of listPages()) {
     const file = path.join(ROOT, page);
     const before = fs.readFileSync(file, 'utf8');
-    let after = before;
-    for (const name of ['head', 'header', 'footer']) {
-      const re = new RegExp(`(<!-- layout:${name} -->)[\\s\\S]*?(<!-- /layout:${name} -->)`);
-      if (!re.test(after)) { console.error(`✖ ${page}: missing <!-- layout:${name} --> markers`); process.exitCode = 1; continue; }
-      after = after.replace(re, (_, open, close) => `${open}\n${render(name, page)}\n${close}`);
-    }
+    const after = stamp(before, page);
     if (after !== before) {
       stale++;
       if (check) console.error(`✖ ${page}: layout out of date (run: npm run sync)`);
