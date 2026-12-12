@@ -7,10 +7,12 @@
     "serve": "node scripts/serve.mjs",
     "sync": "node scripts/sync-layout.mjs",
     "check:layout": "node scripts/sync-layout.mjs --check",
+    "search": "node scripts/build-search.mjs",
+    "check:search": "node scripts/build-search.mjs --check",
     "lint:html": "html-validate \"*.html\" \"destinations/*.html\"",
     "test:e2e": "playwright test",
     "test:live": "TEST_BASE_URL=https://godiscovermorocco.com/ playwright test",
-    "test": "npm run check:layout && npm run lint:html && npm run test:e2e"
+    "test": "npm run check:layout && npm run check:search && npm run lint:html && npm run test:e2e"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.14.1",

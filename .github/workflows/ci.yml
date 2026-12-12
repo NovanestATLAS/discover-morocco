@@ -22,6 +22,8 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - name: Layout partials in sync
         run: npm run check:layout
+      - name: Search index up to date
+        run: npm run check:search
       - name: HTML validation
         run: npm run lint:html
       - name: Browser tests (links, SEO, accessibility, tools)
