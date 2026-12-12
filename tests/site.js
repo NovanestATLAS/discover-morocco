@@ -9,7 +9,7 @@ export const PAGES = [
   '', 'destinations/', 'destinations/marrakech.html', 'destinations/fes.html', 'destinations/chefchaouen.html',
   'destinations/essaouira.html', 'destinations/merzouga.html', 'itineraries.html', 'planner.html',
   'moroccan-food.html', 'travel-tips.html', 'about.html', 'privacy.html',
-  'history.html', 'essentials.html', 'getting-around.html', 'gallery.html',
+  'history.html', 'essentials.html', 'getting-around.html', 'gallery.html', 'in-morocco.html',
 ];
 
 // Remote photos verified by hand (subject checked visually; location from embedded IPTC metadata

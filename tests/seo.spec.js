@@ -11,9 +11,10 @@ test.describe('SEO metadata', () => {
       await page.goto(p);
       const title = await page.title();
       const desc = await page.locator('meta[name="description"]').getAttribute('content');
-      expect(title.length, `${p} title length`).toBeLessThanOrEqual(70);
-      expect(desc.length, `${p} description length`).toBeGreaterThan(50);
-      expect(desc.length, `${p} description length`).toBeLessThanOrEqual(170);
+      // Search results show about 60 characters of a title and 150-160 of a description.
+      expect(title.length, `${p} title length`).toBeLessThanOrEqual(60);
+      expect(desc.length, `${p} description length`).toBeGreaterThanOrEqual(120);
+      expect(desc.length, `${p} description length`).toBeLessThanOrEqual(160);
       titles.add(title); descriptions.add(desc);
       await expect(page.locator('link[rel="canonical"]'), p).toHaveAttribute('href', SITE + p);
       await expect(page.locator('meta[property="og:url"]'), p).toHaveAttribute('content', SITE + p);
