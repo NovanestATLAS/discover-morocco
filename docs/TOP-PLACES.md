@@ -37,10 +37,11 @@ The monthly re-check repeats this, so a place that turns bad drops off.
 
 ## Running it
 
-1. **Create a key.**
-   - In Google Cloud, enable **Places API (New)** and create an API key.
-   - Restrict the key to that API.
-   - Set a daily quota and a budget alert.
+1. **Create a key.** In Google Cloud, enable **Places API (New)** and create an API key. Then:
+   - **API restrictions:** restrict the key to **Places API (New)** only. This matters most.
+   - **Application restrictions:** *None*. The key is used by GitHub Actions, whose servers change IP address, so an IP list cannot work. Website (referrer) restrictions are for keys used in browsers, and this key never reaches a browser.
+   - **Limits:** set a daily request quota for the Places API (APIs & Services → Places API (New) → Quotas) and a budget alert (Billing → Budgets & alerts).
+   - Never paste the key into chats, issues or files. If it has been shared, regenerate it in Credentials and store only the new one.
 2. **Add the key to GitHub.** Add it as the repository secret `GOOGLE_MAPS_API_KEY`
    (Settings → Secrets and variables → Actions). Never commit it.
 3. **Run discover.** Go to Actions → **Top places check** → Run workflow, with mode `discover`.
