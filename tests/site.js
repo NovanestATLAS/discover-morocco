@@ -9,10 +9,12 @@ export const PAGES = [
   '', 'destinations/', 'destinations/marrakech.html', 'destinations/fes.html', 'destinations/chefchaouen.html',
   'destinations/essaouira.html', 'destinations/merzouga.html', 'itineraries.html', 'planner.html',
   'moroccan-food.html', 'travel-tips.html', 'about.html', 'privacy.html',
+  'history.html', 'essentials.html', 'getting-around.html', 'gallery.html',
 ];
 
-// Photos verified by hand (subject checked visually; location from embedded IPTC metadata
+// Remote photos verified by hand (subject checked visually; location from embedded IPTC metadata
 // or an unmistakable landmark). Any other remote image must be verified before it is added.
+// Self-hosted photos live in assets/photos/ and are credited on gallery.html#credits.
 export const VERIFIED_PHOTOS = [
   'photo-1489749798305-4fea3ae63d43', // Tamnougalt kasbah and oasis (IPTC: Morocco, Tamnougalt)
   'photo-1597212618440-806262de4f6b', // Koutoubia minaret, Marrakech, with the High Atlas

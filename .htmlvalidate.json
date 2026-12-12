@@ -10,6 +10,14 @@
       {
         "maxlength": 70
       }
+    ],
+    "tel-non-breaking": [
+      "error",
+      {
+        "ignoreClasses": [
+          "call"
+        ]
+      }
     ]
   }
 }

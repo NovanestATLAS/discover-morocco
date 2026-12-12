@@ -9,18 +9,22 @@ Independent English-language travel discovery and trip-planning website for visi
 
 | Path | Purpose |
 |---|---|
-| `index.html` | Homepage: destinations, route ideas, budget estimator, Darija phrases, tips |
-| `destinations/` | Destination hub (`index.html`) and guides: Marrakech, Fes, Chefchaouen, Essaouira, Merzouga |
+| `index.html` | Homepage: photo destinations, themes, route ideas, budget estimator, history and essentials teasers, Darija phrases, tips |
+| `destinations/` | Destination hub (`index.html`, with "More places" photo cards) and guides: Marrakech, Fes, Chefchaouen, Essaouira, Merzouga |
 | `itineraries.html` | 3, 7, 10 and 14-day route ideas |
 | `planner.html` | Trip planner: stops, nights, guide-based stay checks, budget, Google Maps route, share/print |
-| `moroccan-food.html`, `travel-tips.html` | Food & culture, practical advice |
+| `moroccan-food.html`, `travel-tips.html` | Food & culture (dishes, where to eat, apps), practical advice |
+| `history.html` | History by dynasty, each linked to monuments, museums and UNESCO sites |
+| `essentials.html`, `getting-around.html` | Emergency numbers, money, plugs, SIM/eSIM, entry, laws; airports, trains, coaches, taxis |
+| `gallery.html` | Photo gallery and the credits/licence table for every self-hosted photo |
 | `about.html`, `privacy.html` | Editorial policy and privacy notice |
 | `404.html` | Not-found page (uses `<base href>` so links work at any depth) |
 | `assets/css/site.css` | The single shared stylesheet |
 | `assets/js/` | `site.js` (menu), `budget.js` (shared budget ranges), `estimator.js`, `planner.js` |
+| `assets/photos/` | Self-hosted photos (WebP, 480/960/1600/1920 px wide) and `og/` social-sharing images (1200×630 JPEG) |
 | `assets/fonts/` | Self-hosted DM Sans and Playfair Display (SIL OFL 1.1 licences included) |
 | `partials/` | Shared `<head>` tags, header and footer — **edit these, not the copies in pages** |
-| `sitemap.xml`, `robots.txt`, `.nojekyll`, favicons | SEO and hosting files |
+| `sitemap.xml`, `robots.txt`, `llms.txt`, `.nojekyll`, favicons | SEO, AI-assistant summary and hosting files |
 | `docs/AUDIT.md`, `docs/REPORT.md` | Pre-change audit and the production-readiness report |
 
 ## Working on the site
@@ -37,7 +41,7 @@ npm test                    # layout check + HTML validation + browser tests (de
 ### Editing rules
 - **Header, footer, shared `<head>` tags:** edit `partials/*.html`, then run `npm run sync`. CI fails if a page is out of date.
 - **New page:** copy an existing page, keep the `<!-- layout:… -->` markers, give it a unique title, description and canonical URL, add it to `sitemap.xml` and to `PAGES` in `tests/site.js`.
-- **Images:** only use photos you have verified (subject and location) and are licensed to use. Add every `<img>` with `width`, `height`, `alt`, and `loading="lazy"` unless it is the hero. Remote photos must be added to `VERIFIED_PHOTOS` in `tests/site.js`, and the host allowed in the CSP in `partials/head.html`.
+- **Images:** only use photos you have verified (subject and location) and are licensed to use. Add every `<img>` with `width`, `height`, `alt`, and `loading="lazy"` unless it is the hero. Self-hosted photos go in `assets/photos/` as `{name}-{width}.webp` with a `srcset`, and **must** have a row with `id="credit-{name}"` in the credits table on `gallery.html` (author, licence, source); the tests fail otherwise. Current photos come from Wikimedia Commons under CC BY, CC BY-SA or CC0. Remote photos must be added to `VERIFIED_PHOTOS` in `tests/site.js`, and the host allowed in the CSP in `partials/head.html`.
 - **Budget ranges:** live in one place, `assets/js/budget.js`. They are unsourced illustrative assumptions inherited from the first version; replace them only with figures you have verified.
 - **No inline scripts or `style` attributes:** the Content-Security-Policy blocks them.
 

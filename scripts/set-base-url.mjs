@@ -18,7 +18,7 @@ const cfgPath = path.join(ROOT, 'site.config.json');
 const cfg = JSON.parse(fs.readFileSync(cfgPath, 'utf8'));
 const prev = cfg.baseUrl;
 const prevPath = new URL(prev).pathname, nextPath = new URL(next).pathname;
-for (const file of [...listPages(), 'sitemap.xml', 'robots.txt']) {
+for (const file of [...listPages(), 'sitemap.xml', 'robots.txt', 'llms.txt']) {
   const p = path.join(ROOT, file);
   let s = fs.readFileSync(p, 'utf8');
   const before = s;

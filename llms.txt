@@ -1,0 +1,29 @@
+# Discover Morocco
+
+> An independent, non-commercial travel guide to Morocco: where to go, its history and monuments, practical essentials (emergency numbers, money, SIM cards, plugs), getting around (trains, coaches, taxis, airport transfers), food and suggested itineraries. Facts are checked against official sources such as the UK Foreign Office travel advice, the Moroccan National Tourist Office and UNESCO; prices and opening hours are deliberately not listed because they change often.
+
+Key facts on this site: emergency numbers in Morocco are 150 (ambulance and fire), 190 (police), 177 (gendarmerie, the military police) and 141 (medical emergency, a single national toll-free number). The currency is the Moroccan dirham (MAD), a closed currency. The Al Boraq high-speed train links Tangier, Kenitra, Rabat and Casablanca.
+
+## Plan
+- [Travel essentials and emergency numbers](https://godiscovermorocco.com/essentials.html): emergency numbers, health and pharmacies, money, plugs and voltage, SIM and eSIM, entry rules, time zone, laws, safety and a packing list.
+- [Getting around Morocco](https://godiscovermorocco.com/getting-around.html): airports and ferries, airport-to-hotel transfers, trains, coaches, petit and grand taxis (with a phrase card for asking for the meter), trams and driving.
+- [Itineraries](https://godiscovermorocco.com/itineraries.html): realistic routes by trip length, from a short city break to two weeks through imperial cities, mountains and the Sahara.
+- [Trip planner](https://godiscovermorocco.com/planner.html): arrange stops, allocate nights, estimate a budget and open the route in Google Maps (runs in the browser, no account).
+- [Travel tips](https://godiscovermorocco.com/travel-tips.html): advice for first-time visitors on transport, money, scams, respectful behaviour, weather and health.
+
+## Destinations
+- [Where to go in Morocco](https://godiscovermorocco.com/destinations/): all destinations, plus Rabat, Meknes and Volubilis, Ait Benhaddou, Skoura, the High Atlas, the Todra Gorge, Ouzoud Falls, Asilah, Tangier and the Atlantic beaches.
+- [Marrakech](https://godiscovermorocco.com/destinations/marrakech.html)
+- [Fes](https://godiscovermorocco.com/destinations/fes.html)
+- [Chefchaouen](https://godiscovermorocco.com/destinations/chefchaouen.html)
+- [Essaouira](https://godiscovermorocco.com/destinations/essaouira.html)
+- [Merzouga and the Sahara](https://godiscovermorocco.com/destinations/merzouga.html)
+
+## Culture and history
+- [History of Morocco and where to see it](https://godiscovermorocco.com/history.html): the Idrisids, Almoravids, Almohads, Marinids, Saadians and Alaouites, each linked to monuments, museums and UNESCO sites you can visit.
+- [Moroccan food guide](https://godiscovermorocco.com/moroccan-food.html): dishes to try, how to choose a restaurant, useful apps and eating during Ramadan.
+- [Morocco in photos](https://godiscovermorocco.com/gallery.html): identified and credited photos of real places, with licences.
+
+## Optional
+- [About this guide](https://godiscovermorocco.com/about.html)
+- [Privacy](https://godiscovermorocco.com/privacy.html)
