@@ -1,0 +1,22 @@
+{
+  "name": "discover-morocco",
+  "private": true,
+  "description": "Discover Morocco — static travel guide and trip-planning site (GitHub Pages, no build step).",
+  "type": "module",
+  "scripts": {
+    "serve": "node scripts/serve.mjs",
+    "sync": "node scripts/sync-layout.mjs",
+    "check:layout": "node scripts/sync-layout.mjs --check",
+    "lint:html": "html-validate \"*.html\" \"destinations/*.html\"",
+    "test:e2e": "playwright test",
+    "test": "npm run check:layout && npm run lint:html && npm run test:e2e"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.63.0",
+    "html-validate": "9.7.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

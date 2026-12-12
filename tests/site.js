@@ -1,0 +1,20 @@
+// Shared test data: the site's pages and configuration.
+import fs from 'node:fs';
+
+export const CONFIG = JSON.parse(fs.readFileSync(new URL('../site.config.json', import.meta.url), 'utf8'));
+export const SITE = CONFIG.baseUrl;
+
+// Every public page (path relative to the base URL). 404.html is tested separately.
+export const PAGES = [
+  '', 'destinations/', 'destinations/marrakech.html', 'destinations/fes.html', 'destinations/chefchaouen.html',
+  'destinations/essaouira.html', 'destinations/merzouga.html', 'itineraries.html', 'planner.html',
+  'moroccan-food.html', 'travel-tips.html', 'about.html', 'privacy.html',
+];
+
+// Photos verified by hand (subject checked visually; location from embedded IPTC metadata
+// or an unmistakable landmark). Any other remote image must be verified before it is added.
+export const VERIFIED_PHOTOS = [
+  'photo-1489749798305-4fea3ae63d43', // Tamnougalt kasbah and oasis (IPTC: Morocco, Tamnougalt)
+  'photo-1597212618440-806262de4f6b', // Koutoubia minaret, Marrakech, with the High Atlas
+  'photo-1541518763669-27fef04b14ea', // vegetable couscous (dish only, no location claimed)
+];
