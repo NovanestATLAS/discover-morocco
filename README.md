@@ -16,6 +16,7 @@ Independent English-language travel discovery and trip-planning website for visi
 | `moroccan-food.html`, `travel-tips.html` | Food & culture (dishes, where to eat, apps), practical advice |
 | `history.html` | History by dynasty, each linked to monuments, museums and UNESCO sites |
 | `essentials.html`, `getting-around.html` | Emergency numbers, money, plugs, SIM/eSIM, entry, laws; airports, trains, coaches, taxis |
+| `in-morocco.html` | Pocket guide for travellers already in Morocco (one page, answer-first, built from the facts on the two pages above) |
 | `gallery.html` | Photo gallery and the credits/licence table for every self-hosted photo |
 | `about.html`, `privacy.html` | Editorial policy and privacy notice |
 | `404.html` | Not-found page (uses `<base href>` so links work at any depth) |

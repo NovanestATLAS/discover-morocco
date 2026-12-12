@@ -179,3 +179,16 @@ Prices of SIM plans, taxis, transfers or entry tickets; opening hours; named res
 - **Poison centre number:** confirm the current hotline on capm.ma and add it to `essentials.html`.
 - **Prices** (taxi fares, tips, SIM plans, budget ranges) are still deliberately absent. Add them only from a source you can cite or from your own recent experience, with the month you checked them.
 - **Search Console and Bing Webmaster Tools:** add the site and submit the sitemap (needs your accounts).
+
+---
+
+## 9. Update: pocket guide and two ways in (December 2026)
+
+**Branch:** `claude/travel-companion` (stacked on `claude/photo-guide`).
+
+| Area | Change |
+|---|---|
+| New page | `in-morocco.html`: a one-page pocket guide for travellers already in Morocco. Each section opens with a question and a direct answer (emergency numbers, taxis and the meter phrase, trains and coaches without a car, cash or card, SIM and Wi-Fi, scams, Darija words, Ramadan), with FAQPage structured data. Built only from facts already sourced on the essentials and getting-around pages. |
+| Homepage | Two entry paths under the hero: "I'm planning my trip" and "I'm already in Morocco". |
+| Guides | Each city guide links to its matching itineraries, history era, transport section and food advice, and to the pocket guide. |
+| SEO | Every title is now at most 60 characters and every description 120–160; a test enforces this. |
