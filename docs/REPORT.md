@@ -108,7 +108,7 @@ How: the hero is a real `<img>` with `srcset` (57 KB on phones vs. 916 KB before
 
 | Priority | Item | Why it can't be done without you |
 |---|---|---|
-| High | **Photos** for Chefchaouen, Fes, Merzouga and Essaouira | Needs original or properly licensed photos of the actual places. Add them as `<img>` inside the existing cards (CSS supports it) and list them in `tests/site.js`. |
+| Done | **Photos** for Chefchaouen, Fes, Merzouga and Essaouira | Solved in section 8: 42 licensed, credited photos of identified places. The Essaouira guide would still benefit from a photo of its ramparts or port (see section 8). |
 | High | **Contact address** for corrections and privacy questions | Not invented. Add it to `about.html` and `privacy.html`. |
 | High | **Budget ranges** (250–400 / 500–850 / 950–1,600 MAD pp/day) have no source | Inherited from the first version. Verify against current sources or replace in `assets/js/budget.js`. |
 | Medium | Privacy notice doesn't name a data controller | Required by GDPR/UK GDPR if you target EU/UK visitors; needs your legal identity. |
@@ -145,7 +145,37 @@ How: the hero is a real `<img>` with `srcset` (57 KB on phones vs. 916 KB before
 - [ ] Validate structured data with Google's Rich Results Test on the home page and one guide.
 
 **Content (section 6)**
-- [ ] Add verified photos, contact address, budget sources, privacy controller.
+- [x] Add verified photos (section 8).
+- [ ] Add a contact address, budget sources and the privacy controller.
 
 **Domain move (done after the audit)**
 - [x] Moved to `https://godiscovermorocco.com/`. GitHub Pages redirects the old `https://novanest-atlas.net/discover-morocco/` URLs to the new domain automatically.
+
+---
+
+## 8. Update: photos, history, essentials and getting around (December 2026)
+
+**Branch:** `claude/photo-guide` · goes live only when merged into `main`.
+
+### What changed
+| Area | Change |
+|---|---|
+| Photos | 42 photos of real, identified places, self-hosted in `assets/photos/` as responsive WebP (480–1920 px). All come from Wikimedia Commons under CC BY, CC BY-SA or CC0; each one is credited under the photo and in the credits table on `gallery.html#credits`. Two candidates were left out on purpose: one whose author asks to be contacted before any commercial use, and one with identifiable people in a crowd (Commons flags personality rights). |
+| Homepage | Photo hero (Erg Chebbi), photo destination cards, "Choose your Morocco" theme tiles, photo band, history and essentials teasers (emergency numbers as tap-to-call links) and a photo strip linking to the gallery. |
+| New pages | `history.html` (dynasties from the Idrisids to the Alaouites, each linked to monuments, museums and UNESCO sites), `essentials.html` (emergency numbers, health, money, plugs, SIM/eSIM, entry, time, laws, safety, packing, apps), `getting-around.html` (airports, trains, coaches, taxis with a phrase card for asking for the meter, trams, driving), `gallery.html` (photos and credits). |
+| Existing pages | Destination hub: photo cards for the five guides and a new "More places" section (12 places with verified facts and map links). Each guide: photo hero and a small gallery. Food page: more dishes, "Where to eat" (kinds of places, seven checks, apps and websites), vegetarian and Ramadan notes. Travel tips and itineraries link to the new pages. |
+| Navigation | Main menu: Destinations, History, Itineraries, Trip planner, Essentials, Food & culture, Photos. Travel tips and About stay in the footer. |
+| SEO and AI visibility | New pages in `sitemap.xml`; Article, FAQPage, BreadcrumbList and ImageGallery structured data (with licence and credit for every image); page-specific 1200×630 social images; `llms.txt` (a plain summary for AI assistants). |
+| Tests | New pages added to every test; a new test checks that every self-hosted photo size exists and that every photo has a credit row in the gallery. |
+
+### Sources for facts
+UK Foreign Office travel advice for Morocco (updated 19 August 2026): emergency numbers 190 / 177 / 150, entry rules, currency declaration, alcohol and drug laws, drones, Ramadan, pharmacies, health care, taxis and guides. Moroccan National Tourist Office (visitmorocco.com): 141, the single national toll-free medical emergency number; banknotes and coins, SIM cards, e-visa, train and airport facts, taxi colours, trams, ferry ports. UNESCO World Heritage list: inscription years of the nine Moroccan sites. Wikipedia: Al Boraq, Toubkal, Todra Gorge, Ouzoud Falls, Volubilis, Asilah, Taghazout, Bahia Palace, Kasbah of the Udayas, time in Morocco; the seven dynasties and the monuments and museums named on the history page (Idrisid, Almoravid, Almohad, Marinid, Wattasid, Saadi and Alawi articles, Al-Qarawiyyin, Koutoubia, Hassan Tower, Bab Agnaou, Chellah, Bou Inania, Al-Attarine, El Badi, Saadian Tombs, Ben Youssef, Bab Mansour, Essaouira, Hassan II Mosque, Dar Batha, Dar Si Said, Museum of Marrakech, MMVI, Museum of Moroccan Judaism, Marrakesh etymology); the dishes on the food page; Mohammed V International Airport (Al Bidaoui train to Casa-Voyageurs and Casa-Port); CTM; the IEC plug data for Morocco in "Mains electricity by country". Wikimedia Commons file descriptions and coordinates for photo locations.
+
+### Deliberately not added
+Prices of SIM plans, taxis, transfers or entry tickets; opening hours; named restaurants or businesses; bus line numbers; the poison centre phone number (its official site could not be reached to verify it, so the page links to the centre instead); which mosques non-Muslims may enter (no source found, so the pages give advice instead); Supratours (no citable source found).
+
+### Still to verify or decide (owner)
+- **Essaouira photo:** I found no quality-reviewed Commons photo of Essaouira's ramparts or port, so the guide uses a market-stall photo from the town. Your own photo of the Skala or the port would be the best replacement.
+- **Poison centre number:** confirm the current hotline on capm.ma and add it to `essentials.html`.
+- **Prices** (taxi fares, tips, SIM plans, budget ranges) are still deliberately absent. Add them only from a source you can cite or from your own recent experience, with the month you checked them.
+- **Search Console and Bing Webmaster Tools:** add the site and submit the sitemap (needs your accounts).
