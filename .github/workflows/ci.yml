@@ -26,6 +26,8 @@ jobs:
         run: npm run check:search
       - name: HTML validation
         run: npm run lint:html
+      - name: Unit tests (top-places filter)
+        run: npm run test:unit
       - name: Browser tests (links, SEO, accessibility, tools)
         run: npm run test:e2e
       - uses: actions/upload-artifact@v4

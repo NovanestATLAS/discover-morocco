@@ -108,11 +108,11 @@ How: the hero is a real `<img>` with `srcset` (57 KB on phones vs. 916 KB before
 
 | Priority | Item | Why it can't be done without you |
 |---|---|---|
-| Done | **Photos** for Chefchaouen, Fes, Merzouga and Essaouira | Solved in section 8: 42 licensed, credited photos of identified places. The Essaouira guide would still benefit from a photo of its ramparts or port (see section 8). |
-| High | **Contact address** for corrections and privacy questions | Not invented. Add it to `about.html` and `privacy.html`. |
+| Done | **Photos** for Chefchaouen, Fes, Merzouga and Essaouira | Solved in sections 8 and 10: licensed, credited photos, plus your own Essaouira port, ramparts and beach photos. |
+| Done | **Contact address** | support@godiscovermorocco.com (Spaceship forwarding) on the About and Privacy pages and in the footer. |
 | High | **Budget ranges** (250–400 / 500–850 / 950–1,600 MAD pp/day) have no source | Inherited from the first version. Verify against current sources or replace in `assets/js/budget.js`. |
 | Medium | Privacy notice doesn't name a data controller | Required by GDPR/UK GDPR if you target EU/UK visitors; needs your legal identity. |
-| Medium | Search Console not set up | Needs your Google account: add the `godiscovermorocco.com` property and submit the sitemap. (The earlier robots.txt problem is solved: the site now has its own domain, so its `robots.txt` is at the root.) |
+| Medium | Search Console not set up | Needs your Google account. Steps in `docs/INDEXING-AND-ANALYTICS.md`. IndexNow (Bing and others) is now automatic. |
 | Medium | Guides are short | Seasonal advice, transport options and accessibility notes need researched, verifiable information. |
 | Low | Darija transliterations not reviewed by a native speaker | Not independently verified. |
 | Low | No `frame-ancestors` / HSTS headers | GitHub Pages can't set response headers; move to a host with header control (e.g. Cloudflare Pages, Netlify) if needed. |
@@ -175,7 +175,7 @@ UK Foreign Office travel advice for Morocco (updated 19 August 2026): emergency 
 Prices of SIM plans, taxis, transfers or entry tickets; opening hours; named restaurants or businesses; bus line numbers; the poison centre phone number (its official site could not be reached to verify it, so the page links to the centre instead); which mosques non-Muslims may enter (no source found, so the pages give advice instead); Supratours (no citable source found).
 
 ### Still to verify or decide (owner)
-- **Essaouira photo:** I found no quality-reviewed Commons photo of Essaouira's ramparts or port, so the guide uses a market-stall photo from the town. Your own photo of the Skala or the port would be the best replacement.
+- **Essaouira photo:** done in section 10 with your own photos.
 - **Poison centre number:** confirm the current hotline on capm.ma and add it to `essentials.html`.
 - **Prices** (taxi fares, tips, SIM plans, budget ranges) are still deliberately absent. Add them only from a source you can cite or from your own recent experience, with the month you checked them.
 - **Search Console and Bing Webmaster Tools:** add the site and submit the sitemap (needs your accounts).
@@ -192,3 +192,35 @@ Prices of SIM plans, taxis, transfers or entry tickets; opening hours; named res
 | Homepage | Two entry paths under the hero: "I'm planning my trip" and "I'm already in Morocco". |
 | Guides | Each city guide links to its matching itineraries, history era, transport section and food advice, and to the pocket guide. |
 | SEO | Every title is now at most 60 characters and every description 120–160; a test enforces this. |
+
+---
+
+## 10. Update: search, five new guides, analytics and top places (December 2026)
+
+**Branch:** `claude/search-and-cities`.
+
+| Area | Change |
+|---|---|
+| Search | `search.html` and a magnifier in the header. A build-time index (`scripts/build-search.mjs`, about 100 KB) splits every page into its sections. The search folds accents, knows alternative spellings (Fez/Fes, Marrakesh, tajine/tagine, SIM/eSIM…), and links straight to the matching section. CI fails if the index is out of date. The 404 page has a search box. |
+| New guides | Rabat, Meknes & Volubilis, Tangier & Asilah, Ouarzazate & Aït Benhaddou, and Imlil, Toubkal & Ouzoud. Each has photos, how long to stay, transport, tips, quick answers and sources. They are added to the destinations hub, trip planner, footer, sitemap and itineraries. Facts come from the sources listed on each page. |
+| Essaouira | Three photos supplied by the site owner: the port (hero, homepage card and social image), the ramparts and the beach. Credited as supplied by the owner. |
+| Without a car | `getting-around.html#car-free`: a train and coach route from Tangier to Essaouira, and when a tour or driver is simpler. Car-hire advice from GOV.UK: licence and permit, hire company conditions, damage photos, drink-driving and the accident form. No rental companies are ranked: there is no reliable, citable source for that. |
+| Contact | support@godiscovermorocco.com on About and Privacy and in the footer, with a note that it is not an emergency line. |
+| Indexing | IndexNow key file and workflow. After each deploy it submits the changed pages to Bing and the other IndexNow engines. Search Console and Bing steps are in `docs/INDEXING-AND-ANALYTICS.md`. |
+| Analytics | Google Analytics 4 with a consent banner (`assets/js/analytics.js`). **Switched off** until a Measurement ID is set. Until then there is no banner, no Google request and no cookie, and tests check this. Activation steps, including CSP and privacy text, are in `docs/INDEXING-AND-ANALYTICS.md`. |
+| Top places | `scripts/top-places.mjs` and the **Top places check** workflow. Places need enough reviews, a 4.4+ rating and a weighted score, and must pass a check of the last 60 days of reviews. They are re-checked monthly. Dormant until a `GOOGLE_MAPS_API_KEY` secret is added; nothing is published without review. See `docs/TOP-PLACES.md`. |
+
+### Testing
+- `npm test`:
+  - layout and search index in sync;
+  - html-validate;
+  - 13 unit tests for the places filter (made-up places, fake API);
+  - 115 Playwright tests on desktop and Pixel 7, with axe on every page. New: search, analytics consent, and the new guides in the page list.
+- Visual checks of the new guides, the consent banner and the car-free section, at phone and desktop widths.
+
+### Needs the owner
+- **GA4 Measurement ID** to switch analytics on.
+- **Search Console** TXT record and sitemap submission.
+- **Google Maps API key** (Places API (New), restricted, with a budget) for the top places lists.
+- **Essaouira photos:** confirm you took them, or have the right to publish them.
+

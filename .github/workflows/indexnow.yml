@@ -1,0 +1,68 @@
+name: IndexNow
+
+# After a push to main, wait until GitHub Pages serves the new version of a changed page, then tell
+# IndexNow search engines (Bing, Yandex and others) which public pages changed.
+on:
+  push:
+    branches: [main]
+    paths: ['**.html', 'sitemap.xml']
+  workflow_dispatch:
+    inputs:
+      all:
+        description: 'Submit every page in the sitemap'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: List changed pages
+        id: changes
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "files=" >> "$GITHUB_OUTPUT"
+          else
+            files=$(git diff --name-only "${{ github.event.before }}" "${{ github.sha }}" -- '*.html' | tr '\n' ' ')
+            echo "files=$files" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Wait for GitHub Pages to serve this commit
+        if: steps.changes.outputs.files != '' || inputs.all
+        env:
+          FILES: ${{ steps.changes.outputs.files }}
+        run: |
+          probe="sitemap.xml"
+          for f in $FILES; do
+            if [ -f "$f" ]; then probe="$f"; break; fi
+          done
+          url="$(node -p "require('./site.config.json').baseUrl")${probe%index.html}"
+          echo "Waiting for $url to match $probe"
+          for i in $(seq 1 60); do
+            if curl -fsSL --compressed "$url?v=$GITHUB_SHA-$i" -o live.tmp && cmp -s live.tmp "$probe"; then
+              echo "Deployed."; exit 0
+            fi
+            sleep 15
+          done
+          echo "The site did not serve this commit within 15 minutes; not submitting."; exit 1
+      - name: Submit to IndexNow
+        if: steps.changes.outputs.files != '' || inputs.all
+        env:
+          FILES: ${{ steps.changes.outputs.files }}
+          ALL: ${{ inputs.all }}
+        run: |
+          if [ "$ALL" = "true" ]; then node scripts/indexnow.mjs --all
+          else node scripts/indexnow.mjs $FILES; fi

@@ -1,0 +1,80 @@
+// Google Analytics 4 with consent: nothing is loaded and no cookie is set until the visitor
+// clicks "Accept". The choice is kept in localStorage and can be changed from the footer
+// ("Cookie settings"). Loaded by site.js only when a Measurement ID is configured there.
+const KEY = 'dm-analytics-consent';
+
+function stored() {
+  try { return localStorage.getItem(KEY); } catch { return null; }
+}
+function store(value) {
+  try { localStorage.setItem(KEY, value); } catch { /* private mode: ask again next time */ }
+}
+
+let loaded = false;
+function load(id) {
+  if (loaded) return;
+  loaded = true;
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function gtag() { window.dataLayer.push(arguments); };
+  window.gtag('js', new Date());
+  window.gtag('config', id); // GA4 does not log or store IP addresses
+  const s = document.createElement('script');
+  s.async = true;
+  s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}`;
+  document.head.append(s);
+}
+
+// Remove Google Analytics cookies after a visitor withdraws consent.
+function clearCookies() {
+  const host = location.hostname.replace(/^www\./, '');
+  for (const c of document.cookie.split(';')) {
+    const name = c.split('=')[0].trim();
+    if (!/^_ga/.test(name)) continue;
+    for (const domain of ['', `; domain=${host}`, `; domain=.${host}`]) document.cookie = `${name}=; Max-Age=0; path=/${domain}`;
+  }
+}
+
+function banner(id, privacyHref) {
+  const box = document.createElement('section');
+  box.className = 'consent';
+  box.setAttribute('aria-label', 'Cookie choice');
+  const p = document.createElement('p');
+  p.append('May we use Google Analytics cookies to count visits and see which pages help travellers? Nothing is loaded unless you accept. ');
+  const a = document.createElement('a');
+  a.href = privacyHref;
+  a.textContent = 'Privacy notice';
+  p.append(a);
+  const actions = document.createElement('div');
+  actions.className = 'consent-actions';
+  const yes = document.createElement('button');
+  yes.type = 'button'; yes.className = 'btn'; yes.textContent = 'Accept analytics';
+  const no = document.createElement('button');
+  no.type = 'button'; no.className = 'btn ghost'; no.textContent = 'Decline';
+  actions.append(yes, no);
+  box.append(p, actions);
+  const close = (choice) => {
+    store(choice);
+    box.remove();
+    if (choice === 'granted') load(id);
+    else if (loaded) { clearCookies(); location.reload(); } // stop a running tracker
+    else clearCookies();
+  };
+  yes.addEventListener('click', () => close('granted'));
+  no.addEventListener('click', () => close('denied'));
+  document.body.append(box);
+  return box;
+}
+
+export function init(id, { privacyHref = 'privacy.html' } = {}) {
+  if (!/^G-[A-Z0-9]+$/.test(id)) return;
+  const choice = stored();
+  if (choice === 'granted') load(id);
+  else if (choice !== 'denied') banner(id, privacyHref);
+  for (const btn of document.querySelectorAll('[data-consent-open]')) {
+    btn.hidden = false;
+    btn.addEventListener('click', () => {
+      document.querySelector('.consent')?.remove();
+      banner(id, privacyHref).querySelector('button')?.focus();
+    });
+  }
+}

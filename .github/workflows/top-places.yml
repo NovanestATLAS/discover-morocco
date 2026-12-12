@@ -1,0 +1,57 @@
+name: Top places check
+
+# Finds and re-checks well-reviewed places with the Google Places API (New). Does nothing until a
+# GOOGLE_MAPS_API_KEY repository secret exists. See docs/TOP-PLACES.md.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: discover = new candidates for review; recheck = places already on the site
+        type: choice
+        options: [discover, recheck]
+        default: discover
+      city:
+        description: Guide slug to limit discover to (e.g. rabat). Empty = all.
+        required: false
+        default: ''
+      category:
+        description: Category to limit discover to (riad, hotel, museum, park, sight, restaurant, cafe). Empty = all.
+        required: false
+        default: ''
+  schedule:
+    - cron: '17 4 1 * *' # monthly re-check, 1st of the month
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GOOGLE_MAPS_API_KEY: ${{ secrets.GOOGLE_MAPS_API_KEY }}
+      MODE: ${{ inputs.mode || 'recheck' }}
+      CITY: ${{ inputs.city }}
+      CATEGORY: ${{ inputs.category }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Skip without an API key
+        if: env.GOOGLE_MAPS_API_KEY == ''
+        run: echo "::notice::No GOOGLE_MAPS_API_KEY secret, so nothing was checked. See docs/TOP-PLACES.md."
+      - name: Run
+        if: env.GOOGLE_MAPS_API_KEY != ''
+        run: |
+          set -- "$MODE"
+          if [ "$MODE" = discover ] && [ -n "$CITY" ]; then set -- "$@" --city "$CITY"; fi
+          if [ "$MODE" = discover ] && [ -n "$CATEGORY" ]; then set -- "$@" --category "$CATEGORY"; fi
+          node scripts/top-places.mjs "$@"
+      - uses: actions/upload-artifact@v4
+        if: always() && env.GOOGLE_MAPS_API_KEY != ''
+        with:
+          name: top-places-report
+          path: reports/
+          retention-days: 7
+          if-no-files-found: ignore
