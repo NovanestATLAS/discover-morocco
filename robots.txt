@@ -1,7 +1,5 @@
-# NOTE: crawlers only read robots.txt at the root of a host
-# (https://novanest-atlas.net/robots.txt). This file is kept so the
-# rules travel with the site if it moves to its own domain.
+# Served at https://godiscovermorocco.com/robots.txt (the site has its own domain).
 User-agent: *
 Allow: /
 
-Sitemap: https://novanest-atlas.net/discover-morocco/sitemap.xml
+Sitemap: https://godiscovermorocco.com/sitemap.xml

@@ -112,7 +112,7 @@ How: the hero is a real `<img>` with `srcset` (57 KB on phones vs. 916 KB before
 | High | **Contact address** for corrections and privacy questions | Not invented. Add it to `about.html` and `privacy.html`. |
 | High | **Budget ranges** (250–400 / 500–850 / 950–1,600 MAD pp/day) have no source | Inherited from the first version. Verify against current sources or replace in `assets/js/budget.js`. |
 | Medium | Privacy notice doesn't name a data controller | Required by GDPR/UK GDPR if you target EU/UK visitors; needs your legal identity. |
-| Medium | Root `robots.txt` and Search Console are in another repository | Crawlers only read `https://novanest-atlas.net/robots.txt` (served by your main site repository). See checklist. |
+| Medium | Search Console not set up | Needs your Google account: add the `godiscovermorocco.com` property and submit the sitemap. (The earlier robots.txt problem is solved: the site now has its own domain, so its `robots.txt` is at the root.) |
 | Medium | Guides are short | Seasonal advice, transport options and accessibility notes need researched, verifiable information. |
 | Low | Darija transliterations not reviewed by a native speaker | Not independently verified. |
 | Low | No `frame-ancestors` / HSTS headers | GitHub Pages can't set response headers; move to a host with header control (e.g. Cloudflare Pages, Netlify) if needed. |
@@ -126,24 +126,26 @@ How: the hero is a real `<img>` with `srcset` (57 KB on phones vs. 916 KB before
 **Before merging**
 - [ ] Review the branch `claude/production-audit` (8 commits on top of `main`, starting with the audit); open a pull request if you want a review record.
 - [ ] Confirm the CI check "Site checks" is green on the latest commit.
-- [ ] Optional: `npm install && npm run serve`, then click through http://127.0.0.1:4173/discover-morocco/ on your phone and desktop.
+- [ ] Optional: `npm install && npm run serve`, then click through http://127.0.0.1:4173/ on your phone and desktop.
 
 **Deploy**
 - [ ] Merge into `main`. GitHub Pages publishes automatically (watch *Actions → pages build and deployment*).
 - [ ] Wait ~10 minutes for the CDN cache, then run `npm run test:live` — all tests should pass against production.
 - [ ] Manually check on a real iPhone (Safari) and Android phone: menu, planner (add stops, Google Maps button), estimator.
 
-**In the repository that serves https://novanest-atlas.net/**
-- [ ] Add to its `robots.txt`: `Sitemap: https://novanest-atlas.net/discover-morocco/sitemap.xml`
-- [ ] In *Settings → Pages*, confirm **Enforce HTTPS** is ticked (the deployment record lists an `http://` URL).
+**Domain (godiscovermorocco.com)**
+- [x] DNS at Spaceship: four `A` records for `@` pointing to GitHub Pages, `www` CNAME to `novanestatlas.github.io`.
+- [x] `CNAME` file and all absolute URLs switched to `https://godiscovermorocco.com/`.
+- [ ] In this repository's *Settings → Pages*, once the certificate is issued, tick **Enforce HTTPS**.
+- [ ] Optional, recommended by GitHub: verify the domain under your account's *Settings → Pages → Verified domains* (adds a TXT record) to prevent takeover.
 
 **Search and sharing**
-- [ ] Google Search Console: add `https://novanest-atlas.net/` (or the URL-prefix property `https://novanest-atlas.net/discover-morocco/`), submit the sitemap, request indexing of the home page.
+- [ ] Google Search Console: add the domain property `godiscovermorocco.com`, submit `https://godiscovermorocco.com/sitemap.xml`, request indexing of the home page.
 - [ ] Check share previews with a social-card validator (e.g. the LinkedIn Post Inspector or Facebook Sharing Debugger).
 - [ ] Validate structured data with Google's Rich Results Test on the home page and one guide.
 
 **Content (section 6)**
 - [ ] Add verified photos, contact address, budget sources, privacy controller.
 
-**If you move to a dedicated domain later**
-- [ ] `node scripts/set-base-url.mjs https://your-domain/`, add a `CNAME` file, update Search Console, and set up redirects from the old URLs.
+**Domain move (done after the audit)**
+- [x] Moved to `https://godiscovermorocco.com/`. GitHub Pages redirects the old `https://novanest-atlas.net/discover-morocco/` URLs to the new domain automatically.

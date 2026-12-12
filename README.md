@@ -2,7 +2,7 @@
 
 Independent English-language travel discovery and trip-planning website for visitors to Morocco.
 
-- **Live site:** https://novanest-atlas.net/discover-morocco/
+- **Live site:** https://godiscovermorocco.com/ (the old address https://novanest-atlas.net/discover-morocco/ redirects here)
 - **Hosting:** GitHub Pages, deployed from branch `main`, folder `/(root)`. There is **no build step**: the files in the repository are exactly what is served.
 
 ## Site structure
@@ -29,7 +29,7 @@ Requires Node.js 20+.
 
 ```bash
 npm install                 # dev tools only (validator, Playwright, axe)
-npm run serve               # http://127.0.0.1:4173/discover-morocco/ — mirrors production paths
+npm run serve               # http://127.0.0.1:4173/ — mirrors production paths
 npm run sync                # stamp partials/ into every page after editing header/footer/head
 npm test                    # layout check + HTML validation + browser tests (desktop & mobile)
 ```
@@ -41,11 +41,14 @@ npm test                    # layout check + HTML validation + browser tests (de
 - **Budget ranges:** live in one place, `assets/js/budget.js`. They are unsourced illustrative assumptions inherited from the first version; replace them only with figures you have verified.
 - **No inline scripts or `style` attributes:** the Content-Security-Policy blocks them.
 
-### Moving to a different domain
+### Domain
+The site is served at **godiscovermorocco.com** (registered at Spaceship). The `CNAME` file tells GitHub Pages to use it; its DNS has four `A` records for `@` (185.199.108.153, .109.153, .110.153, .111.153) and `www` as a `CNAME` to `novanestatlas.github.io`. `site.config.json` holds the base URL.
+
+To move to another domain later:
 ```bash
 node scripts/set-base-url.mjs https://www.example.com/   # updates canonicals, OG, JSON-LD, sitemap, robots, 404 base
 ```
-Then add a `CNAME` file if the domain is set on this repository, and update Search Console.
+Then update the `CNAME` file and DNS, and add the new domain in Search Console.
 
 ## Editorial note
 Discover Morocco is an independent travel information project, not an official tourism authority. Information can change; travellers should verify time-sensitive details with official venues, transport operators and current local sources before booking. Do not add prices, opening hours, schedules or business details without a verifiable source.

@@ -9,7 +9,7 @@
     "check:layout": "node scripts/sync-layout.mjs --check",
     "lint:html": "html-validate \"*.html\" \"destinations/*.html\"",
     "test:e2e": "playwright test",
-    "test:live": "TEST_BASE_URL=https://novanest-atlas.net/discover-morocco/ playwright test",
+    "test:live": "TEST_BASE_URL=https://godiscovermorocco.com/ playwright test",
     "test": "npm run check:layout && npm run lint:html && npm run test:e2e"
   },
   "devDependencies": {
