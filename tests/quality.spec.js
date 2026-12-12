@@ -47,6 +47,26 @@ test.describe('performance and security hygiene', () => {
     }
   });
 
+  test('self-hosted photos: every size exists and every photo is credited in the gallery', async ({ page, request }) => {
+    const files = new Set();
+    const slugs = new Set();
+    for (const p of ALL) {
+      await page.goto(p);
+      const sets = await page.$$eval('img[srcset], link[rel="preload"][imagesrcset]', (els) => els.map((e) => e.getAttribute('srcset') || e.getAttribute('imagesrcset')));
+      for (const set of sets) {
+        for (const part of set.split(',')) {
+          const url = new URL(part.trim().split(/\s+/)[0], page.url());
+          const m = url.pathname.match(/\/assets\/photos\/([a-z0-9-]+)-\d+\.webp$/);
+          if (m) { files.add(url.href); slugs.add(m[1]); }
+        }
+      }
+    }
+    expect(slugs.size).toBeGreaterThan(20);
+    for (const f of files) expect((await request.get(f)).status(), f).toBe(200);
+    await page.goto('gallery.html');
+    for (const slug of slugs) await expect(page.locator(`#credits [id="credit-${slug}"]`), `credit for ${slug}`).toHaveCount(1);
+  });
+
   test('remote photos actually load (needs internet access)', async ({ page }) => {
     await page.goto('');
     for (const img of await page.locator('img').all()) {
