@@ -2,37 +2,50 @@
 
 Independent English-language travel discovery and trip-planning website for visitors to Morocco.
 
-## Repository and publishing
-- Repository: https://github.com/NovanestATLAS/discover-morocco
-- Production branch: `main`
-- GitHub Pages source: deploy from branch `main`, folder `/(root)`
+- **Live site:** https://novanest-atlas.net/discover-morocco/
+- **Hosting:** GitHub Pages, deployed from branch `main`, folder `/(root)`. There is **no build step**: the files in the repository are exactly what is served.
 
-## Current website structure
-- `index.html` — responsive homepage, destination discovery and MAD budget estimator
-- `destinations/marrakech.html`
-- `destinations/fes.html`
-- `destinations/chefchaouen.html`
-- `destinations/essaouira.html`
-- `destinations/merzouga.html`
-- `itineraries.html` — 3, 7, 10 and 14-day route ideas
-- `moroccan-food.html` — Moroccan dishes and food tips
-- `travel-tips.html` — safety, transport, money, weather and etiquette
-- `about.html` — editorial independence and disclosure approach
-- `robots.txt`
+## Site structure
 
-## Publish with GitHub Pages
-1. Open **Settings → Pages** in this repository.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select branch **main** and folder **/(root)**, then click **Save**.
-4. Wait for the Pages deployment to finish. GitHub will show the public website URL on the Pages settings screen.
+| Path | Purpose |
+|---|---|
+| `index.html` | Homepage: destinations, route ideas, budget estimator, Darija phrases, tips |
+| `destinations/` | Destination hub (`index.html`) and guides: Marrakech, Fes, Chefchaouen, Essaouira, Merzouga |
+| `itineraries.html` | 3, 7, 10 and 14-day route ideas |
+| `planner.html` | Trip planner: stops, nights, guide-based stay checks, budget, Google Maps route, share/print |
+| `moroccan-food.html`, `travel-tips.html` | Food & culture, practical advice |
+| `about.html`, `privacy.html` | Editorial policy and privacy notice |
+| `404.html` | Not-found page (uses `<base href>` so links work at any depth) |
+| `assets/css/site.css` | The single shared stylesheet |
+| `assets/js/` | `site.js` (menu), `budget.js` (shared budget ranges), `estimator.js`, `planner.js` |
+| `assets/fonts/` | Self-hosted DM Sans and Playfair Display (SIL OFL 1.1 licences included) |
+| `partials/` | Shared `<head>` tags, header and footer — **edit these, not the copies in pages** |
+| `sitemap.xml`, `robots.txt`, `.nojekyll`, favicons | SEO and hosting files |
+| `docs/AUDIT.md`, `docs/REPORT.md` | Pre-change audit and the production-readiness report |
 
-## Before serious SEO promotion
-1. Buy and connect the permanent domain; then add canonical URLs, an XML sitemap and the sitemap URL in `robots.txt`.
-2. Replace demo/remote images with original or correctly licensed, compressed images and descriptive alt text.
-3. Expand each destination guide with original photos, researched transport options, seasonal details, accessibility notes and verified current information.
-4. Verify all prices, opening hours, schedules, entry rules and safety information with current primary sources. The budget calculator is illustrative, not a live quote.
-5. Add a contact page and privacy policy before analytics, advertising, cookies or affiliate tracking.
-6. Clearly disclose affiliate links and sponsored placements if/when monetization is introduced.
+## Working on the site
+
+Requires Node.js 20+.
+
+```bash
+npm install                 # dev tools only (validator, Playwright, axe)
+npm run serve               # http://127.0.0.1:4173/discover-morocco/ — mirrors production paths
+npm run sync                # stamp partials/ into every page after editing header/footer/head
+npm test                    # layout check + HTML validation + browser tests (desktop & mobile)
+```
+
+### Editing rules
+- **Header, footer, shared `<head>` tags:** edit `partials/*.html`, then run `npm run sync`. CI fails if a page is out of date.
+- **New page:** copy an existing page, keep the `<!-- layout:… -->` markers, give it a unique title, description and canonical URL, add it to `sitemap.xml` and to `PAGES` in `tests/site.js`.
+- **Images:** only use photos you have verified (subject and location) and are licensed to use. Add every `<img>` with `width`, `height`, `alt`, and `loading="lazy"` unless it is the hero. Remote photos must be added to `VERIFIED_PHOTOS` in `tests/site.js`, and the host allowed in the CSP in `partials/head.html`.
+- **Budget ranges:** live in one place, `assets/js/budget.js`. They are unsourced illustrative assumptions inherited from the first version; replace them only with figures you have verified.
+- **No inline scripts or `style` attributes:** the Content-Security-Policy blocks them.
+
+### Moving to a different domain
+```bash
+node scripts/set-base-url.mjs https://www.example.com/   # updates canonicals, OG, JSON-LD, sitemap, robots, 404 base
+```
+Then add a `CNAME` file if the domain is set on this repository, and update Search Console.
 
 ## Editorial note
-Discover Morocco is an independent travel information project, not an official tourism authority. Information can change; travellers should verify time-sensitive details with official venues, transport operators and current local sources before booking.
+Discover Morocco is an independent travel information project, not an official tourism authority. Information can change; travellers should verify time-sensitive details with official venues, transport operators and current local sources before booking. Do not add prices, opening hours, schedules or business details without a verifiable source.

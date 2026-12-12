@@ -1,0 +1,190 @@
+import { test, expect } from '@playwright/test';
+
+const fmt = (n) => new Intl.NumberFormat('en-US').format(n);
+const RANGES = { budget: [250, 400], mid: [500, 850], comfort: [950, 1600] };
+
+test.describe('homepage budget estimator', () => {
+  test('every preset combination gives the correct total', async ({ page, isMobile }) => {
+    test.skip(isMobile, 'arithmetic checked once');
+    await page.goto('');
+    for (const [style, [lo, hi]] of Object.entries(RANGES)) {
+      for (const days of [3, 5, 7, 10, 14]) {
+        for (const people of [1, 2, 3, 4, 5, 6]) {
+          await page.selectOption('#style', style);
+          await page.selectOption('#days', String(days));
+          await page.selectOption('#people', String(people));
+          await expect(page.locator('#result')).toContainText(`Indicative total: ${fmt(lo * days * people)}–${fmt(hi * days * people)} MAD`);
+        }
+      }
+    }
+  });
+
+  test('updates live, works with the button and supports a custom daily budget', async ({ page }) => {
+    await page.goto('');
+    const result = page.locator('#result');
+    await expect(result).toHaveText('Choose your preferences to see an indicative total.');
+    await page.getByRole('button', { name: /Estimate my trip/ }).click();
+    await expect(result).toContainText('Indicative total: 7,000–11,900 MAD for 2 travellers over 7 days');
+    await page.selectOption('#style', 'custom');
+    await expect(page.locator('#custom-min')).toBeVisible();
+    await expect(result).toContainText('Enter your own daily amount');
+    await page.fill('#custom-min', '600');
+    await expect(result).toContainText('Indicative total: 8,400 MAD for 2 travellers over 7 days');
+    await page.fill('#custom-max', '400');
+    await expect(result).toContainText('5,600–8,400 MAD'); // reversed bounds are normalised
+    await page.selectOption('#style', 'budget');
+    await expect(page.locator('#custom-min')).toBeHidden();
+  });
+});
+
+test.describe('trip planner', () => {
+  test.beforeEach(async ({ page }) => {
+    await page.goto('planner.html');
+    await page.evaluate(() => localStorage.clear());
+    await page.goto('planner.html');
+  });
+
+  const addStop = async (page, value, other) => {
+    await page.selectOption('#add-place', value);
+    if (other) await page.fill('#other-place', other);
+    await page.getByRole('button', { name: 'Add stop' }).click();
+  };
+
+  test('builds a route, checks nights against guide suggestions and estimates a budget', async ({ page }) => {
+    await expect(page.locator('#plan-status')).toHaveText('Add your first stop to start building a route.');
+    await expect(page.locator('#custom-range, #trip-custom')).toBeHidden();
+    await expect(page.locator('#open-maps')).toHaveAttribute('aria-disabled', 'true');
+
+    await addStop(page, 'marrakech');
+    await addStop(page, 'essaouira');
+    const stops = page.locator('#stop-list > li');
+    await expect(stops).toHaveCount(2);
+    await expect(stops.nth(0)).toContainText('Marrakech');
+    await expect(stops.nth(0)).toContainText('Guide suggests 2–4 days');
+    await expect(page.locator('#plan-status')).toHaveText('3 nights still to allocate.');
+    await expect(page.locator('#sum-allocated')).toHaveText('4 of 7');
+    await expect(page.locator('#sum-budget')).toHaveText('7,000–11,900 MAD');
+
+    // Too short a stay is flagged.
+    const nights = page.getByLabel('Nights in Essaouira');
+    await nights.fill('1');
+    await nights.press('Tab');
+    await expect(stops.nth(1).locator('.stop-hint')).toHaveClass(/warn/);
+    await expect(stops.nth(1)).toContainText('Shorter than suggested');
+
+    await page.getByLabel('Nights in Marrakech').fill('4');
+    await page.getByLabel('Nights in Marrakech').press('Tab');
+    await page.getByLabel('Nights in Essaouira').fill('3');
+    await page.getByLabel('Nights in Essaouira').press('Tab');
+    await expect(page.locator('#plan-status')).toHaveText('All 7 nights are allocated.');
+    await expect(page.locator('#plan-status')).toHaveClass(/ok/);
+
+    await addStop(page, 'fes');
+    await expect(page.locator('#plan-status')).toHaveText('2 nights over your trip length.');
+  });
+
+  test('reorders, removes, opens Google Maps directions in order', async ({ page }) => {
+    await addStop(page, 'marrakech');
+    await addStop(page, 'merzouga');
+    await addStop(page, 'fes');
+    await page.getByRole('button', { name: 'Move Fes earlier' }).click();
+    await expect(page.locator('#stop-list .stop-name')).toHaveText(['Marrakech', 'Fes', 'Merzouga & the Sahara']);
+    const href = await page.locator('#open-maps').getAttribute('href');
+    const url = new URL(href);
+    expect(url.origin + url.pathname).toBe('https://www.google.com/maps/dir/');
+    expect(url.searchParams.get('api')).toBe('1');
+    expect(url.searchParams.get('origin')).toBe('Marrakech, Morocco');
+    expect(url.searchParams.get('waypoints')).toBe('Fes, Morocco');
+    expect(url.searchParams.get('destination')).toBe('Merzouga, Morocco');
+    await expect(page.locator('#open-maps')).toHaveAttribute('rel', 'noopener');
+    await page.getByRole('button', { name: 'Remove Fes' }).click();
+    await expect(page.locator('#stop-list .stop-name')).toHaveText(['Marrakech', 'Merzouga & the Sahara']);
+    await expect(page.locator('#add-place')).toBeFocused();
+  });
+
+  test('custom places, custom budget and validation', async ({ page }) => {
+    await page.selectOption('#add-place', 'other');
+    await page.fill('#other-place', 'St. Louis_x-y');
+    await page.getByRole('button', { name: 'Add stop' }).click();
+    await page.reload(); // names with separator characters survive the URL round trip
+    await expect(page.locator('#stop-list .stop-name')).toHaveText(['St. Louis_x-y']);
+    await page.getByRole('button', { name: 'Remove St. Louis_x-y' }).click();
+    await page.selectOption('#add-place', 'other');
+    await page.getByRole('button', { name: 'Add stop' }).click();
+    await expect(page.locator('#other-place')).toHaveAttribute('aria-invalid', 'true');
+    await page.fill('#other-place', 'Rabat');
+    await page.getByRole('button', { name: 'Add stop' }).click();
+    await expect(page.locator('#stop-list')).toContainText('Rabat');
+    await expect(page.locator('#stop-list')).toContainText('No Discover Morocco guide yet');
+    await page.selectOption('#trip-style', 'custom');
+    await expect(page.locator('#trip-custom-min')).toBeVisible();
+    await expect(page.locator('#sum-budget')).toHaveText('—');
+    await page.fill('#trip-custom-min', '300');
+    await page.locator('#trip-custom-min').press('Tab');
+    await expect(page.locator('#sum-budget')).toHaveText('4,200 MAD');
+  });
+
+  test('plan survives reload, is shareable by URL and can be cleared', async ({ page, context, browserName }) => {
+    await addStop(page, 'chefchaouen');
+    await addStop(page, 'fes');
+    await page.fill('#trip-people', '3');
+    await page.locator('#trip-people').press('Tab');
+    expect(page.url()).toContain('r=chefchaouen.1_fes.2');
+    const shared = page.url();
+
+    await page.reload();
+    await expect(page.locator('#stop-list .stop-name')).toHaveText(['Chefchaouen', 'Fes']);
+    await expect(page.locator('#trip-people')).toHaveValue('3');
+
+    // Opening the shared link in a fresh browser context reproduces the plan.
+    const other = await (await page.context().browser().newContext()).newPage();
+    await other.goto(shared);
+    await expect(other.locator('#stop-list .stop-name')).toHaveText(['Chefchaouen', 'Fes']);
+    await other.context().close();
+
+    if (browserName === 'chromium') {
+      await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+      await page.getByRole('button', { name: 'Copy share link' }).click();
+      await expect(page.locator('#copy-status')).toHaveText(/Link copied/);
+      expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(page.url());
+    }
+
+    await page.getByRole('button', { name: 'Clear plan' }).click();
+    await expect(page.locator('#stop-list > li')).toHaveCount(0);
+    await page.reload();
+    await expect(page.locator('#stop-list > li')).toHaveCount(0);
+  });
+
+  test('"Add to your trip planner" links from guides append without wiping the plan', async ({ page, baseURL }) => {
+    await addStop(page, 'marrakech');
+    await page.goto('destinations/fes.html');
+    await page.getByRole('link', { name: 'Add Fes to your trip planner' }).click();
+    await expect(page).toHaveURL(/planner\.html\?.*r=marrakech\.2_fes\.2/);
+    await expect(page.locator('#copy-status')).toHaveText('Fes was added to your plan.');
+    await page.goto(baseURL + 'planner.html?add=fes'); // adding twice does not duplicate
+    await expect(page.locator('#stop-list > li')).toHaveCount(2);
+  });
+
+  test('hostile or malformed URLs are rendered safely', async ({ page }) => {
+    const evil = encodeURIComponent('<img src=x onerror=alert(1)>');
+    let dialog = false;
+    page.on('dialog', async (d) => { dialog = true; await d.dismiss(); });
+    await page.goto(`planner.html?n=999&p=-4&s=nope&r=o-${evil}.3_unknown.2_fes.abc_o-%E0%A4%A.1`);
+    await expect(page.locator('#trip-nights')).toHaveValue('30');
+    await expect(page.locator('#trip-people')).toHaveValue('1');
+    await expect(page.locator('#trip-style')).toHaveValue('mid');
+    await expect(page.locator('#stop-list .stop-name')).toHaveText(['<img src=x onerror=alert(1)>', 'Fes']);
+    expect(await page.locator('#stop-list img').count()).toBe(0);
+    expect(dialog).toBe(false);
+  });
+
+  test('is usable at phone width', async ({ page, isMobile }) => {
+    test.skip(!isMobile, 'mobile only');
+    await addStop(page, 'marrakech');
+    await addStop(page, 'fes');
+    const box = await page.getByRole('button', { name: 'Remove Fes' }).boundingBox();
+    expect(box.width).toBeGreaterThanOrEqual(32);
+    expect(box.x + box.width).toBeLessThanOrEqual(page.viewportSize().width);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  });
+});

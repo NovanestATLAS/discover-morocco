@@ -1,0 +1,56 @@
+import { test, expect } from '@playwright/test';
+import fs from 'node:fs';
+import { PAGES, SITE } from './site.js';
+
+test.describe('SEO metadata', () => {
+  test.beforeEach(({ isMobile }) => test.skip(isMobile, 'markup checks run once'));
+
+  test('each page has unique title/description, a correct canonical and social tags', async ({ page }) => {
+    const titles = new Set(), descriptions = new Set();
+    for (const p of PAGES) {
+      await page.goto(p);
+      const title = await page.title();
+      const desc = await page.locator('meta[name="description"]').getAttribute('content');
+      expect(title.length, `${p} title length`).toBeLessThanOrEqual(70);
+      expect(desc.length, `${p} description length`).toBeGreaterThan(50);
+      expect(desc.length, `${p} description length`).toBeLessThanOrEqual(170);
+      titles.add(title); descriptions.add(desc);
+      await expect(page.locator('link[rel="canonical"]'), p).toHaveAttribute('href', SITE + p);
+      await expect(page.locator('meta[property="og:url"]'), p).toHaveAttribute('content', SITE + p);
+      for (const prop of ['og:title', 'og:description', 'og:image', 'og:type', 'og:site_name']) {
+        expect(await page.locator(`meta[property="${prop}"]`).getAttribute('content'), `${p} ${prop}`).toBeTruthy();
+      }
+      await expect(page.locator('h1'), p).toHaveCount(1);
+      await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+      // Structured data must be valid JSON with a schema.org context.
+      for (const raw of await page.locator('script[type="application/ld+json"]').allTextContents()) {
+        const data = JSON.parse(raw);
+        expect(data['@context'], p).toBe('https://schema.org');
+        for (const url of JSON.stringify(data).match(/https:\/\/[^"]+/g) || []) {
+          if (url.startsWith('https://schema.org')) continue;
+          expect(url.startsWith(SITE), `${p} JSON-LD URL ${url}`).toBe(true);
+        }
+      }
+    }
+    expect(titles.size).toBe(PAGES.length);
+    expect(descriptions.size).toBe(PAGES.length);
+  });
+
+  test('sitemap lists exactly the public pages and every entry exists', async ({ request }) => {
+    const xml = fs.readFileSync(new URL('../sitemap.xml', import.meta.url), 'utf8');
+    const locs = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
+    expect(locs.sort()).toEqual(PAGES.map((p) => SITE + p).sort());
+    for (const loc of locs) expect((await request.get(loc.replace(SITE, ''))).status(), loc).toBe(200);
+  });
+
+  test('404 page is not indexable', async ({ page }) => {
+    await page.goto('404.html');
+    await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex');
+  });
+
+  test('favicons and social image are served', async ({ request }) => {
+    for (const f of ['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png', 'assets/img/og-default.png', 'robots.txt', 'sitemap.xml']) {
+      expect((await request.get(f)).status(), f).toBe(200);
+    }
+  });
+});

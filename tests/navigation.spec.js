@@ -1,0 +1,89 @@
+import { test, expect } from '@playwright/test';
+import { PAGES } from './site.js';
+
+test.describe('navigation and links', () => {
+  test('every internal link and anchor on every page resolves', async ({ page, request, baseURL }) => {
+    const checked = new Map();
+    const problems = [];
+    for (const p of PAGES) {
+      await page.goto(p);
+      const links = await page.$$eval('a[href]', (as) => as.map((a) => ({ href: a.href, text: a.textContent.trim().slice(0, 40) })));
+      for (const { href, text } of links) {
+        if (!href.startsWith(new URL(baseURL).origin)) continue;
+        const [url, hash] = href.split('#');
+        if (!checked.has(url)) checked.set(url, (await request.get(url)).status());
+        if (checked.get(url) !== 200) problems.push(`${p}: "${text}" -> ${href} (${checked.get(url)})`);
+        else if (hash) {
+          const res = await request.get(url);
+          if (!(await res.text()).includes(`id="${hash}"`)) problems.push(`${p}: "${text}" -> missing #${hash}`);
+        }
+      }
+    }
+    expect(problems).toEqual([]);
+  });
+
+  test('main navigation is identical on every page and marks the current section', async ({ page }) => {
+    const expected = { 'destinations/': 'Destinations', 'itineraries.html': 'Itineraries', 'planner.html': 'Trip planner', 'moroccan-food.html': 'Food & culture', 'travel-tips.html': 'Travel tips', 'about.html': 'About' };
+    let reference;
+    for (const p of PAGES) {
+      await page.goto(p);
+      const labels = await page.locator('#site-nav a').allTextContents();
+      reference ??= labels;
+      expect(labels, p).toEqual(reference);
+      const current = await page.locator('#site-nav a[aria-current]').allTextContents();
+      const want = p.startsWith('destinations/') ? 'Destinations' : expected[p];
+      expect(current, p).toEqual(want ? [want] : []);
+      // The logo always leads back to this site's homepage (not the host root).
+      const home = await page.locator('header .brand').evaluate((a) => a.href);
+      expect(new URL(home).pathname, p).toBe(new URL(page.url()).pathname.replace(/[^/]*$/, '').replace(/destinations\/$/, ''));
+    }
+  });
+
+  test('unknown URLs get the site 404 page with working links', async ({ page, request, baseURL }) => {
+    const res = await request.get('destinations/does-not-exist/deeper.html');
+    expect(res.status()).toBe(404);
+    await page.goto('destinations/does-not-exist/deeper.html');
+    await expect(page.locator('h1')).toHaveText('This page has wandered off.');
+    await page.getByRole('link', { name: 'Trip planner' }).first().click();
+    await expect(page).toHaveURL(baseURL + 'planner.html');
+  });
+
+  test('skip link moves focus to main content', async ({ page, isMobile }) => {
+    test.skip(isMobile, 'keyboard test');
+    await page.goto('itineraries.html');
+    await page.keyboard.press('Tab');
+    await expect(page.locator('.skip-link')).toBeFocused();
+    await page.keyboard.press('Enter');
+    await expect(page).toHaveURL(/#main$/);
+  });
+});
+
+test.describe('mobile menu', () => {
+  test.beforeEach(({ isMobile }) => test.skip(!isMobile, 'mobile only'));
+
+  test('opens, closes with Escape and returns focus, closes after choosing a link', async ({ page, baseURL }) => {
+    await page.goto('about.html');
+    const button = page.getByRole('button', { name: 'Menu' });
+    const nav = page.locator('#site-nav');
+    await expect(nav).toBeHidden();
+    await expect(button).toHaveAttribute('aria-expanded', 'false');
+    await button.tap();
+    await expect(nav).toBeVisible();
+    await expect(button).toHaveAttribute('aria-expanded', 'true');
+    await page.keyboard.press('Escape');
+    await expect(nav).toBeHidden();
+    await expect(button).toBeFocused();
+    await button.tap();
+    await nav.getByRole('link', { name: 'Itineraries' }).tap();
+    await expect(page).toHaveURL(baseURL + 'itineraries.html');
+  });
+
+  test('closes when tapping outside', async ({ page }) => {
+    await page.goto('');
+    await page.getByRole('button', { name: 'Menu' }).tap();
+    await expect(page.locator('#site-nav')).toBeVisible();
+    const { width, height } = page.viewportSize();
+    await page.touchscreen.tap(width / 2, height - 20); // below the open menu panel
+    await expect(page.locator('#site-nav')).toBeHidden();
+  });
+});
