@@ -10,6 +10,11 @@ export const GUIDES = {
   fes: { name: 'Fes', url: 'destinations/fes.html', map: 'Fes, Morocco', min: 2, max: 3, hint: 'Guide suggests at least two nights; three for a comfortable pace.' },
   chefchaouen: { name: 'Chefchaouen', url: 'destinations/chefchaouen.html', map: 'Chefchaouen, Morocco', min: 1, max: 3, hint: 'Guide suggests one or two nights, plus one for a mountain walk.' },
   essaouira: { name: 'Essaouira', url: 'destinations/essaouira.html', map: 'Essaouira, Morocco', min: 2, max: 3, hint: 'Guide suggests two nights for a short break; three for a slower pace.' },
+  rabat: { name: 'Rabat', url: 'destinations/rabat.html', map: 'Rabat, Morocco', min: 1, max: 2, hint: 'Guide suggests one or two nights.' },
+  meknes: { name: 'Meknes & Volubilis', url: 'destinations/meknes.html', map: 'Meknes, Morocco', min: 1, max: 2, hint: 'Guide suggests one or two nights, with half a day for Volubilis.' },
+  tangier: { name: 'Tangier & Asilah', url: 'destinations/tangier.html', map: 'Tangier, Morocco', min: 1, max: 2, hint: 'Guide suggests one or two nights, including Cap Spartel or Asilah.' },
+  ouarzazate: { name: 'Ouarzazate & Aït Benhaddou', url: 'destinations/ouarzazate.html', map: 'Ouarzazate, Morocco', min: 1, max: 2, hint: 'Guide suggests one or two nights on the way to the desert.' },
+  'high-atlas': { name: 'Imlil, Toubkal & Ouzoud', url: 'destinations/high-atlas.html', map: 'Imlil, Morocco', min: 2, max: null, hint: 'Guide suggests at least two days for the Toubkal climb.' },
   merzouga: { name: 'Merzouga & the Sahara', url: 'destinations/merzouga.html', map: 'Merzouga, Morocco', min: 2, max: null, hint: 'Guide suggests at least two nights in the region.' },
 };
 

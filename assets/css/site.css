@@ -384,6 +384,8 @@ table.data tbody th{color:var(--green)}
 .search-results p{margin:6px 0 0;color:#3f4b45}
 .search-results mark{background:#f6e3c6;color:inherit;padding:0 2px;border-radius:2px}
 .search-suggest h2{font-size:20px;margin-top:26px}
+.gallery-row.two{grid-template-columns:1fr 1fr}.gallery-row.one{grid-template-columns:1fr;max-width:720px}
+.faq-block h3{font-size:19px;margin:22px 0 6px}.faq-block .answer{margin-top:0}
 .notfound-search{max-width:520px;margin:22px auto 0}
 @media (max-width:700px){.modes{grid-template-columns:1fr}}
 @media (max-width:800px){.history-teaser{grid-template-columns:1fr;gap:24px}}
@@ -424,7 +426,7 @@ table.data tbody th{color:var(--green)}
   .stop{grid-template-columns:30px minmax(0,1fr) auto;row-gap:8px}
   .stop-actions{grid-column:2 / -1}
 }
-@media (max-width:460px){.themes{grid-template-columns:1fr}.theme{min-height:260px}.gallery-row{grid-template-columns:1fr}.numbers .num{font-size:28px;min-width:72px}
+@media (max-width:460px){.themes{grid-template-columns:1fr}.theme{min-height:260px}.gallery-row,.gallery-row.two{grid-template-columns:1fr}.numbers .num{font-size:28px;min-width:72px}
   .cards{grid-template-columns:1fr;grid-template-rows:260px repeat(4,190px)}
   .place:first-child{grid-row:auto}
   .routes,.tips,.citystrip,.foot{grid-template-columns:1fr}
