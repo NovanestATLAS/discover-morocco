@@ -28,35 +28,39 @@
 At <https://www.bing.com/webmasters>, choose **Import from Google Search Console** (quickest after
 the step above), or verify with a DNS record. Then submit the same sitemap.
 
-## Google Analytics 4 (built, switched off)
+## Google Analytics (on, after consent)
 
-The consent banner and loader are in `assets/js/analytics.js`. Until a Measurement ID is set,
-nothing changes for visitors: no banner, no Google request, no cookie. The tests check this.
+The site runs the Google Tag Manager container **GTM-PZMXH7X6** (set in `assets/js/site.js`).
 
-When the ID is set:
-- A first visit shows a banner: "May we use Google Analytics cookies…", with **Accept analytics**,
-  **Decline** and a link to the privacy notice.
-- Nothing loads unless the visitor accepts. The choice is remembered in the browser.
-- **Cookie settings** in the footer reopens the choice. Declining after accepting deletes the
-  `_ga` cookies.
+**How it behaves for visitors**
+- **Before an answer:** a first visit shows a banner: "May we use Google Analytics cookies…", with **Accept analytics**, **Decline** and a link to the privacy notice. Until the visitor accepts, nothing is loaded from Google and no cookie is set.
+- **On Accept:** `assets/js/analytics.js` first sends Google's consent mode signal: analytics storage granted; advertising storage, ad user data and ad personalisation denied. Then it loads `gtm.js` for the container. The choice is remembered in the browser (`dm-analytics-consent`).
+- **Changing the choice:** **Cookie settings** in the footer reopens the banner. Declining after accepting deletes the `_ga` cookies and reloads the page without Google.
 
-### To switch it on
+**Content-Security-Policy** (`partials/head.html`) allows only Google's analytics hosts:
+- `script-src https://*.googletagmanager.com`;
+- `img-src` and `connect-src`: `https://*.google-analytics.com`, `https://*.analytics.google.com` and `https://*.googletagmanager.com`.
 
-1. In Google Analytics, create a GA4 property and a **Web** data stream for
-   `https://godiscovermorocco.com`. Copy the Measurement ID (`G-…`).
-2. Recommended Analytics settings:
-   - Admin → Data retention → **2 months**.
-   - Leave **Google signals** off.
-3. In `assets/js/site.js`, set `const GA_ID = 'G-…';`.
-4. In `partials/head.html`, widen the Content-Security-Policy:
-   - `script-src 'self' https://*.googletagmanager.com`
-   - `img-src` … `https://*.google-analytics.com https://*.googletagmanager.com`
-   - `connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com`
-5. In `privacy.html`, change the "no cookies, no analytics" wording (the lead paragraph, the meta
-   description and `og:description`), and add a section on Google Analytics:
-   - only after consent;
-   - what it measures (pages viewed, approximate location, device type);
-   - Google as processor, and retention;
-   - how to change the choice (Cookie settings in the footer).
-6. Update the test `site.js ships with an empty ID` in `tests/analytics.spec.js`. Then run
-   `npm run sync` and `npm test`.
+### What the container must contain
+
+- **One Google tag (GA4)** with your `G-…` Measurement ID, firing on all pages (trigger: *Initialization – All Pages*). Publish the container after adding it.
+- **No Custom HTML tags or Custom JavaScript variables.** The CSP blocks inline and eval'd code, so they will not run. This is deliberate: anything in the container runs on every page.
+- **No advertising tags** (Google Ads, Meta pixel…). The privacy notice promises analytics only, and consent mode denies advertising storage anyway.
+- **Recommended Google Analytics settings:**
+  - Admin → Data retention → **2 months**.
+  - Leave **Google signals** off.
+
+### Checking that data arrives
+
+After the site is deployed:
+1. Open the site in a private window and accept the banner.
+2. In Google Analytics → Reports → **Realtime**, the visit should appear within a minute or so.
+
+Tag Assistant's preview mode may not connect, because the CSP does not allow its debugging scripts. Use Realtime or DebugView instead.
+
+### Switching to a plain GA4 ID or turning analytics off
+
+- **Plain GA4 ID:** set `ANALYTICS_ID` in `assets/js/site.js` to a `G-…` ID to load GA4 directly without Tag Manager.
+- **Off:** set it to `''`. Then also revert the privacy notice and About text, and the CSP hosts.
+
+In both cases, update the `site.js uses the Google Tag Manager container` test, then run `npm run sync` and `npm test`.

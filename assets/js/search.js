@@ -31,6 +31,8 @@ const ALIASES = {
   bus: ['coach', 'coaches', 'buses'], coach: ['bus'], train: ['trains', 'oncf'], oncf: ['train'], airport: ['airports'],
   mosque: ['mosques'], madrasa: ['madrasas', 'medersa'], medersa: ['madrasa'], riad: ['riads'], hammam: ['hammams'],
   ramadan: ['ftour', 'iftar'], scam: ['scams'], tip: ['tips', 'tipping'], tipping: ['tip'],
+  cheap: ['save', 'budget', 'free'], budget: ['save', 'cheap'], save: ['saving', 'cheap'], saving: ['save'], shuttle: ['aerobus', 'bus'],
+  aerobus: ['aerobus'], haggle: ['price', 'souks'], bargain: ['price', 'souks'], haggling: ['price', 'souks'], bargaining: ['price', 'souks'],
 };
 const variants = (t) => [t, ...(ALIASES[t] || [])];
 

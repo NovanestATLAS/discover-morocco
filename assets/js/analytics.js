@@ -1,6 +1,7 @@
-// Google Analytics 4 with consent: nothing is loaded and no cookie is set until the visitor
-// clicks "Accept". The choice is kept in localStorage and can be changed from the footer
-// ("Cookie settings"). Loaded by site.js only when a Measurement ID is configured there.
+// Google Analytics with consent: nothing is loaded and no cookie is set until the visitor clicks
+// "Accept". The choice is kept in localStorage and can be changed from the footer ("Cookie
+// settings"). Works with a Google Tag Manager container (GTM-…) or a GA4 Measurement ID (G-…).
+// Loaded by site.js only when an ID is configured there.
 const KEY = 'dm-analytics-consent';
 
 function stored() {
@@ -16,11 +17,18 @@ function load(id) {
   loaded = true;
   window.dataLayer = window.dataLayer || [];
   window.gtag = function gtag() { window.dataLayer.push(arguments); };
-  window.gtag('js', new Date());
-  window.gtag('config', id); // GA4 does not log or store IP addresses
+  // Consent mode: the visitor agreed to analytics only, so advertising storage and use stay denied.
+  window.gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
   const s = document.createElement('script');
   s.async = true;
-  s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}`;
+  if (id.startsWith('GTM-')) {
+    window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+    s.src = `https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(id)}`;
+  } else {
+    window.gtag('js', new Date());
+    window.gtag('config', id);
+    s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}`;
+  }
   document.head.append(s);
 }
 
@@ -66,7 +74,7 @@ function banner(id, privacyHref) {
 }
 
 export function init(id, { privacyHref = 'privacy.html' } = {}) {
-  if (!/^G-[A-Z0-9]+$/.test(id)) return;
+  if (!/^(G|GTM)-[A-Z0-9]+$/.test(id)) return;
   const choice = stored();
   if (choice === 'granted') load(id);
   else if (choice !== 'denied') banner(id, privacyHref);

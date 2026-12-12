@@ -40,7 +40,7 @@ test.describe('homepage budget estimator', () => {
 test.describe('trip planner', () => {
   test.beforeEach(async ({ page }) => {
     await page.goto('planner.html');
-    await page.evaluate(() => localStorage.clear());
+    await page.evaluate(() => localStorage.removeItem('dm-trip-plan'));
     await page.goto('planner.html');
   });
 

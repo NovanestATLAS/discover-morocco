@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <!-- layout:head -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https://images.unsplash.com; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.googletagmanager.com; style-src 'self'; img-src 'self' data: https://images.unsplash.com https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#173d35">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -15,14 +15,14 @@
 <link rel="stylesheet" href="assets/css/site.css">
 <!-- /layout:head -->
 <title>Privacy notice | Discover Morocco</title>
-<meta name="description" content="How Discover Morocco handles data: no cookies, no analytics, no tracking. What your browser stores for the trip planner and which third parties serve content.">
+<meta name="description" content="How Discover Morocco handles data: Google Analytics only if you accept it, no ad trackers, what your browser stores and which third parties are involved.">
 <link rel="canonical" href="https://godiscovermorocco.com/privacy.html">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Discover Morocco">
 <meta property="og:locale" content="en_GB">
 <meta property="og:title" content="Privacy notice">
-<meta property="og:description" content="No cookies, no analytics, no tracking. What your browser stores for the trip planner and which third parties serve content.">
+<meta property="og:description" content="Google Analytics only if you accept it, no advertising trackers. What your browser stores and which third parties serve content.">
 <meta property="og:url" content="https://godiscovermorocco.com/privacy.html">
 <meta property="og:image" content="https://godiscovermorocco.com/assets/img/og-default.png">
 <meta property="og:image:width" content="1200">
@@ -61,16 +61,25 @@
 <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="./">Home</a></li><li aria-current="page">Privacy</li></ol></nav>
 <span class="ey">About this site</span>
 <h1>Privacy notice</h1>
-<p class="lead">Discover Morocco is a static information website. It has no accounts, no contact forms, no cookies, no analytics and no advertising trackers.</p>
+<p class="lead">Discover Morocco is a static information website. It has no accounts, no contact forms and no advertising trackers. It uses Google Analytics, and its cookies, only if you accept them.</p>
 </div></header>
 <div class="content">
  <p><strong>Last updated:</strong> 12 December 2026</p>
  <h2>What we collect</h2>
- <p>Nothing is sent to us. The site has no server-side code of its own, so there is nothing that receives or stores your input.</p>
+ <p>The site has no server-side code of its own, so nothing you type is sent to us or stored by us. If you accept analytics, Google Analytics collects usage data for us, as described below.</p>
+ <h2 id="analytics">Google Analytics (only if you accept)</h2>
+ <ul>
+  <li><strong>Your choice first:</strong> on your first visit a banner asks whether we may use Google Analytics. If you decline or ignore it, Google Analytics is not loaded and no analytics cookie is set.</li>
+  <li><strong>If you accept:</strong> the site loads Google Tag Manager, which runs Google Analytics. Google Analytics sets cookies whose names start with <code>_ga</code> and records which pages you view, how you arrived (for example from a search engine), your type of device and browser, and your approximate location (country and city).</li>
+  <li><strong>What we do with it:</strong> we look at totals, to see which pages help travellers and what to improve. The site tells Google that advertising cookies and advertising use of this data are not allowed.</li>
+  <li><strong>Who processes it:</strong> Google, for the retention period set in our Google Analytics account. See <a class="ext" href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">how Google uses information from sites that use its services<span class="visually-hidden"> (opens in a new tab)</span></a>.</li>
+  <li><strong>Changing your mind:</strong> use <em>Cookie settings</em> at the bottom of any page. If you withdraw consent, the <code>_ga</code> cookies are deleted and Google Analytics stops loading.</li>
+ </ul>
  <h2>What your browser stores</h2>
  <ul>
   <li><strong>Trip planner:</strong> when you build a route, the plan is written into the page address (so you can bookmark or share it) and saved in your browser's local storage under the name <code>dm-trip-plan</code>, so it is still there when you come back. It never leaves your device unless you share the link yourself. Use <em>Clear plan</em> in the planner, or clear this site's data in your browser, to remove it.</li>
   <li><strong>Budget estimator:</strong> calculations run entirely in your browser and are not saved.</li>
+  <li><strong>Analytics choice:</strong> your answer to the analytics banner is saved in local storage as <code>dm-analytics-consent</code>, so we don't ask on every page.</li>
  </ul>
  <h2>Third parties involved in loading pages</h2>
  <ul>
@@ -83,7 +92,7 @@
  <h2>External links</h2>
  <p>Map links and the planner's route button open Google Maps. Once you follow a link to another website, that website's own terms and privacy policy apply.</p>
  <h2>Changes</h2>
- <p>If analytics, advertising, affiliate links or contact forms are ever added, this notice will be updated before they go live. Questions about this notice: <a href="mailto:support@godiscovermorocco.com">support@godiscovermorocco.com</a>.</p>
+ <p>If advertising, affiliate links or contact forms are ever added, or analytics changes, this notice will be updated before the change goes live. Questions about this notice: <a href="mailto:support@godiscovermorocco.com">support@godiscovermorocco.com</a>.</p>
 </div>
 </main>
 <!-- layout:footer -->
