@@ -1,0 +1,68 @@
+# search.html — English → es
+
+<<< Search the guide | Discover Morocco
+>>> Buscar en la guía | Discover Morocco
+
+<<< Search
+>>> Buscar
+
+<<< [button] Search
+>>> Buscar
+
+<<< Find a city, a monument, a dish, a phrase or a practical answer across every page of the site.
+>>> Encuentra una ciudad, un monumento, un plato, una frase o una respuesta práctica en todas las páginas del sitio.
+
+<<< What are you looking for?
+>>> ¿Qué estás buscando?
+
+<<< Popular searches
+>>> Búsquedas populares
+
+<<< SIM and eSIM
+>>> SIM y eSIM
+
+<<< Plugs and voltage
+>>> Enchufes y voltaje
+
+<<< Madrasas
+>>> Madrasas
+
+<<< Search runs in your browser and needs JavaScript. You can still browse every guide:
+>>> La búsqueda funciona en tu navegador y necesita JavaScript. Aun así, puedes consultar todas las guías:
+
+<<< Food
+>>> Gastronomía
+
+<<< Search every Discover Morocco guide: cities, history, food, transport, emergency numbers, money, SIM cards and travel tips, in one place.
+>>> Busca en todas las guías de Discover Morocco: ciudades, historia, gastronomía, transporte, números de emergencia, dinero, tarjetas SIM y consejos de viaje, en un solo lugar.
+
+<<< Search every Discover Morocco guide: cities, history, food, transport, emergency numbers and travel tips.
+>>> Busca en todas las guías de Discover Morocco: ciudades, historia, gastronomía, transporte, números de emergencia y consejos de viaje.
+
+<<< e.g. taxi meter, Ramadan, train to Fes
+>>> p. ej., taxímetro, Ramadán, tren a Fez
+
+<<< emergency
+>>> urgencia
+
+<<< taxi
+>>> taxi
+
+<<< train
+>>> tren
+
+<<< sim
+>>> sim
+
+<<< plug
+>>> enchufe
+
+<<< ramadan
+>>> ramadán
+
+<<< tagine
+>>> tajín
+
+<<< madrasa
+>>> madrasa
+
