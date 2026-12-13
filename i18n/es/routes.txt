@@ -504,3 +504,15 @@
 <<< Read the Oukaïmeden (ski) guide
 >>> Leer la guía del esquí en Marruecos
 
+<<< Choose two different places.
+>>> Elija dos lugares distintos.
+
+<<< <strong>Both places are on the ONCF rail network: take the train.</strong> Some journeys are direct; others need a change, often at Casa-Voyageurs. Check times on the <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">ONCF website<span class="visually-hidden"> (opens in a new tab)</span></a>.
+>>> <strong>Los dos lugares están en la red ferroviaria de la ONCF: tome el tren.</strong> Algunos trayectos son directos; otros requieren un transbordo, a menudo en Casa-Voyageurs. Consulte los horarios en la <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">web de la ONCF<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>.
+
+<<< See the fare for your date and book on <a class="ext" href="https://www.oncf-voyages.ma/" target="_blank" rel="noopener">oncf-voyages.ma<span class="visually-hidden"> (opens in a new tab)</span></a>; prices vary with the day and the time.
+>>> Consulte la tarifa para su fecha y reserve en <a class="ext" href="https://www.oncf-voyages.ma/" target="_blank" rel="noopener">oncf-voyages.ma<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>; los precios varían según el día y la hora.
+
+<<< <strong>We have no ready-made answer for this pair yet.</strong> Combine the two places below: use the train as far as you can, then a coach, grand taxi or driver for the last part.
+>>> <strong>Aún no tenemos una respuesta preparada para este trayecto.</strong> Combine los dos lugares de abajo: use el tren hasta donde pueda y después un autocar, un grand taxi o un conductor para el último tramo.
+

@@ -372,3 +372,6 @@
 <<< Markoub: public review and app-store pages describing it as a booking platform for several coach companies (checked December 2026). We have no commercial relationship with any coach company or booking platform.
 >>> Markoub: páginas públicas de opiniones y de tiendas de aplicaciones que la describen como plataforma de reserva para varias compañías de autocares (consultadas en diciembre de 2026). No tenemos relación comercial con ninguna compañía de autocares ni plataforma de reserva.
 
+<<< Buy tickets at stations or on <a class="ext" href="https://www.oncf-voyages.ma/" target="_blank" rel="noopener">oncf-voyages.ma<span class="visually-hidden"> (opens in a new tab)</span></a>, ONCF's booking site, which shows the fare for your date and train. Fares vary with the day, the time and how early you book, so book ahead for weekends and holidays.
+>>> Compre los billetes en la estación o en <a class="ext" href="https://www.oncf-voyages.ma/" target="_blank" rel="noopener">oncf-voyages.ma<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>, la web de reservas de la ONCF, que muestra la tarifa para su fecha y su tren. Los precios varían según el día, la hora y la antelación con la que reserve, así que reserve con tiempo para fines de semana y festivos.
+
