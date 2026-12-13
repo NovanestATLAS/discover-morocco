@@ -357,11 +357,40 @@ An outside audit rated the site 3.5/10. Each claim was checked on the live site:
 - **Indexing:** cannot be measured from here. IndexNow (Bing, Yandex and others) received all 82
   URLs after the last deploy (HTTP 200). For Google, the owner's Search Console verification
   record was added to DNS on 13 December 2026 and the sitemap was submitted.
-- **Brand name:** the homepage WebSite data now gives "Go Discover Morocco" and the domain as
-  alternate names, and a publisher Organization with the public support address.
+- **Brand name:** the homepage WebSite data gives the domain as an alternate name, and a
+  publisher Organization with the public support address. (It also gave "Go Discover Morocco"
+  until section 18, which removed it: that is a tour operator's name.)
 - **HTTP to HTTPS:** plain http was served without a redirect. The owner ticked "Enforce HTTPS"
   on 13 December 2026; http addresses now answer 301 to https.
 - **Lighthouse** (mobile, local copy, 10 pages in en/fr/es): accessibility, best practices and
   SEO 100 on every page; performance 87–99. Re-encoding the heaviest photos saved under 5%, so they
   were left as they are.
 
+
+## 18. Trust, depth and consent (December 2026)
+
+Response to an outside review (brand collision, thin landmark details, anonymous About page,
+GDPR, hotlinked photos).
+
+- **One identity.** "Discover Morocco" with the tagline *Independent travel guide* in the header
+  (fr/es too) and "We sell no tours" in the footer. The homepage WebSite data no longer lists
+  "Go Discover Morocco" (a tour operator's name) as an alternate name. The domain is unchanged.
+- **Marrakech sights.** Seven sights with location, Google Maps link, time to allow, best time,
+  nearby sights, mistakes to avoid and access. Majorelle Garden prices, hours, online-only tickets
+  and wheelchair access come from jardinmajorelle.com, and the YSL Museum hours from
+  museeyslmarrakech.com, checked 13 December 2026. The culture ministry (mjcs.gov.ma) publishes no
+  monument prices or hours online, so none are printed for Bahia, El Badi, the Saadian Tombs or
+  Ben Youssef: the page says so. History, reopening dates and visitor figures come from Wikipedia;
+  distances are straight-line, from Wikipedia coordinates.
+- **About page.** No longer "English-language". New "How we check facts" policy: official sources
+  first, no guessing, no paid rankings, licensed photos, same facts in three languages, a Moroccan
+  perspective. No personal author name (the owner's choice).
+- **Consent.** Banner for visitors in European time zones, footer *Cookie settings* for everyone;
+  see INDEXING-AND-ANALYTICS.md. Privacy notice updated in three languages.
+- **Photos.** The two Unsplash photos are gone: the home page now uses the site's own credited
+  photos (Bahia Palace ceiling, Menara Gardens, tajine pots), so no image loads from another server
+  and `images.unsplash.com` is out of the CSP. The Unsplash photographers could not be identified
+  (unsplash.com blocks automated lookups), so the photos were replaced rather than self-hosted
+  without credit.
+- **Not done:** fees and hours for the ministry-run monuments (no official source online); the same
+  depth for the other city guides; ads.txt (no ads).

@@ -3,8 +3,8 @@
 <<< Skip to main content
 >>> Saltar al contenido principal
 
-<<< <span aria-hidden="true">✦</span> DISCOVER <b>MOROCCO</b><small>YOUR JOURNEY STARTS HERE</small>
->>> <span aria-hidden="true">✦</span> DISCOVER <b>MOROCCO</b><small>TU VIAJE EMPIEZA AQUÍ</small>
+<<< <span aria-hidden="true">✦</span> DISCOVER <b>MOROCCO</b><small>INDEPENDENT TRAVEL GUIDE</small>
+>>> <span aria-hidden="true">✦</span> DISCOVER <b>MOROCCO</b><small>GUÍA DE VIAJE INDEPENDIENTE</small>
 
 <<< Menu
 >>> Menú
@@ -108,6 +108,9 @@
 <<< Privacy
 >>> Privacidad
 
+<<< Cookie settings
+>>> Configuración de cookies
+
 <<< Contact: support@<wbr>godiscovermorocco.com
 >>> Contacto: support@<wbr>godiscovermorocco.com
 
@@ -117,8 +120,8 @@
 <<< © <span data-year>2026</span> Discover Morocco
 >>> © <span data-year>2026</span> Discover Morocco
 
-<<< Independent travel guide · Not an official tourism authority. Always verify current transport, opening hours, prices and local guidance before travelling.
->>> Guía de viaje independiente · No es una oficina de turismo oficial. Comprueba siempre el transporte, los horarios, los precios y las indicaciones locales vigentes antes de viajar.
+<<< Independent travel guide · We sell no tours and are not an official tourism authority. Always verify current transport, opening hours, prices and local guidance before travelling.
+>>> Guía de viaje independiente · No vendemos circuitos ni somos una oficina de turismo oficial. Comprueba siempre el transporte, los horarios, los precios y las indicaciones locales vigentes antes de viajar.
 
 <<< Destination guides
 >>> Guías de destinos

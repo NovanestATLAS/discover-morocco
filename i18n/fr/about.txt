@@ -33,3 +33,39 @@
 <<< This site has no advertising trackers. It uses Google Analytics to count visits. Read the <a href="privacy.html">privacy notice</a> for details and for how to opt out.
 >>> Ce site n'utilise aucun traceur publicitaire. Il utilise Google Analytics pour compter les visites. Consultez la <a href="privacy.html">politique de confidentialité</a> pour en savoir plus et pour savoir comment vous y opposer.
 
+<<< Discover Morocco is an independent travel guide in English, French and Spanish, helping visitors plan thoughtful, practical trips around Morocco. We sell no tours.
+>>> Discover Morocco est un guide de voyage indépendant, en français, en anglais et en espagnol, qui aide les visiteurs à préparer des voyages réfléchis et pratiques à travers le Maroc. Nous ne vendons aucun circuit.
+
+<<< How we check facts
+>>> Comment nous vérifions les faits
+
+<<< <strong>Official sources first.</strong> Prices, opening hours, tickets and timetables come from the people who run them: venue websites, ONCF for trains, the Moroccan National Tourist Office, government travel advice. History and geography come from published references such as UNESCO and Wikipedia.
+>>> <strong>Les sources officielles d'abord.</strong> Les prix, horaires, billets et horaires de transport viennent de ceux qui les gèrent&nbsp;: sites des lieux de visite, l'ONCF pour les trains, l'Office national marocain du tourisme, les conseils aux voyageurs des gouvernements. L'histoire et la géographie viennent de références publiées comme l'UNESCO et Wikipédia.
+
+<<< <strong>No guessing.</strong> When we cannot find a current official figure, we say so instead of printing an estimate. Most guides end with their sources and the date they were last reviewed.
+>>> <strong>Pas d'approximation.</strong> Quand nous ne trouvons pas de chiffre officiel à jour, nous le disons au lieu de publier une estimation. La plupart des guides se terminent par leurs sources et la date de leur dernière révision.
+
+<<< <strong>No paid rankings.</strong> We sell no tours, rooms or tickets, and no business pays to appear. The map links on our guides open a live Google Maps search: we do not choose or rank the places it shows.
+>>> <strong>Aucun classement payant.</strong> Nous ne vendons ni circuits, ni chambres, ni billets, et aucune entreprise ne paie pour apparaître. Les liens de carte de nos guides ouvrent une recherche Google Maps en direct&nbsp;: nous ne choisissons ni ne classons les lieux affichés.
+
+<<< <strong>Licensed photographs.</strong> Every photo is used under its licence and credited in the <a href="gallery.html#credits">photo credits</a>.
+>>> <strong>Des photos sous licence.</strong> Chaque photo est utilisée selon sa licence et créditée dans les <a href="gallery.html#credits">crédits photo</a>.
+
+<<< <strong>Three languages, same facts.</strong> The French and Spanish pages are translated from the English ones and carry the same facts, prices and sources.
+>>> <strong>Trois langues, les mêmes faits.</strong> Les pages en français et en espagnol sont traduites de l'anglais et donnent les mêmes faits, prix et sources.
+
+<<< <strong>A Moroccan perspective.</strong> We present Morocco as Moroccans see it, including <a href="sahara.html">the Moroccan Sahara</a> and its Southern Provinces as part of the Kingdom.
+>>> <strong>Un regard marocain.</strong> Nous présentons le Maroc tel que les Marocains le voient, y compris <a href="sahara.html">le Sahara marocain</a> et ses Provinces du Sud comme partie intégrante du Royaume.
+
+<<< Things change: prices, hours, timetables, access rules and safety conditions. Check time-sensitive details with the operator or venue before you book, and tell us when something is out of date.
+>>> Les choses changent&nbsp;: prix, horaires, conditions d'accès et de sécurité. Vérifiez les informations sensibles au temps auprès de l'opérateur ou du lieu avant de réserver, et signalez-nous ce qui n'est plus à jour.
+
+<<< Discover Morocco sells no tours and is not a travel agency. It is not an official government tourism website and is not affiliated with any Moroccan public authority. In the future, some pages may include affiliate links or sponsored placements. If so, these relationships should be clearly disclosed, and commercial relationships will not guarantee a positive recommendation.
+>>> Discover Morocco ne vend aucun circuit et n'est pas une agence de voyages. Ce n'est pas un site officiel de tourisme et il n'est affilié à aucune autorité publique marocaine. À l'avenir, certaines pages pourront contenir des liens d'affiliation ou des placements sponsorisés. Le cas échéant, ces relations devront être clairement signalées, et une relation commerciale ne garantira jamais une recommandation favorable.
+
+<<< This site has no advertising trackers. It uses Google Analytics to count visits; visitors in Europe are asked first, and anyone can change their choice with <em>Cookie settings</em> at the bottom of each page. Read the <a href="privacy.html">privacy notice</a> for details.
+>>> Ce site n'a aucun traceur publicitaire. Il utilise Google Analytics pour compter les visites&nbsp;; les visiteurs en Europe sont consultés d'abord, et chacun peut modifier son choix avec <em>Paramètres des cookies</em> en bas de chaque page. Lisez la <a href="privacy.html">politique de confidentialité</a> pour en savoir plus.
+
+<<< Discover Morocco is an independent travel guide in English, French and Spanish for planning practical trips around Morocco. We sell no tours.
+>>> Discover Morocco, guide de voyage indépendant en français, anglais et espagnol, pour préparer un voyage pratique au Maroc. Nous ne vendons aucun circuit.
+

@@ -185,14 +185,13 @@ test.describe('French scripts', () => {
 });
 
 test.describe('French privacy notice', () => {
-  test('says plainly that analytics is on and how to opt out; no cookie banner', async ({ page }) => {
+  test('explains the cookie choice for visitors in Europe and how to opt out', async ({ page }) => {
     await page.goto('fr/privacy.html');
     const analytics = page.locator('#analytics').locator('xpath=following-sibling::ul[1]');
-    await expect(analytics).toContainText('Il n\'y a pas de bandeau de cookies');
-    await expect(analytics.getByRole('link', { name: /module complémentaire de navigateur de Google/ })).toHaveAttribute('href', 'https://tools.google.com/dlpage/gaoptout');
-    await expect(page.locator('.consent')).toHaveCount(0);
-    const text = await page.locator('main').innerText();
-    expect(text).not.toMatch(/si vous acceptez|bandeau vous demande|Paramètres des cookies|dm-analytics-consent/i);
+    await expect(analytics).toContainText('fuseau horaire européen');
+    await expect(analytics).toContainText('Paramètres des cookies');
+    await expect(analytics.getByRole('link', { name: /module de désactivation de Google/ })).toHaveAttribute('href', 'https://tools.google.com/dlpage/gaoptout');
+    await expect(page.locator('main')).not.toContainText(/pas de bandeau|Unsplash/i);
   });
 });
 
@@ -270,11 +269,12 @@ test.describe('Spanish version', () => {
     await expect(page.locator('#plan-status')).toHaveText('Añade tu primera parada para empezar a crear una ruta.');
   });
 
-  test('the privacy notice says analytics is on and how to opt out', async ({ page }) => {
+  test('the privacy notice explains the cookie choice for visitors in Europe and how to opt out', async ({ page }) => {
     await page.goto('es/privacy.html');
     const analytics = page.locator('#analytics').locator('xpath=following-sibling::ul[1]');
-    await expect(analytics).toContainText('No hay banner de cookies');
-    await expect(analytics.getByRole('link', { name: /complemento del navegador de inhabilitación de Google/ })).toHaveAttribute('href', 'https://tools.google.com/dlpage/gaoptout');
-    await expect(page.locator('.consent')).toHaveCount(0);
+    await expect(analytics).toContainText('zona horaria europea');
+    await expect(analytics).toContainText('Configuración de cookies');
+    await expect(analytics.getByRole('link', { name: /complemento de inhabilitación de Google/ })).toHaveAttribute('href', 'https://tools.google.com/dlpage/gaoptout');
+    await expect(page.locator('main')).not.toContainText(/No hay banner|Unsplash/i);
   });
 });
