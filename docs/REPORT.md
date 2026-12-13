@@ -428,3 +428,16 @@ and a Google Maps link that merely searched for the city. That is not a plan.
 - Meknes: the Dar Jamaï card now describes the National Museum of Music (it no longer was a general museum of objects).
 - Football page: a "For visitors" note on the Museum of Moroccan Football (weekends only).
 - French names follow the foundation's official names; all text is in English, French and Spanish.
+
+## 21. Day plans for Fes and Rabat (December 2026)
+
+- The Fes and Rabat guides gain a "How to group the sights" note, like Marrakech. Distances are calculated from the
+  coordinates in the Wikipedia articles listed in each Sources line (checked 13 December 2026); the Mellah's location
+  (Fes el-Jdid, the Royal Palace district) is from the article on the Mellah of Fez.
+- The planner follows those notes:
+  - **Fes:** a medina day on foot (Bou Inania to the Al Quaraouiyine area, then Place Seffarine, the Chouara Tannery
+    and the artisan quarters), then a museum day (Al Batha; the Museum of Moroccan Jewish Culture in the Mellah).
+  - **Rabat:** the Kasbah of the Udayas and the medina in the morning; the Hassan Tower, the Mausoleum of Mohammed V
+    and the Chellah in the afternoon; then the city-centre museums and Salé by tram.
+- The planner now also reads places marked `data-plan-place` outside the sights grid: rows of the national museums
+  tables (with their opening days and prices) and the places in the Fes souks section.

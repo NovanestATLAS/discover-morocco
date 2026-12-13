@@ -258,13 +258,58 @@ test.describe('trip planner', () => {
     await expect(days.nth(2)).toContainText('Travel from Marrakech to Fes.');
     await expect(days.nth(2).locator('.itin-leg')).toContainText('ONCF train');
     await expect(days.nth(2).locator('.itin-leg a[href="https://www.oncf.ma/"]')).toHaveCount(1);
-    await expect(days.nth(3)).toContainText('Explore Fes: choose from the sights listed below.');
+    await expect(days.nth(3)).toContainText('Morning on foot: down the main souk street');
     // Two nights in Marrakech: one full day, so the Majorelle half-day is offered as an extra.
     await expect(days.nth(1)).toContainText('If you have more time: Majorelle Garden');
     await expect(days.nth(4)).toContainText('Our route finder does not cover this journey yet.');
     await expect(page.locator('#itin-stops')).toContainText('No Discover Morocco guide yet');
     await expect(page.locator('#itin-stops')).toContainText('Bou Inania Madrasa');
   });
+});
+
+test.describe('day plans for Fes and Rabat follow their guides', () => {
+  test('a guide without a grouping says so instead of inventing an order', async ({ page }) => {
+    await page.goto('planner.html?n=2&p=2&s=mid&r=essaouira.2');
+    await expect(page.locator('#itin-days > li').nth(1)).toContainText('Explore Essaouira: choose from the sights listed below. Our guide does not split them by day.');
+  });
+
+  test('Fes: the medina day on foot, then the museums, with their hours', async ({ page }) => {
+    await page.goto('planner.html?n=3&p=2&s=mid&r=fes.3');
+    const days = page.locator('#itin-days > li');
+    await expect(days).toHaveCount(4);
+    await expect(days.nth(1)).toContainText('Morning on foot: down the main souk street');
+    await expect(days.nth(1)).toContainText('Bou Inania Madrasa');
+    await expect(days.nth(1)).toContainText('Chouara Tannery');
+    await expect(days.nth(2)).toContainText('Al Batha Museum of Islamic Arts');
+    await expect(days.nth(2)).toContainText('Open: 10 a.m.–6 p.m., closed on Tuesdays');
+    await expect(days.nth(2)).toContainText('Museum of Moroccan Jewish Culture');
+    const walk = new URL(await days.nth(1).locator('.itin-walk a').nth(1).getAttribute('href'));
+    expect(walk.searchParams.get('travelmode')).toBe('walking');
+    expect(walk.searchParams.get('origin')).toBe('Al Quaraouiyine Fes');
+    expect(walk.searchParams.get('waypoints')).toBe('Place Seffarine Fes');
+    expect(walk.searchParams.get('destination')).toBe('Chouara Tannery Fes');
+    await expect(page.locator('#itin-stops')).toContainText('Tickets (MAD): The foundation has not published prices yet');
+  });
+
+  test('Rabat: one full day as the guide suggests, the rest offered as extras; in French too', async ({ page }) => {
+    await page.goto('planner.html?n=2&p=2&s=mid&r=rabat.2');
+    const days = page.locator('#itin-days > li');
+    await expect(days).toHaveCount(3);
+    await expect(days.nth(1)).toContainText('Morning on foot: the Kasbah of the Udayas and the medina');
+    await expect(days.nth(1)).toContainText('Afternoon: the Hassan Tower, the Mausoleum of Mohammed V and the Chellah');
+    await expect(days.nth(1)).toContainText('If you have more time: City-centre museums');
+    await page.goto('fr/planner.html?n=3&p=2&s=mid&r=rabat.3');
+    await expect(page.locator('#itin-days > li').nth(2)).toContainText('Musées du centre-ville\u00a0: le MMVI');
+    await expect(page.locator('#itin-days > li').nth(2)).toContainText('Salé, de l\'autre côté du Bouregreg, en tramway');
+  });
+
+  for (const g of ['fes', 'rabat']) {
+    test(`${g} guide explains the grouping and cites the coordinates it used`, async ({ page }) => {
+      await page.goto(`destinations/${g}.html`);
+      await expect(page.locator('[data-plan-sights] + .note')).toContainText('How to group the sights.');
+      await expect(page.locator('p.fineprint').filter({ hasText: 'Sources:' })).toContainText('calculated from the coordinates');
+    });
+  }
 });
 
 test.describe('guide pages feed the planner', () => {

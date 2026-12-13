@@ -29,6 +29,7 @@ export const GUIDES = {
 const ROUTE_IDS = { 'high-atlas': 'imlil', ski: 'ifrane' };
 
 // Day plans, only where a guide says how to group its sights (ids are the guide's card ids).
+// Each guide states its grouping in a "How to group the sights" note.
 // Marrakech: "Bahia Palace, El Badi Palace and the Saadian Tombs … one morning, on foot. The souks
 // and the Ben Youssef Madrasa … an afternoon. Majorelle Garden … needs a booked time slot. Keep the
 // evenings for Jemaa el-Fnaa." The Koutoubia is "on the way between the square and the kasbah".
@@ -39,6 +40,27 @@ export const DAY_PLANS = {
       { title: 'Morning on foot: the Koutoubia and the palaces south of the square', ids: ['sight-koutoubia', 'sight-bahia', 'sight-badi', 'sight-saadian'], from: 'sight-jemaa' },
       { title: 'Afternoon on foot: the souks and the Ben Youssef Madrasa', ids: ['sight-souks', 'sight-ben-youssef'], from: 'sight-jemaa' },
       { title: 'Majorelle Garden, outside the walls (book a time slot online first)', ids: ['sight-majorelle'] },
+    ],
+  },
+  // Fes: the main souk street runs from Bab Bou Jeloud past the Bou Inania Madrasa to the Al Quaraouiyine
+  // area; Place Seffarine and the Chouara Tannery are beyond it ("one full day for the medina"). The
+  // Al Batha Museum is near Bab Bou Jeloud; the Jewish culture museum is in the Mellah, in Fes el-Jdid.
+  fes: {
+    blocks: [
+      { title: 'Morning on foot: down the main souk street, from the Bou Inania Madrasa to the Al Quaraouiyine area', ids: ['sight-bou-inania', 'sight-qarawiyyin'] },
+      { title: 'Afternoon on foot: Place Seffarine, the Chouara Tannery and the artisan quarters', ids: ['sight-seffarine', 'sight-chouara', 'sight-artisans'], from: 'sight-qarawiyyin' },
+      { title: 'The Al Batha Museum, near Bab Bou Jeloud (closed on Tuesdays)', ids: ['museum-44'] },
+      { title: 'Fes el-Jdid: the Museum of Moroccan Jewish Culture in the Mellah (closed on Tuesdays)', ids: ['museum-56'] },
+    ],
+  },
+  // Rabat: the Kasbah and the medina one morning; the Hassan Tower, the mausoleum and the Chellah one
+  // afternoon ("one full day"); with a second day, the city-centre museums and Salé.
+  rabat: {
+    blocks: [
+      { title: 'Morning on foot: the Kasbah of the Udayas and the medina', ids: ['sight-kasbah', 'museum-39'] },
+      { title: 'Afternoon: the Hassan Tower, the Mausoleum of Mohammed V and the Chellah', ids: ['sight-hassan', 'sight-mausoleum', 'sight-chellah'] },
+      { title: 'City-centre museums: the MMVI and the Museum of History and Civilisations (closed on Tuesdays)', ids: ['museum-31', 'museum-27'] },
+      { title: 'Salé, across the Bou Regreg by tram', ids: ['sight-sale'] },
     ],
   },
 };
@@ -414,26 +436,49 @@ function initUI(rootEl) {
     dd?.querySelectorAll('.visually-hidden').forEach((s) => s.remove());
     return dd ? t('{label}: {value}', { label: dt.textContent.trim(), value: dd.textContent.replace(/\s+/g, ' ').trim() }) : '';
   };
+  const clean = (n) => { const c = n.cloneNode(true); c.querySelectorAll('.visually-hidden').forEach((s) => s.remove()); return c.textContent.replace(/\s+/g, ' ').trim(); };
+  const mapsQuery = (href) => { try { return href ? new URL(href).searchParams.get('query') : null; } catch { return null; } };
+  // Places the planner can use: the cards of the sights grid, plus anything else the guide marks with
+  // data-plan-place (rows of the national museums table, places described in the souks section).
   const readGuide = (doc) => {
     const grid = doc?.querySelector('[data-plan-sights]');
     if (!grid) return null;
-    return [...grid.querySelectorAll(':scope > article.card')].map((c) => {
-      const a = c.querySelector('a[href^="https://www.google.com/maps/"]');
-      let query = null;
-      try { query = a ? new URL(a.getAttribute('href')).searchParams.get('query') : null; } catch { /* ignore */ }
+    const cards = [...grid.querySelectorAll(':scope > article.card')].map((c) => {
+      const href = c.querySelector('a[href^="https://www.google.com/maps/"]')?.getAttribute('href') || null;
       return {
         id: c.id, name: c.querySelector('h3')?.textContent.trim() || '',
         text: c.querySelector(':scope > p:not(.card-map)')?.textContent.replace(/\s+/g, ' ').trim() || '',
-        time: fact(c, 'time'), tickets: fact(c, 'tickets'), map: a?.getAttribute('href') || null, query,
+        time: fact(c, 'time'), tickets: fact(c, 'tickets'), map: href, query: mapsQuery(href),
       };
     });
+    const extras = [...doc.querySelectorAll('[data-plan-place][id]')].filter((e) => !grid.contains(e)).map((e) => {
+      if (e.tagName === 'TR') {
+        const heads = [...(e.closest('table')?.querySelectorAll('thead th') || [])].map((th) => th.textContent.trim());
+        const cells = [...e.querySelectorAll('td')];
+        const href = cells[0]?.querySelector('a[href^="https://www.google.com/maps/"]')?.getAttribute('href') || null;
+        return {
+          id: e.id, name: clean(e.querySelector('th')), text: '', map: href, query: mapsQuery(href),
+          time: cells[1] ? t('{label}: {value}', { label: heads[2] || '', value: clean(cells[1]) }) : '',
+          tickets: cells[2] ? t('{label}: {value}', { label: heads[3] || '', value: clean(cells[2]) }) : '',
+        };
+      }
+      const strong = e.querySelector('strong');
+      const name = (strong ? clean(strong) : '').replace(/\s*:\s*$/, '');
+      const rest = e.cloneNode(true); rest.querySelector('strong')?.remove();
+      const query = e.dataset.map || null;
+      return {
+        id: e.id, name, text: clean(rest).replace(/^:\s*/, ''), time: '', tickets: '', query,
+        map: query ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}` : null,
+      };
+    });
+    return [...cards, ...extras];
   };
   const readLeg = (doc, a, b) => {
     if (!doc || a.id === 'other' || b.id === 'other') return null;
     const ra = ROUTE_IDS[a.id] || a.id; const rb = ROUTE_IDS[b.id] || b.id;
     const card = [...doc.querySelectorAll('.route-card')].find((c) => (c.dataset.pairs || '').split(' ').some((p) => p === `${ra}|${rb}` || p === `${rb}|${ra}`));
     if (!card) return null;
-    const textOf = (n) => { const c = n.cloneNode(true); c.querySelectorAll('.visually-hidden').forEach((s) => s.remove()); return c.textContent.replace(/\s+/g, ' ').trim(); };
+    const textOf = clean;
     return {
       badge: card.querySelector('.car-badge')?.textContent.trim() || '',
       facts: [...card.querySelectorAll('.route-facts dt')].map((dt) => [dt.textContent.trim(), dt.nextElementSibling ? textOf(dt.nextElementSibling) : '']),
@@ -532,8 +577,7 @@ function initUI(rootEl) {
       }
       if ((d.kind === 'arrive' || d.kind === 'travel') && d.blocks.length) d.blocks.forEach((b) => li.append(blockEl(b, sights)));
       if (d.leftover?.length) {
-        const p = el('p', 'itin-more', `${t('If you have more time')}: `);
-        p.append(d.leftover.map((b) => t(b.title)).join(' · '));
+        const p = el('p', 'itin-more', t('{label}: {value}', { label: t('If you have more time'), value: d.leftover.map((b) => t(b.title)).join(' · ') }));
         li.append(p);
       }
       if (d.kind === 'unplanned') { li.classList.add('warn'); li.append(el('p', null, t('Not planned yet: add a stop or give more nights to one.'))); }
