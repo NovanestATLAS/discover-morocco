@@ -1,0 +1,131 @@
+# Shared header, footer and head (partials/) — English → es
+
+<<< Skip to main content
+>>> Saltar al contenido principal
+
+<<< <span aria-hidden="true">✦</span> DISCOVER <b>MOROCCO</b><small>YOUR JOURNEY STARTS HERE</small>
+>>> <span aria-hidden="true">✦</span> DISCOVER <b>MOROCCO</b><small>TU VIAJE EMPIEZA AQUÍ</small>
+
+<<< Menu
+>>> Menú
+
+<<< Destinations
+>>> Destinos
+
+<<< History
+>>> Historia
+
+<<< Itineraries
+>>> Itinerarios
+
+<<< Trip planner
+>>> Planificador
+
+<<< Essentials
+>>> Lo esencial
+
+<<< Food &amp; culture
+>>> Cocina y cultura
+
+<<< Photos
+>>> Fotos
+
+<<< Search the guide
+>>> Buscar en la guía
+
+<<< Plan your trip
+>>> Planifica tu viaje
+
+<<< Main
+>>> Principal
+
+<<< Independent inspiration and practical travel information for discovering Morocco with curiosity and respect.
+>>> Inspiración independiente e información práctica para descubrir Marruecos con curiosidad y respeto.
+
+<<< Guides
+>>> Guías
+
+<<< Marrakech
+>>> Marrakech
+
+<<< Fes
+>>> Fez
+
+<<< Chefchaouen
+>>> Chefchaouen
+
+<<< Essaouira
+>>> Essaouira
+
+<<< Rabat
+>>> Rabat
+
+<<< Meknes &amp; Volubilis
+>>> Mequinez y Volubilis
+
+<<< Tangier &amp; Asilah
+>>> Tánger y Asilah
+
+<<< Ouarzazate &amp; Aït Benhaddou
+>>> Ouarzazate y Aït Benhaddou
+
+<<< Imlil, Toubkal &amp; Ouzoud
+>>> Imlil, Toubkal y Ouzoud
+
+<<< Merzouga &amp; the Sahara
+>>> Merzouga y el Sáhara
+
+<<< History &amp; monuments
+>>> Historia y monumentos
+
+<<< Morocco in photos
+>>> Marruecos en fotos (en inglés)
+
+<<< Plan
+>>> Planificar
+
+<<< Budget estimator
+>>> Calculadora de presupuesto
+
+<<< Travel essentials &amp; emergency numbers
+>>> Lo esencial del viaje y números de emergencia
+
+<<< Getting around
+>>> Cómo moverse
+
+<<< Already in Morocco? Pocket guide
+>>> ¿Ya estás en Marruecos? Guía de bolsillo
+
+<<< Travel tips
+>>> Consejos de viaje
+
+<<< About
+>>> Acerca de
+
+<<< About &amp; editorial policy
+>>> Quiénes somos y política editorial
+
+<<< Privacy
+>>> Privacidad
+
+<<< Cookie settings
+>>> Configuración de cookies
+
+<<< Contact: support@<wbr>godiscovermorocco.com
+>>> Contacto: support@<wbr>godiscovermorocco.com
+
+<<< Photo credits
+>>> Créditos de las fotos (en inglés)
+
+<<< © <span data-year>2026</span> Discover Morocco
+>>> © <span data-year>2026</span> Discover Morocco
+
+<<< Independent travel guide · Not an official tourism authority. Always verify current transport, opening hours, prices and local guidance before travelling.
+>>> Guía de viaje independiente · No es una oficina de turismo oficial. Comprueba siempre el transporte, los horarios, los precios y las indicaciones locales vigentes antes de viajar.
+
+<<< Destination guides
+>>> Guías de destinos
+
+<<< About this site
+>>> Acerca de este sitio
+

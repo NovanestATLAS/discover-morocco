@@ -7,6 +7,11 @@
       "name": "Français",
       "label": "Langue :",
       "locale": "fr_FR"
+    },
+    "es": {
+      "name": "Español",
+      "label": "Idioma:",
+      "locale": "es_ES"
     }
   },
   "i18nExclude": [
