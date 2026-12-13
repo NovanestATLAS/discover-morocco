@@ -1,9 +1,11 @@
 // Site-wide behaviour: accessible mobile menu, footer year and analytics consent.
 
-// Google Tag Manager container ('GTM-…') or Google Analytics 4 Measurement ID ('G-…'). Loaded only
+// Google Analytics 4 Measurement ID ('G-…') or a Google Tag Manager container ('GTM-…'). Loaded only
 // after the visitor accepts the consent banner (assets/js/analytics.js). Empty = no analytics, no
 // banner. Google's hosts are allowed in the Content-Security-Policy in partials/head.html.
-const ANALYTICS_ID = 'GTM-PZMXH7X6';
+// GA4 is loaded directly; the Tag Manager container GTM-PZMXH7X6 is not loaded (using both, with a
+// GA4 tag in the container, would count every visit twice). See docs/INDEXING-AND-ANALYTICS.md.
+const ANALYTICS_ID = 'G-2FFHK3VT14';
 const menu = document.querySelector('.menu');
 const nav = document.getElementById('site-nav');
 

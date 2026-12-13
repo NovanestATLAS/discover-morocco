@@ -265,7 +265,16 @@ Prices of SIM plans, taxis, transfers or entry tickets; opening hours; named res
 - **Proofreading:** the French text was translated by Claude (AI) from the English pages, keeping every fact as it is. A French speaker should read it before you promote the French version.
 - **Spanish:** comes next, built the same way.
 
-## 12. Update: Spanish version (December 2026)
+## 12. Update: Google Analytics 4 (December 2026)
+
+**Branch:** `claude/ga4`.
+
+- The site now loads Google Analytics 4 directly, with the Measurement ID **G-2FFHK3VT14** supplied by the owner. It loads only after a visitor accepts the banner, as before, with advertising storage denied.
+- The Tag Manager container GTM-PZMXH7X6 is no longer loaded, so nothing has to be set up or published in Tag Manager. This replaces the owner item in section 10.
+- The privacy notice (English, French and Spanish) now says "the site loads Google Analytics 4" instead of naming Tag Manager.
+- Google's automatic "tag detected" check cannot see the tag, because nothing loads before consent. Check in **Realtime** instead: open the site, accept the banner, and the visit appears within a minute. See `docs/INDEXING-AND-ANALYTICS.md`.
+
+## 13. Update: Spanish version (December 2026)
 
 | Area | What changed |
 |---|---|
