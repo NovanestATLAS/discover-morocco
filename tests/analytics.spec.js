@@ -40,18 +40,18 @@ test('loads Google Analytics 4 on the first visit, with no banner and advertisin
   expect(layer.some((e) => Array.isArray(e) && e[0] === 'config' && e[1] === GA_ID)).toBe(true);
   expect(layer.some((e) => e && e.event === 'gtm.js')).toBe(false); // the Tag Manager container is not loaded
   expect(cspErrors).toEqual([]);
-  // No banner and no cookie settings link, in either language.
-  for (const p of ['destinations/fes.html', 'fr/destinations/fes.html']) {
+  // No banner and no cookie settings link, in any language.
+  for (const p of ['destinations/fes.html', 'fr/destinations/fes.html', 'es/destinations/fes.html']) {
     await page.goto(p);
     await expect(page.locator('.consent, [data-consent-open]')).toHaveCount(0);
-    await expect(page.getByText(/cookie settings|paramètres des cookies/i)).toHaveCount(0);
+    await expect(page.getByText(/cookie settings|paramètres des cookies|configuración de cookies/i)).toHaveCount(0);
   }
 });
 
 test('every page loads it once, on each visit', async ({ page }) => {
   await asOrdinaryBrowser(page);
   const hits = trackGoogle(page);
-  for (const p of ['index.html', 'fr/index.html', 'privacy.html']) {
+  for (const p of ['index.html', 'fr/index.html', 'es/index.html', 'privacy.html']) {
     hits.length = 0;
     await page.goto(p);
     await expect.poll(() => hits.length, p).toBe(1);

@@ -72,9 +72,9 @@
 <<< If advertising, affiliate links or contact forms are ever added, or analytics changes, this notice will be updated before the change goes live. Questions about this notice: <a href="mailto:support@godiscovermorocco.com">support@godiscovermorocco.com</a>.
 >>> Si de la publicité, des liens d'affiliation ou des formulaires de contact sont un jour ajoutés, ou si la mesure d'audience change, cette politique sera mise à jour avant la mise en ligne du changement. Questions sur cette politique&nbsp;: <a href="mailto:support@godiscovermorocco.com">support@godiscovermorocco.com</a>.
 
-<<< How Discover Morocco handles data: Google Analytics only if you accept it, no ad trackers, what your browser stores and which third parties are involved.
->>> Comment Discover Morocco traite les données&nbsp;: Google Analytics seulement si vous l'acceptez, aucun traceur publicitaire, stockage local et tiers concernés.
+<<< How Discover Morocco handles data: Google Analytics visit counts and how to opt out, no ad trackers, what your browser stores and the third parties involved.
+>>> Comment Discover Morocco traite les données&nbsp;: Google Analytics et comment le refuser, aucun traceur publicitaire, stockage local et tiers concernés.
 
-<<< Google Analytics only if you accept it, no advertising trackers. What your browser stores and which third parties serve content.
->>> Google Analytics uniquement si vous l'acceptez, aucun traceur publicitaire. Ce que conserve votre navigateur et quels tiers fournissent du contenu.
+<<< Google Analytics visit counts and how to opt out, no advertising trackers. What your browser stores and which third parties serve content.
+>>> Comptage des visites par Google Analytics et comment le refuser, aucun traceur publicitaire. Ce que conserve votre navigateur et quels tiers fournissent du contenu.
 

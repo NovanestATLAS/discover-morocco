@@ -283,3 +283,23 @@ Prices of SIM plans, taxis, transfers or entry tickets; opening hours; named res
 - Automated browsers (`navigator.webdriver`) do not load the tag, so tests and `npm run test:live` never add fake visits.
 - **Legal risk, for the owner:** without prior consent, analytics cookies are normally not allowed for visitors in the EU and UK (ePrivacy and GDPR). The site has French and Spanish visitors. The earlier banner version is in pull request 7 if it is needed again.
 - Tests: the banner tests were replaced by tests that Google Analytics loads once per page with advertising denied, that no banner or cookie link exists, that automated browsers send nothing, and that the privacy notice matches what the code does.
+
+## 14. Update: Spanish version (December 2026)
+
+**Branch:** `claude/spanish`.
+
+| Area | Change |
+|---|---|
+| Spanish pages | `es/`: the same 23 pages as French (every page except the photo gallery and the 404 page), generated from the English pages by `npm run sync` with the catalogues in `i18n/es/`. All Spanish pages are fully translated (`npm run i18n:missing -- es` finds nothing). Informal "tú", Spanish place names where they are usual (Fez, Mequinez, Tánger, el Sáhara) and Spanish quotation marks. Links to the English-only gallery say "(en inglés)". |
+| Language menu | Now lists English, Français and Español. On the English-only gallery it offers "Español (inicio)". |
+| SEO | Every page's `hreflang` links now include `es`; Spanish pages have `lang="es"`, `og:locale` es_ES, Spanish titles (60 characters or fewer) and descriptions (120 to 160 characters) and translated JSON-LD. The 22 indexable Spanish pages are in `sitemap.xml`, and `llms.txt` lists the main ones. |
+| Scripts | Estimator, planner and search text in Spanish (`assets/js/i18n.js`), with Spanish number formats. Search uses `search-index.es.json`, Spanish stop words and Spanish aliases ("urgencias", "enchufe", "tajín", "Mequinez" also finds "Meknes"). |
+| Fixes found on the way | The English and French privacy pages' meta descriptions still said that Google Analytics ran only if you accepted it; they now match the no-banner notice. |
+
+### Testing
+- `npm test`: layout, all three search indexes, html-validate on English, French and Spanish pages, unit tests, and Playwright on desktop and Pixel 7. Every existing check (axe, links, SEO, console errors, photos) also runs on the Spanish pages.
+- New tests (`tests/i18n.spec.js`): the language menu to Spanish and on to French, the gallery's "Español (inicio)", Spanish search (including a popular-search link and the English spelling "meknes"), the estimator with Spanish numbers, the planner and the privacy notice. The analytics tests also cover a Spanish page.
+- Every Spanish page was checked every 5 px from 320 to 1500 px (no sideways scrolling, overlap or wrapped menu labels), plus visual checks on desktop and Pixel 7 (homepage, a guide, getting around, planner, language menu).
+
+### Needs the owner
+- **Proofreading:** the Spanish text was translated by Claude (AI) from the English pages, keeping every fact as it is. A Spanish speaker should read it before you promote the Spanish version, as for the French one.
