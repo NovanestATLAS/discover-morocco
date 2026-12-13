@@ -1,8 +1,8 @@
 import { test, expect } from '@playwright/test';
 import { AxeBuilder } from '@axe-core/playwright';
-import { PAGES, VERIFIED_PHOTOS } from './site.js';
+import { ALL_PAGES, VERIFIED_PHOTOS } from './site.js';
 
-const ALL = [...PAGES, '404.html'];
+const ALL = [...ALL_PAGES, '404.html'];
 
 test.describe('accessibility', () => {
   for (const p of ALL) {
@@ -24,7 +24,8 @@ test.describe('accessibility', () => {
           if (cs.display === 'none' || cs.visibility === 'hidden' || el.closest('.visually-hidden,[hidden]')) continue;
           if (parseFloat(cs.fontSize) < 12) tiny.push(`${cs.fontSize} ${el.textContent.trim().slice(0, 30)}`);
         }
-        return { tiny, overflow: document.documentElement.scrollWidth > window.innerWidth };
+        // clientWidth, not innerWidth: a phone browser widens innerWidth to fit content that overflows (it zooms out).
+        return { tiny, overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth };
       });
       expect(tiny, p).toEqual([]);
       expect(overflow, `${p} horizontal overflow`).toBe(false);

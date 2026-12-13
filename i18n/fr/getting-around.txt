@@ -1,0 +1,296 @@
+# getting-around.html — English → fr
+
+<<< Getting around Morocco: trains, buses and taxis
+>>> Se déplacer au Maroc&nbsp;: trains, bus et taxis
+
+<<< Trains, coaches, taxis and roads
+>>> Trains, autocars, taxis et routes
+
+<<< Getting around Morocco
+>>> Se déplacer au Maroc
+
+<<< How to get from the airport to your hotel, use the high-speed train, take a petit taxi on the meter and choose between coaches, grand taxis and a rental car.
+>>> Comment aller de l'aéroport à votre hôtel, prendre le train à grande vitesse, monter dans un petit taxi au compteur et choisir entre autocars, grands taxis et voiture de location.
+
+<<< Tizi n&#x27;Tichka, High Atlas · Photo: <a href="gallery.html#tizi-n-tichka-pass">Ingo Mehling, CC BY-SA 4.0</a>
+>>> Tizi n'Tichka, Haut Atlas · Photo&nbsp;: <a href="gallery.html#tizi-n-tichka-pass">Ingo Mehling, CC BY-SA 4.0</a>
+
+<<< Arriving
+>>> Arriver
+
+<<< Airport to hotel
+>>> De l'aéroport à l'hôtel
+
+<<< Taxis &amp; the meter
+>>> Taxis &amp; compteur
+
+<<< Trams &amp; city transport
+>>> Tramways &amp; transports urbains
+
+<<< Driving
+>>> Conduire
+
+<<< Without a car
+>>> Sans voiture
+
+<<< Which to choose
+>>> Que choisir
+
+<<< Arriving in Morocco
+>>> Arriver au Maroc
+
+<<< Morocco has around 25 airports run by the national airports office (ONDA); there are direct flights from Europe to cities such as Casablanca and Marrakech. By sea, the three main ferry ports are Tangier, Agadir and Casablanca, linked mainly with France, Spain and Italy.
+>>> Le Maroc compte environ 25 aéroports gérés par l'Office national des aéroports (ONDA)&nbsp;; des vols directs relient l'Europe à des villes comme Casablanca et Marrakech. Par la mer, les trois principaux ports de ferries sont Tanger, Agadir et Casablanca, reliés surtout à la France, à l'Espagne et à l'Italie.
+
+<<< From the airport to your hotel
+>>> De l'aéroport à votre hôtel
+
+<<< At the exit of the airports you will find shuttle buses, taxis and car rental agencies.
+>>> À la sortie des aéroports, vous trouverez des navettes, des taxis et des agences de location de voitures.
+
+<<< <strong>Pre-book a transfer</strong> through your riad or hotel if you arrive late or are staying in a medina: cars cannot enter most medina alleys, and someone can meet you at the nearest gate and walk you in.
+>>> <strong>Réservez un transfert</strong> auprès de votre riad ou de votre hôtel si vous arrivez tard ou logez dans une médina&nbsp;: les voitures ne peuvent pas entrer dans la plupart des ruelles, et quelqu'un peut vous attendre à la porte la plus proche pour vous accompagner à pied.
+
+<<< <strong>Official taxis:</strong> use the official taxi rank. Ask for the fare to your hotel before you get in.
+>>> <strong>Taxis officiels&nbsp;:</strong> utilisez la station de taxis officielle. Demandez le prix jusqu'à votre hôtel avant de monter.
+
+<<< <strong>Airport buses and shuttles:</strong> several airports have bus or shuttle services to the city centre. Routes and fares change, so check at the arrivals information desk or with your hotel.
+>>> <strong>Bus et navettes des aéroports&nbsp;:</strong> plusieurs aéroports ont des bus ou des navettes vers le centre-ville. Les lignes et les tarifs changent&nbsp;: renseignez-vous au comptoir d'information des arrivées ou auprès de votre hôtel.
+
+<<< <strong>Casablanca:</strong> the <strong>Aérobus</strong>, run by the airports authority ONDA since December 2025, links terminals 1 and 2 of Mohammed V airport with Casa-Port station in the city centre for a single fare of 50 dirhams (the fare at launch). The airport also has its own railway station: ONCF's Al Bidaoui trains link it with Casa-Voyageurs and Casa-Port for onward connections; check times on the <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">ONCF website<span class="visually-hidden"> (opens in a new tab)</span></a>.
+>>> <strong>Casablanca&nbsp;:</strong> l'<strong>Aérobus</strong>, exploité depuis décembre 2025 par l'Office national des aéroports (ONDA), relie les terminaux 1 et 2 de l'aéroport Mohammed V à la gare de Casa-Port, en centre-ville, pour un tarif unique de 50 dirhams (tarif au lancement). L'aéroport possède aussi sa propre gare&nbsp;: les trains Al Bidaoui de l'ONCF le relient à Casa-Voyageurs et Casa-Port pour les correspondances&nbsp;; vérifiez les horaires sur le <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">site de l'ONCF<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span></a>.
+
+<<< <strong>Marrakech:</strong> city bus line 19 links Menara airport with the centre, including Gueliz and Jemaa el-Fna. We could not find current official fares or times online, so check them at the arrivals information desk before you board.
+>>> <strong>Marrakech&nbsp;:</strong> la ligne de bus urbain 19 relie l'aéroport de Menara au centre, notamment Guéliz et Jemaa el-Fna. Nous n'avons pas trouvé en ligne de tarifs ni d'horaires officiels à jour&nbsp;: renseignez-vous au comptoir d'information des arrivées avant de monter.
+
+<<< <strong>Before you land:</strong> have some dirhams or a card ready, your hotel's address saved offline, and the phone number of your accommodation.
+>>> <strong>Avant d'atterrir&nbsp;:</strong> prévoyez quelques dirhams ou une carte, l'adresse de votre hôtel enregistrée hors connexion et le numéro de téléphone de votre hébergement.
+
+<<< Trains: the fastest way between the big cities
+>>> Le train&nbsp;: le moyen le plus rapide entre les grandes villes
+
+<<< The national railway, <strong>ONCF</strong>, links Marrakech with Casablanca, Rabat, Meknes, Fes, Tangier and Oujda. There is no railway to Agadir, Essaouira, Chefchaouen or the Sahara; continue by coach or car.
+>>> Le réseau ferroviaire national, l'<strong>ONCF</strong>, relie Marrakech à Casablanca, Rabat, Meknès, Fès, Tanger et Oujda. Il n'y a pas de voie ferrée vers Agadir, Essaouira, Chefchaouen ou le Sahara&nbsp;; continuez en autocar ou en voiture.
+
+<<< High-speed line
+>>> Ligne à grande vitesse
+
+<<< Al Boraq, opened in 2018
+>>> Al Boraq, ouverte en 2018
+
+<<< Stations
+>>> Gares
+
+<<< Tangier · Kenitra · Rabat · Casablanca
+>>> Tanger · Kénitra · Rabat · Casablanca
+
+<<< Tangier to Casablanca
+>>> Tanger–Casablanca
+
+<<< about 2 h 10
+>>> environ 2 h 10
+
+<<< Top speed
+>>> Vitesse maximale
+
+<<< up to 320 km/h
+>>> jusqu'à 320 km/h
+
+<<< Buy tickets at stations or on the ONCF website; book ahead for weekends and holidays.
+>>> Achetez vos billets en gare ou sur le site de l'ONCF&nbsp;; réservez à l'avance pour les week-ends et les jours fériés.
+
+<<< Long-distance coaches go where the trains do not: Essaouira, Agadir, Chefchaouen, the Atlas and the south. CTM, the oldest transport company in Morocco (founded in 1919), runs intercity coaches to more than 100 destinations in the country, and several private companies sell coach tickets online, and local companies serve smaller towns. Check where your coach leaves from: company stations and the main city bus station are often in different places.
+>>> Les autocars longue distance vont là où le train ne va pas&nbsp;: Essaouira, Agadir, Chefchaouen, l'Atlas et le Sud. La CTM, la plus ancienne compagnie de transport du Maroc (fondée en 1919), assure des liaisons interurbaines vers plus de 100 destinations dans le pays&nbsp;; plusieurs compagnies privées vendent des billets d'autocar en ligne, et des compagnies locales desservent les petites villes. Vérifiez d'où part votre autocar&nbsp;: les gares des compagnies et la gare routière principale de la ville sont souvent à des endroits différents.
+
+<<< Taxis and how to ask for the meter
+>>> Les taxis et comment demander le compteur
+
+<<< Petit taxis
+>>> Petits taxis
+
+<<< Small city taxis for trips within a town. Their colour depends on the city: red in Casablanca and Agadir, blue in Rabat and Tangier, for example. They should use the meter (<em>compteur</em>), or agree the fare before you set off.
+>>> Petits taxis urbains pour les trajets en ville. Leur couleur dépend de la ville&nbsp;: rouges à Casablanca et Agadir, bleus à Rabat et Tanger, par exemple. Ils doivent utiliser le <em>compteur</em>, ou vous convenez du prix avant de partir.
+
+<<< Larger taxis, often shared, that run between towns and to the suburbs. Agree the fare before you set off, and say if you want the whole car to yourself.
+>>> Des taxis plus grands, souvent partagés, qui circulent entre les villes et vers les banlieues. Convenez du tarif avant de partir, et précisez si vous voulez la voiture pour vous seul.
+
+<<< Ride-hailing apps
+>>> Applications de VTC
+
+<<< Some cars booked through apps are not licensed or insured to carry passengers, and police may stop them. Use them with caution, or stick to licensed taxis.
+>>> Certaines voitures réservées par application ne sont ni agréées ni assurées pour transporter des passagers, et la police peut les arrêter. Utilisez-les avec prudence, ou préférez les taxis agréés.
+
+<<< Ask for the meter before the taxi moves. If the driver refuses, agree the price first or take another taxi.
+>>> Demandez le compteur avant que le taxi ne démarre. Si le chauffeur refuse, convenez du prix d'abord ou prenez un autre taxi.
+
+<<< Carry small notes and coins, and take extra care on late-night journeys: if you feel uncomfortable, end the ride somewhere safe and well lit.
+>>> Ayez sur vous des petites coupures et de la monnaie, et soyez particulièrement prudent lors des trajets tard le soir&nbsp;: si vous vous sentez mal à l'aise, mettez fin à la course dans un endroit sûr et bien éclairé.
+
+<<< For medina hotels, ask to be dropped at the nearest gate (<em>bab</em>) and walk the last part.
+>>> Pour les hôtels en médina, demandez à être déposé à la porte la plus proche (<em>bab</em>) et terminez à pied.
+
+<<< Trams, city buses and getting around on foot
+>>> Tramways, bus urbains et déplacements à pied
+
+<<< Rabat and Salé share a tram network, and Casablanca has several tram lines, a simple way to cross these big cities. City buses run in the larger cities. Inside the medinas you will walk: wear comfortable shoes and save your accommodation on an offline map. In Marrakech and Tangier, hop-on hop-off sightseeing buses are an easy way to get your bearings.
+>>> Rabat et Salé partagent un réseau de tramway, et Casablanca compte plusieurs lignes de tramway&nbsp;: un moyen simple de traverser ces grandes villes. Des bus urbains circulent dans les grandes villes. Dans les médinas, vous marcherez&nbsp;: portez des chaussures confortables et enregistrez votre hébergement sur une carte hors connexion. À Marrakech et à Tanger, les bus touristiques à arrêts libres sont un moyen facile de se repérer.
+
+<<< Driving and renting a car
+>>> Conduire et louer une voiture
+
+<<< Traffic drives on the right. A car is the most flexible way to explore the Atlas, the kasbah valleys and the coast.
+>>> On roule à droite. La voiture est le moyen le plus souple d'explorer l'Atlas, les vallées des kasbahs et la côte.
+
+<<< Carry your licence, an international driving permit if your country requires it (the 1968 version for UK drivers), insurance and the rental papers at all times.
+>>> Ayez toujours sur vous votre permis, un permis de conduire international si votre pays l'exige (la version de 1968 pour les conducteurs britanniques), l'assurance et les papiers de location.
+
+<<< Mountain roads such as the Tizi n'Tichka pass are winding: allow extra time. Poor lighting makes driving at night dangerous, so avoid it where you can.
+>>> Les routes de montagne comme le col du Tizi n'Tichka sont sinueuses&nbsp;: prévoyez du temps en plus. Le faible éclairage rend la conduite de nuit dangereuse&nbsp;: évitez-la autant que possible.
+
+<<< On motorways, watch out for overloaded lorries, and for trucks overtaking where there is no hard shoulder.
+>>> Sur l'autoroute, méfiez-vous des camions surchargés et des poids lourds qui dépassent là où il n'y a pas de bande d'arrêt d'urgence.
+
+<<< Car rental agencies wait at the exit of the airports. Hire companies often have strict requirements, such as a year of driving experience and a higher minimum age: check them before you book.
+>>> Les agences de location attendent à la sortie des aéroports. Les loueurs ont souvent des exigences strictes, comme un an de permis et un âge minimum plus élevé&nbsp;: vérifiez-les avant de réserver.
+
+<<< Before you drive off, walk round the car with the agent, photograph any existing damage, and make sure you understand what the insurance covers and what you would pay after an accident.
+>>> Avant de partir, faites le tour de la voiture avec l'agent, photographiez les dégâts existants et assurez-vous de comprendre ce que couvre l'assurance et ce que vous paieriez après un accident.
+
+<<< Drink-driving is a serious offence: any alcohol found in your system brings a fine and possible imprisonment.
+>>> L'alcool au volant est une infraction grave&nbsp;: toute trace d'alcool dans l'organisme entraîne une amende et une possible peine de prison.
+
+<<< After an accident, complete a <em>constat amiable</em> (accident report form) signed by both drivers. Blank forms are available from tobacconists in all cities.
+>>> Après un accident, remplissez un <em>constat amiable</em> signé par les deux conducteurs. Des formulaires vierges sont disponibles dans les bureaux de tabac de toutes les villes.
+
+<<< Can you travel around Morocco without a car?
+>>> Peut-on voyager au Maroc sans voiture&nbsp;?
+
+<<< Yes. Trains link Tangier, Rabat, Casablanca, Meknes, Fes and Marrakech; coaches go where the railway does not; and grand taxis, private drivers or tours cover the mountains, kasbah valleys and desert.
+>>> Oui. Les trains relient Tanger, Rabat, Casablanca, Meknès, Fès et Marrakech&nbsp;; les autocars vont là où le train ne va pas&nbsp;; et les grands taxis, les chauffeurs privés ou les excursions couvrent les montagnes, les vallées des kasbahs et le désert.
+
+<<< A route that needs no car, using only trains and a coach:
+>>> Un itinéraire sans voiture, uniquement en train et en autocar&nbsp;:
+
+<<< <a href="destinations/tangier.html">Tangier</a> → <a href="destinations/rabat.html">Rabat</a>: Al Boraq high-speed train.
+>>> <a href="destinations/tangier.html">Tanger</a> → <a href="destinations/rabat.html">Rabat</a>&nbsp;: train à grande vitesse Al Boraq.
+
+<<< Rabat → <a href="destinations/meknes.html">Meknes</a> → <a href="destinations/fes.html">Fes</a>: ONCF train (Volubilis by grand taxi from Meknes).
+>>> Rabat → <a href="destinations/meknes.html">Meknès</a> → <a href="destinations/fes.html">Fès</a>&nbsp;: train ONCF (Volubilis en grand taxi depuis Meknès).
+
+<<< Fes → <a href="destinations/marrakech.html">Marrakech</a>: ONCF train.
+>>> Fès → <a href="destinations/marrakech.html">Marrakech</a>&nbsp;: train ONCF.
+
+<<< Marrakech → <a href="destinations/essaouira.html">Essaouira</a>: coach.
+>>> Marrakech → <a href="destinations/essaouira.html">Essaouira</a>&nbsp;: autocar.
+
+<<< For <a href="destinations/chefchaouen.html">Chefchaouen</a>, take a coach, for example from Fes. For <a href="destinations/ouarzazate.html">Aït Benhaddou</a>, <a href="destinations/high-atlas.html">Imlil</a> and <a href="destinations/merzouga.html">Merzouga</a>, a tour or a private driver is usually simplest. Check current timetables with ONCF and the coach companies before you travel.
+>>> Pour <a href="destinations/chefchaouen.html">Chefchaouen</a>, prenez un autocar, par exemple depuis Fès. Pour <a href="destinations/ouarzazate.html">Aït Benhaddou</a>, <a href="destinations/high-atlas.html">Imlil</a> et <a href="destinations/merzouga.html">Merzouga</a>, une excursion ou un chauffeur privé est généralement le plus simple. Vérifiez les horaires en vigueur auprès de l'ONCF et des compagnies d'autocars avant de partir.
+
+<<< Which transport should you choose?
+>>> Quel transport choisir&nbsp;?
+
+<<< Route
+>>> Trajet
+
+<<< Good options
+>>> Bonnes options
+
+<<< Tangier ↔ Rabat ↔ Casablanca
+>>> Tanger ↔ Rabat ↔ Casablanca
+
+<<< High-speed train
+>>> Train à grande vitesse
+
+<<< Casablanca ↔ Marrakech or Fes
+>>> Casablanca ↔ Marrakech ou Fès
+
+<<< Train
+>>> Train
+
+<<< Rabat ↔ Meknes ↔ Fes
+>>> Rabat ↔ Meknès ↔ Fès
+
+<<< Marrakech ↔ Essaouira
+>>> Marrakech ↔ Essaouira
+
+<<< Coach or private transfer
+>>> Autocar ou transfert privé
+
+<<< Fes ↔ Chefchaouen
+>>> Fès ↔ Chefchaouen
+
+<<< Marrakech ↔ Ouarzazate and Aït Benhaddou
+>>> Marrakech ↔ Ouarzazate et Aït Benhaddou
+
+<<< Coach, organised tour, private driver or rental car (over the Tizi n'Tichka pass)
+>>> Autocar, excursion organisée, chauffeur privé ou voiture de location (par le col du Tizi n'Tichka)
+
+<<< Marrakech ↔ Imlil or Ouzoud Falls
+>>> Marrakech ↔ Imlil ou cascades d'Ouzoud
+
+<<< Grand taxi, private driver or organised tour
+>>> Grand taxi, chauffeur privé ou excursion organisée
+
+<<< Marrakech ↔ Merzouga (Sahara)
+>>> Marrakech ↔ Merzouga (Sahara)
+
+<<< Organised tour, private driver or rental car (a long drive over the Atlas; break the journey)
+>>> Excursion organisée, chauffeur privé ou voiture de location (un long trajet à travers l'Atlas&nbsp;; faites une étape)
+
+<<< Within a city
+>>> En ville
+
+<<< Petit taxi on the meter, tram where available, or on foot
+>>> Petit taxi au compteur, tramway là où il existe, ou à pied
+
+<<< Plan your stops and nights in the <a href="planner.html">trip planner</a>, or start from a <a href="itineraries.html">suggested itinerary</a>.
+>>> Planifiez vos étapes et vos nuits dans le <a href="planner.html">planificateur</a>, ou partez d'un <a href="itineraries.html">itinéraire suggéré</a>.
+
+<<< Moroccan National Tourist Office: <a class="ext" href="https://www.visitmorocco.com/en/travel-info/getting-around-morocco" target="_blank" rel="noopener">getting around Morocco<span class="visually-hidden"> (opens in a new tab)</span></a> and <a class="ext" href="https://www.visitmorocco.com/en/travel-info/getting-to-morocco" target="_blank" rel="noopener">getting to Morocco<span class="visually-hidden"> (opens in a new tab)</span></a> (high-speed train stations and journey time, taxi colours, trams, airports, ferry ports).
+>>> Office national marocain du tourisme&nbsp;: <a class="ext" href="https://www.visitmorocco.com/en/travel-info/getting-around-morocco" target="_blank" rel="noopener">se déplacer au Maroc<span class="visually-hidden"> (en anglais, s'ouvre dans un nouvel onglet)</span></a> et <a class="ext" href="https://www.visitmorocco.com/en/travel-info/getting-to-morocco" target="_blank" rel="noopener">venir au Maroc<span class="visually-hidden"> (en anglais, s'ouvre dans un nouvel onglet)</span></a> (gares et temps de trajet du train à grande vitesse, couleurs des taxis, tramways, aéroports, ports de ferries).
+
+<<< UK Foreign Office <a class="ext" href="https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security" target="_blank" rel="noopener">travel advice<span class="visually-hidden"> (opens in a new tab)</span></a> (taxis, ride-hailing, driving permits).
+>>> Foreign Office britannique, <a class="ext" href="https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security" target="_blank" rel="noopener">conseils aux voyageurs<span class="visually-hidden"> (en anglais, s'ouvre dans un nouvel onglet)</span></a> (taxis, VTC, permis de conduire).
+
+<<< Wikipedia, "Al Boraq" (opening date, top speed).
+>>> Wikipédia, «&nbsp;Al Boraq&nbsp;» (date d'ouverture, vitesse maximale).
+
+<<< Last reviewed: December 2026. Timetables, routes and fares change; check with the operator before you travel.
+>>> Dernière vérification&nbsp;: décembre 2026. Les horaires, les lignes et les tarifs changent&nbsp;; vérifiez auprès de l'opérateur avant de partir.
+
+<<< Getting around Morocco: airport transfers, ONCF and Al Boraq trains, CTM and other coaches, petit and grand taxis (and the meter phrase), trams and driving.
+>>> Se déplacer au Maroc&nbsp;: transferts aéroport, trains ONCF et Al Boraq, autocars CTM, petits et grands taxis (et la phrase du compteur), tramways et conduite.
+
+<<< Airport transfers, trains, coaches, taxis on the meter, trams and driving in Morocco.
+>>> Transferts depuis l'aéroport, trains, autocars, taxis au compteur, tramways et conduite au Maroc.
+
+<<< How do I ask a Moroccan taxi driver to use the meter?
+>>> Comment demander à un chauffeur de taxi marocain d'utiliser le compteur&nbsp;?
+
+<<< Before the taxi moves, say "Afak, dir l-compteur" (please, turn on the meter) or, in French, "Le compteur, s'il vous plaît". If the driver refuses, agree the fare first or take another taxi.
+>>> Avant que le taxi ne démarre, dites «&nbsp;Afak, dir l-compteur&nbsp;» (s'il vous plaît, mettez le compteur) ou, en français, «&nbsp;Le compteur, s'il vous plaît&nbsp;». Si le chauffeur refuse, convenez du prix d'abord ou prenez un autre taxi.
+
+<<< Is there a high-speed train in Morocco?
+>>> Y a-t-il un train à grande vitesse au Maroc&nbsp;?
+
+<<< Yes. Al Boraq links Tangier, Kenitra, Rabat and Casablanca; Tangier to Casablanca takes about 2 hours 10 minutes. Tickets are sold at stations and on the ONCF website.
+>>> Oui. Al Boraq relie Tanger, Kénitra, Rabat et Casablanca&nbsp;; le trajet Tanger–Casablanca dure environ 2 h 10. Les billets sont vendus en gare et sur le site de l'ONCF.
+
+<<< Yes. Trains link Tangier, Rabat, Casablanca, Meknes, Fes and Marrakech; coaches go where the railway does not, such as Essaouira and Chefchaouen; and grand taxis, private drivers or tours cover the mountains and the desert.
+>>> Oui. Les trains relient Tanger, Rabat, Casablanca, Meknès, Fès et Marrakech&nbsp;; les autocars vont là où le train ne va pas, comme à Essaouira et Chefchaouen&nbsp;; et les grands taxis, les chauffeurs privés ou les excursions couvrent les montagnes et le désert.
+
+<<< What do I need to rent a car in Morocco?
+>>> Que faut-il pour louer une voiture au Maroc&nbsp;?
+
+<<< Your driving licence, an international driving permit if your country requires one (UK drivers need the 1968 version), and the rental and insurance papers, which you must carry when driving. Hire companies often require a year of driving experience and a higher minimum age.
+>>> Votre permis de conduire, un permis de conduire international si votre pays l'exige (les conducteurs britanniques ont besoin de la version de 1968), ainsi que les papiers de location et d'assurance, à avoir sur vous au volant. Les loueurs exigent souvent un an de permis et un âge minimum plus élevé.
+
+<<< How do I get from the airport to my hotel in Morocco?
+>>> Comment aller de l'aéroport à mon hôtel au Maroc&nbsp;?
+
+<<< Shuttle buses, taxis and car rental agencies wait at the exit of the airports. For late arrivals or medina hotels, pre-book a transfer through your accommodation; Casablanca airport also has a railway station.
+>>> Navettes, taxis et agences de location de voitures attendent à la sortie des aéroports. En cas d'arrivée tardive ou d'hôtel en médina, réservez un transfert auprès de votre hébergement&nbsp;; l'aéroport de Casablanca a aussi une gare ferroviaire.
+
+<<< Transport comparison table (scrolls sideways on small screens)
+>>> Tableau comparatif des transports (défile horizontalement sur petit écran)
+

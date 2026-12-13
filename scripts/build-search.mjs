@@ -88,8 +88,14 @@ export function indexPage(html, url) {
     }
   }
   flush();
+  // Where the page sits, in its own language, shown under each result: the breadcrumb trail without
+  // "Home" (Travel essentials › Getting around), else the main-menu item marked as current.
+  const text = (s) => clean(decode(s.replace(/<[^>]+>/g, '')));
+  const crumbs = [...(html.match(/<nav class="breadcrumbs"[\s\S]*?<\/nav>/i)?.[0] || '').matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)].map((m) => text(m[1]));
+  const menu = html.match(/<a\b(?=[^>]*\bdata-nav=)(?=[^>]*\baria-current=)[^>]*>([\s\S]*?)<\/a>/i);
+  const where = crumbs.slice(1).join(' › ') || (menu ? text(menu[1]) : '');
   // Drop headings with no text of their own (they only introduce the next heading).
-  return { u: url, t: title, d: description, s: sections.filter(([, , text]) => text) };
+  return { u: url, t: title, d: description, ...(where && { w: where }), s: sections.filter(([, , t]) => t) };
 }
 
 // URLs are relative to the language's own root (fr/search.html links to "in-morocco.html").

@@ -10,7 +10,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { LANGS, BASE, langOf, englishOf, isTranslatable, translateHtml, urlPath } from './i18n.mjs';
+import { LANGS, BASE, langOf, englishOf, isTranslatable, translateHtml, urlPath, catalogue } from './i18n.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CHECK = process.argv.includes('--check');
@@ -54,19 +54,21 @@ const GLOBE = '<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20
 const ENGLISH = { name: 'English', label: 'Language:' };
 function switcher(page) {
   const versions = versionsOf(page);
-  if (versions.length < 2) return '';
   const lang = langOf(page);
   const en = englishOf(page);
+  // A page that exists only in English (the gallery) offers the other languages' home pages instead.
+  const homes = versions.length === 1 ? Object.keys(LANGS) : [];
+  if (versions.length < 2 && !homes.length) return '';
   const here = lang === 'en' ? ENGLISH : LANGS[lang];
   const from = path.posix.dirname(`/${page}`);
-  const items = versions.map((l) => {
-    const target = `/${urlPath(hrefFor(l, en))}`;
+  const link = (l, target, text) => {
     let href = path.posix.relative(from, target) || '.';
     if (target.endsWith('/')) href = href === '.' ? './' : `${href}/`;
-    const info = l === 'en' ? ENGLISH : LANGS[l];
-    const current = l === lang ? ' aria-current="true"' : '';
-    return `<li><a href="${href}" hreflang="${l}" lang="${l}"${current}>${info.name}</a></li>`;
-  });
+    const current = l === lang && !homes.includes(l) ? ' aria-current="true"' : '';
+    return `<li><a href="${href}" hreflang="${l}" lang="${l}"${current}>${text}</a></li>`;
+  };
+  const items = versions.map((l) => link(l, `/${urlPath(hrefFor(l, en))}`, (l === 'en' ? ENGLISH : LANGS[l]).name));
+  for (const l of homes) items.push(link(l, `/${l}/`, `${LANGS[l].name} (${(catalogue(l).dict.get('Home') || 'Home').toLowerCase()})`));
   return `<details class="langs"><summary>${GLOBE}<span class="visually-hidden">${here.label} ${here.name}, </span>${lang.toUpperCase()}</summary><ul>${items.join('')}</ul></details>`;
 }
 

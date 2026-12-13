@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import fs from 'node:fs';
 import { AxeBuilder } from '@axe-core/playwright';
-import { PAGES } from './site.js';
+import { PAGES, LANGS, LANG_PAGES } from './site.js';
 
 const results = (page) => page.locator('#search-results li');
 
@@ -82,4 +82,14 @@ test('search index covers every public page', () => {
   const urls = index.pages.map((p) => (p.u === './' ? '' : p.u));
   expect(urls.sort()).toEqual([...PAGES].sort());
   for (const p of index.pages) expect(p.s.length, p.u).toBeGreaterThan(0);
+});
+
+test('each language has its own search index covering its pages', () => {
+  for (const lang of LANGS) {
+    const index = JSON.parse(fs.readFileSync(new URL(`../search-index.${lang}.json`, import.meta.url), 'utf8'));
+    // URLs are relative to the language's own root, like the English index.
+    const urls = index.pages.map((p) => `${lang}/${p.u === './' ? '' : p.u}`);
+    expect(urls.sort(), lang).toEqual([...LANG_PAGES[lang]].sort());
+    for (const p of index.pages) expect(p.s.length, `${lang} ${p.u}`).toBeGreaterThan(0);
+  }
 });

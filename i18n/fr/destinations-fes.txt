@@ -82,7 +82,7 @@
 >>> Les trains vers Fès
 
 <<< Discover Fes, Morocco’s historic medina, with its artisan quarters, madrasas and traditional food, plus practical advice for visiting the old city.
->>> Découvrez Fès et sa médina historique, ses quartiers d'artisans, ses médersas et sa cuisine traditionnelle, avec des conseils pratiques pour visiter la vieille ville.
+>>> Découvrez Fès et sa médina historique&nbsp;: quartiers d'artisans, médersas, cuisine traditionnelle et conseils pratiques pour visiter la vieille ville.
 
 <<< Dye pits of a traditional leather tannery in the medina of Fes
 >>> Bassins de teinture d'une tannerie traditionnelle dans la médina de Fès

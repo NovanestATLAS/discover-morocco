@@ -111,8 +111,8 @@
 <<< Cookie settings
 >>> Paramètres des cookies
 
-<<< Contact: support@godiscovermorocco.com
->>> Contact&nbsp;: support@godiscovermorocco.com
+<<< Contact: support@<wbr>godiscovermorocco.com
+>>> Contact&nbsp;: support@<wbr>godiscovermorocco.com
 
 <<< Photo credits
 >>> Crédits photo (en anglais)

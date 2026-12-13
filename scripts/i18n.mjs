@@ -1,10 +1,12 @@
-// Translation engine for the language versions (fr/, es/, ar/ …).
+// Translation engine for the language versions (fr/, es/ …).
 //
 // English pages are the source. Each language has a catalogue in i18n/<lang>/*.txt with pairs:
 //   <<< English segment (exactly as in the page, whitespace collapsed)
 //   >>> Translated segment (same inline HTML, translated text)
 // A "segment" is the inline content of a block (a paragraph, heading, list item, table cell, button,
-// label, caption…), so a translator works with whole sentences, links included. Alt texts, ARIA
+// label, caption…), so a translator works with whole sentences, links included. An entry written
+// "<<< [button] Search" applies only inside that element, for words whose translation depends on
+// it (a "Search" button is "Rechercher", the "Search" page is "Recherche"). Alt texts, ARIA
 // labels, page titles, meta descriptions and JSON-LD text are translated the same way.
 //
 // translatePage() turns an English page into its translation: segments are swapped in place (the
@@ -115,7 +117,7 @@ const isLayoutClose = (n) => n.nodeName === '#comment' && /^\s*\/layout:[\w-]+\s
 function walk(node, onSegment, onElement) {
   const kids = node.content ? node.content.childNodes : node.childNodes || [];
   let run = [];
-  const flush = () => { emitRun(run, onSegment); run = []; };
+  const flush = () => { emitRun(run, (start, end) => onSegment(start, end, node.tagName)); run = []; };
   let inLayout = false;
   for (const c of kids) {
     if (isLayoutOpen(c)) { flush(); inLayout = true; continue; }
@@ -223,9 +225,9 @@ export function translateHtml(src, { lang, enPage, fragment = false, missing = n
   const segRanges = [];
   const inSeg = (off) => segRanges.some(([a, b]) => off >= a && off < b);
   const elements = [];
-  walk(tree, (start, end) => {
+  walk(tree, (start, end, tag) => {
     segRanges.push([start, end]);
-    const t = lookup(cat, src.slice(start, end), missing);
+    const t = (tag && cat.dict.get(`[${tag}] ${norm(src.slice(start, end))}`)) ?? lookup(cat, src.slice(start, end), missing);
     if (t != null) edits.push({ start, end, text: t });
   }, (el) => elements.push(el));
 
@@ -255,6 +257,12 @@ export function translateHtml(src, { lang, enPage, fragment = false, missing = n
   const pass1 = applyEdits(src, edits);
 
   // Pass 2
+  // Search links (search.html?q=…) carry their query in the page's language, so that the search box
+  // shows a word in that language and the query matches that language's index.
+  const translateQuery = (url) => url.replace(/(search\.html\?q=)([^&#]*)/, (m, pre, q) => {
+    const t = lookup(cat, decodeURIComponent(q.replace(/\+/g, ' ')), missing);
+    return t == null ? m : pre + encodeURIComponent(strip(t)).replace(/%20/g, '+');
+  });
   const tree2 = fragment ? parseFragment(pass1, { sourceCodeLocationInfo: true, scriptingEnabled: false })
     : parse(pass1, { sourceCodeLocationInfo: true, scriptingEnabled: false });
   const edits2 = [];
@@ -267,10 +275,12 @@ export function translateHtml(src, { lang, enPage, fragment = false, missing = n
       };
       for (const name of URL_ATTRS) {
         const v = attr(c, name);
-        if (v != null) { const r = rewrite(v); if (r !== v) set(name, r); }
+        if (v != null) { const r = translateQuery(rewrite(v)); if (r !== v) set(name, r); }
       }
-      const ss = attr(c, 'srcset');
-      if (ss != null) set('srcset', ss.split(',').map((part) => { const [u, ...rest] = part.trim().split(/\s+/); return [rewrite(u), ...rest].join(' '); }).join(', '));
+      for (const name of ['srcset', 'imagesrcset']) { // <img srcset>, <source srcset>, <link rel="preload" imagesrcset>
+        const ss = attr(c, name);
+        if (ss != null) set(name, ss.split(',').map((part) => { const [u, ...rest] = part.trim().split(/\s+/); return [rewrite(u), ...rest].join(' '); }).join(', '));
+      }
       if (c.tagName === 'meta') {
         const prop = attr(c, 'property') || attr(c, 'name');
         if (prop === 'og:url') set('content', rewrite(attr(c, 'content')));

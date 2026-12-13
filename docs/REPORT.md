@@ -226,3 +226,41 @@ Prices of SIM plans, taxis, transfers or entry tickets; opening hours; named res
 - **Google Maps API key** (Places API (New), restricted, with a budget) for the top places lists.
 - **Essaouira photos:** send the pages you got them from, so the photographers can be credited by name and the licence checked.
 
+
+## 11. Update: French version (December 2026)
+
+**Branch:** `claude/languages`.
+
+| Area | Change |
+|---|---|
+| French pages | `fr/`: every page except the photo gallery and the 404 page, 23 pages in all. The pages are **generated** from the English pages by `npm run sync`, so the layout, photos, links and tools are the same in both languages. Links to the English-only gallery say "(en anglais)". |
+| Translations | `i18n/fr/*.txt`, one catalogue per page, with whole sentences, links included. A sentence with no translation stays in English instead of breaking the page, and `npm run i18n:missing` lists it. All French pages are fully translated now. French typography is used: a non-breaking space before `? ! : ;` and inside « ». An entry such as `[button] Search` is used when one English word needs two translations. |
+| Language menu | A globe button in the header (EN/FR) opens a menu that leads to the same page in the other language. On the English-only gallery it offers "Français (accueil)", the French home page. It closes with Escape or a click elsewhere, and screen readers hear "Language: English". |
+| SEO | Every page has `hreflang` links to both versions and `x-default`. French pages have `lang="fr"`, `og:locale` fr_FR, a French title and description, and translated JSON-LD. The 22 indexable French pages are in `sitemap.xml`, and the IndexNow workflow submits them too. |
+| Scripts | The estimator, planner, search and consent banner use `assets/js/i18n.js` for their text, with French number formats (7 000 MAD). Search uses a French index (`search-index.fr.json`) and French aliases ("urgence", "prise", "tajine", "médersa"). Results show where the page sits in its own language ("L'essentiel du voyage › Se déplacer"). |
+| Header | It is longer in French, so it was adjusted for both languages. The "Plan your trip" button is hidden below 1400 px, the menu becomes a burger below 1120 px, and a compact header is used up to 520 px. Every page in both languages was checked every 5 px from 320 to 1500 px: no sideways scrolling, no overlap, no wrapped menu labels. |
+| Fixes found on the way | The planner showed one stay hint untranslated. The French homepage preloaded its hero photo from a wrong path. The `--missing` command crashed without a language. A duplicate search alias was removed. Two older problems: the gallery opened zoomed out on phones, because hidden "(opens in a new tab)" notes escaped the credits table's scroll box; and the test for sideways scrolling could not see this on phones, since a phone browser widens the window to fit. Both are fixed. The footer email can now wrap after the @. |
+
+### Testing
+- `npm test`:
+  - layout, French pages and both search indexes are in sync;
+  - html-validate on English and French pages;
+  - unit tests;
+  - Playwright on desktop and Pixel 7.
+- Every existing check (axe WCAG 2.1 AA, links, SEO, console errors, photos) now also runs on all French pages.
+- New tests (`tests/i18n.spec.js`):
+  - hreflang links point both ways and every alternate page is served;
+  - the language menu, both directions;
+  - French search, estimator, planner and consent banner;
+  - every text the scripts use has a French translation.
+- Visual checks of French pages on desktop and Pixel 7:
+  - homepage and estimator;
+  - menus;
+  - a guide;
+  - essentials;
+  - the pocket guide;
+  - planner, search and footer.
+
+### Needs the owner
+- **Proofreading:** the French text was translated by Claude (AI) from the English pages, keeping every fact as it is. A French speaker should read it before you promote the French version.
+- **Spanish:** comes next, built the same way.

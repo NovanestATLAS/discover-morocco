@@ -1,12 +1,12 @@
 #!/usr/bin/env node
-// Builds the language versions (fr/…, es/…, ar/…) from the English pages and the catalogues in
+// Builds the language versions (fr/…, es/…) from the English pages and the catalogues in
 // i18n/<lang>/. See scripts/i18n.mjs for how segments are matched.
 //
 //   node scripts/translate-pages.mjs                 write every language version
 //   node scripts/translate-pages.mjs --check         exit 1 if a version is out of date (CI)
 //   node scripts/translate-pages.mjs --strict        also exit 1 if any sentence is untranslated
-//   node scripts/translate-pages.mjs --missing fr [page.html …]
-//       print the untranslated segments of those pages (default: all) in catalogue format
+//   node scripts/translate-pages.mjs --missing [fr] [page.html …]
+//       print the untranslated segments of those pages (default: all pages, all languages) in catalogue format
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -45,20 +45,27 @@ export function build(lang, { write = true } = {}) {
 
 function main(argv) {
   if (argv[0] === '--missing') {
-    const [, lang, ...pages] = argv;
-    if (!LANGS[lang]) throw new Error(`Unknown language ${lang}. Configured: ${Object.keys(LANGS).join(', ') || 'none'}`);
-    const seen = new Set();
-    if (!pages.length) {
-      const layout = layoutMissing(lang);
-      layout.forEach((s) => seen.add(s));
-      if (layout.length) console.log(`# layout (partials/)\n${layout.map((s) => `<<< ${s}\n>>> `).join('\n')}\n`);
-    }
-    for (const en of pages.length ? pages : englishPages()) {
-      const m = new Set();
-      translateHtml(fs.readFileSync(path.join(ROOT, en), 'utf8'), { lang, enPage: en, missing: m });
-      const fresh = [...m].filter((s) => !seen.has(s));
-      fresh.forEach((s) => seen.add(s));
-      if (fresh.length) console.log(`# ${en}\n${fresh.map((s) => `<<< ${s}\n>>> `).join('\n')}\n`);
+    // --missing [lang] [page.html …]: no language means every configured language.
+    const rest = argv.slice(1);
+    const langs = rest[0] && !rest[0].endsWith('.html') ? [rest.shift()] : Object.keys(LANGS);
+    const pages = rest;
+    for (const lang of langs) {
+      if (!LANGS[lang]) { console.error(`Unknown language "${lang}". Configured: ${Object.keys(LANGS).join(', ') || 'none'}`); return 1; }
+      if (langs.length > 1) console.log(`# ===== ${lang} =====\n`);
+      const seen = new Set();
+      if (!pages.length) {
+        const layout = layoutMissing(lang);
+        layout.forEach((s) => seen.add(s));
+        if (layout.length) console.log(`# layout (partials/)\n${layout.map((s) => `<<< ${s}\n>>> `).join('\n')}\n`);
+      }
+      for (const en of pages.length ? pages : englishPages()) {
+        const m = new Set();
+        translateHtml(fs.readFileSync(path.join(ROOT, en), 'utf8'), { lang, enPage: en, missing: m });
+        const fresh = [...m].filter((s) => !seen.has(s));
+        fresh.forEach((s) => seen.add(s));
+        if (fresh.length) console.log(`# ${en}\n${fresh.map((s) => `<<< ${s}\n>>> `).join('\n')}\n`);
+      }
+      if (!seen.size) console.log(`✔ ${lang}: nothing to translate`);
     }
     return 0;
   }

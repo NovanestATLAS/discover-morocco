@@ -38,7 +38,7 @@ const ALIASES = {
   bus: ['coach', 'coaches', 'buses'], coach: ['bus'], train: ['trains', 'oncf'], oncf: ['train'], airport: ['airports'],
   mosque: ['mosques'], madrasa: ['madrasas', 'medersa'], medersa: ['madrasa'], riad: ['riads'], hammam: ['hammams'],
   ramadan: ['ftour', 'iftar'], scam: ['scams'], tip: ['tips', 'tipping'], tipping: ['tip'],
-  cheap: ['save', 'budget', 'free'], tanger: ['tangier'], tangier: ['tanger'], meknes: ['meknès'], argent: ['dirham', 'dirhams', 'especes'],
+  cheap: ['save', 'budget', 'free'], tangier: ['tanger'], meknes: ['meknès'], argent: ['dirham', 'dirhams', 'especes'],
   distributeur: ['atm', 'distributeurs'], economiser: ['economies', 'budget'], economies: ['economiser'], urgence: ['urgences', '190', '150'], budget: ['save', 'cheap'], save: ['saving', 'cheap'], saving: ['save'], shuttle: ['aerobus', 'bus'],
   aerobus: ['aerobus'], haggle: ['price', 'souks'], bargain: ['price', 'souks'], haggling: ['price', 'souks'], bargaining: ['price', 'souks'],
 };
@@ -167,7 +167,7 @@ function render(query) {
     a.append(title);
     const url = document.createElement('span');
     url.className = 'r-url';
-    url.textContent = r.p.u === './' ? t('Home') : r.p.u.replace(/\.html$/, '').replace(/\/$/, '').replace(/[/-]/g, (c) => (c === '/' ? ' › ' : ' '));
+    url.textContent = r.p.u === './' ? t('Home') : r.p.w || r.p.u.replace(/\.html$/, '').replace(/\/$/, '').replace(/[/-]/g, (c) => (c === '/' ? ' › ' : ' '));
     a.append(url);
     li.append(a);
     const p = document.createElement('p');

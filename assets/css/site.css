@@ -293,7 +293,7 @@ figcaption a{color:var(--muted)}
 .see{background:#fff;border:1px solid #e7e1d7;border-radius:14px;padding:16px 20px;margin-top:16px}
 .see h3{font:700 13px var(--sans)!important;letter-spacing:2px;text-transform:uppercase;color:var(--rust)!important;margin:0 0 8px!important}
 .see ul{margin:0;padding-left:18px}.see li{margin:6px 0}
-.table-scroll{overflow-x:auto;margin:14px 0}
+.table-scroll{overflow-x:auto;margin:14px 0;position:relative} /* relative: keeps visually-hidden notes inside the scroll box */
 table.data{border-collapse:collapse;width:100%;min-width:560px;background:#fff;font-size:15px}
 table.data th,table.data td{border-bottom:1px solid #e7e1d7;padding:10px 12px;text-align:left;vertical-align:top}
 table.data thead th{background:var(--green);color:#fff;font-size:13px;letter-spacing:1px;text-transform:uppercase}
@@ -381,7 +381,7 @@ table.data tbody th{color:var(--green)}
 .search-results a{text-decoration:none;display:block}
 .search-results .r-title{display:block;font:700 18px/1.35 var(--sans);color:var(--rust);text-decoration:underline;text-decoration-color:#e3c9b8;text-underline-offset:3px}
 .search-results a:hover .r-title{text-decoration-color:currentColor}
-.search-results .r-url{display:block;font-size:13px;color:var(--muted);margin-top:3px;text-transform:capitalize}
+.search-results .r-url{display:block;font-size:13px;color:var(--muted);margin-top:3px}
 .search-results p{margin:6px 0 0;color:#3f4b45}
 .search-results mark{background:#f6e3c6;color:inherit;padding:0 2px;border-radius:2px}
 .search-suggest h2{font-size:20px;margin-top:26px}
@@ -451,7 +451,7 @@ table.data tbody th{color:var(--green)}
   .field-row{grid-template-columns:1fr}
   .copy{display:block}.copy>span{display:block}.copy>span+span{margin-top:6px}
 }
-@media (max-width:420px){.top{gap:8px;padding:0 4%}.top-actions{gap:6px}.langs summary{padding:0 10px}.langs summary svg{display:none}.brand{font-size:13px;letter-spacing:.5px}.brand small{font-size:12px;letter-spacing:.2px}.menu{padding:10px 11px}.menu>span:not(.menu-icon){position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
+@media (max-width:520px){.top{gap:8px;padding:0 4%}.top-actions{gap:6px}.langs summary{padding:0 10px}.langs summary svg{display:none}.brand{font-size:13px;letter-spacing:.5px}.brand small{font-size:12px;letter-spacing:.2px}.menu{padding:10px 11px}.menu>span:not(.menu-icon){position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none!important;animation:none!important}

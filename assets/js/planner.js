@@ -85,7 +85,7 @@ export function analyse(s) {
     const g = GUIDES[x.id];
     if (x.nights < g.min) return { warn: true, text: t('Shorter than suggested. {hint}', { hint: t(g.hint) }) };
     if (g.max && x.nights > g.max) return { warn: false, text: t("Longer than the guide's suggestion — fine for a slower pace or day trips. {hint}", { hint: t(g.hint) }) };
-    return { warn: false, text: g.hint };
+    return { warn: false, text: t(g.hint) };
   });
   const est = estimate({ days: Math.max(s.nights, 1), people: s.people, style: s.style, customMin: s.customMin, customMax: s.customMax });
   return { allocated, diff, status, stopNotes, est };

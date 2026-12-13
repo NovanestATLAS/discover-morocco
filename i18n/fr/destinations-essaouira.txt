@@ -91,7 +91,7 @@
 >>> Les plats à commander
 
 <<< Plan a coastal escape to Essaouira: its historic ramparts and medina, the fishing port, Atlantic beaches to the south and practical advice for your stay.
->>> Préparez une escapade côtière à Essaouira&nbsp;: remparts et médina historiques, port de pêche, plages de l'Atlantique au sud et conseils pratiques pour votre séjour.
+>>> Préparez une escapade à Essaouira&nbsp;: remparts et médina historiques, port de pêche, plages de l'Atlantique au sud et conseils pratiques pour votre séjour.
 
 <<< Old cannons lining the ramparts of Essaouira's medina above the Atlantic
 >>> Vieux canons alignés sur les remparts de la médina d'Essaouira, au-dessus de l'Atlantique
