@@ -184,21 +184,15 @@ test.describe('French scripts', () => {
   });
 });
 
-test.describe('French analytics banner', () => {
-  test.use({ storageState: { cookies: [], origins: [] } });
-
-  test('asks in French and links to the French privacy notice', async ({ page }) => {
-    const hits = [];
-    await page.route(/googletagmanager\.com|google-analytics\.com/, (route) => { hits.push(route.request().url()); route.abort(); });
-    await page.goto('fr/');
-    const banner = page.locator('.consent');
-    await expect(banner).toBeVisible();
-    await expect(banner).toContainText('Pouvons-nous utiliser les cookies de Google Analytics');
-    await expect(banner.getByRole('link', { name: 'Politique de confidentialité' })).toHaveAttribute('href', 'privacy.html');
-    await expect(banner.getByRole('button', { name: 'Accepter la mesure d\'audience' })).toBeVisible();
-    await banner.getByRole('button', { name: 'Refuser' }).click();
-    await expect(banner).toBeHidden();
-    expect(hits).toEqual([]);
+test.describe('French privacy notice', () => {
+  test('says plainly that analytics is on and how to opt out; no cookie banner', async ({ page }) => {
+    await page.goto('fr/privacy.html');
+    const analytics = page.locator('#analytics').locator('xpath=following-sibling::ul[1]');
+    await expect(analytics).toContainText('Il n\'y a pas de bandeau de cookies');
+    await expect(analytics.getByRole('link', { name: /module complémentaire de navigateur de Google/ })).toHaveAttribute('href', 'https://tools.google.com/dlpage/gaoptout');
+    await expect(page.locator('.consent')).toHaveCount(0);
+    const text = await page.locator('main').innerText();
+    expect(text).not.toMatch(/si vous acceptez|bandeau vous demande|Paramètres des cookies|dm-analytics-consent/i);
   });
 });
 

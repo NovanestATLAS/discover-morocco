@@ -255,7 +255,6 @@ footer.site-footer{background:var(--green-dark);color:#fff;padding:50px 5% 22px;
 .foot li{margin:6px 0}
 .foot a{font-size:14px;text-decoration:none;color:#dfe6e1}
 .foot a:hover{text-decoration:underline}
-.foot .linklike{font-size:14px;font-weight:600;color:#dfe6e1;text-decoration:none}.foot .linklike:hover{text-decoration:underline}
 .copy{border-top:1px solid #355247;margin-top:34px;padding-top:17px;color:#a9bbb1;font-size:13px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 /* ---------- 404 ---------- */
@@ -387,10 +386,6 @@ table.data tbody th{color:var(--green)}
 .search-suggest h2{font-size:20px;margin-top:26px}
 .gallery-row.two{grid-template-columns:1fr 1fr}.gallery-row.one{grid-template-columns:1fr;max-width:720px}
 .faq-block h3{font-size:19px;margin:22px 0 6px}.faq-block .answer{margin-top:0}
-.consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:640px;margin:0 auto;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px #0000002e;padding:18px 20px}
-.consent p{margin:0 0 12px;font-size:15px}
-.consent-actions{display:flex;flex-wrap:wrap;gap:10px}
-.linklike{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
 .langs{position:relative}
 .langs summary{list-style:none;display:flex;align-items:center;gap:5px;height:44px;padding:0 11px;border:1px solid var(--line);border-radius:22px;background:#fff;color:var(--green);font:700 13px var(--sans);letter-spacing:.5px;cursor:pointer}
 .langs summary::-webkit-details-marker{display:none}

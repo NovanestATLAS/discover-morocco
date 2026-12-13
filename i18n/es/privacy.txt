@@ -84,3 +84,18 @@
 <<< Google Analytics only if you accept it, no advertising trackers. What your browser stores and which third parties serve content.
 >>> Google Analytics solo si lo aceptas, sin rastreadores publicitarios. Qué guarda tu navegador y qué terceros sirven contenido.
 
+
+<<< Discover Morocco is a static information website. It has no accounts, no contact forms and no advertising trackers. It uses Google Analytics to count visits.
+>>> Discover Morocco es un sitio web informativo estático. No tiene cuentas, ni formularios de contacto, ni rastreadores publicitarios. Usa Google Analytics para contar las visitas.
+
+<<< The site has no server-side code of its own, so nothing you type is sent to us or stored by us. Google Analytics collects usage data for us, as described below.
+>>> El sitio no tiene código propio en el servidor, así que nada de lo que escribes se nos envía ni lo guardamos. Google Analytics recoge para nosotros datos de uso, como se describe a continuación.
+
+<<< Google Analytics
+>>> Google Analytics
+
+<<< <strong>What it is:</strong> the site loads Google Analytics 4 whenever you open a page. There is no cookie banner, so Google Analytics is on unless you opt out (see below). It sets cookies whose names start with <code>_ga</code> and records which pages you view, how you arrived (for example from a search engine), your type of device and browser, and your approximate location (country and city).
+>>> <strong>Qué es:</strong> el sitio carga Google Analytics 4 cada vez que abres una página. No hay banner de cookies, así que Google Analytics está activo salvo que lo desactives (ver más abajo). Instala cookies cuyo nombre empieza por <code>_ga</code> y registra las páginas que visitas, cómo llegaste (por ejemplo, desde un buscador), tu tipo de dispositivo y navegador, y tu ubicación aproximada (país y ciudad).
+
+<<< <strong>Opting out:</strong> you can stop Google Analytics with Google's <a class="ext" href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">opt-out browser add-on<span class="visually-hidden"> (opens in a new tab)</span></a>, with your browser's tracking protection or a content blocker, or by blocking cookies. The site works the same without it.
+>>> <strong>Cómo desactivarlo:</strong> puedes bloquear Google Analytics con el <a class="ext" href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">complemento de inhabilitación de Google para navegadores<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>, con la protección contra el rastreo de tu navegador o un bloqueador de contenido, o bloqueando las cookies. El sitio funciona igual sin él.

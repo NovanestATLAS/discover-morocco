@@ -16,9 +16,6 @@ export default defineConfig({
   use: {
     baseURL: BASE,
     trace: 'off',
-    // Answer the analytics banner ("Decline") so it doesn't cover what other tests click.
-    // tests/analytics.spec.js starts from an empty browser instead.
-    storageState: { cookies: [], origins: [{ origin: new URL(BASE).origin, localStorage: [{ name: 'dm-analytics-consent', value: 'denied' }] }] },
   },
   webServer: LIVE ? undefined : { command: 'node scripts/serve.mjs', url: BASE, reuseExistingServer: !process.env.CI, env: { PORT: String(PORT) } },
   projects: [

@@ -33,3 +33,6 @@
 <<< This site has no advertising trackers. It uses Google Analytics, and its cookies, only if you accept them in the banner shown on your first visit. Read the <a href="privacy.html">privacy notice</a> for details.
 >>> Este sitio no tiene rastreadores publicitarios. Usa Google Analytics, y sus cookies, solo si las aceptas en el banner que aparece en tu primera visita. Lee la <a href="privacy.html">política de privacidad</a> para más detalles.
 
+
+<<< This site has no advertising trackers. It uses Google Analytics to count visits. Read the <a href="privacy.html">privacy notice</a> for details and for how to opt out.
+>>> Este sitio no tiene rastreadores publicitarios. Usa Google Analytics para contar las visitas. Lee la <a href="privacy.html">política de privacidad</a> para más detalles y para saber cómo desactivarlo.

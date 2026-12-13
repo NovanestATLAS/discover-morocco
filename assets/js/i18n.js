@@ -6,13 +6,6 @@ export const LOCALE = { en: 'en-US', fr: 'fr-FR', es: 'es-ES' }[LANG] || 'en-US'
 
 const STRINGS = {
   fr: {
-    // Analytics banner
-    'Cookie choice': 'Choix des cookies',
-    'May we use Google Analytics cookies to count visits and see which pages help travellers? Nothing is loaded unless you accept. ':
-      'Pouvons-nous utiliser les cookies de Google Analytics pour compter les visites et voir quelles pages aident les voyageurs\u00a0? Rien n\'est chargé sans votre accord. ',
-    'Privacy notice': 'Politique de confidentialité',
-    'Accept analytics': 'Accepter la mesure d\'audience',
-    Decline: 'Refuser',
     // Budget
     'Enter valid numbers to see an estimate.': 'Saisissez des nombres valides pour obtenir une estimation.',
     '{n} traveller': '{n} voyageur',
@@ -87,13 +80,6 @@ const STRINGS = {
     Home: 'Accueil',
   },
   es: {
-    // Analytics banner
-    'Cookie choice': 'Elección de cookies',
-    'May we use Google Analytics cookies to count visits and see which pages help travellers? Nothing is loaded unless you accept. ':
-      '¿Podemos usar las cookies de Google Analytics para contar las visitas y ver qué páginas ayudan a los viajeros? No se carga nada si no lo aceptas. ',
-    'Privacy notice': 'Política de privacidad',
-    'Accept analytics': 'Aceptar la medición',
-    Decline: 'Rechazar',
     // Budget
     'Enter valid numbers to see an estimate.': 'Introduce números válidos para ver una estimación.',
     '{n} traveller': '{n} viajero',

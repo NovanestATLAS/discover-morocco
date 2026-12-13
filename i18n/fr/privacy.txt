@@ -6,8 +6,8 @@
 <<< Privacy notice
 >>> Politique de confidentialité
 
-<<< Discover Morocco is a static information website. It has no accounts, no contact forms and no advertising trackers. It uses Google Analytics, and its cookies, only if you accept them.
->>> Discover Morocco est un site d'information statique. Il n'a ni comptes, ni formulaires de contact, ni traceurs publicitaires. Il n'utilise Google Analytics, et ses cookies, que si vous les acceptez.
+<<< Discover Morocco is a static information website. It has no accounts, no contact forms and no advertising trackers. It uses Google Analytics to count visits.
+>>> Discover Morocco est un site d'information statique. Il n'a ni comptes, ni formulaires de contact, ni traceurs publicitaires. Il utilise Google Analytics pour compter les visites.
 
 <<< <strong>Last updated:</strong> 12 December 2026
 >>> <strong>Dernière mise à jour&nbsp;:</strong> 12 décembre 2026
@@ -15,17 +15,14 @@
 <<< What we collect
 >>> Ce que nous collectons
 
-<<< The site has no server-side code of its own, so nothing you type is sent to us or stored by us. If you accept analytics, Google Analytics collects usage data for us, as described below.
->>> Le site n'a pas de code côté serveur qui lui soit propre&nbsp;: rien de ce que vous saisissez ne nous est envoyé ni n'est conservé par nous. Si vous acceptez la mesure d'audience, Google Analytics collecte pour nous des données d'utilisation, comme décrit ci-dessous.
+<<< The site has no server-side code of its own, so nothing you type is sent to us or stored by us. Google Analytics collects usage data for us, as described below.
+>>> Le site n'a pas de code côté serveur qui lui soit propre&nbsp;: rien de ce que vous saisissez ne nous est envoyé ni n'est conservé par nous. Google Analytics collecte pour nous des données d'utilisation, comme décrit ci-dessous.
 
-<<< Google Analytics (only if you accept)
->>> Google Analytics (uniquement si vous acceptez)
+<<< Google Analytics
+>>> Google Analytics
 
-<<< <strong>Your choice first:</strong> on your first visit a banner asks whether we may use Google Analytics. If you decline or ignore it, Google Analytics is not loaded and no analytics cookie is set.
->>> <strong>Votre choix d'abord&nbsp;:</strong> lors de votre première visite, un bandeau vous demande si nous pouvons utiliser Google Analytics. Si vous refusez ou l'ignorez, Google Analytics n'est pas chargé et aucun cookie de mesure d'audience n'est déposé.
-
-<<< <strong>If you accept:</strong> the site loads Google Analytics 4. Google Analytics sets cookies whose names start with <code>_ga</code> and records which pages you view, how you arrived (for example from a search engine), your type of device and browser, and your approximate location (country and city).
->>> <strong>Si vous acceptez&nbsp;:</strong> le site charge Google Analytics 4. Google Analytics dépose des cookies dont le nom commence par <code>_ga</code> et enregistre les pages que vous consultez, la façon dont vous êtes arrivé (par exemple depuis un moteur de recherche), votre type d'appareil et de navigateur, et votre localisation approximative (pays et ville).
+<<< <strong>What it is:</strong> the site loads Google Analytics 4 whenever you open a page. There is no cookie banner, so Google Analytics is on unless you opt out (see below). It sets cookies whose names start with <code>_ga</code> and records which pages you view, how you arrived (for example from a search engine), your type of device and browser, and your approximate location (country and city).
+>>> <strong>De quoi il s'agit&nbsp;:</strong> le site charge Google Analytics 4 chaque fois que vous ouvrez une page. Il n'y a pas de bandeau de cookies&nbsp;: Google Analytics est donc actif, sauf si vous vous y opposez (voir ci-dessous). Il dépose des cookies dont le nom commence par <code>_ga</code> et enregistre les pages que vous consultez, la façon dont vous êtes arrivé (par exemple depuis un moteur de recherche), votre type d'appareil et de navigateur, et votre localisation approximative (pays et ville).
 
 <<< <strong>What we do with it:</strong> we look at totals, to see which pages help travellers and what to improve. The site tells Google that advertising cookies and advertising use of this data are not allowed.
 >>> <strong>Ce que nous en faisons&nbsp;:</strong> nous regardons des totaux, pour voir quelles pages aident les voyageurs et ce qu'il faut améliorer. Le site indique à Google que les cookies publicitaires et l'usage publicitaire de ces données ne sont pas autorisés.
@@ -33,8 +30,8 @@
 <<< <strong>Who processes it:</strong> Google, for the retention period set in our Google Analytics account. See <a class="ext" href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">how Google uses information from sites that use its services<span class="visually-hidden"> (opens in a new tab)</span></a>.
 >>> <strong>Qui les traite&nbsp;:</strong> Google, pendant la durée de conservation définie dans notre compte Google Analytics. Voir <a class="ext" href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">comment Google utilise les informations des sites qui utilisent ses services<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span></a>.
 
-<<< <strong>Changing your mind:</strong> use <em>Cookie settings</em> at the bottom of any page. If you withdraw consent, the <code>_ga</code> cookies are deleted and Google Analytics stops loading.
->>> <strong>Changer d'avis&nbsp;:</strong> utilisez <em>Paramètres des cookies</em> en bas de n'importe quelle page. Si vous retirez votre consentement, les cookies <code>_ga</code> sont supprimés et Google Analytics n'est plus chargé.
+<<< <strong>Opting out:</strong> you can stop Google Analytics with Google's <a class="ext" href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">opt-out browser add-on<span class="visually-hidden"> (opens in a new tab)</span></a>, with your browser's tracking protection or a content blocker, or by blocking cookies. The site works the same without it.
+>>> <strong>S'y opposer&nbsp;:</strong> vous pouvez désactiver Google Analytics avec le <a class="ext" href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">module complémentaire de navigateur de Google<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span></a>, avec la protection contre le suivi de votre navigateur ou un bloqueur de contenu, ou en bloquant les cookies. Le site fonctionne de la même façon sans lui.
 
 <<< What your browser stores
 >>> Ce que votre navigateur conserve
@@ -44,9 +41,6 @@
 
 <<< <strong>Budget estimator:</strong> calculations run entirely in your browser and are not saved.
 >>> <strong>Estimateur de budget&nbsp;:</strong> les calculs s'effectuent entièrement dans votre navigateur et ne sont pas enregistrés.
-
-<<< <strong>Analytics choice:</strong> your answer to the analytics banner is saved in local storage as <code>dm-analytics-consent</code>, so we don't ask on every page.
->>> <strong>Choix de mesure d'audience&nbsp;:</strong> votre réponse au bandeau est enregistrée dans le stockage local sous le nom <code>dm-analytics-consent</code>, pour ne pas vous la redemander à chaque page.
 
 <<< Third parties involved in loading pages
 >>> Tiers intervenant dans le chargement des pages
