@@ -344,3 +344,24 @@ Prices of SIM plans, taxis, transfers or entry tickets; opening hours; named res
 - Markoub's website could not be opened from our checking environment; it is named as an example, without a link, and readers are told to check that their ticket confirmation arrives.
 - No prices, timetables or opening hours were added.
 
+## 17. Check of an outside "Digital & SEO Audit" (December 2026)
+
+An outside audit rated the site 3.5/10. Each claim was checked on the live site:
+
+- **Tour operator, OTA listings, Viator/TripAdvisor reviews, hotel pickups:** not this site. It is
+  an independent guide that sells no tours, so no TravelAgency schema, reviews or discounts were
+  added (they would be false).
+- **Crawlability:** fine. No `noindex`, robots.txt allows everything and names the sitemap (82
+  URLs, all 200), canonical and hreflang tags are on every page, and `www` redirects to the apex
+  domain over https.
+- **Indexing:** cannot be measured from here. IndexNow (Bing, Yandex and others) received all 82
+  URLs after the last deploy (HTTP 200). Google needs Search Console, an owner step (see
+  docs/INDEXING-AND-ANALYTICS.md). The DNS zone has no `google-site-verification` record yet.
+- **Brand name:** the homepage WebSite data now gives "Go Discover Morocco" and the domain as
+  alternate names, and a publisher Organization with the public support address.
+- **HTTP to HTTPS:** plain http was served without a redirect. The repository setting has to be
+  ticked by the owner; site.js redirects in the meantime.
+- **Lighthouse** (mobile, local copy, 10 pages in en/fr/es): accessibility, best practices and
+  SEO 100 on every page; performance 87–99. Re-encoding the heaviest photos saved under 5%, so they
+  were left as they are.
+

@@ -6,6 +6,15 @@
 // GA4 is loaded directly; the Tag Manager container GTM-PZMXH7X6 is not loaded (using both, with a
 // GA4 tag in the container, would count every visit twice). See docs/INDEXING-AND-ANALYTICS.md.
 const ANALYTICS_ID = 'G-2FFHK3VT14';
+
+// GitHub Pages also answers plain http until "Enforce HTTPS" is ticked in the repository's Pages
+// settings. Until then, send visitors on http to the same page over https (the canonical tags
+// already name the https address). Only on the live domain, so local previews are not affected.
+const HTTPS_HOSTS = ['godiscovermorocco.com', 'www.godiscovermorocco.com'];
+const leavingForHttps = location.protocol === 'http:' && HTTPS_HOSTS.includes(location.hostname);
+if (leavingForHttps) {
+  location.replace(`https://godiscovermorocco.com${location.pathname}${location.search}${location.hash}`);
+}
 const menu = document.querySelector('.menu');
 const nav = document.getElementById('site-nav');
 
@@ -29,7 +38,7 @@ if (menu && nav) {
 
 document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = String(new Date().getFullYear()); });
 
-if (ANALYTICS_ID) import('./analytics.js').then((m) => m.init(ANALYTICS_ID));
+if (ANALYTICS_ID && !leavingForHttps) import('./analytics.js').then((m) => m.init(ANALYTICS_ID));
 
 // Language menu (<details class="langs">): close it on a click elsewhere or with Escape.
 document.addEventListener('click', (e) => {
