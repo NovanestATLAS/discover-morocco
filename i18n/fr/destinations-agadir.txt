@@ -198,3 +198,24 @@
 <<< Open in Google Maps<span class="visually-hidden"> (opens in a new tab)</span>
 >>> Ouvrir dans Google Maps<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>
 
+<<< Agadir Art Museum<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Agadir Musée d'Art<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>
+
+<<< Avenue Hassan II, passage Ait Souss. Opened in 2023. <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Agadir+Mus%C3%A9e+d%E2%80%99Art" target="_blank" rel="noopener">Open in Google Maps<span class="visually-hidden"> (opens in a new tab)</span></a>
+>>> Avenue Hassan II, passage Ait Souss. Inauguré en 2023. <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Agadir+Mus%C3%A9e+d%E2%80%99Art" target="_blank" rel="noopener">Ouvrir dans Google Maps<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span></a>
+
+<<< Tuesday to Sunday, 10 a.m.–6 p.m., closed on Mondays
+>>> Du mardi au dimanche, 10 h–18 h, fermé le lundi
+
+<<< Foreigners 40 · Moroccan adults and residents of Morocco 20 · Under 18s and students 10
+>>> Étrangers 40 · Adultes marocains et résidents au Maroc 20 · Moins de 18 ans et étudiants 10
+
+<<< Museum of the Reconstruction of Agadir<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Musée de la reconstruction d'Agadir<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>
+
+<<< Former Bank Al-Maghrib building, Avenue Général Kettani. Opened on 27 February 2025, it tells the story of the 1960 earthquake and the city’s rebuilding. <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Mus%C3%A9e+de+la+reconstruction+d%E2%80%99Agadir" target="_blank" rel="noopener">Open in Google Maps<span class="visually-hidden"> (opens in a new tab)</span></a>
+>>> Ancien bâtiment de Bank Al-Maghrib, avenue Général Kettani. Inauguré le 27 février 2025, il retrace le séisme de 1960 et la reconstruction de la ville. <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Mus%C3%A9e+de+la+reconstruction+d%E2%80%99Agadir" target="_blank" rel="noopener">Ouvrir dans Google Maps<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span></a>
+
+<<< Foreigners 50 · Moroccans and foreign residents over 18 20 · Moroccans under 18 10
+>>> Étrangers 50 · Marocains et résidents étrangers au Maroc de plus de 18 ans 20 · Marocains de moins de 18 ans 10
+

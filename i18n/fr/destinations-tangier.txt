@@ -146,3 +146,39 @@
 
 
 
+<<< Kasbah Museum of Mediterranean Cultures<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Musée la Kasbah des cultures méditerranéennes<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>
+
+<<< Place de la Kasbah, in the Kasbah of Tangier. <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Mus%C3%A9e+de+la+Kasbah+Tanger" target="_blank" rel="noopener">Open in Google Maps<span class="visually-hidden"> (opens in a new tab)</span></a>
+>>> Place de la Kasbah, dans la Kasbah de Tanger. <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Mus%C3%A9e+de+la+Kasbah+Tanger" target="_blank" rel="noopener">Ouvrir dans Google Maps<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span></a>
+
+<<< Over 18 30 · 12 to 18 15 · Under 12 5
+>>> Plus de 18 ans 30 · De 12 à 18 ans 15 · Moins de 12 ans 5
+
+<<< Kasbah Museum – Contemporary Art Space<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Musée la Kasbah – espace d'art contemporain<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>
+
+<<< Place de la Kasbah (Place Al Mechouar), in the former Kasbah prison built in the 17th century. <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Mus%C3%A9e+de+la+Kasbah+espace+d%E2%80%99art+contemporain+Tanger" target="_blank" rel="noopener">Open in Google Maps<span class="visually-hidden"> (opens in a new tab)</span></a>
+>>> Place de la Kasbah (place Al Mechouar), dans l'ancienne prison de la Kasbah, édifiée au XVIIᵉ siècle. <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Mus%C3%A9e+de+la+Kasbah+espace+d%E2%80%99art+contemporain+Tanger" target="_blank" rel="noopener">Ouvrir dans Google Maps<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span></a>
+
+<<< Adults 30 · Under 18 15 · Under 12 5
+>>> Adultes 30 · Moins de 18 ans 15 · Moins de 12 ans 5
+
+<<< Villa Harris – Museum of Tangier<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Villa Harris – Musée de Tanger<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>
+
+<<< Boulevard Mohammed VI, facing the Mediterranean. <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Villa+Harris+Tanger" target="_blank" rel="noopener">Open in Google Maps<span class="visually-hidden"> (opens in a new tab)</span></a>
+>>> Boulevard Mohammed VI, face à la Méditerranée. <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Villa+Harris+Tanger" target="_blank" rel="noopener">Ouvrir dans Google Maps<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span></a>
+
+<<< Adults 20 · Under 18 15 · Under 12 5
+>>> Adultes 20 · Moins de 18 ans 15 · Moins de 12 ans 5
+
+<<< Dar Niaba – Museum of Travelling Artists<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Dar Niaba – Musée des artistes voyageurs<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>
+
+<<< 41 Rue Siaghine, in the old medina. <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Dar+Niaba+Tanger" target="_blank" rel="noopener">Open in Google Maps<span class="visually-hidden"> (opens in a new tab)</span></a>
+>>> 41, rue Siaghine, dans l'ancienne médina. <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Dar+Niaba+Tanger" target="_blank" rel="noopener">Ouvrir dans Google Maps<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span></a>
+
+<<< Foreigners 20 · Moroccans over 18 20 · Under 18 10
+>>> Étrangers 20 · Marocains de plus de 18 ans 20 · Moins de 18 ans 10
+
