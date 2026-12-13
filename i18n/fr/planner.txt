@@ -72,9 +72,6 @@
 <<< Open route in Google Maps<span class="visually-hidden"> (opens in a new tab)</span>
 >>> Ouvrir l'itinéraire dans Google Maps<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>
 
-<<< Opens Google Maps with your stops in order. Check travel times and transport options there.
->>> Ouvre Google Maps avec vos étapes dans l'ordre. Vérifiez-y les temps de trajet et les options de transport.
-
 <<< Copy share link
 >>> Copier le lien de partage
 
@@ -107,4 +104,7 @@
 
 <<< e.g. Rabat
 >>> ex. Rabat
+
+<<< Opens Google Maps with your stops in order. Check travel times and transport options there, or see which train or coach links two stops in the <a href="routes.html">route finder</a>.
+>>> Ouvre Google Maps avec vos étapes dans l’ordre. Vérifiez-y les temps de trajet et les transports, ou voyez quel train ou autocar relie deux étapes dans le <a href="routes.html">calculateur d’itinéraire</a>.
 

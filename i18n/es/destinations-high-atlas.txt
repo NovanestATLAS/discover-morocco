@@ -111,3 +111,9 @@
 <<< The river valley below the Ouzoud waterfalls
 >>> El valle fluvial bajo las cascadas de Ouzoud
 
+<<< Guesthouses<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Casas de huéspedes<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< Coming by train, coach or car? <a href="../routes.html?to=imlil">See how to get to Imlil</a>, with or without a car.
+>>> ¿Llegas en tren, autocar o coche? <a href="../routes.html?to=imlil">Mira cómo llegar a Imlil</a>, con o sin coche.
+

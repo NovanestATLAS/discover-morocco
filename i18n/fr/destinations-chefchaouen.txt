@@ -54,9 +54,6 @@
 <<< Getting there
 >>> Comment s'y rendre
 
-<<< Chefchaouen is commonly reached by intercity bus or private transfer from larger northern cities. Check current schedules with the operator before travelling; road times vary with traffic and weather.
->>> On rejoint généralement Chefchaouen en autocar interurbain ou en transfert privé depuis les grandes villes du Nord. Vérifiez les horaires en vigueur auprès de la compagnie avant de partir&nbsp;; les temps de trajet varient selon la circulation et la météo.
-
 <<< <strong>Respectful travel:</strong> The blue streets are beautiful, but residents live and work here. Keep noise down, do not block doorways, and avoid treating private homes as photo studios.
 >>> <strong>Voyager avec respect&nbsp;:</strong> les rues bleues sont magnifiques, mais des habitants y vivent et y travaillent. Parlez à voix basse, ne bloquez pas les portes et évitez de transformer les maisons privées en studios photo.
 
@@ -83,4 +80,34 @@
 
 <<< The Spanish Mosque on the hill above Chefchaouen
 >>> La mosquée espagnole sur la colline qui domine Chefchaouen
+
+<<< <strong>Can you visit Chefchaouen without a car?</strong> Yes. There is no railway, but coaches and private transfers run from Fes, Tangier and other larger northern cities. Take the train to Fes or the Al Boraq high-speed train to Tangier, then the coach.
+>>> <strong>Peut-on visiter Chefchaouen sans voiture&nbsp;?</strong> Oui. Il n’y a pas de train, mais des autocars et des transferts privés partent de Fès, de Tanger et d’autres grandes villes du Nord. Prenez le train jusqu’à Fès ou le TGV Al Boraq jusqu’à Tanger, puis l’autocar.
+
+<<< Check current schedules with the operator before travelling; road times vary with traffic and weather. Compare the options in the <a href="../routes.html?from=fes&amp;to=chefchaouen">route finder</a>.
+>>> Vérifiez les horaires actuels auprès de l’opérateur avant de partir&nbsp;; les temps de route varient selon la circulation et la météo. Comparez les options dans le <a href="../routes.html?from=fes&amp;to=chefchaouen">calculateur d’itinéraire</a>.
+
+<<< Find places on Google Maps
+>>> Trouver des adresses sur Google Maps
+
+<<< Riads<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Riads<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span>
+
+<<< Hotels<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Hôtels<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span>
+
+<<< Restaurants<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Restaurants<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span>
+
+<<< Cafés<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Cafés<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span>
+
+<<< Museums<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Musées<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span>
+
+<<< These links open a live Google Maps search: we do not choose or rank the places. To keep the best, filter by rating (4.5 and up), prefer places with hundreds of reviews, and sort the reviews by newest to check recent visits.
+>>> Ces liens ouvrent une recherche en direct dans Google Maps&nbsp;: nous ne choisissons ni ne classons les adresses. Pour garder les meilleures, filtrez par note (4,5 et plus), privilégiez les lieux qui ont des centaines d’avis, et triez les avis par date pour vérifier les visites récentes.
+
+<<< Coming by train, coach or car? <a href="../routes.html?to=chefchaouen">See how to get to Chefchaouen</a>, with or without a car.
+>>> Vous venez en train, en autocar ou en voiture&nbsp;? <a href="../routes.html?to=chefchaouen">Voyez comment rejoindre Chefchaouen</a>, avec ou sans voiture.
 

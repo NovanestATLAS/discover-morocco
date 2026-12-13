@@ -117,3 +117,6 @@
 <<< The sandy Playa de las Cuevas beach near Asilah on the Atlantic
 >>> La plage de sable de Playa de las Cuevas près d'Asilah, sur l'Atlantique
 
+<<< Coming by train, coach or car? <a href="../routes.html?to=tangier">See how to get to Tangier</a>, with or without a car.
+>>> Vous venez en train, en autocar ou en voiture&nbsp;? <a href="../routes.html?to=tangier">Voyez comment rejoindre Tanger</a>, avec ou sans voiture.
+

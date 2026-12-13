@@ -126,3 +126,6 @@
 <<< About this site
 >>> Acerca de este sitio
 
+<<< Route finder: train, coach or car?
+>>> Buscador de rutas: ¿tren, autocar o coche?
+

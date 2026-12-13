@@ -462,3 +462,23 @@ table.data tbody th{color:var(--green)}
   .ext::after{content:''}
 }
 @media (max-width:350px){.brand{letter-spacing:0}.brand small{display:none}.top-actions{gap:4px}}
+/* Route finder */
+.route-finder .field-row{align-items:flex-end}
+.route-go{display:flex;gap:10px;align-items:center}
+.route-go .icon-btn{width:44px;height:44px;font-size:20px}
+#route-result{margin-top:18px}
+#route-result:empty{display:none}
+#route-result .route-card,#route-result .city-card{border-color:var(--rust)}
+.route-grid{margin-top:12px}
+.route-card h3,.city-card h3{margin:0 0 8px}
+.car-badge{display:inline-block;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.car-no{background:#e3f1e8;color:#1d5b3a}
+.car-possible{background:#fbefd9;color:#7a4a05}
+.car-tour{background:#f7e1da;color:#8a2f17}
+.route-facts{margin:0 0 10px}
+.route-facts dt{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:8px}
+.route-facts dd{margin:2px 0 0}
+.route-notes{margin:0 0 10px;padding-left:18px}
+.route-notes li{margin:4px 0}
+.route-map{margin:0}
+.maps-tip{font-size:15px;color:var(--muted);margin-top:10px}

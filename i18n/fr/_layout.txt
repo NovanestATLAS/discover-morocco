@@ -126,3 +126,6 @@
 <<< About this site
 >>> À propos du site
 
+<<< Route finder: train, coach or car?
+>>> Calculateur d’itinéraire&nbsp;: train, autocar ou voiture&nbsp;?
+

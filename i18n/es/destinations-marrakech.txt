@@ -135,3 +135,6 @@
 <<< The Koutoubia minaret rising above the rooftops of Marrakech
 >>> El minarete de la Kutubía elevándose sobre los tejados de Marrakech
 
+<<< Coming by train, coach or car? <a href="../routes.html?to=marrakech">See how to get to Marrakech</a>, with or without a car.
+>>> ¿Llegas en tren, autocar o coche? <a href="../routes.html?to=marrakech">Mira cómo llegar a Marrakech</a>, con o sin coche.
+

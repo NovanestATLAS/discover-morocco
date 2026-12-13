@@ -303,3 +303,24 @@ Prices of SIM plans, taxis, transfers or entry tickets; opening hours; named res
 
 ### Needs the owner
 - **Proofreading:** the Spanish text was translated by Claude (AI) from the English pages, keeping every fact as it is. A Spanish speaker should read it before you promote the Spanish version, as for the French one.
+
+## 15. Update: route finder and Google Maps place links (December 2026)
+
+**Branch:** `claude/route-finder`. The goal is to let visitors decide, not only read: "Which train do I take from Casablanca to Marrakech?" and "Can I visit Chefchaouen without a car?" now have direct answers.
+
+| Area | Change |
+|---|---|
+| Route finder (`routes.html`, new) | Pick "from" and "to" among 13 places (the big cities, Casablanca airport, Chefchaouen, Essaouira, Agadir, Ouarzazate, Imlil, Merzouga). You get the best option, where to board, a "car needed?" verdict (no car needed / possible without a car / easiest with a tour or driver), notes and a Google Maps road-directions link. 15 written answers cover 23 popular pairs; any other pair shows a rail-network note or the two places' "how to get there" cards. The choice is kept in the address (`?from=fes&to=chefchaouen`) so it can be shared, and the guides link to it. Without JavaScript, every answer is still on the page. FAQ and WebApplication JSON-LD. |
+| No invented data | No timetables, fares or journey times except sourced ones (Al Boraq Tangier–Casablanca about 2 h 10; Aérobus fare at launch). Google Maps computes road distance and time live. Every answer points to the ONCF website for current times. |
+| Guides | Each guide has a "Find places on Google Maps" list (riads, hotels, restaurants, cafés, museums, gardens; desert camps in Merzouga, guesthouses in Imlil) with a tip on filtering: rating 4.5 and up, hundreds of reviews, newest reviews first. We do not choose or rank places. Each guide also links to the route finder for that place; Chefchaouen gets a direct "without a car?" answer. |
+| Links in | Getting around (top note and comparison table), trip planner, homepage, footer, sitemap (en, fr, es), `llms.txt`, search aliases (route, car, trajet, ruta). |
+| Languages | French and Spanish translations of all new text. |
+
+### Testing
+- Full `npm test`: layout, search indexes, html-validate, unit tests and Playwright (259 passed, 13 skipped on purpose, 0 failed) on desktop and Pixel 7, including axe, links, SEO lengths and console errors on the new page in three languages.
+- New tests (`tests/tools.spec.js`): a listed route in both directions and with the swap button, a card covering several pairs, no duplicate ids, the rail-network and mixed fallbacks with the Google Maps URL, same place, unknown ids in the address, the link from the Chefchaouen guide, data consistency (every pair uses known places, no pair listed twice), French, and the Google Maps place links.
+- Width sweep every 5 px from 320 to 1500 px on the route finder (en, fr, es) and changed guides: 0 problems.
+
+### Not done, and why
+- **Ratings filter (4.5+, 500+ reviews, recent reviews):** needs a Google Maps API key and Google's terms forbid storing ratings in the page, so the free links leave filtering to Google Maps. A live, filtered list is possible later with a new, restricted key.
+- **Coach company websites:** only ONCF's website could be verified, so CTM and Supratours are named without links.

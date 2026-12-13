@@ -16,6 +16,7 @@ Independent travel discovery and trip-planning website for visitors to Morocco, 
 | `moroccan-food.html`, `travel-tips.html` | Food & culture (dishes, where to eat, apps), practical advice |
 | `history.html` | History by dynasty, each linked to monuments, museums and UNESCO sites |
 | `essentials.html`, `getting-around.html` | Emergency numbers, money, plugs, SIM/eSIM, entry, laws; airports, trains, coaches, taxis |
+| `routes.html` | Route finder: pick two places to see which train or coach to take, where to board and whether you need a car (answers are written in the page; `assets/js/routes.js` only picks them and builds a Google Maps directions link) |
 | `in-morocco.html` | Pocket guide for travellers already in Morocco (one page, answer-first, built from the facts on the two pages above) |
 | `gallery.html` | Photo gallery and the credits/licence table for every self-hosted photo |
 | `about.html`, `privacy.html` | Editorial policy and privacy notice |
@@ -24,7 +25,7 @@ Independent travel discovery and trip-planning website for visitors to Morocco, 
 | `i18n/fr/*.txt`, `i18n/es/*.txt` | French and Spanish translations, one catalogue per page (`_layout.txt` for the header and footer) |
 | `404.html` | Not-found page (uses `<base href>` so links work at any depth) |
 | `assets/css/site.css` | The single shared stylesheet |
-| `assets/js/` | `site.js` (menu, language menu, analytics loader), `analytics.js` (Google Analytics 4), `budget.js` (shared budget ranges), `estimator.js`, `planner.js`, `search.js`, `i18n.js` (the scripts' interface text in each language) |
+| `assets/js/` | `site.js` (menu, language menu, analytics loader), `analytics.js` (Google Analytics 4), `budget.js` (shared budget ranges), `estimator.js`, `planner.js`, `routes.js`, `search.js`, `i18n.js` (the scripts' interface text in each language) |
 | `assets/photos/` | Self-hosted photos (WebP, 480/960/1600/1920 px wide) and `og/` social-sharing images (1200×630 JPEG) |
 | `assets/fonts/` | Self-hosted DM Sans and Playfair Display (SIL OFL 1.1 licences included) |
 | `partials/` | Shared `<head>` tags, header and footer — **edit these, not the copies in pages** |

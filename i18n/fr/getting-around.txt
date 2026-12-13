@@ -243,9 +243,6 @@
 <<< Petit taxi on the meter, tram where available, or on foot
 >>> Petit taxi au compteur, tramway là où il existe, ou à pied
 
-<<< Plan your stops and nights in the <a href="planner.html">trip planner</a>, or start from a <a href="itineraries.html">suggested itinerary</a>.
->>> Planifiez vos étapes et vos nuits dans le <a href="planner.html">planificateur</a>, ou partez d'un <a href="itineraries.html">itinéraire suggéré</a>.
-
 <<< Moroccan National Tourist Office: <a class="ext" href="https://www.visitmorocco.com/en/travel-info/getting-around-morocco" target="_blank" rel="noopener">getting around Morocco<span class="visually-hidden"> (opens in a new tab)</span></a> and <a class="ext" href="https://www.visitmorocco.com/en/travel-info/getting-to-morocco" target="_blank" rel="noopener">getting to Morocco<span class="visually-hidden"> (opens in a new tab)</span></a> (high-speed train stations and journey time, taxi colours, trams, airports, ferry ports).
 >>> Office national marocain du tourisme&nbsp;: <a class="ext" href="https://www.visitmorocco.com/en/travel-info/getting-around-morocco" target="_blank" rel="noopener">se déplacer au Maroc<span class="visually-hidden"> (en anglais, s'ouvre dans un nouvel onglet)</span></a> et <a class="ext" href="https://www.visitmorocco.com/en/travel-info/getting-to-morocco" target="_blank" rel="noopener">venir au Maroc<span class="visually-hidden"> (en anglais, s'ouvre dans un nouvel onglet)</span></a> (gares et temps de trajet du train à grande vitesse, couleurs des taxis, tramways, aéroports, ports de ferries).
 
@@ -293,4 +290,10 @@
 
 <<< Transport comparison table (scrolls sideways on small screens)
 >>> Tableau comparatif des transports (défile horizontalement sur petit écran)
+
+<<< <strong>Going from one city to another?</strong> The <a href="routes.html">route finder</a> tells you which train or coach to take, where to board and whether you need a car.
+>>> <strong>Vous allez d’une ville à l’autre&nbsp;?</strong> Le <a href="routes.html">calculateur d’itinéraire</a> vous dit quel train ou autocar prendre, où monter et s’il vous faut une voiture.
+
+<<< Pick any two places in the <a href="routes.html">route finder</a>, plan your stops and nights in the <a href="planner.html">trip planner</a>, or start from a <a href="itineraries.html">suggested itinerary</a>.
+>>> Choisissez deux lieux dans le <a href="routes.html">calculateur d’itinéraire</a>, organisez vos étapes et vos nuits dans le <a href="planner.html">planificateur</a>, ou partez d’un <a href="itineraries.html">itinéraire suggéré</a>.
 

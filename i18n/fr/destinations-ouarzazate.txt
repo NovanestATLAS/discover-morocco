@@ -114,3 +114,9 @@
 <<< By road over the High Atlas via the Tizi n'Tichka pass: by coach towards Ouarzazate, with a driver, on a tour or in a hired car. There is no train.
 >>> Par la route à travers le Haut Atlas, via le col du Tizi n'Tichka&nbsp;: en autocar vers Ouarzazate, avec un chauffeur, en excursion ou en voiture de location. Il n'y a pas de train.
 
+<<< Riads and kasbahs<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Riads et kasbahs<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span>
+
+<<< Coming by train, coach or car? <a href="../routes.html?to=ouarzazate">See how to get to Ouarzazate</a>, with or without a car.
+>>> Vous venez en train, en autocar ou en voiture&nbsp;? <a href="../routes.html?to=ouarzazate">Voyez comment rejoindre Ouarzazate</a>, avec ou sans voiture.
+
