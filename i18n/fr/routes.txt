@@ -516,3 +516,15 @@
 <<< <strong>We have no ready-made answer for this pair yet.</strong> Combine the two places below: use the train as far as you can, then a coach, grand taxi or driver for the last part.
 >>> <strong>Nous n'avons pas encore de réponse toute prête pour ce trajet.</strong> Combinez les deux lieux ci-dessous&nbsp;: prenez le train aussi loin que possible, puis un autocar, un grand taxi ou un chauffeur pour la fin du trajet.
 
+<<< Tangier ↔ Meknes ↔ Fes
+>>> Tanger ↔ Meknès ↔ Fès
+
+<<< ONCF train. Tangier is on the north–south line, and Meknes and Fes are on the east–west line; the two lines meet at Sidi Kacem. Some trains run through from Tangier towards Fes; otherwise, change trains, for example by taking Al Boraq to Kenitra and continuing on the east–west line.
+>>> Train ONCF. Tanger est sur la ligne nord–sud, Meknès et Fès sur la ligne est–ouest, et les deux lignes se rejoignent à Sidi Kacem. Certains trains vont directement de Tanger vers Fès&nbsp;; sinon, changez de train, par exemple en prenant Al Boraq jusqu’à Kénitra puis la ligne est–ouest.
+
+<<< Tanger-Ville station; Meknes or Fes station.
+>>> Gare de Tanger-Ville&nbsp;; gare de Meknès ou de Fès.
+
+<<< Check times, and whether your train is direct or needs a change, on the <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">ONCF website<span class="visually-hidden"> (opens in a new tab)</span></a>.
+>>> Vérifiez les horaires, et si votre train est direct ou demande une correspondance, sur le <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">site de l’ONCF<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span></a>.
+
