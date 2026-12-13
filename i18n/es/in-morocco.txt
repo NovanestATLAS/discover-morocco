@@ -1,0 +1,305 @@
+# in-morocco.html — English → es
+
+<<< Already in Morocco? Pocket travel guide | Discover Morocco
+>>> ¿Ya estás en Marruecos? Guía de viaje de bolsillo | Discover Morocco
+
+<<< In Morocco now
+>>> Ya en Marruecos
+
+<<< Pocket guide
+>>> Guía de bolsillo
+
+<<< Already in Morocco? Your pocket guide
+>>> ¿Ya estás en Marruecos? Tu guía de bolsillo
+
+<<< The things you need on the ground, on one page: numbers to tap, the taxi meter phrase, trains and coaches, cash and cards, SIM cards, common scams and a few words of Darija.
+>>> Lo que necesitas sobre el terreno, en una sola página: números a un toque, la frase para pedir el taxímetro, trenes y autocares, efectivo y tarjetas, tarjetas SIM, timos habituales y unas palabras de dariya.
+
+<<< Fes medina · Photo: <a href="gallery.html#fes-medina-street">Reda Kerbouche, CC BY-SA 4.0</a>
+>>> Medina de Fez · Foto: <a href="gallery.html#fes-medina-street">Reda Kerbouche, CC BY-SA 4.0</a>
+
+<<< On this page
+>>> En esta página
+
+<<< Emergency
+>>> Emergencias
+
+<<< Taxis
+>>> Taxis
+
+<<< Between cities
+>>> Entre ciudades
+
+<<< Cash &amp; cards
+>>> Efectivo y tarjetas
+
+<<< Save money
+>>> Ahorrar
+
+<<< SIM &amp; Wi-Fi
+>>> SIM y wifi
+
+<<< Scams &amp; safety
+>>> Timos y seguridad
+
+<<< Darija words
+>>> Palabras en dariya
+
+<<< Ramadan
+>>> Ramadán
+
+<<< Tip: bookmark this page or add it to your home screen before you lose signal.
+>>> Consejo: guarda esta página en favoritos o añádela a tu pantalla de inicio antes de quedarte sin cobertura.
+
+<<< Who do I call in an emergency?
+>>> ¿A quién llamo en caso de emergencia?
+
+<<< Call <strong>150</strong> for an ambulance or the fire service, <strong>190</strong> for the police (<strong>177</strong> for the gendarmerie) and <strong>141</strong> for a medical emergency. Tap a number to call.
+>>> Llama al <strong>150</strong> para una ambulancia o los bomberos, al <strong>190</strong> para la policía (al <strong>177</strong> para la gendarmería) y al <strong>141</strong> para una urgencia médica. Toca un número para llamar.
+
+<<< <strong>Pharmacies:</strong> every city and district has pharmacies open around the clock, and pharmacists are a good first stop for minor problems. <strong>Poisoning:</strong> the national poison centre's hotline is on <a class="ext" href="https://capm.ma/" target="_blank" rel="noopener">capm.ma<span class="visually-hidden"> (opens in a new tab)</span></a>. More in <a href="essentials.html#emergency">travel essentials</a>.
+>>> <strong>Farmacias:</strong> en todas las ciudades y barrios hay farmacias de guardia abiertas las 24 horas, y los farmacéuticos son una buena primera parada para problemas leves. <strong>Intoxicaciones:</strong> la línea del centro nacional antivenenos está en <a class="ext" href="https://capm.ma/" target="_blank" rel="noopener">capm.ma<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>. Más información en la <a href="essentials.html#emergency">información esencial</a>.
+
+<<< How do I get a fair taxi fare?
+>>> ¿Cómo consigo una tarifa justa en taxi?
+
+<<< In a <strong>petit taxi</strong> (the small city taxis), ask for the meter before the car moves; if the driver refuses, agree the price first or take another taxi. For <strong>grand taxis</strong> between towns, agree the fare before you set off.
+>>> En un <strong>petit taxi</strong> (los pequeños taxis urbanos), pide el taxímetro antes de que el coche arranque; si el conductor se niega, acuerda antes el precio o toma otro taxi. En los <strong>grands taxis</strong> entre ciudades, acuerda la tarifa antes de salir.
+
+<<< Say it to the driver
+>>> Díselo al conductor
+
+<<< Afak, dir l-compteur
+>>> Afak, dir l-compteur
+
+<<< عفاك، دير الكونتور
+>>> عفاك، دير الكونتور
+
+<<< Please, turn on the meter
+>>> Por favor, pon el taxímetro
+
+<<< Le compteur, s'il vous plaît
+>>> Le compteur, s'il vous plaît
+
+<<< en français
+>>> en francés
+
+<<< The meter, please
+>>> El taxímetro, por favor
+
+<<< Bshhal l…?
+>>> Bshhal l…?
+
+<<< بشحال ل…؟
+>>> بشحال ل…؟
+
+<<< How much to…?
+>>> ¿Cuánto cuesta hasta…?
+
+<<< Hna, afak
+>>> Hna, afak
+
+<<< هنا، عفاك
+>>> هنا، عفاك
+
+<<< Here, please (to stop)
+>>> Aquí, por favor (para parar)
+
+<<< Petit taxi drivers often pick up other customers during the journey; this is normal.
+>>> Los conductores de petit taxi suelen recoger a otros clientes durante el trayecto; es normal.
+
+<<< Ride-hailing cars may be unlicensed. Take extra care on late-night journeys.
+>>> Los coches de VTC pueden no tener licencia. Ten especial cuidado en los trayectos nocturnos.
+
+<<< Carry small notes and coins. For a medina hotel, ask to be dropped at the nearest gate (<em>bab</em>).
+>>> Lleva billetes pequeños y monedas. Si te alojas en la medina, pide que te dejen en la puerta más cercana (<em>bab</em>).
+
+<<< Taxis in detail →
+>>> Los taxis en detalle →
+
+<<< How do I get between cities without a car?
+>>> ¿Cómo voy de una ciudad a otra sin coche?
+
+<<< Take the <strong>train</strong> where the ONCF network goes, and a <strong>coach</strong> where it does not. The Al Boraq high-speed train links Tangier, Kenitra, Rabat and Casablanca (Tangier to Casablanca in about 2 hours 10 minutes).
+>>> Toma el <strong>tren</strong> donde llega la red de la ONCF y el <strong>autocar</strong> donde no llega. El tren de alta velocidad Al Boraq une Tánger, Kenitra, Rabat y Casablanca (de Tánger a Casablanca en unas 2 horas y 10 minutos).
+
+<<< Trains
+>>> Trenes
+
+<<< ONCF trains connect Marrakech with Oujda and the main cities, except Agadir and Nador. There is no railway to Agadir, Essaouira, Chefchaouen or the Sahara. Tickets are sold at stations and on the <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">ONCF website<span class="visually-hidden"> (opens in a new tab)</span></a>.
+>>> Los trenes de la ONCF unen Marrakech con Uchda y las principales ciudades, salvo Agadir y Nador. No hay tren a Agadir, Esauira, Chefchaouen ni al Sáhara. Los billetes se venden en las estaciones y en la <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">web de la ONCF<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>.
+
+<<< Coaches
+>>> Autocares
+
+<<< CTM, Morocco's oldest transport company, runs intercity coaches to more than 100 destinations, and several private companies sell coach tickets online. Check which station your coach leaves from.
+>>> CTM, la compañía de transporte más antigua de Marruecos, opera autocares interurbanos a más de 100 destinos, y varias compañías privadas venden billetes de autocar en línea. Comprueba desde qué estación sale tu autocar.
+
+<<< From Casablanca airport
+>>> Desde el aeropuerto de Casablanca
+
+<<< The Aérobus runs from terminals 1 and 2 to Casa-Port in the city centre for 50 dirhams (the fare at its December 2025 launch). The airport also has its own railway station: ONCF's Al Bidaoui trains go to Casa-Voyageurs and Casa-Port.
+>>> El Aérobus va de las terminales 1 y 2 a Casa-Port, en el centro, por 50 dírhams (la tarifa de su lanzamiento en diciembre de 2025). El aeropuerto también tiene su propia estación de tren: los trenes Al Bidaoui de la ONCF van a Casa-Voyageurs y Casa-Port.
+
+<<< From Marrakech airport
+>>> Desde el aeropuerto de Marrakech
+
+<<< City bus line 19 runs from Menara airport to Gueliz and Jemaa el-Fna. Check the current fare and times at the arrivals desk.
+>>> La línea 19 de autobús urbano va del aeropuerto de la Menara a Gueliz y Jemaa el-Fna. Consulta la tarifa y los horarios vigentes en el mostrador de llegadas.
+
+<<< Getting around in detail →
+>>> Cómo moverse en detalle →
+
+<<< Cash or card?
+>>> ¿Efectivo o tarjeta?
+
+<<< Both, but carry cash. Visa and Mastercard are accepted by most hotels and by some restaurants, shops and petrol stations, and ATMs are widespread; taxis, markets, small cafés and tips usually need dirhams.
+>>> Las dos cosas, pero lleva efectivo. Visa y Mastercard se aceptan en la mayoría de los hoteles y en algunos restaurantes, tiendas y gasolineras, y hay cajeros por todas partes; los taxis, los mercados, los cafés pequeños y las propinas suelen requerir dírhams.
+
+<<< The dirham is a closed currency: change back or spend what you have left before you leave.
+>>> El dírham es una moneda cerrada: vuelve a cambiar o gasta lo que te sobre antes de irte.
+
+<<< Card fraud and scams are common. Keep your card in sight and be careful at ATMs, where aggressive begging is common.
+>>> El fraude con tarjetas y los timos son frecuentes. No pierdas de vista tu tarjeta y ten cuidado en los cajeros, donde la mendicidad insistente es habitual.
+
+<<< To change money at a bank or exchange office, take your passport.
+>>> Para cambiar dinero en un banco o una casa de cambio, lleva el pasaporte.
+
+<<< How can I save money?
+>>> ¿Cómo puedo ahorrar?
+
+<<< Take the airport buses, use trains and coaches between cities, insist on the meter in petit taxis, change money in Morocco and pay only official guides. Many of the best experiences cost nothing.
+>>> Toma los autobuses del aeropuerto, usa trenes y autocares entre ciudades, insiste en el taxímetro en los petits taxis, cambia dinero en Marruecos y paga solo a guías oficiales. Muchas de las mejores experiencias no cuestan nada.
+
+<<< <strong>Airport to the city:</strong> in Casablanca the Aérobus to Casa-Port costs 50 dirhams; in Marrakech, city bus line 19 goes to Gueliz and Jemaa el-Fna. <a href="getting-around.html#airport">Airport transfers</a>
+>>> <strong>Del aeropuerto a la ciudad:</strong> en Casablanca, el Aérobus a Casa-Port cuesta 50 dírhams; en Marrakech, la línea 19 de autobús urbano va a Gueliz y Jemaa el-Fna. <a href="getting-around.html#airport">Traslados desde el aeropuerto</a>
+
+<<< <strong>Petit taxis:</strong> ask for the meter before the car moves (<a href="#taxis">the phrase to use</a>); if the driver refuses, agree the price first or take another taxi.
+>>> <strong>Petits taxis:</strong> pide el taxímetro antes de que el coche arranque (<a href="#taxis">la frase que debes usar</a>); si el conductor se niega, acuerda antes el precio o toma otro taxi.
+
+<<< <strong>Between cities:</strong> trains and coaches rather than a private driver, wherever they go. <a href="getting-around.html#car-free">A route that needs no car</a>
+>>> <strong>Entre ciudades:</strong> trenes y autocares en lugar de un conductor privado, siempre que lleguen. <a href="getting-around.html#car-free">Una ruta que no necesita coche</a>
+
+<<< <strong>Money:</strong> get dirhams in Morocco, from an ATM or at a bank or exchange office (take your passport). The dirham is a closed currency and is hard to exchange outside the country, so spend or change back the last of it before you fly home.
+>>> <strong>Dinero:</strong> consigue dírhams en Marruecos, en un cajero o en un banco o casa de cambio (lleva el pasaporte). El dírham es una moneda cerrada y es difícil cambiarlo fuera del país, así que gasta o vuelve a cambiar lo último que te quede antes de volver a casa.
+
+<<< <strong>Souks:</strong> the tourist office's phrase list has what you need to discuss a price: <i>Bch'hal afak?</i> (How much is this?), <i>Ghali bezaf</i> (That's too expensive!) and <i>Nkass tamane afak</i> (Can you lower the price?).
+>>> <strong>Zocos:</strong> la lista de frases de la oficina de turismo tiene lo que necesitas para hablar de precios: <i>Bch'hal afak?</i> (¿Cuánto cuesta esto?), <i>Ghali bezaf</i> (¡Es demasiado caro!) y <i>Nkass tamane afak</i> (¿Puede bajar el precio?).
+
+<<< <strong>Phone:</strong> a local SIM card avoids roaming charges. <a href="#phone">How to get one</a>
+>>> <strong>Teléfono:</strong> una tarjeta SIM local evita los costes de roaming. <a href="#phone">Cómo conseguirla</a>
+
+<<< <strong>Guides:</strong> pay only guides with an official badge, and decline unsolicited offers politely.
+>>> <strong>Guías:</strong> paga solo a guías con acreditación oficial y rechaza con educación las ofertas que no hayas pedido.
+
+<<< <strong>Free to enjoy:</strong> walking the medinas, Jemaa el-Fna square in Marrakech, the blue streets of Chefchaouen, the lanes of the Kasbah of the Udayas in Rabat, and the beaches of Essaouira and Asilah.
+>>> <strong>Gratis:</strong> pasear por las medinas, la plaza Jemaa el-Fna de Marrakech, las calles azules de Chefchaouen, las callejuelas de la Kasbah de los Udayas en Rabat y las playas de Esauira y Asilah.
+
+<<< How do I get a local SIM or Wi-Fi?
+>>> ¿Cómo consigo una SIM local o wifi?
+
+<<< Buy a prepaid SIM in a Maroc Telecom, Orange or inwi shop, with your passport and an unlocked phone; top-up cards are sold at kiosks. Hotels have internet access, and many places offer free Wi-Fi.
+>>> Compra una SIM de prepago en una tienda de Maroc Telecom, Orange o inwi, con tu pasaporte y un teléfono liberado; las recargas se venden en los quioscos. Los hoteles tienen acceso a internet, y muchos sitios ofrecen wifi gratuito.
+
+<<< SIM cards, eSIM and internet →
+>>> Tarjetas SIM, eSIM e internet →
+
+<<< What scams should I watch for?
+>>> ¿De qué timos debo tener cuidado?
+
+<<< The most common are people posing as official guides, card fraud and goods swapped for cheaper ones after you pay. Pickpocketing and bag-snatching happen in medinas and on beaches.
+>>> Los más habituales son las personas que se hacen pasar por guías oficiales, el fraude con tarjetas y los artículos cambiados por otros más baratos después de pagar. En las medinas y en las playas hay carteristas y tirones de bolso.
+
+<<< <strong>Guides:</strong> in a medina, only use a guide with an official badge. Decline unsolicited offers politely and keep walking.
+>>> <strong>Guías:</strong> en una medina, recurre solo a guías con acreditación oficial. Rechaza con educación las ofertas que no hayas pedido y sigue caminando.
+
+<<< <strong>Shopping:</strong> watch your purchase being wrapped, and check it before you leave the shop.
+>>> <strong>Compras:</strong> observa cómo envuelven tu compra y compruébala antes de salir de la tienda.
+
+<<< <strong>Directions:</strong> be cautious when strangers offer to show you the way; use an offline map instead.
+>>> <strong>Indicaciones:</strong> desconfía cuando un desconocido se ofrezca a enseñarte el camino; usa mejor un mapa sin conexión.
+
+<<< <strong>Photos:</strong> ask before photographing people, especially children.
+>>> <strong>Fotos:</strong> pide permiso antes de fotografiar a las personas, sobre todo a los niños.
+
+<<< Safety in detail →
+>>> La seguridad en detalle →
+
+<<< Which Darija words help most?
+>>> ¿Qué palabras en dariya son más útiles?
+
+<<< A greeting, a thank-you and a polite no go a long way. These are in Moroccan Arabic, known as Darija.
+>>> Un saludo, un gracias y un no educado llegan lejos. Están en árabe marroquí, conocido como dariya.
+
+<<< Transliterations vary; locals will appreciate the effort.
+>>> Las transliteraciones varían; la gente agradecerá el esfuerzo.
+
+<<< Travelling during Ramadan?
+>>> ¿Viajas durante el Ramadán?
+
+<<< Ramadan next starts in February 2027. During the day, avoid eating, drinking, smoking or chewing gum in public, and check the opening hours of shops and restaurants.
+>>> El próximo Ramadán empieza en febrero de 2027. Durante el día, evita comer, beber, fumar o mascar chicle en público, y consulta los horarios de tiendas y restaurantes.
+
+<<< Eating during Ramadan →
+>>> Comer durante el Ramadán →
+
+<<< Sources
+>>> Fuentes
+
+<<< UK Foreign, Commonwealth &amp; Development Office, <a class="ext" href="https://www.gov.uk/foreign-travel-advice/morocco" target="_blank" rel="noopener">Morocco travel advice<span class="visually-hidden"> (opens in a new tab)</span></a> (updated 19 August 2026): emergency numbers, pharmacies, taxis, money, scams, bogus guides, photography and Ramadan.
+>>> Ministerio de Asuntos Exteriores, Commonwealth y Desarrollo del Reino Unido, <a class="ext" href="https://www.gov.uk/foreign-travel-advice/morocco" target="_blank" rel="noopener">recomendaciones de viaje para Marruecos<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a> (actualizadas el 19 de agosto de 2026): números de emergencia, farmacias, taxis, dinero, timos, falsos guías, fotografía y Ramadán.
+
+<<< Moroccan National Tourist Office, <a class="ext" href="https://www.visitmorocco.com/en/useful-information" target="_blank" rel="noopener">useful information<span class="visually-hidden"> (opens in a new tab)</span></a>: 141, cards and ATMs, SIM cards, trains, shopping phrases.
+>>> Oficina Nacional Marroquí de Turismo, <a class="ext" href="https://www.visitmorocco.com/en/useful-information" target="_blank" rel="noopener">información útil<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>: 141, tarjetas y cajeros, tarjetas SIM, trenes, frases para ir de compras.
+
+<<< ONDA, Mohammed V airport: <a class="ext" href="https://www.aeroportcasablanca.ma/fr/Nos-A%C3%A9roports/A%C3%A9roport-Casablanca-Mohammed-V/Acc%C3%A8s-Facilitations/Par-A%C3%A9robus" target="_blank" rel="noopener">access by Aérobus<span class="visually-hidden"> (opens in a new tab)</span></a>; Médias24, <a class="ext" href="https://medias24.com/2025/12/01/aerobus-une-nouvelle-ligne-de-bus-au-depart-de-laeroport-mohammed-v-1587241/" target="_blank" rel="noopener">launch of the Aérobus line<span class="visually-hidden"> (opens in a new tab)</span></a> (1 December 2025).
+>>> ONDA, aeropuerto Mohammed V: <a class="ext" href="https://www.aeroportcasablanca.ma/fr/Nos-A%C3%A9roports/A%C3%A9roport-Casablanca-Mohammed-V/Acc%C3%A8s-Facilitations/Par-A%C3%A9robus" target="_blank" rel="noopener">acceso en Aérobus<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>; Médias24, <a class="ext" href="https://medias24.com/2025/12/01/aerobus-une-nouvelle-ligne-de-bus-au-depart-de-laeroport-mohammed-v-1587241/" target="_blank" rel="noopener">lanzamiento de la línea Aérobus<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a> (1 de diciembre de 2025).
+
+<<< Wikipedia: Mohammed V International Airport (Al Bidaoui train) and CTM (December 2026).
+>>> Wikipedia: aeropuerto internacional Mohammed V (tren Al Bidaoui) y CTM (diciembre de 2026).
+
+<<< Last reviewed: December 2026. Information can change; confirm anything important locally.
+>>> Última revisión: diciembre de 2026. La información puede cambiar; confirma lo importante allí.
+
+<<< On the ground in Morocco? Numbers to tap in an emergency, the taxi meter phrase, trains and coaches, cash or card, SIM cards, common scams and Darija words.
+>>> ¿Ya estás en Marruecos? Números a un toque en caso de emergencia, la frase para pedir el taxímetro, trenes y autocares, efectivo o tarjeta, tarjetas SIM, timos habituales y palabras en dariya.
+
+<<< Emergency numbers, taxis, trains, cash, SIM cards, scams and Darija words on one page.
+>>> Números de emergencia, taxis, trenes, efectivo, tarjetas SIM, timos y palabras en dariya en una sola página.
+
+<<< What is the emergency number in Morocco?
+>>> ¿Cuál es el número de emergencia en Marruecos?
+
+<<< Call 150 for an ambulance or the fire service, 190 for the police, 177 for the gendarmerie and 141 for a medical emergency (a national toll-free number).
+>>> Llama al 150 para una ambulancia o los bomberos, al 190 para la policía, al 177 para la gendarmería y al 141 para una urgencia médica (un número nacional gratuito).
+
+<<< How do I get a fair taxi fare in Morocco?
+>>> ¿Cómo consigo una tarifa justa en taxi en Marruecos?
+
+<<< In a petit taxi, ask for the meter (compteur) before the car moves; if the driver refuses, agree the price first or take another taxi. For grand taxis between towns, agree the fare before you set off.
+>>> En un petit taxi, pide el taxímetro (compteur) antes de que el coche arranque; si el conductor se niega, acuerda antes el precio o toma otro taxi. En los grands taxis entre ciudades, acuerda la tarifa antes de salir.
+
+<<< Can I travel around Morocco without a car?
+>>> ¿Puedo viajar por Marruecos sin coche?
+
+<<< Yes. ONCF trains connect Marrakech with Oujda and the main cities except Agadir and Nador, the Al Boraq high-speed train links Tangier, Kenitra, Rabat and Casablanca, and coaches such as CTM serve more than 100 destinations.
+>>> Sí. Los trenes de la ONCF unen Marrakech con Uchda y las principales ciudades salvo Agadir y Nador, el tren de alta velocidad Al Boraq une Tánger, Kenitra, Rabat y Casablanca, y autocares como los de CTM llegan a más de 100 destinos.
+
+<<< Should I use cash or card in Morocco?
+>>> ¿Efectivo o tarjeta en Marruecos?
+
+<<< Both, but carry cash. Visa and Mastercard are accepted by most hotels and some restaurants, shops and petrol stations, and ATMs are widespread; taxis, markets, small cafés and tips usually need dirhams.
+>>> Las dos cosas, pero lleva efectivo. Visa y Mastercard se aceptan en la mayoría de los hoteles y en algunos restaurantes, tiendas y gasolineras, y hay cajeros por todas partes; los taxis, los mercados, los cafés pequeños y las propinas suelen requerir dírhams.
+
+<<< How can I save money in Morocco?
+>>> ¿Cómo puedo ahorrar en Marruecos?
+
+<<< Take the airport buses (the Aérobus from Casablanca airport to Casa-Port cost 50 dirhams at its December 2025 launch), use trains and coaches between cities, ask for the meter in petit taxis, get dirhams in Morocco and spend them before you leave, and pay only guides with an official badge. Walking the medinas, the main squares and the beaches costs nothing.
+>>> Toma los autobuses del aeropuerto (el Aérobus del aeropuerto de Casablanca a Casa-Port costaba 50 dírhams en su lanzamiento en diciembre de 2025), usa trenes y autocares entre ciudades, pide el taxímetro en los petits taxis, consigue dírhams en Marruecos y gástalos antes de irte, y paga solo a guías con acreditación oficial. Pasear por las medinas, las plazas principales y las playas no cuesta nada.
+
+<<< What are common scams in Morocco?
+>>> ¿Cuáles son los timos habituales en Marruecos?
+
+<<< People posing as official guides, card fraud and goods swapped for cheaper ones after you pay. In a medina, only use a guide with an official badge.
+>>> Personas que se hacen pasar por guías oficiales, fraude con tarjetas y artículos cambiados por otros más baratos después de pagar. En una medina, recurre solo a guías con acreditación oficial.
+

@@ -18,22 +18,22 @@
 <link rel="alternate" hreflang="es" href="https://godiscovermorocco.com/es/planner.html">
 <link rel="alternate" hreflang="x-default" href="https://godiscovermorocco.com/planner.html">
 <!-- /layout:head -->
-<title>Morocco trip planner: build your route | Discover Morocco</title>
-<meta name="description" content="Free Morocco trip planner: arrange your stops, allocate nights, compare them with our destination guides, estimate a budget and open the route in Google Maps.">
+<title>Planificador de viaje a Marruecos: crea tu ruta | Discover Morocco</title>
+<meta name="description" content="Planificador de viaje a Marruecos gratuito: ordena tus etapas, reparte las noches, compáralas con nuestras guías de destinos, estima un presupuesto y abre la ruta en Google Maps.">
 <link rel="canonical" href="https://godiscovermorocco.com/es/planner.html">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Discover Morocco">
 <meta property="og:locale" content="es_ES">
-<meta property="og:title" content="Morocco trip planner: build your route">
-<meta property="og:description" content="Arrange your stops, allocate nights, estimate a budget and open your Morocco route in Google Maps.">
+<meta property="og:title" content="Planificador de viaje a Marruecos: crea tu ruta">
+<meta property="og:description" content="Ordena tus etapas, reparte las noches, estima un presupuesto y abre tu ruta por Marruecos en Google Maps.">
 <meta property="og:url" content="https://godiscovermorocco.com/es/planner.html">
 <meta property="og:image" content="https://godiscovermorocco.com/assets/img/og-default.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Discover Morocco: guía de viaje independiente de Marruecos">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Discover Morocco trip planner","url":"https://godiscovermorocco.com/es/planner.html","applicationCategory":"TravelApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","isPartOf":{"@type":"WebSite","name":"Discover Morocco","url":"https://godiscovermorocco.com/es/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Planificador de viaje de Discover Morocco","url":"https://godiscovermorocco.com/es/planner.html","applicationCategory":"TravelApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","isPartOf":{"@type":"WebSite","name":"Discover Morocco","url":"https://godiscovermorocco.com/es/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://godiscovermorocco.com/es/"},{"@type":"ListItem","position":2,"name":"Planificador","item":"https://godiscovermorocco.com/es/planner.html"}]}</script>
 </head>
 <body>
@@ -63,29 +63,29 @@
 <header class="page-hero"><div class="inner">
 <nav class="breadcrumbs no-print" aria-label="Ruta de navegación"><ol><li><a href="./">Inicio</a></li><li aria-current="page">Planificador</li></ol></nav>
 <span class="ey">Planificador</span>
-<h1>Build your Morocco route</h1>
-<p class="lead">Add your stops in order, give each a number of nights and see how the plan compares with our destination guides. Then open the route in Google Maps, share it or print it.</p>
+<h1>Crea tu ruta por Marruecos</h1>
+<p class="lead">Añade tus etapas en orden, asigna a cada una un número de noches y compara el plan con nuestras guías de destinos. Después abre la ruta en Google Maps, compártela o imprímela.</p>
 </div></header>
 <div class="content">
- <noscript><div class="note"><strong>This planner needs JavaScript.</strong> You can still use the <a href="itineraries.html">suggested itineraries</a> and <a href="destinations/">destination guides</a>.</div></noscript>
+ <noscript><div class="note"><strong>Este planificador necesita JavaScript.</strong> Aun así, puedes consultar los <a href="itineraries.html">itinerarios sugeridos</a> y las <a href="destinations/">guías de destinos</a>.</div></noscript>
  <div class="planner-tool" id="route-planner">
   <section class="panel" aria-labelledby="route-title">
-   <h2 id="route-title">1. Your trip</h2>
+   <h2 id="route-title">1. Tu viaje</h2>
    <div class="field-row">
-    <div class="field"><label for="trip-nights">Trip length (nights)</label><input id="trip-nights" type="number" inputmode="numeric" min="1" max="30" step="1" value="7"></div>
+    <div class="field"><label for="trip-nights">Duración del viaje (noches)</label><input id="trip-nights" type="number" inputmode="numeric" min="1" max="30" step="1" value="7"></div>
     <div class="field"><label for="trip-people">Viajeros</label><input id="trip-people" type="number" inputmode="numeric" min="1" max="12" step="1" value="2"></div>
     <div class="field"><label for="trip-style">Estilo de viaje</label><select id="trip-style"><option value="budget">Económico</option><option value="mid" selected>Gama media</option><option value="comfort">Boutique / alta gama</option><option value="custom">Mi propio presupuesto diario</option></select></div>
    </div>
    <div class="field-row" id="trip-custom" hidden>
-    <div class="field"><label for="trip-custom-min">Per person, per day from (MAD)</label><input id="trip-custom-min" type="number" inputmode="numeric" min="0" step="10"></div>
+    <div class="field"><label for="trip-custom-min">Por persona y día, desde (MAD)</label><input id="trip-custom-min" type="number" inputmode="numeric" min="0" step="10"></div>
     <div class="field"><label for="trip-custom-max">hasta (MAD, opcional)</label><input id="trip-custom-max" type="number" inputmode="numeric" min="0" step="10"></div>
    </div>
 
-   <h2 id="stops-title" class="stops-title">2. Your stops</h2>
+   <h2 id="stops-title" class="stops-title">2. Tus etapas</h2>
    <div class="add-stop">
-    <div class="field"><label for="add-place">Add a stop</label>
+    <div class="field"><label for="add-place">Añadir una etapa</label>
      <select id="add-place">
-      <option value="">Choose a place…</option>
+      <option value="">Elige un lugar…</option>
       <optgroup label="Places with a Discover Morocco guide">
        <option value="marrakech">Marrakech</option>
        <option value="fes">Fez</option>
@@ -98,43 +98,43 @@
        <option value="high-atlas">Imlil, Toubkal y Ouzoud</option>
        <option value="merzouga">Merzouga y el Sáhara</option>
       </optgroup>
-      <option value="other">Another place…</option>
+      <option value="other">Otro lugar…</option>
      </select>
     </div>
-    <div class="field" id="other-place-wrap" hidden><label for="other-place">Place name</label><input id="other-place" type="text" maxlength="60" autocomplete="off" placeholder="e.g. Rabat"></div>
-    <button class="btn" type="button" id="add-stop">Add stop</button>
+    <div class="field" id="other-place-wrap" hidden><label for="other-place">Nombre del lugar</label><input id="other-place" type="text" maxlength="60" autocomplete="off" placeholder="p. ej., Rabat"></div>
+    <button class="btn" type="button" id="add-stop">Añadir etapa</button>
    </div>
-   <p class="empty" id="stop-empty">No stops yet. Add your first stop above.</p>
+   <p class="empty" id="stop-empty">Aún no hay etapas. Añade la primera arriba.</p>
    <ol class="stops" id="stop-list" aria-labelledby="stops-title"></ol>
   </section>
 
   <section class="panel summary" aria-labelledby="summary-title">
-   <h2 id="summary-title">3. Your plan</h2>
-   <p class="summary-status" id="plan-status" role="status" aria-live="polite">Add your first stop to start building a route.</p>
+   <h2 id="summary-title">3. Tu plan</h2>
+   <p class="summary-status" id="plan-status" role="status" aria-live="polite">Añade tu primera etapa para empezar a crear una ruta.</p>
    <dl>
-    <dt>Nights allocated</dt><dd id="sum-allocated">0 of 7</dd>
-    <dt>Stops</dt><dd id="sum-stops">0</dd>
-    <dt>Budget estimate</dt><dd id="sum-budget">—</dd>
+    <dt>Noches asignadas</dt><dd id="sum-allocated">0 de 7</dd>
+    <dt>Etapas</dt><dd id="sum-stops">0</dd>
+    <dt>Presupuesto estimado</dt><dd id="sum-budget">—</dd>
    </dl>
    <p class="fineprint" id="sum-budget-note"></p>
-   <p class="fineprint">Budget ranges are illustrative planning assumptions, not quotes. Stay suggestions come from our destination guides. Always check current transport schedules and travel times before booking.</p>
+   <p class="fineprint">Las horquillas de presupuesto son supuestos orientativos de planificación, no presupuestos cerrados. Las estancias recomendadas proceden de nuestras guías de destinos. Consulta siempre los horarios de transporte y los tiempos de viaje vigentes antes de reservar.</p>
    <div class="tool-actions no-print">
-    <a class="btn is-disabled" id="open-maps" aria-disabled="true">Open route in Google Maps<span class="visually-hidden"> (opens in a new tab)</span></a>
+    <a class="btn is-disabled" id="open-maps" aria-disabled="true">Abrir la ruta en Google Maps<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
    </div>
-   <p class="fineprint no-print" id="maps-note">Opens Google Maps with your stops in order. Check travel times and transport options there.</p>
+   <p class="fineprint no-print" id="maps-note">Abre Google Maps con tus etapas en orden. Comprueba allí los tiempos de viaje y las opciones de transporte.</p>
    <div class="tool-actions no-print">
-    <button class="btn ghost small" type="button" id="copy-link">Copy share link</button>
-    <button class="btn ghost small" type="button" id="print-plan">Print plan</button>
-    <button class="btn ghost small" type="button" id="reset-plan">Clear plan</button>
+    <button class="btn ghost small" type="button" id="copy-link">Copiar enlace para compartir</button>
+    <button class="btn ghost small" type="button" id="print-plan">Imprimir el plan</button>
+    <button class="btn ghost small" type="button" id="reset-plan">Borrar el plan</button>
    </div>
    <p class="copy-status no-print" id="copy-status" role="status" aria-live="polite"></p>
-   <p class="fineprint no-print">Your plan is kept in the page address and in this browser only. Nothing is sent to us. See the <a href="privacy.html">privacy notice</a>.</p>
+   <p class="fineprint no-print">Tu plan se guarda solo en la dirección de la página y en este navegador. No nos llega nada. Consulta la <a href="privacy.html">política de privacidad</a>.</p>
   </section>
  </div>
 
  <section class="related no-print" aria-labelledby="ideas-title">
-  <h2 id="ideas-title">Need a starting point?</h2>
-  <p>Read the <a href="itineraries.html">3, 7, 10 and 14-day itinerary ideas</a>, then recreate one here and adjust it to your pace.</p>
+  <h2 id="ideas-title">¿Necesitas un punto de partida?</h2>
+  <p>Lee las <a href="itineraries.html">ideas de itinerarios de 3, 7, 10 y 14 días</a>, recrea una aquí y ajústala a tu ritmo.</p>
   <ul class="pill-links">
    <li><a href="destinations/marrakech.html">Marrakech</a></li>
    <li><a href="destinations/fes.html">Fez</a></li>
