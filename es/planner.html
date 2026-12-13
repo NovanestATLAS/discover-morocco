@@ -67,8 +67,8 @@
 <p class="lead">Añade tus paradas en orden, asigna a cada una un número de noches y mira cómo se compara el plan con nuestras guías de destinos. Después abre la ruta en Google Maps, compártela o imprímela.</p>
 </div></header>
 <div class="content">
- <noscript><div class="note"><strong>Este planificador necesita JavaScript.</strong> Aun así puedes usar los <a href="itineraries.html">itinerarios propuestos</a> y las <a href="destinations/">guías de destinos</a>.</div></noscript>
- <div class="planner-tool" id="route-planner">
+ <noscript><div class="note"><strong>El planificador interactivo necesita JavaScript.</strong> Usa la tabla de estancias recomendadas más abajo junto con los <a href="itineraries.html">itinerarios sugeridos</a> y las <a href="destinations/">guías de destinos</a>.</div></noscript>
+ <div class="planner-tool" id="route-planner" hidden>
   <section class="panel" aria-labelledby="route-title">
    <h2 id="route-title">1. Tu viaje</h2>
    <div class="field-row">
@@ -120,6 +120,9 @@
     <dt>Paradas</dt><dd id="sum-stops">0</dd>
     <dt>Presupuesto estimado</dt><dd id="sum-budget">—</dd>
    </dl>
+   <div class="tool-actions no-print" id="fix-nights-wrap" hidden><button class="btn ghost small" type="button" id="fix-nights"></button></div>
+   <h3 class="plan-days-title" id="plan-days-title" hidden>Noche a noche</h3>
+   <ol class="plan-days" id="plan-days" aria-labelledby="plan-days-title"></ol>
    <p class="fineprint" id="sum-budget-note"></p>
    <p class="fineprint">Los rangos de presupuesto son supuestos orientativos de planificación, no presupuestos cerrados. Las sugerencias de estancia proceden de nuestras guías de destinos. Comprueba siempre los horarios de transporte y los tiempos de viaje vigentes antes de reservar.</p>
    <div class="tool-actions no-print">
@@ -127,14 +130,41 @@
    </div>
    <p class="fineprint no-print" id="maps-note">Abre Google Maps con tus paradas en orden. Consulta allí los tiempos de viaje y los transportes, o mira qué tren o autocar une dos paradas en el <a href="routes.html">buscador de rutas</a>.</p>
    <div class="tool-actions no-print">
+    <button class="btn ghost small" type="button" id="share-plan" hidden>Compartir…</button>
     <button class="btn ghost small" type="button" id="copy-link">Copiar enlace para compartir</button>
     <button class="btn ghost small" type="button" id="print-plan">Imprimir el plan</button>
     <button class="btn ghost small" type="button" id="reset-plan">Borrar el plan</button>
    </div>
    <p class="copy-status no-print" id="copy-status" role="status" aria-live="polite"></p>
+   <p class="print-only" id="print-maps"></p>
+   <p class="print-only" id="print-link"></p>
    <p class="fineprint no-print">Tu plan se guarda solo en la dirección de la página y en este navegador. No se nos envía nada. Consulta el <a href="privacy.html">aviso de privacidad</a>.</p>
   </section>
  </div>
+
+ <section class="stay-guide no-print" id="stay-guide" aria-labelledby="stay-title">
+  <h2 id="stay-title">Cuánto tiempo quedarse: lo que recomiendan nuestras guías</h2>
+  <p>El planificador compara tus noches con estas sugerencias de nuestras guías de destinos. Sin JavaScript, puedes usar la tabla para planificar a mano.</p>
+  <section class="table-scroll" aria-label="Estancias recomendadas (se desplaza en horizontal en pantallas pequeñas)" tabindex="0"><table class="data">
+   <thead><tr><th scope="col">Lugar</th><th scope="col">Noches</th><th scope="col">Recomendación de la guía</th></tr></thead>
+   <tbody>
+    <tr><th scope="row"><a href="destinations/marrakech.html">Marrakech</a></th><td>2–4</td><td>La guía aconseja de 2 a 4 días, más si haces excursiones.</td></tr>
+    <tr><th scope="row"><a href="destinations/fes.html">Fez</a></th><td>2–3</td><td>La guía aconseja al menos dos noches; tres para ir con calma.</td></tr>
+    <tr><th scope="row"><a href="destinations/chefchaouen.html">Chefchaouen</a></th><td>1–3</td><td>La guía aconseja una o dos noches, y una más para una caminata por la montaña.</td></tr>
+    <tr><th scope="row"><a href="destinations/essaouira.html">Essaouira</a></th><td>2–3</td><td>La guía aconseja dos noches para una escapada corta; tres para ir más despacio.</td></tr>
+    <tr><th scope="row"><a href="destinations/rabat.html">Rabat</a></th><td>1–2</td><td>La guía aconseja una o dos noches.</td></tr>
+    <tr><th scope="row"><a href="destinations/meknes.html">Mequinez y Volubilis</a></th><td>1–2</td><td>La guía aconseja una o dos noches, con medio día para Volubilis.</td></tr>
+    <tr><th scope="row"><a href="destinations/tangier.html">Tánger y Asilah</a></th><td>1–2</td><td>La guía aconseja una o dos noches, con el cabo Espartel o Asilah.</td></tr>
+    <tr><th scope="row"><a href="destinations/ouarzazate.html">Ouarzazate y Aït Benhaddou</a></th><td>1–2</td><td>La guía aconseja una o dos noches de camino al desierto.</td></tr>
+    <tr><th scope="row"><a href="destinations/high-atlas.html">Imlil, Toubkal y Ouzoud</a></th><td>2+</td><td>La guía aconseja al menos dos días para subir al Toubkal.</td></tr>
+    <tr><th scope="row"><a href="destinations/merzouga.html">Merzouga y el Sáhara</a></th><td>2+</td><td>La guía aconseja al menos dos noches en la región.</td></tr>
+    <tr><th scope="row"><a href="destinations/agadir.html">Agadir y Taghazout</a></th><td>2–5</td><td>La guía aconseja dos noches en Agadir, más para surfear en Taghazout.</td></tr>
+    <tr><th scope="row"><a href="destinations/al-hoceima.html">Alhucemas</a></th><td>2–4</td><td>La guía aconseja dos o tres noches, más para unas vacaciones de playa en verano.</td></tr>
+    <tr><th scope="row"><a href="destinations/dakhla.html">Dajla</a></th><td>3–7</td><td>La guía aconseja tres o cuatro noches, una semana o más para el kitesurf.</td></tr>
+    <tr><th scope="row"><a href="destinations/ski.html">Ifrán y Michlifen (nieve)</a></th><td>1–2</td><td>La guía aconseja una o dos noches, a menudo junto con Fez o Mequinez.</td></tr>
+   </tbody>
+  </table></section>
+ </section>
 
  <section class="related no-print" aria-labelledby="ideas-title">
   <h2 id="ideas-title">¿Necesitas un punto de partida?</h2>
@@ -174,6 +204,10 @@
         <li><a href="destinations/dakhla.html">Dajla</a></li>
         <li><a href="destinations/ski.html">Esquí en Marruecos</a></li>
         <li><a href="history.html">Historia y monumentos</a></li>
+        <li><a href="sahara.html">El Sáhara marroquí</a></li>
+        <li><a href="football.html">El fútbol en Marruecos</a></li>
+        <li><a href="economy.html">La economía de Marruecos</a></li>
+        <li><a href="arabic-words.html">Palabras de origen árabe</a></li>
         <li><a href="../gallery.html">Marruecos en fotos (en inglés)</a></li>
       </ul>
     </nav>

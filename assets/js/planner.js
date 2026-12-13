@@ -3,7 +3,7 @@
 //
 // Stay suggestions below are taken from the published destination guides on this site.
 // Do not add travel times or distances here: the Google Maps link computes those live.
-import { t } from './i18n.js';
+import { t, LOCALE } from './i18n.js';
 import { STYLES, estimate, describe, fmt } from './budget.js';
 
 export const GUIDES = {
@@ -75,6 +75,15 @@ export function mapsUrl(stops) {
   return `https://www.google.com/maps/dir/?${q.toString()}`;
 }
 
+/** Night-by-night schedule: [{ from, to, label }]; label null marks nights not yet planned. */
+export function schedule(s) {
+  const out = [];
+  let n = 1;
+  for (const x of s.stops) { out.push({ from: n, to: n + x.nights - 1, label: x.label }); n += x.nights; }
+  if (n <= s.nights) out.push({ from: n, to: s.nights, label: null });
+  return out;
+}
+
 /** Pure analysis used by the UI and by tests. */
 export function analyse(s) {
   const allocated = s.stops.reduce((t, x) => t + x.nights, 0);
@@ -101,6 +110,7 @@ if (root) initUI(root);
 
 function initUI(rootEl) {
   const $ = (id) => document.getElementById(id);
+  rootEl.hidden = false; // shown only when this script runs, so there are no dead controls without JavaScript
   const STORAGE_KEY = 'dm-trip-plan';
   const loadSaved = () => {
     try { return localStorage.getItem(STORAGE_KEY) || ''; } catch { return ''; /* storage unavailable */ }
@@ -126,6 +136,8 @@ function initUI(rootEl) {
     list: $('stop-list'), empty: $('stop-empty'), status: $('plan-status'),
     allocated: $('sum-allocated'), stopsCount: $('sum-stops'), budget: $('sum-budget'), budgetNote: $('sum-budget-note'),
     maps: $('open-maps'), mapsNote: $('maps-note'), copy: $('copy-link'), copyStatus: $('copy-status'), print: $('print-plan'), reset: $('reset-plan'),
+    fixWrap: $('fix-nights-wrap'), fix: $('fix-nights'), days: $('plan-days'), daysTitle: $('plan-days-title'),
+    share: $('share-plan'), printMaps: $('print-maps'), printLink: $('print-link'),
   };
 
   const persist = () => {
@@ -195,6 +207,21 @@ function initUI(rootEl) {
       els.list.append(li);
     });
 
+    const canFix = state.stops.length > 0 && a.diff !== 0 && a.allocated >= 1 && a.allocated <= MAX_NIGHTS;
+    els.fixWrap.hidden = !canFix;
+    if (canFix) els.fix.textContent = t(a.allocated > 1 ? 'Set trip length to {n} nights' : 'Set trip length to {n} night', { n: a.allocated });
+    els.days.replaceChildren();
+    els.daysTitle.hidden = state.stops.length === 0;
+    if (state.stops.length) {
+      for (const d of schedule(state)) {
+        const li = document.createElement('li');
+        const when = d.from === d.to ? t('Night {a}', { a: d.from }) : t('Nights {a}–{b}', { a: d.from, b: d.to });
+        const strong = document.createElement('strong'); strong.textContent = `${when}: `;
+        li.append(strong, d.label ?? t('not planned yet'));
+        if (!d.label || d.to > state.nights) li.className = 'warn';
+        els.days.append(li);
+      }
+    }
     els.status.textContent = a.status.text;
     els.status.className = 'summary-status ' + a.status.kind;
     els.allocated.textContent = t('{a} of {b}', { a: a.allocated, b: state.nights });
@@ -207,6 +234,8 @@ function initUI(rootEl) {
       els.budgetNote.textContent = t('Enter your own daily amount per person (MAD) to see a budget.');
     }
     const url = mapsUrl(state.stops);
+    els.printMaps.textContent = url ? `${t('Route in Google Maps')}: ${url}` : '';
+    els.printLink.textContent = `${t('This plan online')}: ${location.href} · ${new Date().toLocaleDateString(LOCALE, { year: 'numeric', month: 'long', day: 'numeric' })}`;
     if (url) {
       Object.assign(els.maps, { href: url, target: '_blank', rel: 'noopener' });
       els.maps.removeAttribute('aria-disabled'); els.maps.classList.remove('is-disabled');
@@ -265,7 +294,23 @@ function initUI(rootEl) {
       els.copyStatus.textContent = t('Copy failed — copy the address from your browser bar instead.');
     }
   });
-  els.print.addEventListener('click', () => window.print());
+  els.fix.addEventListener('click', () => {
+    const allocated = state.stops.reduce((n, x) => n + x.nights, 0);
+    state.nights = int(allocated, 1, MAX_NIGHTS, state.nights);
+    syncInputs(); persist(); render({ focus: '#trip-nights' });
+  });
+  if (navigator.share) {
+    els.share.hidden = false;
+    els.share.addEventListener('click', async () => {
+      persist();
+      try {
+        await navigator.share({ title: document.title, text: t('My Morocco trip plan'), url: location.href });
+      } catch (e) {
+        if (e?.name !== 'AbortError') els.copyStatus.textContent = t('Sharing failed — use “Copy share link” instead.');
+      }
+    });
+  }
+  els.print.addEventListener('click', () => { persist(); render(); window.print(); });
   els.reset.addEventListener('click', () => {
     state = decodeState('');
     try { localStorage.removeItem(STORAGE_KEY); } catch { /* ignore */ }

@@ -111,3 +111,93 @@
 <<< Ifrane &amp; Michlifen (snow)
 >>> Ifrán y Michlifen (nieve)
 
+<<< <strong>The interactive planner needs JavaScript.</strong> Use the table of suggested stays below with the <a href="itineraries.html">suggested itineraries</a> and <a href="destinations/">destination guides</a>.
+>>> <strong>El planificador interactivo necesita JavaScript.</strong> Usa la tabla de estancias recomendadas más abajo junto con los <a href="itineraries.html">itinerarios sugeridos</a> y las <a href="destinations/">guías de destinos</a>.
+
+<<< Night by night
+>>> Noche a noche
+
+<<< Share…
+>>> Compartir…
+
+<<< How long to stay: what our guides suggest
+>>> Cuánto tiempo quedarse: lo que recomiendan nuestras guías
+
+<<< The planner compares your nights with these suggestions from our destination guides. Without JavaScript, you can use the table to plan by hand.
+>>> El planificador compara tus noches con estas sugerencias de nuestras guías de destinos. Sin JavaScript, puedes usar la tabla para planificar a mano.
+
+<<< Place
+>>> Lugar
+
+<<< Nights
+>>> Noches
+
+<<< Guide suggestion
+>>> Recomendación de la guía
+
+<<< 2–4
+>>> 2–4
+
+<<< Guide suggests 2–4 days, longer with day trips.
+>>> La guía aconseja de 2 a 4 días, más si haces excursiones.
+
+<<< 2–3
+>>> 2–3
+
+<<< Guide suggests at least two nights; three for a comfortable pace.
+>>> La guía aconseja al menos dos noches; tres para ir con calma.
+
+<<< 1–3
+>>> 1–3
+
+<<< Guide suggests one or two nights, plus one for a mountain walk.
+>>> La guía aconseja una o dos noches, y una más para una caminata por la montaña.
+
+<<< Guide suggests two nights for a short break; three for a slower pace.
+>>> La guía aconseja dos noches para una escapada corta; tres para ir más despacio.
+
+<<< 1–2
+>>> 1–2
+
+<<< Guide suggests one or two nights.
+>>> La guía aconseja una o dos noches.
+
+<<< Guide suggests one or two nights, with half a day for Volubilis.
+>>> La guía aconseja una o dos noches, con medio día para Volubilis.
+
+<<< Guide suggests one or two nights, including Cap Spartel or Asilah.
+>>> La guía aconseja una o dos noches, con el cabo Espartel o Asilah.
+
+<<< Guide suggests one or two nights on the way to the desert.
+>>> La guía aconseja una o dos noches de camino al desierto.
+
+<<< 2+
+>>> 2+
+
+<<< Guide suggests at least two days for the Toubkal climb.
+>>> La guía aconseja al menos dos días para subir al Toubkal.
+
+<<< Guide suggests at least two nights in the region.
+>>> La guía aconseja al menos dos noches en la región.
+
+<<< 2–5
+>>> 2–5
+
+<<< Guide suggests two nights for Agadir, more for surfing in Taghazout.
+>>> La guía aconseja dos noches en Agadir, más para surfear en Taghazout.
+
+<<< Guide suggests two or three nights, longer for a summer beach break.
+>>> La guía aconseja dos o tres noches, más para unas vacaciones de playa en verano.
+
+<<< 3–7
+>>> 3–7
+
+<<< Guide suggests three or four nights, a week or more for kitesurfing.
+>>> La guía aconseja tres o cuatro noches, una semana o más para el kitesurf.
+
+<<< Guide suggests one or two nights, often combined with Fes or Meknes.
+>>> La guía aconseja una o dos noches, a menudo junto con Fez o Mequinez.
+
+<<< Suggested stays (scrolls sideways on small screens)
+>>> Estancias recomendadas (se desplaza en horizontal en pantallas pequeñas)
+

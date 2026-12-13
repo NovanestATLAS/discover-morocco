@@ -267,6 +267,7 @@ footer.site-footer{background:var(--green-dark);color:#fff;padding:50px 5% 22px;
 .page-hero.has-photo{position:relative;isolation:isolate;overflow:hidden;color:#fff;background:var(--green-ink);padding:110px 0 90px;min-height:420px;display:flex;align-items:flex-end}
 .page-hero.has-photo .hero-bg{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover}
 .page-hero.has-photo::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#10251bf0 0%,#10251bb3 45%,#10251b40 100%)}
+.page-hero.has-photo.hero-dense::after{background:linear-gradient(0deg,#10251bf5 0%,#10251bdd 50%,#10251bb8 100%)}
 .page-hero.has-photo .inner{width:100%}
 .page-hero.has-photo h1{color:#fff}
 .page-hero.has-photo .lead{color:#f0eee8}
@@ -452,7 +453,14 @@ table.data tbody th{color:var(--green)}
   *,*::before,*::after{transition:none!important;animation:none!important}
   .place:hover img{transform:none}
 }
+.print-only{display:none}
+.plan-days-title{font-size:1rem;margin:18px 0 6px}
+.plan-days{margin:0 0 12px;padding-left:1.2em;font-size:.95rem}
+.plan-days li{margin:2px 0}
+.plan-days li.warn{color:#7a3312}
+.stay-guide{margin-top:40px}
 @media print{
+  .print-only{display:block;font-size:10pt;word-break:break-all}
   .top,.site-footer,.skip-link,.no-print,.hero-media,.band::before,.add-stop,.stop-actions,.empty{display:none!important}
   body{background:#fff;font-size:12pt}
   .page-hero{background:none;padding:0 0 12px}

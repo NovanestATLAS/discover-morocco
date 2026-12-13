@@ -141,3 +141,6 @@
 <<< Skiing in Morocco
 >>> Le ski au Maroc
 
+<<< The Moroccan Sahara
+>>> Le Sahara marocain
+
