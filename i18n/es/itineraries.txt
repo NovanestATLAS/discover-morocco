@@ -1,13 +1,13 @@
 # itineraries.html — English → es
 
 <<< Morocco itineraries: 3, 7, 10 and 14 days | Discover Morocco
->>> Itinerarios por Marruecos: 3, 7, 10 y 14 días | Discover Morocco
+>>> Itinerarios por Marruecos de 3 a 14 días | Discover Morocco
 
 <<< Morocco itineraries: 3, 7, 10 and 14 days
 >>> Itinerarios por Marruecos: 3, 7, 10 y 14 días
 
 <<< Choose a realistic Morocco route by trip length, from a short city break to a two-week journey through imperial cities, mountains and the Sahara.
->>> Elige una ruta realista por Marruecos según la duración de tu viaje, desde una escapada urbana hasta un recorrido de dos semanas por ciudades imperiales, montañas y el Sáhara.
+>>> Elige una ruta realista por Marruecos según la duración del viaje, de una escapada urbana a dos semanas por ciudades imperiales, montañas y el Sáhara.
 
 <<< Morocco looks compact on a map, but journeys between regions can take longer than expected. Avoid packing too many distant destinations into a short holiday. These routes are starting points; check current transport schedules and seasonal conditions before booking.
 >>> Marruecos parece pequeño en el mapa, pero los trayectos entre regiones pueden ser más largos de lo previsto. Evita meter demasiados destinos lejanos en unas vacaciones cortas. Estas rutas son puntos de partida; consulta los horarios de transporte vigentes y las condiciones de temporada antes de reservar.

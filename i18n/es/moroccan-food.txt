@@ -190,7 +190,7 @@
 >>> Encontrarás más palabras básicas en la <a href="./#culture">lista de frases de la página de inicio</a>.
 
 <<< What to eat in Morocco, from tagine, couscous and harira to tanjia, bissara and amlou, plus how to choose a restaurant, useful apps and eating during Ramadan.
->>> Qué comer en Marruecos, del tajín, el cuscús y la harira a la tanjia, la bissara y el amlou, además de cómo elegir un restaurante, apps útiles y cómo comer durante el Ramadán.
+>>> Qué comer en Marruecos, del tajín, el cuscús y la harira a la tanjia y el amlou, cómo elegir restaurante, apps útiles y comer durante el Ramadán.
 
 <<< A practical introduction to Moroccan food, from tagine and couscous to harira, pastilla, msemen and mint tea.
 >>> Una introducción práctica a la cocina marroquí, del tajín y el cuscús a la harira, la pastela, el msemen y el té a la menta.

@@ -26,10 +26,13 @@ const STOP = new Set(['a', 'an', 'the', 'and', 'or', 'of', 'in', 'on', 'to', 'fo
   // French
   'le', 'la', 'les', 'l', 'un', 'une', 'des', 'de', 'du', 'd', 'et', 'ou', 'au', 'aux', 'en', 'pour', 'par', 'avec', 'sur', 'dans',
   'est', 'sont', 'que', 'qui', 'quoi', 'comment', 'quand', 'quel', 'quelle', 'je', 'j', 'mon', 'ma', 'mes', 'vous', 'il', 'elle',
-  'ce', 'cette', 'ces', 'se', 's', 'sa', 'son', 'y', 'ne', 'faut', 'peut']);
+  'ce', 'cette', 'ces', 'se', 's', 'sa', 'son', 'y', 'ne', 'faut', 'peut',
+  // Spanish
+  'el', 'los', 'las', 'unos', 'unas', 'del', 'al', 'o', 'por', 'con', 'para', 'como', 'cual', 'cuando', 'donde', 'es', 'son',
+  'hay', 'mi', 'mis', 'tu', 'lo', 'su', 'sus', 'puedo', 'hace', 'falta', 'necesito']);
 // Other spellings travellers use; each key also matches the listed words.
 const ALIASES = {
-  fez: ['fes'], fes: ['fez'], marrakesh: ['marrakech'], marrakech: ['marrakesh'], tangiers: ['tangier'], tanger: ['tangier'],
+  fez: ['fes'], fes: ['fez'], marrakesh: ['marrakech'], marrakech: ['marrakesh'], tangiers: ['tangier'], tanger: ['tangier'], mequinez: ['meknes'], esauira: ['essaouira'], essaouira: ['esauira'], uarzazat: ['ouarzazate'], ouarzazate: ['uarzazat'],
   chaouen: ['chefchaouen'], xauen: ['chefchaouen'], mogador: ['essaouira'], sahara: ['desert', 'merzouga'], desert: ['sahara'],
   tajine: ['tagine'], tagine: ['tajine'], couscous: ['couscous'], esim: ['sim'], sim: ['esim'], wifi: ['wi'],
   cash: ['money', 'atm'], atm: ['cash'], money: ['cash', 'dirham'], dirham: ['dirhams', 'mad'], mad: ['dirham'],
@@ -38,8 +41,12 @@ const ALIASES = {
   bus: ['coach', 'coaches', 'buses'], coach: ['bus'], train: ['trains', 'oncf'], oncf: ['train'], airport: ['airports'],
   mosque: ['mosques'], madrasa: ['madrasas', 'medersa'], medersa: ['madrasa'], riad: ['riads'], hammam: ['hammams'],
   ramadan: ['ftour', 'iftar'], scam: ['scams'], tip: ['tips', 'tipping'], tipping: ['tip'],
-  cheap: ['save', 'budget', 'free'], tangier: ['tanger'], meknes: ['meknès'], argent: ['dirham', 'dirhams', 'especes'],
+  cheap: ['save', 'budget', 'free'], tangier: ['tanger'], meknes: ['meknès', 'mequinez'], argent: ['dirham', 'dirhams', 'especes'],
   distributeur: ['atm', 'distributeurs'], economiser: ['economies', 'budget'], economies: ['economiser'], urgence: ['urgences', '190', '150'], budget: ['save', 'cheap'], save: ['saving', 'cheap'], saving: ['save'], shuttle: ['aerobus', 'bus'],
+  urgencia: ['urgencias', 'emergencia', '190', '150'], emergencia: ['emergencias', 'urgencia'], enchufe: ['enchufes', 'adaptador', 'voltaje'],
+  dinero: ['dirham', 'dirhams', 'efectivo'], cajero: ['cajeros'], tajin: ['tajines', 'tagine'], cuscus: ['couscous'], tren: ['trenes', 'oncf'],
+  autobus: ['autobuses', 'autocar', 'autocares'], autocar: ['autocares', 'autobus'], aeropuerto: ['aeropuertos'], ahorrar: ['ahorro', 'presupuesto'],
+  timo: ['timos'], propina: ['propinas'], regatear: ['precio', 'zocos'], taximetro: ['compteur', 'taxi'],
   aerobus: ['aerobus'], haggle: ['price', 'souks'], bargain: ['price', 'souks'], haggling: ['price', 'souks'], bargaining: ['price', 'souks'],
 };
 const variants = (t) => [t, ...(ALIASES[t] || [])];

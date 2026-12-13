@@ -264,3 +264,13 @@ Prices of SIM plans, taxis, transfers or entry tickets; opening hours; named res
 ### Needs the owner
 - **Proofreading:** the French text was translated by Claude (AI) from the English pages, keeping every fact as it is. A French speaker should read it before you promote the French version.
 - **Spanish:** comes next, built the same way.
+
+## 12. Update: Spanish version (December 2026)
+
+| Area | What changed |
+|---|---|
+| Spanish pages | `es/`: the same 23 pages as the French version, generated from the English pages by `npm run sync`. Links to the English-only gallery say "(en inglés)". |
+| Translations | `i18n/es/*.txt`, one catalogue per page, with the same entries as `i18n/fr/` (1,404 segments). All Spanish pages are fully translated. Place names use the usual Spanish forms: Fez, Mequinez, Tánger, Esauira, Uarzazat. Titles and descriptions were shortened where Spanish ran past 60 and 160 characters. |
+| Language menu, SEO | The menu now lists Español. Every page carries `hreflang` links to all three versions; the 22 indexable Spanish pages are in `sitemap.xml` and `llms.txt` has a Spanish section. |
+| Scripts | Spanish interface text in `assets/js/i18n.js` (es-ES number formats), a Spanish search index (`search-index.es.json`), Spanish stop words, and aliases so that "essaouira", "meknes" or "ouarzazate" find the Spanish names and "urgencia", "enchufe", "tren" or "tajín" find the right sections. |
+| Tests | Every existing check (axe, links, SEO, console, photos, overflow, hreflang) runs on the Spanish pages; `tests/i18n.spec.js` adds the language menu, search, estimator and planner in Spanish; html-validate covers `es/`. |

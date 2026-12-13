@@ -91,7 +91,7 @@
 >>> Platos que merece la pena pedir
 
 <<< Plan a coastal escape to Essaouira: its historic ramparts and medina, the fishing port, Atlantic beaches to the south and practical advice for your stay.
->>> Planifica una escapada costera a Esauira: sus murallas históricas y su medina, el puerto pesquero, las playas atlánticas del sur y consejos prácticos para tu estancia.
+>>> Escapada costera a Esauira: murallas históricas y medina, puerto pesquero, playas atlánticas del sur y consejos prácticos para tu estancia.
 
 <<< Old cannons lining the ramparts of Essaouira's medina above the Atlantic
 >>> Viejos cañones alineados en las murallas de la medina de Esauira sobre el Atlántico

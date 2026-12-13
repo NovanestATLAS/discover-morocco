@@ -1,7 +1,7 @@
 # planner.html — English → es
 
 <<< Morocco trip planner: build your route | Discover Morocco
->>> Planificador de viaje a Marruecos: crea tu ruta | Discover Morocco
+>>> Planificador de viaje a Marruecos | Discover Morocco
 
 <<< Build your Morocco route
 >>> Crea tu ruta por Marruecos
@@ -94,7 +94,7 @@
 >>> Lee las <a href="itineraries.html">ideas de itinerarios de 3, 7, 10 y 14 días</a>, recrea una aquí y ajústala a tu ritmo.
 
 <<< Free Morocco trip planner: arrange your stops, allocate nights, compare them with our destination guides, estimate a budget and open the route in Google Maps.
->>> Planificador de viaje a Marruecos gratuito: ordena tus etapas, reparte las noches, compáralas con nuestras guías de destinos, estima un presupuesto y abre la ruta en Google Maps.
+>>> Planificador gratuito: ordena tus etapas por Marruecos, reparte las noches, compáralas con nuestras guías, estima un presupuesto y abre la ruta en Google Maps.
 
 <<< Morocco trip planner: build your route
 >>> Planificador de viaje a Marruecos: crea tu ruta

@@ -34,7 +34,7 @@
 >>> Gastronomía
 
 <<< Search every Discover Morocco guide: cities, history, food, transport, emergency numbers, money, SIM cards and travel tips, in one place.
->>> Busca en todas las guías de Discover Morocco: ciudades, historia, gastronomía, transporte, números de emergencia, dinero, tarjetas SIM y consejos de viaje, en un solo lugar.
+>>> Busca en todas las guías de Discover Morocco: ciudades, historia, gastronomía, transporte, emergencias, dinero, tarjetas SIM y consejos de viaje.
 
 <<< Search every Discover Morocco guide: cities, history, food, transport, emergency numbers and travel tips.
 >>> Busca en todas las guías de Discover Morocco: ciudades, historia, gastronomía, transporte, números de emergencia y consejos de viaje.

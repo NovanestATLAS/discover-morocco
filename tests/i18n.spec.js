@@ -236,6 +236,10 @@ test.describe('Spanish version', () => {
     await expect(results(page).first()).toBeVisible();
     expect((await hrefs(page)).some((h) => h.startsWith('essentials.html#power'))).toBe(true);
 
+    await page.goto('es/search.html?q=essaouira'); // the English spelling finds the Spanish name, Esauira
+    await expect(results(page).first()).toBeVisible();
+    expect((await hrefs(page)).some((h) => h.startsWith('destinations/essaouira.html'))).toBe(true);
+
     await page.fill('#q', 'xqzw');
     await page.getByRole('button', { name: 'Buscar' }).click();
     await expect(page.locator('#search-status')).toContainText('No hay resultados para «xqzw»');

@@ -1,7 +1,7 @@
 # in-morocco.html — English → es
 
 <<< Already in Morocco? Pocket travel guide | Discover Morocco
->>> ¿Ya en Marruecos? Guía de viaje de bolsillo | Discover Morocco
+>>> ¿Ya en Marruecos? Guía de bolsillo | Discover Morocco
 
 <<< In Morocco now
 >>> Ya en Marruecos
@@ -262,7 +262,7 @@
 >>> Última revisión: diciembre de 2026. La información puede cambiar; confirma lo importante allí.
 
 <<< On the ground in Morocco? Numbers to tap in an emergency, the taxi meter phrase, trains and coaches, cash or card, SIM cards, common scams and Darija words.
->>> ¿Ya estás en Marruecos? Números a un toque en caso de emergencia, la frase para pedir el taxímetro, trenes y autocares, efectivo o tarjeta, tarjetas SIM, timos habituales y palabras en dariya.
+>>> ¿Ya estás en Marruecos? Números de emergencia, cómo pedir el taxímetro, trenes y autocares, efectivo o tarjeta, SIM, timos habituales y palabras en dariya.
 
 <<< Emergency numbers, taxis, trains, cash, SIM cards, scams and Darija words on one page.
 >>> Números de emergencia, taxis, trenes, efectivo, tarjetas SIM, timos y palabras en dariya en una sola página.

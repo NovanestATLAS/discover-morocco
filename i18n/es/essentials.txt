@@ -1,7 +1,7 @@
 # essentials.html — English → es
 
 <<< Morocco essentials and emergency numbers | Discover Morocco
->>> Marruecos: lo esencial y números de emergencia | Discover Morocco
+>>> Marruecos: lo esencial y emergencias | Discover Morocco
 
 <<< Know before you go
 >>> Antes de salir
@@ -367,7 +367,7 @@
 >>> Última revisión: diciembre de 2026. La información puede cambiar; confirma lo importante con fuentes oficiales.
 
 <<< Morocco emergency numbers (police 190, ambulance and fire 150, gendarmerie 177, medical 141), plus money, plugs, SIM and eSIM, visas, laws and packing.
->>> Números de emergencia de Marruecos (policía 190, ambulancia y bomberos 150, gendarmería 177, urgencias médicas 141), además de dinero, enchufes, SIM y eSIM, visados, leyes y equipaje.
+>>> Números de emergencia de Marruecos (policía 190, ambulancia y bomberos 150, gendarmería 177, médico 141), dinero, enchufes, SIM, visados, leyes y equipaje.
 
 <<< Emergency numbers, money, plugs, SIM cards, visas, laws and what to pack, checked against official sources.
 >>> Números de emergencia, dinero, enchufes, tarjetas SIM, visados, leyes y qué llevar, contrastados con fuentes oficiales.

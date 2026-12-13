@@ -652,7 +652,7 @@
 >>> Empezar a planificar →
 
 <<< Explore Morocco with practical city guides, suggested itineraries, a trip planner, budget estimates, Darija phrases, Moroccan food and honest travel tips.
->>> Explora Marruecos con guías prácticas de ciudades, itinerarios sugeridos, un planificador de viaje, presupuestos estimados, frases en dariya, cocina marroquí y consejos de viaje honestos.
+>>> Explora Marruecos con guías de ciudades, itinerarios, un planificador de viaje, presupuestos, frases en dariya, cocina marroquí y consejos de viaje honestos.
 
 <<< Discover Morocco — plan your Morocco trip
 >>> Discover Morocco: planifica tu viaje a Marruecos

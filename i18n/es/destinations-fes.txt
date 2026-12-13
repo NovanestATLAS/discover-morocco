@@ -82,7 +82,7 @@
 >>> Trenes a Fez
 
 <<< Discover Fes, Morocco’s historic medina, with its artisan quarters, madrasas and traditional food, plus practical advice for visiting the old city.
->>> Descubre Fez, la medina histórica de Marruecos, con sus barrios artesanos, sus madrasas y su cocina tradicional, además de consejos prácticos para visitar la ciudad antigua.
+>>> Descubre Fez, la medina histórica de Marruecos: barrios artesanos, madrasas, cocina tradicional y consejos prácticos para visitar la ciudad antigua.
 
 <<< Dye pits of a traditional leather tannery in the medina of Fes
 >>> Pozas de tinte de una curtiduría tradicional en la medina de Fez
