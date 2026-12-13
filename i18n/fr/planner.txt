@@ -1,0 +1,110 @@
+# planner.html — English → fr
+
+<<< Morocco trip planner: build your route | Discover Morocco
+>>> Planificateur de voyage au Maroc | Discover Morocco
+
+<<< Build your Morocco route
+>>> Construisez votre itinéraire au Maroc
+
+<<< Add your stops in order, give each a number of nights and see how the plan compares with our destination guides. Then open the route in Google Maps, share it or print it.
+>>> Ajoutez vos étapes dans l'ordre, attribuez à chacune un nombre de nuits et comparez votre plan avec nos guides des destinations. Ouvrez ensuite l'itinéraire dans Google Maps, partagez-le ou imprimez-le.
+
+<<< <strong>This planner needs JavaScript.</strong> You can still use the <a href="itineraries.html">suggested itineraries</a> and <a href="destinations/">destination guides</a>.
+>>> <strong>Ce planificateur nécessite JavaScript.</strong> Vous pouvez quand même utiliser les <a href="itineraries.html">itinéraires suggérés</a> et les <a href="destinations/">guides des destinations</a>.
+
+<<< 1. Your trip
+>>> 1. Votre voyage
+
+<<< Trip length (nights)
+>>> Durée du voyage (nuits)
+
+<<< Per person, per day from (MAD)
+>>> Par personne et par jour, à partir de (MAD)
+
+<<< 2. Your stops
+>>> 2. Vos étapes
+
+<<< Add a stop
+>>> Ajouter une étape
+
+<<< Choose a place…
+>>> Choisissez un lieu…
+
+<<< Another place…
+>>> Un autre lieu…
+
+<<< Place name
+>>> Nom du lieu
+
+<<< Add stop
+>>> Ajouter l'étape
+
+<<< No stops yet. Add your first stop above.
+>>> Aucune étape pour l'instant. Ajoutez votre première étape ci-dessus.
+
+<<< 3. Your plan
+>>> 3. Votre plan
+
+<<< Add your first stop to start building a route.
+>>> Ajoutez votre première étape pour commencer à construire un itinéraire.
+
+<<< Nights allocated
+>>> Nuits attribuées
+
+<<< 0 of 7
+>>> 0 sur 7
+
+<<< Stops
+>>> Étapes
+
+<<< 0
+>>> 0
+
+<<< Budget estimate
+>>> Estimation du budget
+
+<<< —
+>>> —
+
+<<< Budget ranges are illustrative planning assumptions, not quotes. Stay suggestions come from our destination guides. Always check current transport schedules and travel times before booking.
+>>> Les fourchettes de budget sont des hypothèses indicatives, pas des devis. Les durées conseillées viennent de nos guides des destinations. Vérifiez toujours les horaires et les temps de trajet en vigueur avant de réserver.
+
+<<< Open route in Google Maps<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Ouvrir l'itinéraire dans Google Maps<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>
+
+<<< Opens Google Maps with your stops in order. Check travel times and transport options there.
+>>> Ouvre Google Maps avec vos étapes dans l'ordre. Vérifiez-y les temps de trajet et les options de transport.
+
+<<< Copy share link
+>>> Copier le lien de partage
+
+<<< Print plan
+>>> Imprimer le plan
+
+<<< Clear plan
+>>> Effacer le plan
+
+<<< Your plan is kept in the page address and in this browser only. Nothing is sent to us. See the <a href="privacy.html">privacy notice</a>.
+>>> Votre plan est conservé uniquement dans l'adresse de la page et dans ce navigateur. Rien ne nous est envoyé. Voir la <a href="privacy.html">politique de confidentialité</a>.
+
+<<< Need a starting point?
+>>> Besoin d'un point de départ&nbsp;?
+
+<<< Read the <a href="itineraries.html">3, 7, 10 and 14-day itinerary ideas</a>, then recreate one here and adjust it to your pace.
+>>> Lisez les <a href="itineraries.html">idées d'itinéraires de 3, 7, 10 et 14 jours</a>, puis recréez-en un ici et adaptez-le à votre rythme.
+
+<<< Free Morocco trip planner: arrange your stops, allocate nights, compare them with our destination guides, estimate a budget and open the route in Google Maps.
+>>> Planificateur gratuit&nbsp;: organisez vos étapes au Maroc, répartissez les nuits, comparez-les à nos guides, estimez un budget et ouvrez la carte Google Maps.
+
+<<< Morocco trip planner: build your route
+>>> Planificateur de voyage au Maroc&nbsp;: construisez votre itinéraire
+
+<<< Arrange your stops, allocate nights, estimate a budget and open your Morocco route in Google Maps.
+>>> Organisez vos étapes, répartissez les nuits, estimez un budget et ouvrez votre itinéraire au Maroc dans Google Maps.
+
+<<< Discover Morocco trip planner
+>>> Planificateur de voyage Discover Morocco
+
+<<< e.g. Rabat
+>>> ex. Rabat
+

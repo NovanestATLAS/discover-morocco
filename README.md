@@ -1,6 +1,6 @@
 # Discover Morocco
 
-Independent English-language travel discovery and trip-planning website for visitors to Morocco.
+Independent travel discovery and trip-planning website for visitors to Morocco, in English and French (`/fr/`).
 
 - **Live site:** https://godiscovermorocco.com/ (the old address https://novanest-atlas.net/discover-morocco/ redirects here)
 - **Hosting:** GitHub Pages, deployed from branch `main`, folder `/(root)`. There is **no build step**: the files in the repository are exactly what is served.
@@ -19,9 +19,12 @@ Independent English-language travel discovery and trip-planning website for visi
 | `in-morocco.html` | Pocket guide for travellers already in Morocco (one page, answer-first, built from the facts on the two pages above) |
 | `gallery.html` | Photo gallery and the credits/licence table for every self-hosted photo |
 | `about.html`, `privacy.html` | Editorial policy and privacy notice |
+| `search.html`, `search-index.json` | Site search (runs in the browser; the index is built by `npm run search`) |
+| `fr/` | French version, **generated** from the English pages and `i18n/fr/` by `npm run sync`. Do not edit these files by hand |
+| `i18n/fr/*.txt` | French translations, one catalogue per page (`_layout.txt` for the header and footer) |
 | `404.html` | Not-found page (uses `<base href>` so links work at any depth) |
 | `assets/css/site.css` | The single shared stylesheet |
-| `assets/js/` | `site.js` (menu), `budget.js` (shared budget ranges), `estimator.js`, `planner.js` |
+| `assets/js/` | `site.js` (menu, language menu, consent), `budget.js` (shared budget ranges), `estimator.js`, `planner.js`, `search.js`, `i18n.js` (the scripts' interface text in each language) |
 | `assets/photos/` | Self-hosted photos (WebP, 480/960/1600/1920 px wide) and `og/` social-sharing images (1200×630 JPEG) |
 | `assets/fonts/` | Self-hosted DM Sans and Playfair Display (SIL OFL 1.1 licences included) |
 | `partials/` | Shared `<head>` tags, header and footer — **edit these, not the copies in pages** |
@@ -35,7 +38,9 @@ Requires Node.js 20+.
 ```bash
 npm install                 # dev tools only (validator, Playwright, axe)
 npm run serve               # http://127.0.0.1:4173/ — mirrors production paths
-npm run sync                # stamp partials/ into every page after editing header/footer/head
+npm run sync                # stamp partials/ into every page, then rebuild the language versions (fr/)
+npm run search              # rebuild the search indexes after changing page text
+npm run i18n:missing        # list English text that has no translation yet
 npm test                    # layout check + HTML validation + browser tests (desktop & mobile)
 ```
 
@@ -45,6 +50,16 @@ npm test                    # layout check + HTML validation + browser tests (de
 - **Images:** only use photos you have verified (subject and location) and are licensed to use. Add every `<img>` with `width`, `height`, `alt`, and `loading="lazy"` unless it is the hero. Self-hosted photos go in `assets/photos/` as `{name}-{width}.webp` with a `srcset`, and **must** have a row with `id="credit-{name}"` in the credits table on `gallery.html` (author, licence, source); the tests fail otherwise. Current photos come from Wikimedia Commons under CC BY, CC BY-SA or CC0. Remote photos must be added to `VERIFIED_PHOTOS` in `tests/site.js`, and the host allowed in the CSP in `partials/head.html`.
 - **Budget ranges:** live in one place, `assets/js/budget.js`. They are unsourced illustrative assumptions inherited from the first version; replace them only with figures you have verified.
 - **No inline scripts or `style` attributes:** the Content-Security-Policy blocks them.
+
+### Languages
+The English pages are the source; the French pages in `fr/` are generated from them, so the two never drift apart in layout, photos, links or scripts.
+
+1. Edit the **English** page (or a partial), then run `npm run sync`. This rewrites `fr/` with the translations from `i18n/fr/`.
+2. A sentence that has no translation yet appears **in English** on the French page; nothing breaks. `npm run i18n:missing` lists those sentences (and `npm run i18n:missing -- fr essentials.html` for one page) in catalogue format, ready to translate.
+3. Add the translation to `i18n/fr/<page>.txt` as a pair: `<<< English text` on one line, `>>> traduction` on the next. Keep the inline HTML of the English line (the same links and tags), translate only the text. Use `&nbsp;` before `?`, `!`, `:` and `;` and inside « », as French typography requires. When one English word needs two translations, add an entry for the element: `<<< [button] Search` / `>>> Rechercher` applies to the search button only, while `<<< Search` / `>>> Recherche` covers the page title.
+4. Run `npm run sync` and `npm run search` (each language has its own index, `search-index.fr.json`), then `npm test`.
+
+Text written by the scripts (estimator results, planner messages, the analytics banner) is in `assets/js/i18n.js`; numbers and dates use the page's locale. Pages listed in `i18nExclude` in `site.config.json` (the 404 page and the photo gallery) exist in English only, and French links to them say so. Every page carries `hreflang` links to its other versions, and the language menu in the header leads to the same page in the other language. To add a language: add it to `languages` in `site.config.json`, add its strings to `assets/js/i18n.js`, create `i18n/<lang>/`, add its folder to `lint:html` in `package.json` and its pages to `sitemap.xml`, and check that the header still fits on a phone.
 
 ### Domain
 The site is served at **godiscovermorocco.com** (registered at Spaceship). The `CNAME` file tells GitHub Pages to use it; its DNS has four `A` records for `@` (185.199.108.153, .109.153, .110.153, .111.153) and `www` as a `CNAME` to `novanestatlas.github.io`. `site.config.json` holds the base URL.

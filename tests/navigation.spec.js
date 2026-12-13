@@ -1,11 +1,11 @@
 import { test, expect } from '@playwright/test';
-import { PAGES } from './site.js';
+import { ALL_PAGES, langOf } from './site.js';
 
 test.describe('navigation and links', () => {
   test('every internal link and anchor on every page resolves', async ({ page, request, baseURL }) => {
     const checked = new Map();
     const problems = [];
-    for (const p of PAGES) {
+    for (const p of ALL_PAGES) {
       await page.goto(p);
       const links = await page.$$eval('a[href]', (as) => as.map((a) => ({ href: a.href, text: a.textContent.trim().slice(0, 40) })));
       for (const { href, text } of links) {
@@ -24,15 +24,17 @@ test.describe('navigation and links', () => {
 
   test('main navigation is identical on every page and marks the current section', async ({ page }) => {
     // Travel tips and Getting around sit under Essentials; About is linked from the footer only.
-    const expected = { 'destinations/': 'Destinations', 'history.html': 'History', 'itineraries.html': 'Itineraries', 'planner.html': 'Trip planner', 'essentials.html': 'Essentials', 'getting-around.html': 'Essentials', 'in-morocco.html': 'Essentials', 'travel-tips.html': 'Essentials', 'moroccan-food.html': 'Food & culture', 'gallery.html': 'Photos' };
-    let reference;
-    for (const p of PAGES) {
+    const expected = { 'destinations/': 'destinations', 'history.html': 'history', 'itineraries.html': 'itineraries', 'planner.html': 'planner', 'essentials.html': 'essentials', 'getting-around.html': 'essentials', 'in-morocco.html': 'essentials', 'travel-tips.html': 'essentials', 'moroccan-food.html': 'food', 'gallery.html': 'gallery' };
+    const reference = {};
+    for (const p of ALL_PAGES) {
+      const lang = langOf(p);
+      const en = lang === 'en' ? p : p.slice(lang.length + 1);
       await page.goto(p);
       const labels = await page.locator('#site-nav a').allTextContents();
-      reference ??= labels;
-      expect(labels, p).toEqual(reference);
-      const current = await page.locator('#site-nav a[aria-current]').allTextContents();
-      const want = p.startsWith('destinations/') ? 'Destinations' : expected[p];
+      reference[lang] ??= labels;
+      expect(labels, p).toEqual(reference[lang]);
+      const current = await page.locator('#site-nav a[aria-current]').evaluateAll((as) => as.map((a) => a.dataset.nav));
+      const want = en.startsWith('destinations/') ? 'destinations' : expected[en];
       expect(current, p).toEqual(want ? [want] : []);
       // The logo always leads back to this site's homepage (not the host root).
       const home = await page.locator('header .brand').evaluate((a) => a.href);

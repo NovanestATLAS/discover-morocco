@@ -1,5 +1,8 @@
 // Site search: loads search-index.json (built by scripts/build-search.mjs) and searches it in the
 // browser. Nothing is sent anywhere; the query only appears in this page's address (?q=).
+// Each language has its own index (search-index.json for English, search-index.fr.json …).
+import { t, LANG } from './i18n.js';
+
 const input = document.getElementById('q');
 const form = input?.form;
 const status = document.getElementById('search-status');
@@ -19,7 +22,11 @@ const fold = (s) => {
 const words = (s) => fold(s).split(/[^\p{L}\p{N}']+/u).map((w) => w.replace(/^'+|'+$/g, '')).filter(Boolean);
 
 const STOP = new Set(['a', 'an', 'the', 'and', 'or', 'of', 'in', 'on', 'to', 'for', 'is', 'are', 'it', 'at', 'by', 'with', 'from',
-  'what', 'how', 'do', 'does', 'can', 'i', 'my', 'me', 'you', 'where', 'when', 'which', 'should', 'there', 'be', 'about']);
+  'what', 'how', 'do', 'does', 'can', 'i', 'my', 'me', 'you', 'where', 'when', 'which', 'should', 'there', 'be', 'about',
+  // French
+  'le', 'la', 'les', 'l', 'un', 'une', 'des', 'de', 'du', 'd', 'et', 'ou', 'au', 'aux', 'en', 'pour', 'par', 'avec', 'sur', 'dans',
+  'est', 'sont', 'que', 'qui', 'quoi', 'comment', 'quand', 'quel', 'quelle', 'je', 'j', 'mon', 'ma', 'mes', 'vous', 'il', 'elle',
+  'ce', 'cette', 'ces', 'se', 's', 'sa', 'son', 'y', 'ne', 'faut', 'peut']);
 // Other spellings travellers use; each key also matches the listed words.
 const ALIASES = {
   fez: ['fes'], fes: ['fez'], marrakesh: ['marrakech'], marrakech: ['marrakesh'], tangiers: ['tangier'], tanger: ['tangier'],
@@ -31,7 +38,8 @@ const ALIASES = {
   bus: ['coach', 'coaches', 'buses'], coach: ['bus'], train: ['trains', 'oncf'], oncf: ['train'], airport: ['airports'],
   mosque: ['mosques'], madrasa: ['madrasas', 'medersa'], medersa: ['madrasa'], riad: ['riads'], hammam: ['hammams'],
   ramadan: ['ftour', 'iftar'], scam: ['scams'], tip: ['tips', 'tipping'], tipping: ['tip'],
-  cheap: ['save', 'budget', 'free'], budget: ['save', 'cheap'], save: ['saving', 'cheap'], saving: ['save'], shuttle: ['aerobus', 'bus'],
+  cheap: ['save', 'budget', 'free'], tangier: ['tanger'], meknes: ['meknès'], argent: ['dirham', 'dirhams', 'especes'],
+  distributeur: ['atm', 'distributeurs'], economiser: ['economies', 'budget'], economies: ['economiser'], urgence: ['urgences', '190', '150'], budget: ['save', 'cheap'], save: ['saving', 'cheap'], saving: ['save'], shuttle: ['aerobus', 'bus'],
   aerobus: ['aerobus'], haggle: ['price', 'souks'], bargain: ['price', 'souks'], haggling: ['price', 'souks'], bargaining: ['price', 'souks'],
 };
 const variants = (t) => [t, ...(ALIASES[t] || [])];
@@ -41,7 +49,7 @@ let lastQuery = null;
 
 async function load() {
   if (pages) return pages;
-  const res = await fetch(new URL('search-index.json', document.baseURI));
+  const res = await fetch(new URL(LANG === 'en' ? '../../search-index.json' : `../../search-index.${LANG}.json`, import.meta.url));
   if (!res.ok) throw new Error(`search index: HTTP ${res.status}`);
   const data = await res.json();
   pages = data.pages.map((p) => ({
@@ -144,10 +152,10 @@ function render(query) {
   suggest.hidden = Boolean(q);
   if (!q) { status.textContent = ''; return; }
   const { terms, results } = search(q);
-  if (!terms.length) { status.textContent = 'Type a word to search, for example taxi or Chefchaouen.'; return; }
-  status.textContent = results.length
-    ? `${results.length === 25 ? 'Top 25' : results.length} result${results.length === 1 ? '' : 's'} for “${q}”`
-    : `No results for “${q}”. Try another spelling or a shorter word.`;
+  if (!terms.length) { status.textContent = t('Type a word to search, for example taxi or Chefchaouen.'); return; }
+  status.textContent = results.length === 25 ? t('Top 25 results for “{q}”', { q })
+    : results.length ? t(results.length === 1 ? '{n} result for “{q}”' : '{n} results for “{q}”', { n: results.length, q })
+      : t('No results for “{q}”. Try another spelling or a shorter word.', { q });
   if (!results.length) suggest.hidden = false;
   for (const r of results) {
     const li = document.createElement('li');
@@ -159,7 +167,7 @@ function render(query) {
     a.append(title);
     const url = document.createElement('span');
     url.className = 'r-url';
-    url.textContent = r.p.u === './' ? 'Home' : r.p.u.replace(/\.html$/, '').replace(/\/$/, '').replace(/[/-]/g, (c) => (c === '/' ? ' › ' : ' '));
+    url.textContent = r.p.u === './' ? t('Home') : r.p.w || r.p.u.replace(/\.html$/, '').replace(/\/$/, '').replace(/[/-]/g, (c) => (c === '/' ? ' › ' : ' '));
     a.append(url);
     li.append(a);
     const p = document.createElement('p');
@@ -175,7 +183,7 @@ if (input && form) {
     try {
       await load();
     } catch {
-      status.textContent = 'Search could not load. Please reload the page.';
+      status.textContent = t('Search could not load. Please reload the page.');
       return;
     }
     render(q);

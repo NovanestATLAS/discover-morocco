@@ -3,6 +3,7 @@
 //
 // Stay suggestions below are taken from the published destination guides on this site.
 // Do not add travel times or distances here: the Google Maps link computes those live.
+import { t } from './i18n.js';
 import { STYLES, estimate, describe, fmt } from './budget.js';
 
 export const GUIDES = {
@@ -55,7 +56,7 @@ export function decodeState(search) {
       try { label = decodeURIComponent(key.slice(2)); } catch { /* ignore malformed */ }
       label = label.replace(/[\u0000-\u001f]/g, '').trim().slice(0, 60);
       if (label) s.stops.push({ id: 'other', label, nights });
-    } else if (GUIDES[key]) s.stops.push({ id: key, label: GUIDES[key].name, nights });
+    } else if (GUIDES[key]) s.stops.push({ id: key, label: t(GUIDES[key].name), nights });
   }
   return s;
 }
@@ -75,16 +76,16 @@ export function analyse(s) {
   const allocated = s.stops.reduce((t, x) => t + x.nights, 0);
   const diff = s.nights - allocated;
   let status;
-  if (!s.stops.length) status = { kind: 'info', text: 'Add your first stop to start building a route.' };
-  else if (diff === 0) status = { kind: 'ok', text: `All ${s.nights} nights are allocated.` };
-  else if (diff > 0) status = { kind: 'warn', text: `${diff} night${diff > 1 ? 's' : ''} still to allocate.` };
-  else status = { kind: 'warn', text: `${-diff} night${diff < -1 ? 's' : ''} over your trip length.` };
+  if (!s.stops.length) status = { kind: 'info', text: t('Add your first stop to start building a route.') };
+  else if (diff === 0) status = { kind: 'ok', text: t('All {n} nights are allocated.', { n: s.nights }) };
+  else if (diff > 0) status = { kind: 'warn', text: t(diff > 1 ? '{n} nights still to allocate.' : '{n} night still to allocate.', { n: diff }) };
+  else status = { kind: 'warn', text: t(diff < -1 ? '{n} nights over your trip length.' : '{n} night over your trip length.', { n: -diff }) };
   const stopNotes = s.stops.map((x) => {
-    if (x.id === 'other') return { warn: false, text: 'No Discover Morocco guide yet — research this stop separately.' };
+    if (x.id === 'other') return { warn: false, text: t('No Discover Morocco guide yet — research this stop separately.') };
     const g = GUIDES[x.id];
-    if (x.nights < g.min) return { warn: true, text: `Shorter than suggested. ${g.hint}` };
-    if (g.max && x.nights > g.max) return { warn: false, text: `Longer than the guide's suggestion — fine for a slower pace or day trips. ${g.hint}` };
-    return { warn: false, text: g.hint };
+    if (x.nights < g.min) return { warn: true, text: t('Shorter than suggested. {hint}', { hint: t(g.hint) }) };
+    if (g.max && x.nights > g.max) return { warn: false, text: t("Longer than the guide's suggestion — fine for a slower pace or day trips. {hint}", { hint: t(g.hint) }) };
+    return { warn: false, text: t(g.hint) };
   });
   const est = estimate({ days: Math.max(s.nights, 1), people: s.people, style: s.style, customMin: s.customMin, customMax: s.customMax });
   return { allocated, diff, status, stopNotes, est };
@@ -108,8 +109,8 @@ function initUI(rootEl) {
     state = decodeState(loadSaved());
     const id = params.get('add');
     if (GUIDES[id] && !state.stops.some((x) => x.id === id) && state.stops.length < MAX_STOPS) {
-      state.stops.push({ id, label: GUIDES[id].name, nights: GUIDES[id].min });
-      addedFromGuide = GUIDES[id].name;
+      state.stops.push({ id, label: t(GUIDES[id].name), nights: GUIDES[id].min });
+      addedFromGuide = t(GUIDES[id].name);
     }
   } else if (location.search) state = decodeState(location.search);
   else state = decodeState(loadSaved());
@@ -166,7 +167,7 @@ function initUI(rootEl) {
 
       const label = document.createElement('label');
       const lt = document.createElement('span');
-      lt.className = 'visually-hidden'; lt.textContent = `Nights in ${stop.label}`;
+      lt.className = 'visually-hidden'; lt.textContent = t('Nights in {place}', { place: stop.label });
       const input = document.createElement('input');
       Object.assign(input, { type: 'number', min: 1, max: MAX_NIGHTS, step: 1, value: stop.nights, inputMode: 'numeric' });
       input.setAttribute('aria-describedby', hint.id);
@@ -175,15 +176,15 @@ function initUI(rootEl) {
         stop.nights = int(input.value, 1, MAX_NIGHTS, stop.nights);
         persist(); render({ focus: `input[data-index="${i}"]` });
       });
-      label.append(lt, input, document.createTextNode(' nights'));
+      label.append(lt, input, document.createTextNode(` ${t('nights')}`));
       label.className = 'stop-nights';
 
       const actions = document.createElement('div');
       actions.className = 'stop-actions';
       actions.append(
-        btn(`Move ${stop.label} earlier`, '↑', () => { [state.stops[i - 1], state.stops[i]] = [state.stops[i], state.stops[i - 1]]; persist(); render({ focus: [`[data-move-up="${i - 1}"]`, `[data-move-down="${i - 1}"]`] }); }, i === 0),
-        btn(`Move ${stop.label} later`, '↓', () => { [state.stops[i + 1], state.stops[i]] = [state.stops[i], state.stops[i + 1]]; persist(); render({ focus: [`[data-move-down="${i + 1}"]`, `[data-move-up="${i + 1}"]`] }); }, i === state.stops.length - 1),
-        btn(`Remove ${stop.label}`, '✕', () => { state.stops.splice(i, 1); persist(); render({ focus: '#add-place' }); }),
+        btn(t('Move {place} earlier', { place: stop.label }), '↑', () => { [state.stops[i - 1], state.stops[i]] = [state.stops[i], state.stops[i - 1]]; persist(); render({ focus: [`[data-move-up="${i - 1}"]`, `[data-move-down="${i - 1}"]`] }); }, i === 0),
+        btn(t('Move {place} later', { place: stop.label }), '↓', () => { [state.stops[i + 1], state.stops[i]] = [state.stops[i], state.stops[i + 1]]; persist(); render({ focus: [`[data-move-down="${i + 1}"]`, `[data-move-up="${i + 1}"]`] }); }, i === state.stops.length - 1),
+        btn(t('Remove {place}', { place: stop.label }), '✕', () => { state.stops.splice(i, 1); persist(); render({ focus: '#add-place' }); }),
       );
       actions.children[0].dataset.moveUp = i; actions.children[1].dataset.moveDown = i;
       li.append(info, label, actions);
@@ -192,14 +193,14 @@ function initUI(rootEl) {
 
     els.status.textContent = a.status.text;
     els.status.className = 'summary-status ' + a.status.kind;
-    els.allocated.textContent = `${a.allocated} of ${state.nights}`;
+    els.allocated.textContent = t('{a} of {b}', { a: a.allocated, b: state.nights });
     els.stopsCount.textContent = String(state.stops.length);
     if (a.est) {
       els.budget.textContent = a.est.low === a.est.high ? `${fmt(a.est.low)} MAD` : `${fmt(a.est.low)}–${fmt(a.est.high)} MAD`;
-      els.budgetNote.textContent = `${describe(a.est, 'night')}. Uses ${state.style === 'custom' ? 'your own daily amount' : `the “${STYLES[state.style].label}” planning range`} per person, per day, applied to each night. Excludes international flights.`;
+      els.budgetNote.textContent = t('{summary}. Uses {basis} per person, per day, applied to each night. Excludes international flights.', { summary: describe(a.est, 'night'), basis: state.style === 'custom' ? t('your own daily amount') : t('the “{style}” planning range', { style: t(STYLES[state.style].label) }) });
     } else {
       els.budget.textContent = '—';
-      els.budgetNote.textContent = 'Enter your own daily amount per person (MAD) to see a budget.';
+      els.budgetNote.textContent = t('Enter your own daily amount per person (MAD) to see a budget.');
     }
     const url = mapsUrl(state.stops);
     if (url) {
@@ -210,8 +211,8 @@ function initUI(rootEl) {
       els.maps.setAttribute('aria-disabled', 'true'); els.maps.classList.add('is-disabled');
     }
     els.mapsNote.textContent = state.stops.length > MAPS_WAYPOINT_LIMIT + 2
-      ? `Google Maps links support up to ${MAPS_WAYPOINT_LIMIT} stops between start and finish; later middle stops are left out of the map link.`
-      : 'Opens Google Maps with your stops in order. Check travel times and transport options there.';
+      ? t('Google Maps links support up to {n} stops between start and finish; later middle stops are left out of the map link.', { n: MAPS_WAYPOINT_LIMIT })
+      : t('Opens Google Maps with your stops in order. Check travel times and transport options there.');
     els.addBtn.disabled = state.stops.length >= MAX_STOPS;
     for (const sel of [].concat(focus || [])) {
       const el = rootEl.querySelector(sel);
@@ -243,7 +244,7 @@ function initUI(rootEl) {
       state.stops.push({ id, label, nights: 1 });
       els.otherName.value = '';
     } else {
-      state.stops.push({ id, label: GUIDES[id].name, nights: GUIDES[id].min });
+      state.stops.push({ id, label: t(GUIDES[id].name), nights: GUIDES[id].min });
     }
     els.addSelect.value = ''; els.otherWrap.hidden = true;
     persist(); render();
@@ -255,9 +256,9 @@ function initUI(rootEl) {
     persist();
     try {
       await navigator.clipboard.writeText(location.href);
-      els.copyStatus.textContent = 'Link copied. Anyone with the link sees this plan.';
+      els.copyStatus.textContent = t('Link copied. Anyone with the link sees this plan.');
     } catch {
-      els.copyStatus.textContent = 'Copy failed — copy the address from your browser bar instead.';
+      els.copyStatus.textContent = t('Copy failed — copy the address from your browser bar instead.');
     }
   });
   els.print.addEventListener('click', () => window.print());
@@ -265,7 +266,7 @@ function initUI(rootEl) {
     state = decodeState('');
     try { localStorage.removeItem(STORAGE_KEY); } catch { /* ignore */ }
     history.replaceState(null, '', location.pathname);
-    els.copyStatus.textContent = 'Plan cleared.';
+    els.copyStatus.textContent = t('Plan cleared.');
     syncInputs(); render({ focus: '#trip-nights' });
   });
 
@@ -273,6 +274,6 @@ function initUI(rootEl) {
   render();
   if (params.has('add')) {
     persist();
-    if (addedFromGuide) els.copyStatus.textContent = `${addedFromGuide} was added to your plan.`;
+    if (addedFromGuide) els.copyStatus.textContent = t('{place} was added to your plan.', { place: addedFromGuide });
   }
 }

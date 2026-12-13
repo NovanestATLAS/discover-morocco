@@ -5,22 +5,24 @@
   "type": "module",
   "scripts": {
     "serve": "node scripts/serve.mjs",
-    "sync": "node scripts/sync-layout.mjs",
-    "check:layout": "node scripts/sync-layout.mjs --check",
+    "sync": "node scripts/sync-layout.mjs && node scripts/translate-pages.mjs",
+    "check:layout": "node scripts/sync-layout.mjs --check && node scripts/translate-pages.mjs --check",
     "search": "node scripts/build-search.mjs",
     "check:search": "node scripts/build-search.mjs --check",
-    "lint:html": "html-validate \"*.html\" \"destinations/*.html\"",
+    "lint:html": "html-validate \"*.html\" \"destinations/*.html\" \"fr/*.html\" \"fr/destinations/*.html\"",
     "test:unit": "node --test scripts/test/top-places.test.mjs",
     "test:e2e": "playwright test",
     "test:live": "TEST_BASE_URL=https://godiscovermorocco.com/ playwright test",
     "test": "npm run check:layout && npm run check:search && npm run lint:html && npm run test:unit && npm run test:e2e",
     "places": "node scripts/top-places.mjs",
-    "indexnow": "node scripts/indexnow.mjs"
+    "indexnow": "node scripts/indexnow.mjs",
+    "i18n:missing": "node scripts/translate-pages.mjs --missing"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.14.1",
     "@playwright/test": "1.63.0",
-    "html-validate": "9.7.2"
+    "html-validate": "9.7.2",
+    "parse5": "8.1.1"
   },
   "engines": {
     "node": ">=20"

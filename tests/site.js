@@ -13,6 +13,16 @@ export const PAGES = [
   'history.html', 'essentials.html', 'getting-around.html', 'gallery.html', 'in-morocco.html',
 ];
 
+// Language versions (site.config.json "languages"): the same paths under <lang>/, except pages
+// listed in "i18nExclude", which exist in English only.
+export const LANGS = Object.keys(CONFIG.languages || {});
+const EXCLUDED = new Set(CONFIG.i18nExclude || []);
+const fileOf = (p) => (p === '' || p.endsWith('/') ? `${p}index.html` : p);
+export const TRANSLATED = PAGES.filter((p) => !EXCLUDED.has(fileOf(p)));
+export const LANG_PAGES = Object.fromEntries(LANGS.map((l) => [l, TRANSLATED.map((p) => `${l}/${p}`)]));
+export const ALL_PAGES = [...PAGES, ...LANGS.flatMap((l) => LANG_PAGES[l])];
+export const langOf = (p) => LANGS.find((l) => p.startsWith(`${l}/`)) || 'en';
+
 // Remote photos verified by hand (subject checked visually; location from embedded IPTC metadata
 // or an unmistakable landmark). Any other remote image must be verified before it is added.
 // Self-hosted photos live in assets/photos/ and are credited on gallery.html#credits.

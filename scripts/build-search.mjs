@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// Builds search-index.json, the index that search.html searches in the browser.
+// Builds search-index.json (English) and search-index.<lang>.json for each language version: the
+// indexes that search.html searches in the browser.
 // Each public page is split into sections at its <h2> and <h3> headings. A section records the
 // heading's id, or the id of the element the heading opens (<section id="x"><h2>); without one,
 // search.html links to the heading with a text fragment (#:~:text=...).
@@ -12,9 +13,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { listPages } from './sync-layout.mjs';
+import { LANGS, langOf } from './i18n.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const OUT = path.join(ROOT, 'search-index.json');
+const outFile = (lang) => path.join(ROOT, lang === 'en' ? 'search-index.json' : `search-index.${lang}.json`);
 // Navigation, link lists, photo credits and form controls repeat other pages, so they are not indexed.
 const SKIP_TAGS = new Set(['script', 'style', 'svg', 'noscript', 'template', 'figcaption', 'button', 'select', 'textarea', 'nav']);
 const SKIP_CLASSES = ['photo-credit', 'pill-links', 'visually-hidden', 'no-index'];
@@ -86,29 +88,41 @@ export function indexPage(html, url) {
     }
   }
   flush();
+  // Where the page sits, in its own language, shown under each result: the breadcrumb trail without
+  // "Home" (Travel essentials › Getting around), else the main-menu item marked as current.
+  const text = (s) => clean(decode(s.replace(/<[^>]+>/g, '')));
+  const crumbs = [...(html.match(/<nav class="breadcrumbs"[\s\S]*?<\/nav>/i)?.[0] || '').matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)].map((m) => text(m[1]));
+  const menu = html.match(/<a\b(?=[^>]*\bdata-nav=)(?=[^>]*\baria-current=)[^>]*>([\s\S]*?)<\/a>/i);
+  const where = crumbs.slice(1).join(' › ') || (menu ? text(menu[1]) : '');
   // Drop headings with no text of their own (they only introduce the next heading).
-  return { u: url, t: title, d: description, s: sections.filter(([, , text]) => text) };
+  return { u: url, t: title, d: description, ...(where && { w: where }), s: sections.filter(([, , t]) => t) };
 }
 
-export function buildIndex() {
+// URLs are relative to the language's own root (fr/search.html links to "in-morocco.html").
+export function buildIndex(lang = 'en') {
   const pages = [];
-  for (const file of listPages()) {
+  for (const file of listPages().filter((f) => langOf(f) === lang)) {
     const html = fs.readFileSync(path.join(ROOT, file), 'utf8');
     if (/<meta\s+name="robots"\s+content="noindex/i.test(html)) continue;
-    const url = file === 'index.html' ? './' : file.replace(/(^|\/)index\.html$/, '$1');
+    const rel = lang === 'en' ? file : file.slice(lang.length + 1);
+    const url = rel === 'index.html' ? './' : rel.replace(/(^|\/)index\.html$/, '$1');
     pages.push(indexPage(html, url));
   }
   return JSON.stringify({ v: 1, pages }) + '\n';
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const next = buildIndex();
-  const prev = fs.existsSync(OUT) ? fs.readFileSync(OUT, 'utf8') : '';
-  if (process.argv.includes('--check')) {
-    if (next !== prev) { console.error('✖ search-index.json is out of date (run: npm run search)'); process.exitCode = 1; }
-    else console.log('✔ search index is up to date');
-  } else if (next !== prev) {
-    fs.writeFileSync(OUT, next);
-    console.log(`✔ wrote search-index.json (${(next.length / 1024).toFixed(0)} KB)`);
-  } else console.log('✔ search index is up to date');
+  for (const lang of ['en', ...Object.keys(LANGS)]) {
+    const out = outFile(lang);
+    const name = path.basename(out);
+    const next = buildIndex(lang);
+    const prev = fs.existsSync(out) ? fs.readFileSync(out, 'utf8') : '';
+    if (process.argv.includes('--check')) {
+      if (next !== prev) { console.error(`✖ ${name} is out of date (run: npm run search)`); process.exitCode = 1; }
+      else console.log(`✔ ${name} is up to date`);
+    } else if (next !== prev) {
+      fs.writeFileSync(out, next);
+      console.log(`✔ wrote ${name} (${(next.length / 1024).toFixed(0)} KB)`);
+    } else console.log(`✔ ${name} is up to date`);
+  }
 }

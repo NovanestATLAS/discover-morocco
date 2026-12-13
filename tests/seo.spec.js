@@ -1,13 +1,13 @@
 import { test, expect } from '@playwright/test';
 import fs from 'node:fs';
-import { PAGES, SITE } from './site.js';
+import { ALL_PAGES, SITE, CONFIG, langOf } from './site.js';
 
 test.describe('SEO metadata', () => {
   test.beforeEach(({ isMobile }) => test.skip(isMobile, 'markup checks run once'));
 
   test('each page has unique title/description, a correct canonical and social tags', async ({ page }) => {
     const titles = new Set(), descriptions = new Set();
-    for (const p of PAGES) {
+    for (const p of ALL_PAGES) {
       await page.goto(p);
       const title = await page.title();
       const desc = await page.locator('meta[name="description"]').getAttribute('content');
@@ -22,7 +22,9 @@ test.describe('SEO metadata', () => {
         expect(await page.locator(`meta[property="${prop}"]`).getAttribute('content'), `${p} ${prop}`).toBeTruthy();
       }
       await expect(page.locator('h1'), p).toHaveCount(1);
-      await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+      const lang = langOf(p);
+      await expect(page.locator('html')).toHaveAttribute('lang', lang);
+      await expect(page.locator('meta[property="og:locale"]'), p).toHaveAttribute('content', lang === 'en' ? 'en_GB' : CONFIG.languages[lang].locale);
       // Structured data must be valid JSON with a schema.org context.
       for (const raw of await page.locator('script[type="application/ld+json"]').allTextContents()) {
         const data = JSON.parse(raw);
@@ -35,14 +37,14 @@ test.describe('SEO metadata', () => {
         }
       }
     }
-    expect(titles.size).toBe(PAGES.length);
-    expect(descriptions.size).toBe(PAGES.length);
+    expect(titles.size).toBe(ALL_PAGES.length);
+    expect(descriptions.size).toBe(ALL_PAGES.length);
   });
 
   test('sitemap lists exactly the public pages and every entry exists', async ({ request }) => {
     const xml = fs.readFileSync(new URL('../sitemap.xml', import.meta.url), 'utf8');
     const locs = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
-    expect(locs.sort()).toEqual(PAGES.map((p) => SITE + p).sort());
+    expect(locs.sort()).toEqual(ALL_PAGES.map((p) => SITE + p).sort());
     for (const loc of locs) expect((await request.get(loc.replace(SITE, ''))).status(), loc).toBe(200);
   });
 

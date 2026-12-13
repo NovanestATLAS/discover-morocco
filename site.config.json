@@ -1,5 +1,16 @@
 {
   "baseUrl": "https://godiscovermorocco.com/",
   "siteName": "Discover Morocco",
-  "indexNowKey": "1b2afab852eecb3d40b172904c63c32f"
+  "indexNowKey": "1b2afab852eecb3d40b172904c63c32f",
+  "languages": {
+    "fr": {
+      "name": "Français",
+      "label": "Langue :",
+      "locale": "fr_FR"
+    }
+  },
+  "i18nExclude": [
+    "404.html",
+    "gallery.html"
+  ]
 }
