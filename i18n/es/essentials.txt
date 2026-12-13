@@ -138,8 +138,6 @@
 <<< <strong>Cards and cash:</strong> Visa and Mastercard are accepted by most hotels and by some restaurants, shops and petrol stations, and ATMs are widespread. Keep cash for taxis, markets, small cafés and tips.
 >>> <strong>Tarjetas y efectivo:</strong> la mayoría de los hoteles y algunos restaurantes, tiendas y gasolineras aceptan Visa y Mastercard, y los cajeros son habituales. Reserva el efectivo para taxis, mercados, cafés pequeños y propinas.
 
-<<< <strong>Fraud:</strong> credit card fraud and scams are common. Keep your card in sight, and be cautious at ATMs, where aggressive begging is common.
->>> <strong>Fraude:</strong> el fraude con tarjetas y las estafas son frecuentes. Mantén la tarjeta a la vista y ten cuidado en los cajeros, donde es común la mendicidad insistente.
 
 <<< Planning a budget? Try the <a href="./#planner">trip budget estimator</a>.
 >>> ¿Quieres planificar un presupuesto? Prueba el <a href="./#planner">estimador de presupuesto del viaje</a>.
