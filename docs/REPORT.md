@@ -273,3 +273,13 @@ Prices of SIM plans, taxis, transfers or entry tickets; opening hours; named res
 - The Tag Manager container GTM-PZMXH7X6 is no longer loaded, so nothing has to be set up or published in Tag Manager. This replaces the owner item in section 10.
 - The privacy notice (English and French) now says "the site loads Google Analytics 4" instead of naming Tag Manager.
 - Google's automatic "tag detected" check cannot see the tag, because nothing loads before consent. Check in **Realtime** instead: open the site, accept the banner, and the visit appears within a minute. See `docs/INDEXING-AND-ANALYTICS.md`.
+
+## 13. Update: no cookie banner (December 2026)
+
+**Branch:** `claude/no-consent-banner`.
+
+- At the owner's request the consent banner is gone. Google Analytics 4 (G-2FFHK3VT14) now loads on every page view, in English and French, with advertising storage still denied. The footer "Cookie settings" button and its code and styles were removed.
+- The privacy notice (English and French) and the About page now say that analytics is on, with no banner, and how to opt out (Google's opt-out browser add-on, tracking protection or a content blocker, or blocking cookies).
+- Automated browsers (`navigator.webdriver`) do not load the tag, so tests and `npm run test:live` never add fake visits.
+- **Legal risk, for the owner:** without prior consent, analytics cookies are normally not allowed for visitors in the EU and UK (ePrivacy and GDPR). The site has French and Spanish visitors. The earlier banner version is in pull request 7 if it is needed again.
+- Tests: the banner tests were replaced by tests that Google Analytics loads once per page with advertising denied, that no banner or cookie link exists, that automated browsers send nothing, and that the privacy notice matches what the code does.
