@@ -1,0 +1,137 @@
+# destinations/rabat.html — English → es
+
+<<< Rabat travel guide | Discover Morocco
+>>> Guía de viaje de Rabat | Discover Morocco
+
+<<< Rabat travel guide
+>>> Guía de viaje de Rabat
+
+<<< Rabat · Photo: <a href="../gallery.html#hassan-tower-rabat">Petar Milošević, CC BY-SA 4.0</a>
+>>> Rabat · Foto: <a href="../gallery.html#hassan-tower-rabat">Petar Milošević, CC BY-SA 4.0</a>
+
+<<< Rabat was founded in the 12th century by the Almohads. It became a haven for the Barbary corsairs in the 17th century, the administrative centre of the French protectorate from 1912, and Morocco&#x27;s capital at independence in 1956. It is one of the country&#x27;s four imperial cities, and several of its historic sites, including the Kasbah of the Udayas and the Chellah, form a UNESCO World Heritage Site (2012).
+>>> Rabat fue fundada en el siglo XII por los almohades. En el siglo XVII se convirtió en refugio de los corsarios berberiscos, en 1912 en el centro administrativo del protectorado francés y en 1956, con la independencia, en la capital de Marruecos. Es una de las cuatro ciudades imperiales del país, y varios de sus lugares históricos, entre ellos la Kasbah de los Udayas y el Chellah, forman un sitio del Patrimonio Mundial de la UNESCO (2012).
+
+<<< Across the river lies Salé, its twin city, linked to Rabat by tram.
+>>> Al otro lado del río se encuentra Salé, su ciudad gemela, unida a Rabat por tranvía.
+
+<<< Kasbah of the Udayas
+>>> Kasbah de los Udayas
+
+<<< A walled citadel on a hill at the mouth of the Bou Regreg, facing Salé across the river and next to Rabat&#x27;s medina. It is part of the city&#x27;s UNESCO World Heritage Site.
+>>> Una ciudadela amurallada sobre una colina en la desembocadura del Bu Regreg, frente a Salé al otro lado del río y junto a la medina de Rabat. Forma parte del sitio del Patrimonio Mundial de la ciudad.
+
+<<< Hassan Tower
+>>> Torre Hassan
+
+<<< The 44-metre minaret of a mosque that the Almohad caliph Abu Yusuf Yaqub al-Mansur began near the end of the 12th century. It was meant to be the largest minaret in the world; work stopped when he died in 1199, leaving the tower, the beginnings of walls and 348 columns.
+>>> El minarete de 44 metros de una mezquita que el califa almohade Abu Yusuf Yaqub al-Mansur empezó a construir a finales del siglo XII. Iba a ser el minarete más grande del mundo; las obras se detuvieron a su muerte en 1199 y dejaron la torre, el arranque de los muros y 348 columnas.
+
+<<< Mausoleum of Mohammed V
+>>> Mausoleo de Mohamed V
+
+<<< Across from the Hassan Tower, it holds the tombs of King Mohammed V and his two sons, King Hassan II and Prince Abdallah. It is a royal tomb: dress respectfully and follow the instructions given at the entrance.
+>>> Frente a la Torre Hassan, alberga las tumbas del rey Mohamed V y de sus dos hijos, el rey Hasán II y el príncipe Abdalá. Es una tumba real: vístete con respeto y sigue las indicaciones que te den en la entrada.
+
+<<< The Chellah
+>>> El Chellah
+
+<<< A medieval walled necropolis on the south bank of the Bou Regreg. Phoenician traders and then the Roman town of Sala Colonia stood here; from the late 13th century the Marinid sultans used it as their burial ground. It is part of the UNESCO listing.
+>>> Una necrópolis medieval amurallada en la orilla sur del Bu Regreg. Aquí se asentaron comerciantes fenicios y luego la ciudad romana de Sala Colonia; desde finales del siglo XIII los sultanes meriníes la usaron como lugar de enterramiento. Forma parte de la declaración de la UNESCO.
+
+<<< Almohad gates
+>>> Puertas almohades
+
+<<< Rabat&#x27;s Almohad-era ramparts keep monumental gates such as Bab er-Rouah, the “Gate of the Winds”.
+>>> Las murallas almohades de Rabat conservan puertas monumentales como Bab er-Rouah, la «Puerta de los Vientos».
+
+<<< Mohammed VI Museum of Modern and Contemporary Art
+>>> Museo Mohamed VI de Arte Moderno y Contemporáneo
+
+<<< Opened in 2014, the MMVI was the first large museum built in Morocco since independence. It shows modern and contemporary Moroccan and international art, including works by Hassan Hajjaj and Ahmed Yacoubi.
+>>> Inaugurado en 2014, el MMVI fue el primer gran museo construido en Marruecos desde la independencia. Expone arte moderno y contemporáneo marroquí e internacional, con obras de Hassan Hajjaj y Ahmed Yacoubi, entre otros.
+
+<<< Salé
+>>> Salé
+
+<<< Founded in the 11th century on the north bank of the Bou Regreg, Salé keeps a historic medina with many monuments from the Marinid period (13th–15th centuries).
+>>> Fundada en el siglo XI en la orilla norte del Bu Regreg, Salé conserva una medina histórica con numerosos monumentos de la época meriní (siglos XIII–XV).
+
+<<< Royal Theatre of Rabat
+>>> Gran Teatro de Rabat
+
+<<< Designed by Zaha Hadid on the left bank of the Bou Regreg, the theatre opened to the public on 22 April 2026.
+>>> Diseñado por Zaha Hadid en la orilla izquierda del Bu Regreg, el teatro abrió al público el 22 de abril de 2026.
+
+<<< Rabat in pictures
+>>> Rabat en imágenes
+
+<<< Rabat · Photo: <a href="../gallery.html#bab-al-soufara-rabat">Petar Milošević, CC BY-SA 4.0</a>
+>>> Rabat · Foto: <a href="../gallery.html#bab-al-soufara-rabat">Petar Milošević, CC BY-SA 4.0</a>
+
+<<< One full day covers the Kasbah of the Udayas, the medina, the Hassan Tower and the Chellah. Stay two nights to add the MMVI, Salé and a slower pace.
+>>> Un día completo basta para la Kasbah de los Udayas, la medina, la Torre Hassan y el Chellah. Quédate dos noches para añadir el MMVI, Salé y un ritmo más tranquilo.
+
+<<< Getting there and around
+>>> Cómo llegar y moverse
+
+<<< Rabat is on the ONCF rail network, with trains to Casablanca, Meknes, Fes, Marrakech and Tangier. The Al Boraq high-speed service between Tangier and Casablanca stops in Rabat. Rabat–Salé Airport is about 8 km east-northeast of the city. In town, the Rabat–Salé tramway, opened in 2011, links the two cities.
+>>> Rabat está en la red ferroviaria de la ONCF, con trenes a Casablanca, Mequinez, Fez, Marrakech y Tánger. El servicio de alta velocidad Al Boraq entre Tánger y Casablanca para en Rabat. El aeropuerto de Rabat-Salé está a unos 8 km al este-noreste de la ciudad. En la ciudad, el tranvía de Rabat-Salé, inaugurado en 2011, une las dos ciudades.
+
+<<< Explore the medina and the Kasbah on foot, in comfortable shoes. As the capital, Rabat has many government buildings: taking photographs near sensitive political or military sites is illegal, so put the camera away when in doubt, and always ask before photographing people.
+>>> Recorre la medina y la Kasbah a pie, con calzado cómodo. Como capital, Rabat tiene muchos edificios oficiales: fotografiar cerca de lugares políticos o militares sensibles es ilegal, así que guarda la cámara en caso de duda y pide siempre permiso antes de fotografiar a las personas.
+
+<<< Quick answers
+>>> Respuestas rápidas
+
+<<< How many days do you need in Rabat?
+>>> ¿Cuántos días hacen falta en Rabat?
+
+<<< One full day covers the Kasbah of the Udayas, the medina, the Hassan Tower and the Chellah. Two nights let you add the Mohammed VI Museum of Modern and Contemporary Art and Salé.
+>>> Un día completo basta para la Kasbah de los Udayas, la medina, la Torre Hassan y el Chellah. Con dos noches puedes añadir el Museo Mohamed VI de Arte Moderno y Contemporáneo y Salé.
+
+<<< How do you get to Rabat?
+>>> ¿Cómo se llega a Rabat?
+
+<<< By train: Rabat is on the ONCF network, and the Al Boraq high-speed service stops there between Tangier and Casablanca. Rabat–Salé Airport is about 8 km from the city.
+>>> En tren: Rabat está en la red de la ONCF y el servicio de alta velocidad Al Boraq para allí entre Tánger y Casablanca. El aeropuerto de Rabat-Salé está a unos 8 km de la ciudad.
+
+<<< What is Rabat known for?
+>>> ¿Por qué es conocida Rabat?
+
+<<< Rabat has been Morocco&#x27;s capital since independence in 1956. It is known for the Hassan Tower, the Kasbah of the Udayas and the Chellah, which form part of a UNESCO World Heritage Site.
+>>> Rabat es la capital de Marruecos desde la independencia en 1956. Es conocida por la Torre Hassan, la Kasbah de los Udayas y el Chellah, que forman parte de un sitio del Patrimonio Mundial de la UNESCO.
+
+<<< Map
+>>> Mapa
+
+<<< Open Rabat in Google Maps<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Abrir Rabat en Google Maps<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< <a href="../planner.html?add=rabat">Add Rabat to your trip planner</a> to allocate nights and estimate a budget, or compare <a href="../itineraries.html">suggested itineraries</a>.
+>>> <a href="../planner.html?add=rabat">Añade Rabat a tu planificador</a> para repartir las noches y estimar un presupuesto, o compara los <a href="../itineraries.html">itinerarios sugeridos</a>.
+
+<<< Rabat and the Almohads
+>>> Rabat y los almohades
+
+<<< The Marinids and the Chellah
+>>> Los meriníes y el Chellah
+
+<<< Museums to visit
+>>> Museos que visitar
+
+<<< Trains to Rabat
+>>> Trenes a Rabat
+
+<<< <strong>Sources:</strong> Wikipedia articles on Rabat, the Kasbah of the Udayas, the Hassan Tower, the Mausoleum of Mohammed V, the Chellah, Bab er-Rouah, the MMVI, Salé, the Royal Theatre of Rabat, the Rabat–Salé tramway, Rabat–Salé Airport and Al Boraq (checked December 2026); UNESCO World Heritage List; UK government travel advice (photography). Last reviewed: December 2026. Opening hours, access and timetables change; confirm them locally.
+>>> <strong>Fuentes:</strong> artículos de Wikipedia sobre Rabat, la Kasbah de los Udayas, la Torre Hassan, el Mausoleo de Mohamed V, el Chellah, Bab er-Rouah, el MMVI, Salé, el Gran Teatro de Rabat, el tranvía de Rabat-Salé, el aeropuerto de Rabat-Salé y Al Boraq (consultados en diciembre de 2026); Lista del Patrimonio Mundial de la UNESCO; recomendaciones de viaje del Gobierno británico (fotografía). Última revisión: diciembre de 2026. Los horarios, el acceso y los calendarios cambian; confírmalos allí.
+
+<<< Rabat travel guide: the Kasbah of the Udayas, the Hassan Tower, the Chellah and the MMVI art museum, plus trains and trams in Morocco's Atlantic capital.
+>>> Guía de viaje de Rabat: la Kasbah de los Udayas, la Torre Hassan, el Chellah y el museo de arte MMVI, además de los trenes y el tranvía de la capital atlántica de Marruecos.
+
+<<< Morocco's capital, on the Atlantic at the mouth of the Bou Regreg: an unfinished Almohad minaret, a hilltop kasbah, a Marinid necropolis and a national art museum.
+>>> La capital de Marruecos, junto al Atlántico en la desembocadura del Bu Regreg: un minarete almohade inacabado, una kasbah en lo alto de una colina, una necrópolis meriní y un museo nacional de arte.
+
+<<< Rabat has been Morocco's capital since independence in 1956. It is known for the Hassan Tower, the Kasbah of the Udayas and the Chellah, which form part of a UNESCO World Heritage Site.
+>>> Rabat es la capital de Marruecos desde la independencia en 1956. Es conocida por la Torre Hassan, la Kasbah de los Udayas y el Chellah, que forman parte de un sitio del Patrimonio Mundial de la UNESCO.
+

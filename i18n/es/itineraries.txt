@@ -1,0 +1,65 @@
+# itineraries.html — English → es
+
+<<< Morocco itineraries: 3, 7, 10 and 14 days | Discover Morocco
+>>> Itinerarios por Marruecos: 3, 7, 10 y 14 días | Discover Morocco
+
+<<< Morocco itineraries: 3, 7, 10 and 14 days
+>>> Itinerarios por Marruecos: 3, 7, 10 y 14 días
+
+<<< Choose a realistic Morocco route by trip length, from a short city break to a two-week journey through imperial cities, mountains and the Sahara.
+>>> Elige una ruta realista por Marruecos según la duración de tu viaje, desde una escapada urbana hasta un recorrido de dos semanas por ciudades imperiales, montañas y el Sáhara.
+
+<<< Morocco looks compact on a map, but journeys between regions can take longer than expected. Avoid packing too many distant destinations into a short holiday. These routes are starting points; check current transport schedules and seasonal conditions before booking.
+>>> Marruecos parece pequeño en el mapa, pero los trayectos entre regiones pueden ser más largos de lo previsto. Evita meter demasiados destinos lejanos en unas vacaciones cortas. Estas rutas son puntos de partida; consulta los horarios de transporte vigentes y las condiciones de temporada antes de reservar.
+
+<<< 3 days: Marrakech city break
+>>> 3 días: escapada a Marrakech
+
+<<< Stay in Marrakech for all three days. Explore the medina and Jemaa el-Fnaa, visit a palace or garden, then leave time for food, a hammam or a guided cultural walk. This is the best choice if you want to minimise time spent in transit.
+>>> Quédate en Marrakech los tres días. Explora la medina y Jemaa el-Fna, visita un palacio o un jardín y deja tiempo para la comida, un hammam o un paseo cultural guiado. Es la mejor opción si quieres reducir al mínimo el tiempo de traslados.
+
+<<< 7 days: Marrakech, Atlas foothills and Essaouira
+>>> 7 días: Marrakech, estribaciones del Atlas y Esauira
+
+<<< Spend three days in Marrakech, one or two days on a guided Atlas foothills excursion, then travel to Essaouira for two nights. This balances city culture, landscapes and the Atlantic coast without trying to cross the entire country.
+>>> Pasa tres días en Marrakech, uno o dos en una excursión guiada a las estribaciones del Atlas y luego viaja a Esauira para dos noches. Así combinas cultura urbana, paisajes y la costa atlántica sin intentar cruzar todo el país.
+
+<<< 10 days: Imperial cities and the north
+>>> 10 días: ciudades imperiales y el norte
+
+<<< Consider Casablanca or <a href="destinations/rabat.html">Rabat</a> on arrival, continue to <a href="destinations/fes.html">Fes</a> (with a stop in <a href="destinations/meknes.html">Meknes</a>), then <a href="destinations/chefchaouen.html">Chefchaouen</a> and <a href="destinations/tangier.html">Tangier</a>. Allow enough time for the medinas and travel days. This route is a better fit for architecture, history and northern landscapes than for a Sahara visit.
+>>> Valora Casablanca o <a href="destinations/rabat.html">Rabat</a> a la llegada, continúa hacia <a href="destinations/fes.html">Fez</a> (con una parada en <a href="destinations/meknes.html">Mequinez</a>) y luego <a href="destinations/chefchaouen.html">Chefchaouen</a> y <a href="destinations/tangier.html">Tánger</a>. Deja tiempo suficiente para las medinas y los días de viaje. Esta ruta encaja mejor con la arquitectura, la historia y los paisajes del norte que con una visita al Sáhara.
+
+<<< 14 days: Cities and the Sahara
+>>> 14 días: ciudades y el Sáhara
+
+<<< A longer route can connect Marrakech, the Atlas crossing, the Dades or Todra region, Merzouga, Fes and Chefchaouen, with a final departure from the north if flights allow. Keep one or two flexible days for long drives, weather or rest.
+>>> Una ruta más larga puede unir Marrakech, el cruce del Atlas, la región del Dades o del Todra, Merzouga, Fez y Chefchaouen, con salida final desde el norte si los vuelos lo permiten. Reserva uno o dos días flexibles para los trayectos largos, el tiempo o el descanso.
+
+<<< <strong>Make it your own:</strong> use the <a href="planner.html">trip planner</a> to arrange stops, allocate nights, estimate a budget and open your route in Google Maps.
+>>> <strong>Hazla a tu medida:</strong> usa el <a href="planner.html">planificador de viaje</a> para ordenar las etapas, repartir las noches, estimar un presupuesto y abrir tu ruta en Google Maps.
+
+<<< Between stops: see <a href="getting-around.html">getting around Morocco</a> for trains, coaches and taxis, and <a href="destinations/#more-places">more places</a> such as <a href="destinations/ouarzazate.html">Aït Benhaddou and the Todra Gorge</a> or <a href="destinations/high-atlas.html#ouzoud-title">Ouzoud Falls</a> to add to a route. To understand what you are seeing in Fes, Meknes or Marrakech, read the <a href="history.html">history of Morocco</a>.
+>>> Entre etapas: consulta <a href="getting-around.html">cómo moverse por Marruecos</a> para trenes, autocares y taxis, y <a href="destinations/#more-places">más lugares</a> como <a href="destinations/ouarzazate.html">Aït Benhaddou y la garganta del Todra</a> o <a href="destinations/high-atlas.html#ouzoud-title">las cascadas de Ouzoud</a> para añadir a una ruta. Para entender lo que ves en Fez, Mequinez o Marrakech, lee la <a href="history.html">historia de Marruecos</a>.
+
+<<< Route planning principles
+>>> Principios para planificar la ruta
+
+<<< Check arrival and departure airports before choosing the route.
+>>> Comprueba los aeropuertos de llegada y salida antes de elegir la ruta.
+
+<<< Do not treat driving times as guaranteed; mountain roads, stops and traffic affect the journey.
+>>> No des por garantizados los tiempos de conducción; las carreteras de montaña, las paradas y el tráfico afectan al trayecto.
+
+<<< Use trains where they make sense between connected cities; use reputable bus operators or arranged transfers elsewhere.
+>>> Usa el tren cuando tenga sentido entre ciudades conectadas; en otros casos, recurre a compañías de autobús fiables o a traslados concertados.
+
+<<< For desert camps and mountain activities, confirm inclusions, cancellation terms and operator credentials.
+>>> Para los campamentos en el desierto y las actividades de montaña, confirma lo que incluyen, las condiciones de cancelación y las credenciales del operador.
+
+<<< Start with the destination guides: <a href="destinations/marrakech.html">Marrakech</a>, <a href="destinations/fes.html">Fes</a>, <a href="destinations/chefchaouen.html">Chefchaouen</a>, <a href="destinations/essaouira.html">Essaouira</a> and <a href="destinations/merzouga.html">Merzouga</a>.
+>>> Empieza por las guías de destinos: <a href="destinations/marrakech.html">Marrakech</a>, <a href="destinations/fes.html">Fez</a>, <a href="destinations/chefchaouen.html">Chefchaouen</a>, <a href="destinations/essaouira.html">Esauira</a> y <a href="destinations/merzouga.html">Merzouga</a>.
+
+<<< Discover Morocco — independent Morocco travel guide
+>>> Discover Morocco: guía de viaje independiente de Marruecos
+

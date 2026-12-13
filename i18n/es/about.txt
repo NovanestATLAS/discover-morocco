@@ -1,0 +1,35 @@
+# about.html — English → es
+
+<<< About Discover Morocco | Discover Morocco
+>>> Acerca de Discover Morocco | Discover Morocco
+
+<<< About Discover Morocco
+>>> Acerca de Discover Morocco
+
+<<< Discover Morocco is an independent English-language travel guide helping visitors plan thoughtful, practical trips around Morocco.
+>>> Discover Morocco es una guía de viaje independiente que ayuda a los visitantes a planificar viajes prácticos y bien pensados por Marruecos.
+
+<<< Discover Morocco is an independent travel information project for people planning a visit to Morocco. Our aim is to make trip planning clearer through destination guides, route ideas, food explainers, Darija phrases and practical visitor advice.
+>>> Discover Morocco es un proyecto independiente de información de viaje para quienes planean visitar Marruecos. Nuestro objetivo es facilitar la planificación con guías de destinos, ideas de rutas, explicaciones sobre la gastronomía, frases en dariya y consejos prácticos.
+
+<<< Editorial approach
+>>> Enfoque editorial
+
+<<< We aim to publish useful, original and clearly written information. Travel details such as prices, opening hours, transport schedules, access rules and safety conditions can change. Readers should verify time-sensitive information with official operators, venues and current local sources before making bookings.
+>>> Queremos publicar información útil, original y claramente escrita. Los datos de viaje como precios, horarios, calendarios de transporte, normas de acceso y condiciones de seguridad pueden cambiar. Los lectores deben comprobar la información sujeta a cambios con los operadores oficiales, los lugares de visita y fuentes locales actualizadas antes de reservar.
+
+<<< Independence and transparency
+>>> Independencia y transparencia
+
+<<< Discover Morocco is not an official government tourism website and is not affiliated with any Moroccan public authority. In the future, some pages may include affiliate links or sponsored placements. If so, these relationships should be clearly disclosed, and commercial relationships will not guarantee a positive recommendation.
+>>> Discover Morocco no es un sitio web oficial de turismo de ningún gobierno y no está vinculado a ninguna autoridad pública marroquí. En el futuro, algunas páginas podrían incluir enlaces de afiliados o contenidos patrocinados. En ese caso, estas relaciones se indicarán claramente, y ninguna relación comercial garantizará una recomendación positiva.
+
+<<< Contact and corrections
+>>> Contacto y correcciones
+
+<<< We welcome corrections, suggestions and photo credit requests: email <a href="mailto:support@godiscovermorocco.com">support@godiscovermorocco.com</a>. We read every message, but this is not an emergency service: in Morocco, call 190 for the police or 150 for an ambulance or the fire service (see <a href="in-morocco.html#emergency">emergency numbers</a>).
+>>> Agradecemos las correcciones, sugerencias y solicitudes sobre créditos de fotos: escribe a <a href="mailto:support@godiscovermorocco.com">support@godiscovermorocco.com</a>. Leemos todos los mensajes, pero no es un servicio de emergencias: en Marruecos, llama al 190 para la policía o al 150 para una ambulancia o los bomberos (consulta los <a href="in-morocco.html#emergency">números de emergencia</a>).
+
+<<< This site has no advertising trackers. It uses Google Analytics, and its cookies, only if you accept them in the banner shown on your first visit. Read the <a href="privacy.html">privacy notice</a> for details.
+>>> Este sitio no tiene rastreadores publicitarios. Usa Google Analytics, y sus cookies, solo si las aceptas en el banner que aparece en tu primera visita. Lee la <a href="privacy.html">política de privacidad</a> para más detalles.
+
