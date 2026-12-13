@@ -452,7 +452,14 @@ table.data tbody th{color:var(--green)}
   *,*::before,*::after{transition:none!important;animation:none!important}
   .place:hover img{transform:none}
 }
+.print-only{display:none}
+.plan-days-title{font-size:1rem;margin:18px 0 6px}
+.plan-days{margin:0 0 12px;padding-left:1.2em;font-size:.95rem}
+.plan-days li{margin:2px 0}
+.plan-days li.warn{color:#7a3312}
+.stay-guide{margin-top:40px}
 @media print{
+  .print-only{display:block;font-size:10pt;word-break:break-all}
   .top,.site-footer,.skip-link,.no-print,.hero-media,.band::before,.add-stop,.stop-actions,.empty{display:none!important}
   body{background:#fff;font-size:12pt}
   .page-hero{background:none;padding:0 0 12px}

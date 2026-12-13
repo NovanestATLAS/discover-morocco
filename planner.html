@@ -71,8 +71,8 @@
 <p class="lead">Add your stops in order, give each a number of nights and see how the plan compares with our destination guides. Then open the route in Google Maps, share it or print it.</p>
 </div></header>
 <div class="content">
- <noscript><div class="note"><strong>This planner needs JavaScript.</strong> You can still use the <a href="itineraries.html">suggested itineraries</a> and <a href="destinations/">destination guides</a>.</div></noscript>
- <div class="planner-tool" id="route-planner">
+ <noscript><div class="note"><strong>The interactive planner needs JavaScript.</strong> Use the table of suggested stays below with the <a href="itineraries.html">suggested itineraries</a> and <a href="destinations/">destination guides</a>.</div></noscript>
+ <div class="planner-tool" id="route-planner" hidden>
   <section class="panel" aria-labelledby="route-title">
    <h2 id="route-title">1. Your trip</h2>
    <div class="field-row">
@@ -124,6 +124,9 @@
     <dt>Stops</dt><dd id="sum-stops">0</dd>
     <dt>Budget estimate</dt><dd id="sum-budget">—</dd>
    </dl>
+   <div class="tool-actions no-print" id="fix-nights-wrap" hidden><button class="btn ghost small" type="button" id="fix-nights"></button></div>
+   <h3 class="plan-days-title" id="plan-days-title" hidden>Night by night</h3>
+   <ol class="plan-days" id="plan-days" aria-labelledby="plan-days-title"></ol>
    <p class="fineprint" id="sum-budget-note"></p>
    <p class="fineprint">Budget ranges are illustrative planning assumptions, not quotes. Stay suggestions come from our destination guides. Always check current transport schedules and travel times before booking.</p>
    <div class="tool-actions no-print">
@@ -131,14 +134,41 @@
    </div>
    <p class="fineprint no-print" id="maps-note">Opens Google Maps with your stops in order. Check travel times and transport options there, or see which train or coach links two stops in the <a href="routes.html">route finder</a>.</p>
    <div class="tool-actions no-print">
+    <button class="btn ghost small" type="button" id="share-plan" hidden>Share…</button>
     <button class="btn ghost small" type="button" id="copy-link">Copy share link</button>
     <button class="btn ghost small" type="button" id="print-plan">Print plan</button>
     <button class="btn ghost small" type="button" id="reset-plan">Clear plan</button>
    </div>
    <p class="copy-status no-print" id="copy-status" role="status" aria-live="polite"></p>
+   <p class="print-only" id="print-maps"></p>
+   <p class="print-only" id="print-link"></p>
    <p class="fineprint no-print">Your plan is kept in the page address and in this browser only. Nothing is sent to us. See the <a href="privacy.html">privacy notice</a>.</p>
   </section>
  </div>
+
+ <section class="stay-guide no-print" id="stay-guide" aria-labelledby="stay-title">
+  <h2 id="stay-title">How long to stay: what our guides suggest</h2>
+  <p>The planner compares your nights with these suggestions from our destination guides. Without JavaScript, you can use the table to plan by hand.</p>
+  <section class="table-scroll" aria-label="Suggested stays (scrolls sideways on small screens)" tabindex="0"><table class="data">
+   <thead><tr><th scope="col">Place</th><th scope="col">Nights</th><th scope="col">Guide suggestion</th></tr></thead>
+   <tbody>
+    <tr><th scope="row"><a href="destinations/marrakech.html">Marrakech</a></th><td>2–4</td><td>Guide suggests 2–4 days, longer with day trips.</td></tr>
+    <tr><th scope="row"><a href="destinations/fes.html">Fes</a></th><td>2–3</td><td>Guide suggests at least two nights; three for a comfortable pace.</td></tr>
+    <tr><th scope="row"><a href="destinations/chefchaouen.html">Chefchaouen</a></th><td>1–3</td><td>Guide suggests one or two nights, plus one for a mountain walk.</td></tr>
+    <tr><th scope="row"><a href="destinations/essaouira.html">Essaouira</a></th><td>2–3</td><td>Guide suggests two nights for a short break; three for a slower pace.</td></tr>
+    <tr><th scope="row"><a href="destinations/rabat.html">Rabat</a></th><td>1–2</td><td>Guide suggests one or two nights.</td></tr>
+    <tr><th scope="row"><a href="destinations/meknes.html">Meknes &amp; Volubilis</a></th><td>1–2</td><td>Guide suggests one or two nights, with half a day for Volubilis.</td></tr>
+    <tr><th scope="row"><a href="destinations/tangier.html">Tangier &amp; Asilah</a></th><td>1–2</td><td>Guide suggests one or two nights, including Cap Spartel or Asilah.</td></tr>
+    <tr><th scope="row"><a href="destinations/ouarzazate.html">Ouarzazate &amp; Aït Benhaddou</a></th><td>1–2</td><td>Guide suggests one or two nights on the way to the desert.</td></tr>
+    <tr><th scope="row"><a href="destinations/high-atlas.html">Imlil, Toubkal &amp; Ouzoud</a></th><td>2+</td><td>Guide suggests at least two days for the Toubkal climb.</td></tr>
+    <tr><th scope="row"><a href="destinations/merzouga.html">Merzouga &amp; the Sahara</a></th><td>2+</td><td>Guide suggests at least two nights in the region.</td></tr>
+    <tr><th scope="row"><a href="destinations/agadir.html">Agadir &amp; Taghazout</a></th><td>2–5</td><td>Guide suggests two nights for Agadir, more for surfing in Taghazout.</td></tr>
+    <tr><th scope="row"><a href="destinations/al-hoceima.html">Al Hoceima</a></th><td>2–4</td><td>Guide suggests two or three nights, longer for a summer beach break.</td></tr>
+    <tr><th scope="row"><a href="destinations/dakhla.html">Dakhla</a></th><td>3–7</td><td>Guide suggests three or four nights, a week or more for kitesurfing.</td></tr>
+    <tr><th scope="row"><a href="destinations/ski.html">Ifrane &amp; Michlifen (snow)</a></th><td>1–2</td><td>Guide suggests one or two nights, often combined with Fes or Meknes.</td></tr>
+   </tbody>
+  </table></section>
+ </section>
 
  <section class="related no-print" aria-labelledby="ideas-title">
   <h2 id="ideas-title">Need a starting point?</h2>

@@ -67,8 +67,8 @@
 <p class="lead">Ajoutez vos étapes dans l'ordre, attribuez à chacune un nombre de nuits et comparez votre plan avec nos guides des destinations. Ouvrez ensuite l'itinéraire dans Google Maps, partagez-le ou imprimez-le.</p>
 </div></header>
 <div class="content">
- <noscript><div class="note"><strong>Ce planificateur nécessite JavaScript.</strong> Vous pouvez quand même utiliser les <a href="itineraries.html">itinéraires suggérés</a> et les <a href="destinations/">guides des destinations</a>.</div></noscript>
- <div class="planner-tool" id="route-planner">
+ <noscript><div class="note"><strong>Le planificateur interactif a besoin de JavaScript.</strong> Utilisez le tableau des séjours conseillés ci-dessous avec les <a href="itineraries.html">itinéraires suggérés</a> et les <a href="destinations/">guides des destinations</a>.</div></noscript>
+ <div class="planner-tool" id="route-planner" hidden>
   <section class="panel" aria-labelledby="route-title">
    <h2 id="route-title">1. Votre voyage</h2>
    <div class="field-row">
@@ -120,6 +120,9 @@
     <dt>Étapes</dt><dd id="sum-stops">0</dd>
     <dt>Estimation du budget</dt><dd id="sum-budget">—</dd>
    </dl>
+   <div class="tool-actions no-print" id="fix-nights-wrap" hidden><button class="btn ghost small" type="button" id="fix-nights"></button></div>
+   <h3 class="plan-days-title" id="plan-days-title" hidden>Nuit par nuit</h3>
+   <ol class="plan-days" id="plan-days" aria-labelledby="plan-days-title"></ol>
    <p class="fineprint" id="sum-budget-note"></p>
    <p class="fineprint">Les fourchettes de budget sont des hypothèses indicatives, pas des devis. Les durées conseillées viennent de nos guides des destinations. Vérifiez toujours les horaires et les temps de trajet en vigueur avant de réserver.</p>
    <div class="tool-actions no-print">
@@ -127,14 +130,41 @@
    </div>
    <p class="fineprint no-print" id="maps-note">Ouvre Google Maps avec vos étapes dans l’ordre. Vérifiez-y les temps de trajet et les transports, ou voyez quel train ou autocar relie deux étapes dans le <a href="routes.html">calculateur d’itinéraire</a>.</p>
    <div class="tool-actions no-print">
+    <button class="btn ghost small" type="button" id="share-plan" hidden>Partager…</button>
     <button class="btn ghost small" type="button" id="copy-link">Copier le lien de partage</button>
     <button class="btn ghost small" type="button" id="print-plan">Imprimer le plan</button>
     <button class="btn ghost small" type="button" id="reset-plan">Effacer le plan</button>
    </div>
    <p class="copy-status no-print" id="copy-status" role="status" aria-live="polite"></p>
+   <p class="print-only" id="print-maps"></p>
+   <p class="print-only" id="print-link"></p>
    <p class="fineprint no-print">Votre plan est conservé uniquement dans l'adresse de la page et dans ce navigateur. Rien ne nous est envoyé. Voir la <a href="privacy.html">politique de confidentialité</a>.</p>
   </section>
  </div>
+
+ <section class="stay-guide no-print" id="stay-guide" aria-labelledby="stay-title">
+  <h2 id="stay-title">Combien de temps rester&nbsp;: ce que conseillent nos guides</h2>
+  <p>Le planificateur compare vos nuits avec ces suggestions tirées de nos guides des destinations. Sans JavaScript, vous pouvez utiliser le tableau pour planifier à la main.</p>
+  <section class="table-scroll" aria-label="Séjours conseillés (défile horizontalement sur petit écran)" tabindex="0"><table class="data">
+   <thead><tr><th scope="col">Lieu</th><th scope="col">Nuits</th><th scope="col">Conseil du guide</th></tr></thead>
+   <tbody>
+    <tr><th scope="row"><a href="destinations/marrakech.html">Marrakech</a></th><td>2–4</td><td>Le guide conseille 2 à 4 jours, davantage avec des excursions.</td></tr>
+    <tr><th scope="row"><a href="destinations/fes.html">Fès</a></th><td>2–3</td><td>Le guide conseille au moins deux nuits&nbsp;; trois pour un rythme confortable.</td></tr>
+    <tr><th scope="row"><a href="destinations/chefchaouen.html">Chefchaouen</a></th><td>1–3</td><td>Le guide conseille une ou deux nuits, plus une pour une randonnée en montagne.</td></tr>
+    <tr><th scope="row"><a href="destinations/essaouira.html">Essaouira</a></th><td>2–3</td><td>Le guide conseille deux nuits pour une courte escapade&nbsp;; trois pour un rythme plus lent.</td></tr>
+    <tr><th scope="row"><a href="destinations/rabat.html">Rabat</a></th><td>1–2</td><td>Le guide conseille une ou deux nuits.</td></tr>
+    <tr><th scope="row"><a href="destinations/meknes.html">Meknès &amp; Volubilis</a></th><td>1–2</td><td>Le guide conseille une ou deux nuits, avec une demi-journée pour Volubilis.</td></tr>
+    <tr><th scope="row"><a href="destinations/tangier.html">Tanger &amp; Asilah</a></th><td>1–2</td><td>Le guide conseille une ou deux nuits, Cap Spartel ou Asilah compris.</td></tr>
+    <tr><th scope="row"><a href="destinations/ouarzazate.html">Ouarzazate &amp; Aït Benhaddou</a></th><td>1–2</td><td>Le guide conseille une ou deux nuits sur la route du désert.</td></tr>
+    <tr><th scope="row"><a href="destinations/high-atlas.html">Imlil, Toubkal &amp; Ouzoud</a></th><td>2+</td><td>Le guide conseille au moins deux jours pour l'ascension du Toubkal.</td></tr>
+    <tr><th scope="row"><a href="destinations/merzouga.html">Merzouga &amp; le Sahara</a></th><td>2+</td><td>Le guide conseille au moins deux nuits dans la région.</td></tr>
+    <tr><th scope="row"><a href="destinations/agadir.html">Agadir &amp; Taghazout</a></th><td>2–5</td><td>Le guide conseille deux nuits à Agadir, davantage pour surfer à Taghazout.</td></tr>
+    <tr><th scope="row"><a href="destinations/al-hoceima.html">Al Hoceïma</a></th><td>2–4</td><td>Le guide conseille deux ou trois nuits, davantage pour des vacances à la plage en été.</td></tr>
+    <tr><th scope="row"><a href="destinations/dakhla.html">Dakhla</a></th><td>3–7</td><td>Le guide conseille trois ou quatre nuits, une semaine ou plus pour le kitesurf.</td></tr>
+    <tr><th scope="row"><a href="destinations/ski.html">Ifrane &amp; Michlifen (neige)</a></th><td>1–2</td><td>Le guide conseille une ou deux nuits, souvent avec Fès ou Meknès.</td></tr>
+   </tbody>
+  </table></section>
+ </section>
 
  <section class="related no-print" aria-labelledby="ideas-title">
   <h2 id="ideas-title">Besoin d'un point de départ&nbsp;?</h2>

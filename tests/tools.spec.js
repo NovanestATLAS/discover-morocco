@@ -187,6 +187,48 @@ test.describe('trip planner', () => {
     expect(box.x + box.width).toBeLessThanOrEqual(page.viewportSize().width);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   });
+  test('shows a night-by-night schedule that matches the trip length, and can fix a mismatch', async ({ page }) => {
+    await page.fill('#trip-nights', '8'); await page.press('#trip-nights', 'Tab');
+    await addStop(page, 'marrakech'); // 2 nights
+    await addStop(page, 'merzouga'); // 2
+    await addStop(page, 'fes'); // 2
+    const days = page.locator('#plan-days > li');
+    await expect(days).toHaveText(['Nights 1–2: Marrakech', 'Nights 3–4: Merzouga & the Sahara', 'Nights 5–6: Fes', 'Nights 7–8: not planned yet']);
+    await expect(page.locator('#sum-budget')).toHaveText('8,000–13,600 MAD'); // 500–850 MAD × 8 nights × 2 people
+    await page.getByRole('button', { name: 'Set trip length to 6 nights' }).click();
+    await expect(page.locator('#trip-nights')).toHaveValue('6');
+    await expect(page.locator('#plan-status')).toHaveText('All 6 nights are allocated.');
+    await expect(days).toHaveCount(3);
+    await expect(page.locator('#fix-nights-wrap')).toBeHidden();
+    await expect(page.locator('#sum-budget')).toHaveText('6,000–10,200 MAD');
+    await expect(page).toHaveURL(/n=6/);
+    // Too many nights: the schedule marks the nights beyond the trip.
+    await page.locator('#stop-list input[type=number]').first().fill('4');
+    await page.locator('#stop-list input[type=number]').first().press('Tab');
+    await expect(page.locator('#plan-status')).toHaveText('2 nights over your trip length.');
+    await expect(page.getByRole('button', { name: 'Set trip length to 8 nights' })).toBeVisible();
+  });
+
+  test('prints the schedule, the Google Maps route and the plan link', async ({ page }) => {
+    await addStop(page, 'marrakech');
+    await addStop(page, 'essaouira');
+    await page.emulateMedia({ media: 'print' });
+    await expect(page.locator('#print-maps')).toBeVisible();
+    await expect(page.locator('#print-maps')).toContainText('https://www.google.com/maps/dir/?api=1&origin=Marrakech');
+    await expect(page.locator('#print-link')).toContainText('planner.html?n=7');
+    await expect(page.locator('#plan-days')).toBeVisible();
+    await expect(page.locator('.add-stop')).toBeHidden();
+  });
+});
+
+test.describe('trip planner without JavaScript', () => {
+  test.use({ javaScriptEnabled: false });
+  test('hides the interactive controls and offers the suggested stays instead', async ({ page }) => {
+    await page.goto('planner.html');
+    await expect(page.locator('#route-planner')).toBeHidden();
+    await expect(page.locator('#stay-guide table tbody tr')).toHaveCount(14);
+    await expect(page.locator('noscript')).toHaveCount(1);
+  });
 });
 
 test.describe('route finder', () => {
