@@ -528,3 +528,12 @@
 <<< Check times, and whether your train is direct or needs a change, on the <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">ONCF website<span class="visually-hidden"> (opens in a new tab)</span></a>.
 >>> Consulta los horarios, y si tu tren es directo o necesita transbordo, en la <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">web de ONCF<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>.
 
+<<< Casablanca airport ↔ Meknes ↔ Fes
+>>> Aeropuerto de Casablanca ↔ Mequinez ↔ Fez
+
+<<< Train with one change: take the airport train to Casa-Voyageurs, then an ONCF train on the east–west line to Meknes and Fes.
+>>> Tren con un transbordo: tren del aeropuerto hasta Casa-Voyageurs y luego tren de ONCF por la línea este–oeste hasta Mequinez y Fez.
+
+<<< Check times and connections on the <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">ONCF website<span class="visually-hidden"> (opens in a new tab)</span></a>.
+>>> Consulta los horarios y los enlaces en la <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">web de ONCF<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>.
+

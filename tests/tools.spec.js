@@ -402,20 +402,32 @@ test.describe('route finder', () => {
     await expect(page.locator('#itinerary')).not.toContainText('Our route finder does not cover this journey yet.');
   });
 
+  test('Casablanca airport to Meknes or Fes has its own card', async ({ page }) => {
+    await page.goto('routes.html?from=cmn&to=meknes');
+    const result = page.locator('#route-result');
+    await expect(result.locator('h3')).toHaveText('Casablanca airport ↔ Meknes ↔ Fes');
+    await expect(result).toContainText('change at Casa-Voyageurs');
+    await expect(result.locator('a[href="https://www.oncf.ma/"]')).toHaveCount(1);
+    await page.selectOption('#route-to', 'fes');
+    await expect(result.locator('h3')).toHaveText('Casablanca airport ↔ Meknes ↔ Fes');
+    await page.goto('fr/routes.html?from=meknes&to=cmn');
+    await expect(result.locator('h3')).toHaveText('Aéroport de Casablanca ↔ Meknès ↔ Fès');
+  });
+
   test('falls back to the two place cards and a Google Maps link for other pairs', async ({ page }) => {
-    await page.goto('routes.html?from=meknes&to=cmn');
+    await page.goto('routes.html?from=rabat&to=cmn');
     const result = page.locator('#route-result');
     await expect(result).toContainText('Both places are on the ONCF rail network');
-    await expect(result.locator('.city-card h3')).toHaveText(['Meknes', 'Casablanca airport (Mohammed V)']);
+    await expect(result.locator('.city-card h3')).toHaveText(['Rabat', 'Casablanca airport (Mohammed V)']);
     const href = await result.locator('.route-map a').getAttribute('href');
     const u = new URL(href);
     expect(u.origin + u.pathname).toBe('https://www.google.com/maps/dir/');
-    expect(u.searchParams.get('origin')).toBe('Meknes, Morocco');
+    expect(u.searchParams.get('origin')).toBe('Rabat, Morocco');
     expect(u.searchParams.get('destination')).toBe('Mohammed V International Airport, Morocco');
     await page.selectOption('#route-to', 'essaouira');
     await expect(result).toContainText('no ready-made answer for this pair');
-    await expect(result.locator('.city-card h3')).toHaveText(['Meknes', 'Essaouira']);
-    await page.selectOption('#route-to', 'meknes');
+    await expect(result.locator('.city-card h3')).toHaveText(['Rabat', 'Essaouira']);
+    await page.selectOption('#route-to', 'rabat');
     await expect(result).toHaveText('Choose two different places.');
   });
 
@@ -462,7 +474,7 @@ test.describe('route finder', () => {
     await expect(page.locator('#route-result h3')).toHaveText('Fès ↔ Chefchaouen');
     await expect(page.locator('#route-result')).toContainText('Pas besoin de voiture');
     // The rail note comes from a <template>; it is translated and links to ONCF's booking site.
-    await page.goto('fr/routes.html?from=meknes&to=cmn');
+    await page.goto('fr/routes.html?from=rabat&to=cmn');
     await expect(page.locator('#route-result .note').first()).toContainText('prenez le train');
     await expect(page.locator('#route-result a[href="https://www.oncf-voyages.ma/"]')).toHaveCount(1);
   });
