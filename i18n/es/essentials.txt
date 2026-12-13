@@ -1,7 +1,7 @@
 # essentials.html — English → es
 
 <<< Morocco essentials and emergency numbers | Discover Morocco
->>> Información esencial y números de emergencia de Marruecos | Discover Morocco
+>>> Marruecos: lo esencial y números de emergencia | Discover Morocco
 
 <<< Know before you go
 >>> Antes de salir
@@ -268,7 +268,7 @@
 >>> <strong>Riesgos naturales:</strong> en Marruecos hay terremotos (uno muy fuerte en 2023) e incendios forestales en verano. Lee las instrucciones de seguridad de tu hotel.
 
 <<< <strong>Official advice:</strong> check your government's latest travel advice before and during your trip, for example <a class="ext" href="https://www.gov.uk/foreign-travel-advice/morocco" target="_blank" rel="noopener">GOV.UK<span class="visually-hidden"> (opens in a new tab)</span></a> or <a class="ext" href="https://travel.state.gov/" target="_blank" rel="noopener">travel.state.gov<span class="visually-hidden"> (opens in a new tab)</span></a>.
->>> <strong>Recomendaciones oficiales:</strong> consulta las últimas recomendaciones de viaje de tu gobierno antes y durante el viaje, por ejemplo <a class="ext" href="https://www.gov.uk/foreign-travel-advice/morocco" target="_blank" rel="noopener">GOV.UK<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a> o <a class="ext" href="https://travel.state.gov/" target="_blank" rel="noopener">travel.state.gov<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>.
+>>> <strong>Recomendaciones oficiales:</strong> consulta las últimas recomendaciones de viaje de tu gobierno antes y durante el viaje, por ejemplo <a class="ext" href="https://www.gov.uk/foreign-travel-advice/morocco" target="_blank" rel="noopener">GOV.UK<span class="visually-hidden"> (en inglés, se abre en una pestaña nueva)</span></a> o <a class="ext" href="https://travel.state.gov/" target="_blank" rel="noopener">travel.state.gov<span class="visually-hidden"> (en inglés, se abre en una pestaña nueva)</span></a>.
 
 <<< What to pack for Morocco
 >>> Qué llevar a Marruecos
@@ -352,13 +352,13 @@
 >>> <strong>Restaurantes:</strong> consulta <a href="moroccan-food.html#where-to-eat">cómo elegir dónde comer</a>.
 
 <<< UK Foreign, Commonwealth &amp; Development Office, <a class="ext" href="https://www.gov.uk/foreign-travel-advice/morocco" target="_blank" rel="noopener">Morocco travel advice<span class="visually-hidden"> (opens in a new tab)</span></a> (updated 19 August 2026): emergency numbers, entry, money, laws, safety and health.
->>> Ministerio de Asuntos Exteriores, Commonwealth y Desarrollo del Reino Unido, <a class="ext" href="https://www.gov.uk/foreign-travel-advice/morocco" target="_blank" rel="noopener">recomendaciones de viaje para Marruecos<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a> (actualizadas el 19 de agosto de 2026): números de emergencia, entrada, dinero, leyes, seguridad y salud.
+>>> Ministerio de Asuntos Exteriores, Commonwealth y Desarrollo del Reino Unido, <a class="ext" href="https://www.gov.uk/foreign-travel-advice/morocco" target="_blank" rel="noopener">recomendaciones de viaje para Marruecos<span class="visually-hidden"> (en inglés, se abre en una pestaña nueva)</span></a> (actualizadas el 19 de agosto de 2026): números de emergencia, entrada, dinero, leyes, seguridad y salud.
 
 <<< Moroccan National Tourist Office, <a class="ext" href="https://www.visitmorocco.com/en/useful-information" target="_blank" rel="noopener">useful information<span class="visually-hidden"> (opens in a new tab)</span></a>: medical emergency number, currency, communications.
->>> Oficina Nacional Marroquí de Turismo, <a class="ext" href="https://www.visitmorocco.com/en/useful-information" target="_blank" rel="noopener">información útil<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>: número de urgencias médicas, moneda, comunicaciones.
+>>> Oficina Nacional Marroquí de Turismo, <a class="ext" href="https://www.visitmorocco.com/en/useful-information" target="_blank" rel="noopener">información útil<span class="visually-hidden"> (en inglés, se abre en una pestaña nueva)</span></a>: número de urgencias médicas, moneda, comunicaciones.
 
 <<< Plugs and voltage: the International Electrotechnical Commission's World Plugs data for Morocco (types C and E, 220 V, 50 Hz), as cited in Wikipedia's "Mains electricity by country" (December 2026).
->>> Enchufes y voltaje: datos World Plugs de la Comisión Electrotécnica Internacional para Marruecos (tipos C y E, 220 V, 50 Hz), citados en el artículo de Wikipedia «Mains electricity by country» (diciembre de 2026).
+>>> Enchufes y voltaje: datos World Plugs de la Comisión Electrotécnica Internacional para Marruecos (tipos C y E, 220 V, 50 Hz), citados en el artículo de la Wikipedia en inglés «Mains electricity by country» (diciembre de 2026).
 
 <<< Time zone: Wikipedia, "Time in Morocco" (December 2026).
 >>> Huso horario: Wikipedia, «Time in Morocco» (diciembre de 2026).

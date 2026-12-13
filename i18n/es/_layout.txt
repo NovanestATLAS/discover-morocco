@@ -79,7 +79,7 @@
 >>> Historia y monumentos
 
 <<< Morocco in photos
->>> Marruecos en fotos
+>>> Marruecos en fotos (en inglés)
 
 <<< Plan
 >>> Planificar
@@ -115,7 +115,7 @@
 >>> Contacto: support@<wbr>godiscovermorocco.com
 
 <<< Photo credits
->>> Créditos de las fotos
+>>> Créditos de las fotos (en inglés)
 
 <<< © <span data-year>2026</span> Discover Morocco
 >>> © <span data-year>2026</span> Discover Morocco

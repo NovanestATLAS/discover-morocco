@@ -637,7 +637,7 @@
 >>> Míralo<br><em>antes de ir.</em>
 
 <<< Real places, identified and credited. <a href="gallery.html">Open the photo gallery →</a>
->>> Lugares reales, identificados y acreditados. <a href="gallery.html">Abrir la galería de fotos →</a>
+>>> Lugares reales, identificados y acreditados. <a href="gallery.html">Abrir la galería de fotos (en inglés) →</a>
 
 <<< A better way to get ready
 >>> Una mejor forma de prepararse
