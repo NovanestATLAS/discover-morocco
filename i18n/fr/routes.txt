@@ -537,3 +537,9 @@
 <<< Check times and connections on the <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">ONCF website<span class="visually-hidden"> (opens in a new tab)</span></a>.
 >>> Vérifiez les horaires et les correspondances sur le <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">site de l’ONCF<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span></a>.
 
+<<< Casablanca airport ↔ Rabat ↔ Tangier
+>>> Aéroport de Casablanca ↔ Rabat ↔ Tanger
+
+<<< Train with one change: take the airport train to Casa-Voyageurs, then Al Boraq to Rabat-Agdal, Kenitra and Tanger-Ville.
+>>> Train avec une correspondance&nbsp;: train de l’aéroport jusqu’à Casa-Voyageurs, puis Al Boraq jusqu’à Rabat-Agdal, Kénitra et Tanger-Ville.
+

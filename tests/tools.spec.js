@@ -364,6 +364,16 @@ test.describe('trip planner without JavaScript', () => {
   });
 });
 
+// Every pair of railway places now has its own card, so the generic rail note is checked
+// on a copy of the page served without one of them.
+async function serveWithoutCard(page, id) {
+  await page.route(/routes\.html/, async (route) => {
+    const response = await route.fetch();
+    const body = (await response.text()).replace(new RegExp(`<article class="card route-card" id="${id}"[\\s\\S]*?</article>`), '');
+    await route.fulfill({ response, body });
+  });
+}
+
 test.describe('route finder', () => {
   test('shows the written answer for a listed route, in either direction, and keeps it in the address', async ({ page }) => {
     await page.goto('routes.html');
@@ -414,7 +424,24 @@ test.describe('route finder', () => {
     await expect(result.locator('h3')).toHaveText('Aéroport de Casablanca ↔ Meknès ↔ Fès');
   });
 
+  test('Casablanca airport to Rabat or Tangier has its own card, and every railway pair has a card', async ({ page }) => {
+    await page.goto('routes.html?from=cmn&to=tangier');
+    const result = page.locator('#route-result');
+    await expect(result.locator('h3')).toHaveText('Casablanca airport ↔ Rabat ↔ Tangier');
+    await expect(result).toContainText('then Al Boraq to Rabat-Agdal, Kenitra and Tanger-Ville');
+    await page.selectOption('#route-to', 'rabat');
+    await expect(result.locator('h3')).toHaveText('Casablanca airport ↔ Rabat ↔ Tangier');
+    const { rail, pairs } = await page.evaluate(() => ({
+      rail: document.querySelector('#finder').dataset.rail.split(' '),
+      pairs: [...document.querySelectorAll('.route-card[data-pairs]')].flatMap((c) => c.dataset.pairs.split(' ')),
+    }));
+    const covered = new Set(pairs.flatMap((p) => [p, p.split('|').reverse().join('|')]));
+    const missing = rail.flatMap((a, i) => rail.slice(i + 1).map((b) => `${a}|${b}`)).filter((p) => !covered.has(p));
+    expect(missing).toEqual([]);
+  });
+
   test('falls back to the two place cards and a Google Maps link for other pairs', async ({ page }) => {
+    await serveWithoutCard(page, 'airport-rabat');
     await page.goto('routes.html?from=rabat&to=cmn');
     const result = page.locator('#route-result');
     await expect(result).toContainText('Both places are on the ONCF rail network');
@@ -474,6 +501,7 @@ test.describe('route finder', () => {
     await expect(page.locator('#route-result h3')).toHaveText('Fès ↔ Chefchaouen');
     await expect(page.locator('#route-result')).toContainText('Pas besoin de voiture');
     // The rail note comes from a <template>; it is translated and links to ONCF's booking site.
+    await serveWithoutCard(page, 'airport-rabat');
     await page.goto('fr/routes.html?from=rabat&to=cmn');
     await expect(page.locator('#route-result .note').first()).toContainText('prenez le train');
     await expect(page.locator('#route-result a[href="https://www.oncf-voyages.ma/"]')).toHaveCount(1);
