@@ -96,3 +96,38 @@ test.describe('brand and trust', () => {
     await expect(page.locator('#sight-majorelle')).toContainText('Uniquement en ligne');
   });
 });
+
+test.describe('national museums: official hours and prices', () => {
+  const ROWS = { marrakech: 3, fes: 2, rabat: 5, tangier: 4, meknes: 1, agadir: 2 };
+  for (const [g, n] of Object.entries(ROWS)) {
+    test(`${g} lists its national museums from the foundation's own pages`, async ({ page }) => {
+      await page.goto(`destinations/${g}.html`);
+      const section = page.locator('h2#museums');
+      await expect(section).toHaveText('National museums: hours and tickets');
+      await expect(page.locator('h2#museums + p')).toContainText('checked on 13 December 2026');
+      const rows = page.locator('h2#museums ~ .table-scroll').first().locator('tbody tr');
+      await expect(rows).toHaveCount(n);
+      for (let i = 0; i < n; i++) {
+        const row = rows.nth(i);
+        await expect(row.locator('th a')).toHaveAttribute('href', /^https:\/\/fnm\.ma\/museums\/\d+$/);
+        await expect(row.locator('td').nth(0).locator('a[href^="https://www.google.com/maps/search/"]')).toHaveCount(1);
+        await expect(row.locator('td').nth(1)).toContainText(/10 a\.m\.–6 p\.m\./);
+        await expect(row.locator('td').nth(2)).toContainText(/\d|not published/);
+      }
+    });
+  }
+
+  test('Dar Jamaï is described as the National Museum of Music, in English and French', async ({ page }) => {
+    await page.goto('destinations/meknes.html');
+    await expect(page.locator('[data-plan-sights]')).toContainText('National Museum of Music');
+    await expect(page.locator('[data-plan-sights]')).not.toContainText('museum of objects and art');
+    await page.goto('fr/destinations/meknes.html');
+    await expect(page.locator('h2#museums')).toHaveText('Musées nationaux : horaires et billets');
+    await expect(page.locator('[data-plan-sights]')).toContainText('Musée national de la musique');
+  });
+
+  test('Fes says plainly that the Jewish culture museum has no published prices', async ({ page }) => {
+    await page.goto('destinations/fes.html');
+    await expect(page.locator('h2#museums ~ .table-scroll').first()).toContainText('has not published prices yet');
+  });
+});

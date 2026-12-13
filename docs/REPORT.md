@@ -415,3 +415,16 @@ and a Google Maps link that merely searched for the city. That is not a plan.
   2 travellers · Budget", then the budget, the days and what to see at each stop.
 - **Guides.** Place-like sight cards in 13 guides gained an "Open in Google Maps" search link (generic cards such
   as "Beach and wind" or "Artisan quarters" did not), translated into French and Spanish.
+
+## 20. National museums: official hours and prices (December 2026)
+
+- New "National museums: hours and tickets" tables in the Marrakech, Fes, Rabat, Tangier, Meknes and Agadir guides
+  (17 museums), from each museum's page on the National Museums Foundation site (fnm.ma), checked 13 December 2026.
+  Each row links to the official page and to Google Maps, gives the opening days and the published prices in MAD.
+- Where the foundation publishes no price (Museum of Moroccan Jewish Culture, Fes: "prices to come"), the table says so.
+- Dates come from the same pages: Dar Si Said reopened 30 November 2026; Al Batha February 2025; Oudayas museum opened
+  9 January 2023; Dar Jamaï reopened March 2022; Museum of the Reconstruction of Agadir opened 27 February 2025;
+  Museum of Moroccan Football opened March 2024.
+- Meknes: the Dar Jamaï card now describes the National Museum of Music (it no longer was a general museum of objects).
+- Football page: a "For visitors" note on the Museum of Moroccan Football (weekends only).
+- French names follow the foundation's official names; all text is in English, French and Spanish.

@@ -198,3 +198,18 @@
 <<< Open in Google Maps<span class="visually-hidden"> (opens in a new tab)</span>
 >>> Abrir en Google Maps<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
 
+<<< Agadir Art Museum<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Museo de Arte de Agadir<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< Avenue Hassan II, passage Ait Souss. Opened in 2023. <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Agadir+Mus%C3%A9e+d%E2%80%99Art" target="_blank" rel="noopener">Open in Google Maps<span class="visually-hidden"> (opens in a new tab)</span></a>
+>>> Avenida Hassan II, pasaje Ait Souss. Inaugurado en 2023. <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Agadir+Mus%C3%A9e+d%E2%80%99Art" target="_blank" rel="noopener">Abrir en Google Maps<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
+
+<<< Museum of the Reconstruction of Agadir<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Museo de la Reconstrucción de Agadir<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< Former Bank Al-Maghrib building, Avenue Général Kettani. Opened on 27 February 2025, it tells the story of the 1960 earthquake and the city’s rebuilding. <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Mus%C3%A9e+de+la+reconstruction+d%E2%80%99Agadir" target="_blank" rel="noopener">Open in Google Maps<span class="visually-hidden"> (opens in a new tab)</span></a>
+>>> Antiguo edificio de Bank Al-Maghrib, avenida General Kettani. Inaugurado el 27 de febrero de 2025, cuenta el terremoto de 1960 y la reconstrucción de la ciudad. <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Mus%C3%A9e+de+la+reconstruction+d%E2%80%99Agadir" target="_blank" rel="noopener">Abrir en Google Maps<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
+
+<<< Foreigners 50 · Moroccans and foreign residents over 18 20 · Moroccans under 18 10
+>>> Extranjeros 50 · Marroquíes y residentes extranjeros en Marruecos mayores de 18 años 20 · Marroquíes menores de 18 años 10
+
