@@ -1,7 +1,7 @@
 # destinations/high-atlas.html — English → es
 
 <<< Imlil, Toubkal and Ouzoud Falls guide | Discover Morocco
->>> Guía de Imlil, el Toubkal y las cascadas de Ouzoud | Discover Morocco
+>>> Imlil, Toubkal y las cascadas de Ouzoud | Discover Morocco
 
 <<< Imlil, High Atlas · Photo: <a href="../gallery.html#imlil-high-atlas">Mounir Neddi, CC BY-SA 4.0</a>
 >>> Imlil, Alto Atlas · Foto: <a href="../gallery.html#imlil-high-atlas">Mounir Neddi, CC BY-SA 4.0</a>
@@ -100,7 +100,7 @@
 >>> <strong>Fuentes:</strong> artículos de Wikipedia sobre el Toubkal, el Parque Nacional del Toubkal y las cascadas de Ouzoud (consultados en diciembre de 2026); recomendaciones de viaje del Gobierno británico (senderismo en el Atlas, altitud, inundaciones, baño en aguas abiertas, actividades al aire libre). Última revisión: diciembre de 2026. Los horarios, los accesos y los calendarios cambian; confírmalos in situ.
 
 <<< Imlil, Toubkal and Ouzoud Falls guide: walking in the High Atlas, the two-day climb of North Africa's highest peak (4,167 m) and waterfalls near Marrakech.
->>> Guía de Imlil, el Toubkal y las cascadas de Ouzoud: senderismo en el Alto Atlas, la ascensión de dos días a la cima más alta del norte de África (4167 m) y cascadas cerca de Marrakech.
+>>> Imlil, el Toubkal y Ouzoud: senderismo en el Alto Atlas, la subida de dos días a la cima más alta del norte de África (4167 m) y cascadas cerca de Marrakech.
 
 <<< Mountain villages, North Africa's highest summit and a set of waterfalls, all within reach of Marrakech.
 >>> Pueblos de montaña, la cumbre más alta del norte de África y un conjunto de cascadas, todo al alcance de Marrakech.

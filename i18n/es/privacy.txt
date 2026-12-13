@@ -1,0 +1,80 @@
+# privacy.html — English → es
+
+<<< Privacy notice | Discover Morocco
+>>> Aviso de privacidad | Discover Morocco
+
+<<< Privacy notice
+>>> Aviso de privacidad
+
+<<< Discover Morocco is a static information website. It has no accounts, no contact forms and no advertising trackers. It uses Google Analytics to count visits.
+>>> Discover Morocco es un sitio web informativo estático. No tiene cuentas, ni formularios de contacto, ni rastreadores publicitarios. Usa Google Analytics para contar las visitas.
+
+<<< <strong>Last updated:</strong> 12 December 2026
+>>> <strong>Última actualización:</strong> 12 de diciembre de 2026
+
+<<< What we collect
+>>> Qué recopilamos
+
+<<< The site has no server-side code of its own, so nothing you type is sent to us or stored by us. Google Analytics collects usage data for us, as described below.
+>>> El sitio no tiene código propio en el servidor, así que nada de lo que escribes se nos envía ni lo almacenamos nosotros. Google Analytics recopila datos de uso por nosotros, como se describe más abajo.
+
+<<< Google Analytics
+>>> Google Analytics
+
+<<< <strong>What it is:</strong> the site loads Google Analytics 4 whenever you open a page. There is no cookie banner, so Google Analytics is on unless you opt out (see below). It sets cookies whose names start with <code>_ga</code> and records which pages you view, how you arrived (for example from a search engine), your type of device and browser, and your approximate location (country and city).
+>>> <strong>Qué es:</strong> el sitio carga Google Analytics 4 siempre que abres una página. No hay banner de cookies, así que Google Analytics está activo a menos que lo rechaces (consulta más abajo). Instala cookies cuyo nombre empieza por <code>_ga</code> y registra qué páginas ves, cómo llegaste (por ejemplo, desde un buscador), el tipo de dispositivo y de navegador y tu ubicación aproximada (país y ciudad).
+
+<<< <strong>What we do with it:</strong> we look at totals, to see which pages help travellers and what to improve. The site tells Google that advertising cookies and advertising use of this data are not allowed.
+>>> <strong>Qué hacemos con esos datos:</strong> miramos los totales para saber qué páginas ayudan a quienes viajan y qué hay que mejorar. El sitio indica a Google que no se permiten las cookies publicitarias ni el uso publicitario de estos datos.
+
+<<< <strong>Who processes it:</strong> Google, for the retention period set in our Google Analytics account. See <a class="ext" href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">how Google uses information from sites that use its services<span class="visually-hidden"> (opens in a new tab)</span></a>.
+>>> <strong>Quién los trata:</strong> Google, durante el período de conservación configurado en nuestra cuenta de Google Analytics. Consulta <a class="ext" href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">cómo usa Google la información de los sitios que utilizan sus servicios<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>.
+
+<<< <strong>Opting out:</strong> you can stop Google Analytics with Google's <a class="ext" href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">opt-out browser add-on<span class="visually-hidden"> (opens in a new tab)</span></a>, with your browser's tracking protection or a content blocker, or by blocking cookies. The site works the same without it.
+>>> <strong>Cómo rechazarlo:</strong> puedes detener Google Analytics con el <a class="ext" href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">complemento del navegador de inhabilitación de Google<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>, con la protección contra el rastreo de tu navegador o un bloqueador de contenido, o bloqueando las cookies. El sitio funciona igual sin él.
+
+<<< What your browser stores
+>>> Qué guarda tu navegador
+
+<<< <strong>Trip planner:</strong> when you build a route, the plan is written into the page address (so you can bookmark or share it) and saved in your browser's local storage under the name <code>dm-trip-plan</code>, so it is still there when you come back. It never leaves your device unless you share the link yourself. Use <em>Clear plan</em> in the planner, or clear this site's data in your browser, to remove it.
+>>> <strong>Planificador de viaje:</strong> cuando creas una ruta, el plan se escribe en la dirección de la página (para que puedas guardarla en favoritos o compartirla) y se guarda en el almacenamiento local de tu navegador con el nombre <code>dm-trip-plan</code>, de modo que sigue ahí cuando vuelves. Nunca sale de tu dispositivo a menos que compartas tú mismo el enlace. Usa <em>Borrar el plan</em> en el planificador, o borra los datos de este sitio en tu navegador, para eliminarlo.
+
+<<< <strong>Budget estimator:</strong> calculations run entirely in your browser and are not saved.
+>>> <strong>Estimador de presupuesto:</strong> los cálculos se hacen por completo en tu navegador y no se guardan.
+
+<<< Third parties involved in loading pages
+>>> Terceros que intervienen en la carga de las páginas
+
+<<< <strong>Hosting:</strong> pages are served by GitHub Pages. Like any web host, GitHub receives technical request data such as your IP address. See the <a class="ext" href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub privacy statement<span class="visually-hidden"> (opens in a new tab)</span></a>.
+>>> <strong>Alojamiento:</strong> las páginas las sirve GitHub Pages. Como cualquier servidor web, GitHub recibe datos técnicos de la petición, como tu dirección IP. Consulta la <a class="ext" href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">declaración de privacidad de GitHub<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>.
+
+<<< <strong>Photographs:</strong> most photos are hosted on this site. Two photos on the home page load from Unsplash's image server (images.unsplash.com), which receives your IP address and browser details with each image request. See the <a class="ext" href="https://unsplash.com/privacy" target="_blank" rel="noopener">Unsplash privacy policy<span class="visually-hidden"> (opens in a new tab)</span></a>.
+>>> <strong>Fotografías:</strong> la mayoría de las fotos se alojan en este sitio. Dos fotos de la página de inicio se cargan desde el servidor de imágenes de Unsplash (images.unsplash.com), que recibe tu dirección IP y datos de tu navegador con cada petición de imagen. Consulta la <a class="ext" href="https://unsplash.com/privacy" target="_blank" rel="noopener">política de privacidad de Unsplash<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>.
+
+<<< <strong>Fonts</strong> are hosted on this site, so no font service is contacted.
+>>> <strong>Las fuentes</strong> se alojan en este sitio, así que no se contacta con ningún servicio de fuentes.
+
+<<< If you email us
+>>> Si nos escribes un correo
+
+<<< You can write to <a href="mailto:support@godiscovermorocco.com">support@godiscovermorocco.com</a>. Messages to this address are forwarded by the email forwarding service of our domain registrar, Spaceship, to a mailbox hosted by Google, so both process your email address and message to deliver it. We use them only to reply to you and do not add you to any mailing list.
+>>> Puedes escribir a <a href="mailto:support@godiscovermorocco.com">support@godiscovermorocco.com</a>. Los mensajes a esta dirección los reenvía el servicio de reenvío de correo de nuestro registrador de dominios, Spaceship, a un buzón alojado en Google, por lo que ambos tratan tu dirección de correo y tu mensaje para entregarlo. Los usamos solo para responderte y no te añadimos a ninguna lista de correo.
+
+<<< External links
+>>> Enlaces externos
+
+<<< Map links and the planner's route button open Google Maps. Once you follow a link to another website, that website's own terms and privacy policy apply.
+>>> Los enlaces de mapa y el botón de ruta del planificador abren Google Maps. Cuando sigues un enlace a otro sitio web, se aplican los términos y la política de privacidad de ese sitio.
+
+<<< Changes
+>>> Cambios
+
+<<< If advertising, affiliate links or contact forms are ever added, or analytics changes, this notice will be updated before the change goes live. Questions about this notice: <a href="mailto:support@godiscovermorocco.com">support@godiscovermorocco.com</a>.
+>>> Si algún día se añaden publicidad, enlaces de afiliación o formularios de contacto, o cambia el análisis de visitas, este aviso se actualizará antes de que el cambio entre en vigor. Preguntas sobre este aviso: <a href="mailto:support@godiscovermorocco.com">support@godiscovermorocco.com</a>.
+
+<<< How Discover Morocco handles data: Google Analytics visit counts and how to opt out, no ad trackers, what your browser stores and the third parties involved.
+>>> Cómo trata los datos Discover Morocco: Google Analytics y cómo rechazarlo, sin rastreadores publicitarios, qué guarda tu navegador y qué terceros intervienen.
+
+<<< Google Analytics visit counts and how to opt out, no advertising trackers. What your browser stores and which third parties serve content.
+>>> Recuento de visitas con Google Analytics y cómo rechazarlo, sin rastreadores publicitarios. Qué guarda tu navegador y qué terceros sirven contenido.
+
