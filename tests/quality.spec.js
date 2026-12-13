@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { AxeBuilder } from '@axe-core/playwright';
-import { ALL_PAGES, VERIFIED_PHOTOS } from './site.js';
+import { ALL_PAGES } from './site.js';
 
 const ALL = [...ALL_PAGES, '404.html'];
 
@@ -42,8 +42,8 @@ test.describe('performance and security hygiene', () => {
         expect(img.alt, `${p} alt attribute`).not.toBeNull();
         expect(img.w && img.h, `${p} width/height on ${img.src}`).toBeTruthy();
         expect(img.loading === 'lazy' || img.priority === 'high', `${p} lazy or prioritised: ${img.src}`).toBe(true);
-        const remote = img.src.match(/images\.unsplash\.com\/(photo-[\w-]+)/);
-        if (!img.src.startsWith(new URL(page.url()).origin)) expect(remote && VERIFIED_PHOTOS.includes(remote[1]), `${p} unverified image ${img.src}`).toBe(true);
+        // Every photo is hosted on the site: no image is loaded from another server.
+        expect(img.src.startsWith(new URL(page.url()).origin), `${p} remote image ${img.src}`).toBe(true);
       }
     }
   });
@@ -88,7 +88,7 @@ test.describe('performance and security hygiene', () => {
       expect(await page.locator('[style]').count(), `${p} inline styles`).toBe(0);
       const unsafe = await page.$$eval('a[target="_blank"]', (as) => as.filter((a) => !/noopener|noreferrer/.test(a.rel)).map((a) => a.href));
       expect(unsafe, p).toEqual([]);
-      expect(errors.filter((e) => !/images\.unsplash\.com/.test(e)), p).toEqual([]);
+      expect(errors, p).toEqual([]);
     }
   });
 });

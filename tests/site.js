@@ -24,11 +24,4 @@ export const LANG_PAGES = Object.fromEntries(LANGS.map((l) => [l, TRANSLATED.map
 export const ALL_PAGES = [...PAGES, ...LANGS.flatMap((l) => LANG_PAGES[l])];
 export const langOf = (p) => LANGS.find((l) => p.startsWith(`${l}/`)) || 'en';
 
-// Remote photos verified by hand (subject checked visually; location from embedded IPTC metadata
-// or an unmistakable landmark). Any other remote image must be verified before it is added.
-// Self-hosted photos live in assets/photos/ and are credited on gallery.html#credits.
-export const VERIFIED_PHOTOS = [
-  'photo-1489749798305-4fea3ae63d43', // Tamnougalt kasbah and oasis (IPTC: Morocco, Tamnougalt)
-  'photo-1597212618440-806262de4f6b', // Koutoubia minaret, Marrakech, with the High Atlas
-  'photo-1541518763669-27fef04b14ea', // vegetable couscous (dish only, no location claimed)
-];
+// Every photo is self-hosted in assets/photos/ and credited on gallery.html#credits.

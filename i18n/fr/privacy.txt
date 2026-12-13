@@ -78,3 +78,30 @@
 <<< Google Analytics visit counts and how to opt out, no advertising trackers. What your browser stores and which third parties serve content.
 >>> Comptage des visites par Google Analytics et comment le refuser, aucun traceur publicitaire. Ce que conserve votre navigateur et quels tiers fournissent du contenu.
 
+<<< Discover Morocco is a static information website. It has no accounts, no contact forms and no advertising trackers. It uses Google Analytics to count visits, and asks visitors in Europe first.
+>>> Discover Morocco est un site d'information statique. Il n'a ni comptes, ni formulaires de contact, ni traceurs publicitaires. Il utilise Google Analytics pour compter les visites, et demande d'abord l'accord des visiteurs en Europe.
+
+<<< <strong>When it loads:</strong> if your device is set to a European time zone, where EU, UK and similar data-protection rules apply, the site asks you first in a small banner, and Google Analytics loads only if you click <em>Accept analytics</em>. Elsewhere it loads when you open a page. In both cases you can change your choice at any time with <em>Cookie settings</em> at the bottom of every page.
+>>> <strong>Quand il se charge&nbsp;:</strong> si votre appareil est réglé sur un fuseau horaire européen, où s'appliquent les règles de protection des données de l'UE, du Royaume-Uni et équivalentes, le site vous demande d'abord votre accord dans un petit bandeau, et Google Analytics ne se charge que si vous cliquez sur <em>Accepter la mesure d'audience</em>. Ailleurs, il se charge à l'ouverture d'une page. Dans les deux cas, vous pouvez changer d'avis à tout moment avec <em>Paramètres des cookies</em> en bas de chaque page.
+
+<<< <strong>What it is:</strong> Google Analytics 4. Once loaded, it sets cookies whose names start with <code>_ga</code> and records which pages you view, how you arrived (for example from a search engine), your type of device and browser, and your approximate location (country and city).
+>>> <strong>De quoi il s'agit&nbsp;:</strong> Google Analytics 4. Une fois chargé, il dépose des cookies dont le nom commence par <code>_ga</code> et enregistre les pages que vous consultez, la façon dont vous êtes arrivé (par exemple depuis un moteur de recherche), votre type d'appareil et de navigateur, et votre localisation approximative (pays et ville).
+
+<<< <strong>Opting out:</strong> click <em>Cookie settings</em> at the bottom of any page and choose <em>Decline</em>: the site removes its Google Analytics cookies and stops loading it. You can also stop Google Analytics with Google's <a class="ext" href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">opt-out browser add-on<span class="visually-hidden"> (opens in a new tab)</span></a>, with your browser's tracking protection or a content blocker, or by blocking cookies. The site works the same without it.
+>>> <strong>Refuser&nbsp;:</strong> cliquez sur <em>Paramètres des cookies</em> en bas de n'importe quelle page et choisissez <em>Refuser</em>&nbsp;: le site supprime ses cookies Google Analytics et cesse de le charger. Vous pouvez aussi bloquer Google Analytics avec le <a class="ext" href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">module de désactivation de Google pour navigateur<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span></a>, avec la protection contre le pistage de votre navigateur ou un bloqueur de contenu, ou en bloquant les cookies. Le site fonctionne de la même façon sans lui.
+
+<<< <strong>Your cookie choice:</strong> if you answer the analytics banner or use <em>Cookie settings</em>, your answer is saved in your browser&#x27;s local storage under the name <code>dm-analytics-consent</code>, so the site does not ask again. Clear this site&#x27;s data in your browser to be asked again.
+>>> <strong>Votre choix de cookies&nbsp;:</strong> si vous répondez au bandeau de mesure d'audience ou utilisez <em>Paramètres des cookies</em>, votre réponse est enregistrée dans le stockage local de votre navigateur sous le nom <code>dm-analytics-consent</code>, pour que le site ne vous redemande pas. Effacez les données de ce site dans votre navigateur pour que la question vous soit reposée.
+
+<<< <strong>Photographs:</strong> all photos are hosted on this site, so no image service is contacted.
+>>> <strong>Photos&nbsp;:</strong> toutes les photos sont hébergées sur ce site, aucun service d'images n'est donc contacté.
+
+<<< How Discover Morocco handles data: Google Analytics visit counts, the cookie choice for visitors in Europe, no ad trackers, what your browser stores and the third parties involved.
+>>> Comment Discover Morocco traite les données&nbsp;: mesure d'audience Google Analytics, choix des cookies pour les visiteurs en Europe, aucun traceur publicitaire, ce que stocke votre navigateur et les tiers concernés.
+
+<<< Google Analytics visit counts, the cookie choice for visitors in Europe, no advertising trackers. What your browser stores and which third parties serve content.
+>>> Mesure d'audience Google Analytics, choix des cookies pour les visiteurs en Europe, aucun traceur publicitaire. Ce que stocke votre navigateur et quels tiers fournissent du contenu.
+
+<<< How Discover Morocco handles data: Google Analytics visit counts, a cookie choice for visitors in Europe, no ad trackers, and what your browser stores.
+>>> Comment Discover Morocco traite les données : mesure d'audience Google Analytics, choix des cookies en Europe, aucun traceur publicitaire.
+

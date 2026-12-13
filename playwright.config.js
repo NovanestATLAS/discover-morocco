@@ -16,6 +16,9 @@ export default defineConfig({
   use: {
     baseURL: BASE,
     trace: 'off',
+    // A fixed, non-European time zone: the analytics consent banner only shows in European ones
+    // (tests/analytics.spec.js sets a European zone where it needs the banner).
+    timezoneId: 'UTC',
   },
   webServer: LIVE ? undefined : { command: 'node scripts/serve.mjs', url: BASE, reuseExistingServer: !process.env.CI, env: { PORT: String(PORT) } },
   projects: [

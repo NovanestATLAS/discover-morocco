@@ -59,3 +59,40 @@ test.describe('SEO metadata', () => {
     }
   });
 });
+
+test.describe('brand and trust', () => {
+  test('one identity: Discover Morocco, an independent guide that sells no tours', async ({ page }) => {
+    await page.goto('index.html');
+    await expect(page.locator('header.top .brand small')).toHaveText('INDEPENDENT TRAVEL GUIDE');
+    await expect(page.locator('footer .copy')).toContainText('We sell no tours');
+    const site = await page.$$eval('script[type="application/ld+json"]', (els) => els.map((e) => JSON.parse(e.textContent)).find((d) => d['@type'] === 'WebSite'));
+    expect(site.name).toBe('Discover Morocco');
+    // "Go Discover Morocco" is a tour operator's name: the site never claims it.
+    expect(JSON.stringify(site)).not.toMatch(/Go Discover Morocco|English-language/);
+    await page.goto('fr/index.html');
+    await expect(page.locator('header.top .brand small')).toHaveText('GUIDE DE VOYAGE INDÉPENDANT');
+  });
+
+  test('About explains how facts are checked and no longer says English-only', async ({ page }) => {
+    await page.goto('about.html');
+    await expect(page.getByRole('heading', { name: 'How we check facts' })).toBeVisible();
+    await expect(page.locator('main')).toContainText('in English, French and Spanish');
+    await expect(page.locator('main')).not.toContainText('English-language');
+  });
+
+  test('Marrakech sights give a map link, practical details and dated sources', async ({ page }) => {
+    await page.goto('destinations/marrakech.html');
+    const sights = page.locator('#sights ~ .grid .sight');
+    await expect(sights).toHaveCount(7);
+    for (const s of await sights.all()) {
+      await expect(s.locator('a[href^="https://www.google.com/maps/search/"]')).toHaveCount(1);
+      await expect(s.locator('dt', { hasText: 'Time to allow' })).toHaveCount(1);
+    }
+    const majorelle = page.locator('#sight-majorelle');
+    await expect(majorelle).toContainText('170 MAD');
+    await expect(majorelle.locator('a[href="https://tickets.jardinmajorelle.com/"]')).toHaveCount(1);
+    await expect(page.locator('main')).toContainText('checked on 13 December 2026');
+    await page.goto('fr/destinations/marrakech.html');
+    await expect(page.locator('#sight-majorelle')).toContainText('Uniquement en ligne');
+  });
+});

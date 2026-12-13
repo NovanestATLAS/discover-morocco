@@ -1,7 +1,7 @@
 // Site-wide behaviour: accessible mobile menu, language menu, footer year and analytics.
 
-// Google Analytics 4 Measurement ID ('G-…') or a Google Tag Manager container ('GTM-…'). Loaded on
-// every page view, without a consent banner (assets/js/analytics.js). Empty = no analytics.
+// Google Analytics 4 Measurement ID ('G-…') or a Google Tag Manager container ('GTM-…'). Visitors in
+// European time zones are asked first; see assets/js/analytics.js. Empty = no analytics, no banner.
 // Google's hosts are allowed in the Content-Security-Policy in partials/head.html.
 // GA4 is loaded directly; the Tag Manager container GTM-PZMXH7X6 is not loaded (using both, with a
 // GA4 tag in the container, would count every visit twice). See docs/INDEXING-AND-ANALYTICS.md.
@@ -29,7 +29,10 @@ if (menu && nav) {
 
 document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = String(new Date().getFullYear()); });
 
-if (ANALYTICS_ID) import('./analytics.js').then((m) => m.init(ANALYTICS_ID));
+if (ANALYTICS_ID) {
+  const privacy = document.querySelector('a[href$="privacy.html"]')?.getAttribute('href') || 'privacy.html';
+  import('./analytics.js').then((m) => m.init(ANALYTICS_ID, { privacyHref: privacy }));
+}
 
 // Language menu (<details class="langs">): close it on a click elsewhere or with Escape.
 document.addEventListener('click', (e) => {
