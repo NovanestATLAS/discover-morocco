@@ -17,11 +17,8 @@
 
 ### Enforce HTTPS on GitHub Pages
 
-On 13 December 2026, `http://godiscovermorocco.com/` still answered over plain http (status 200)
-instead of redirecting to https. The certificate works for both the apex domain and `www`, so the
-fix is one tick: GitHub → the repository → **Settings → Pages → Enforce HTTPS**. Until then,
-`assets/js/site.js` moves visitors on http to the same page over https (tested in
-`tests/seo.spec.js`), and every page's canonical tag already names the https address.
+Keep **Settings → Pages → Enforce HTTPS** ticked. It was switched on on 13 December 2026; since
+then `http://godiscovermorocco.com/` and every other http address answer 301 to the https page.
 
 ### Google Search Console
 
