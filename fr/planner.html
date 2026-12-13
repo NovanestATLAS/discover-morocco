@@ -64,12 +64,12 @@
 <nav class="breadcrumbs no-print" aria-label="Fil d'Ariane"><ol><li><a href="./">Accueil</a></li><li aria-current="page">Planificateur</li></ol></nav>
 <span class="ey">Planificateur</span>
 <h1>Construisez votre itinéraire au Maroc</h1>
-<p class="lead">Ajoutez vos étapes dans l'ordre, attribuez à chacune un nombre de nuits et comparez votre plan avec nos guides des destinations. Ouvrez ensuite l'itinéraire dans Google Maps, partagez-le ou imprimez-le.</p>
+<p class="lead">Ajoutez vos étapes dans l'ordre et attribuez à chacune un nombre de nuits. Le planificateur en fait un itinéraire jour par jour avec les visites, les trajets et les parcours à pied tirés de nos guides, prêt à partager ou à imprimer.</p>
 </div></header>
 <div class="content">
  <noscript><div class="note"><strong>Le planificateur interactif a besoin de JavaScript.</strong> Utilisez le tableau des séjours conseillés ci-dessous avec les <a href="itineraries.html">itinéraires suggérés</a> et les <a href="destinations/">guides des destinations</a>.</div></noscript>
  <div class="planner-tool" id="route-planner" hidden>
-  <section class="panel" aria-labelledby="route-title">
+  <section class="panel plan-form" aria-labelledby="route-title">
    <h2 id="route-title">1. Votre voyage</h2>
    <div class="field-row">
     <div class="field"><label for="trip-nights">Durée du voyage (nuits)</label><input id="trip-nights" type="number" inputmode="numeric" min="1" max="30" step="1" value="7"></div>
@@ -114,6 +114,7 @@
 
   <section class="panel summary" aria-labelledby="summary-title">
    <h2 id="summary-title">3. Votre plan</h2>
+   <p class="print-only print-head" id="print-head"></p>
    <p class="summary-status" id="plan-status" role="status" aria-live="polite">Ajoutez votre première étape pour commencer à construire un itinéraire.</p>
    <dl>
     <dt>Nuits attribuées</dt><dd id="sum-allocated">0 sur 7</dd>
@@ -121,11 +122,11 @@
     <dt>Estimation du budget</dt><dd id="sum-budget">—</dd>
    </dl>
    <div class="tool-actions no-print" id="fix-nights-wrap" hidden><button class="btn ghost small" type="button" id="fix-nights"></button></div>
-   <h3 class="plan-days-title" id="plan-days-title" hidden>Nuit par nuit</h3>
-   <ol class="plan-days" id="plan-days" aria-labelledby="plan-days-title"></ol>
+   <h3 class="plan-days-title no-print" id="plan-days-title" hidden>Nuit par nuit</h3>
+   <ol class="plan-days no-print" id="plan-days" aria-labelledby="plan-days-title"></ol>
    <p class="fineprint" id="sum-budget-note"></p>
    <p class="fineprint">Les fourchettes de budget sont des hypothèses indicatives, pas des devis. Les durées conseillées viennent de nos guides des destinations. Vérifiez toujours les horaires et les temps de trajet en vigueur avant de réserver.</p>
-   <div class="tool-actions no-print">
+   <div class="tool-actions no-print" id="open-maps-wrap" hidden>
     <a class="btn is-disabled" id="open-maps" aria-disabled="true">Ouvrir l'itinéraire dans Google Maps<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span></a>
    </div>
    <p class="fineprint no-print" id="maps-note">Ouvre Google Maps avec vos étapes dans l’ordre. Vérifiez-y les temps de trajet et les transports, ou voyez quel train ou autocar relie deux étapes dans le <a href="routes.html">calculateur d’itinéraire</a>.</p>
@@ -136,9 +137,15 @@
     <button class="btn ghost small" type="button" id="reset-plan">Effacer le plan</button>
    </div>
    <p class="copy-status no-print" id="copy-status" role="status" aria-live="polite"></p>
+   <p class="fineprint no-print">Votre plan est conservé uniquement dans l'adresse de la page et dans ce navigateur. Rien ne nous est envoyé. Voir la <a href="privacy.html">politique de confidentialité</a>.</p>
+  </section>
+  <section class="panel itinerary" id="itinerary" aria-labelledby="itin-title" hidden>
+   <h2 id="itin-title">4. Votre itinéraire jour par jour</h2>
+   <p class="fineprint">Les visites, les informations pratiques et les trajets viennent de nos guides des destinations et de notre outil d'itinéraires. Quand un guide indique comment regrouper ses visites, les journées suivent ses conseils ; ailleurs, nous listons les visites et vous laissons choisir l'ordre. Vérifiez les horaires d'ouverture et de transport avant de partir.</p>
+   <ol class="itin-days" id="itin-days"></ol>
+   <div class="itin-stops" id="itin-stops"></div>
    <p class="print-only" id="print-maps"></p>
    <p class="print-only" id="print-link"></p>
-   <p class="fineprint no-print">Votre plan est conservé uniquement dans l'adresse de la page et dans ce navigateur. Rien ne nous est envoyé. Voir la <a href="privacy.html">politique de confidentialité</a>.</p>
   </section>
  </div>
 

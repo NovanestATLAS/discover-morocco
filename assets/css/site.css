@@ -466,6 +466,10 @@ table.data tbody th{color:var(--green)}
   body{background:#fff;font-size:12pt}
   .page-hero{background:none;padding:0 0 12px}
   .planner-tool{display:block}
+  .page-hero,.plan-form,.summary-status,.itinerary .fineprint,#summary-title{display:none!important}
+  .itinerary{break-before:auto}
+  .itin-day,.itin-block,.itin-stop li{break-inside:avoid}
+  .print-head{font-size:16pt!important;font-weight:700;margin:0 0 10px}
   .panel{border:0;padding:0;margin-bottom:16px}
   a{color:#000}
   .ext::after{content:''}
@@ -499,3 +503,23 @@ table.data tbody th{color:var(--green)}
 .consent-actions{display:flex;flex-wrap:wrap;gap:10px}
 .linklike{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
 .grid.sights{align-items:start}
+/* Planner: day-by-day itinerary */
+.planner-tool .itinerary{grid-column:1/-1}
+.itin-days{list-style:none;margin:16px 0 0;padding:0}
+.itin-day{border-left:3px solid var(--rust);padding:2px 0 2px 16px;margin:0 0 22px}
+.itin-day.warn{border-left-color:#c77b3c}
+.itin-day h3{margin:0 0 6px;font-size:20px}
+.itin-day p{margin:4px 0}
+.itin-block{margin:10px 0 0}
+.itin-block-title{font-weight:700}
+.itin-sights{margin:6px 0 0;padding-left:18px}
+.itin-sights li{margin:6px 0}
+.itin-detail{display:block;font-size:15px;color:var(--muted)}
+.itin-walk,.itin-guide{font-size:15px}
+.itin-leg{background:var(--sand);border-radius:10px;padding:10px 14px;margin:8px 0}
+.itin-leg .route-facts{margin:4px 0}
+.itin-badge{font-weight:700;font-size:14px}
+.itin-more{font-size:15px;color:var(--muted)}
+.itin-stops{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin-top:8px}
+.itin-stop h3{margin:0 0 6px}
+.card-map{margin:8px 0 0;font-size:15px}

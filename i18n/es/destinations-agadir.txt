@@ -195,3 +195,6 @@
 <<< Blue fishing boats pulled up on the beach at Taghazout
 >>> Barcas de pesca azules varadas en la playa de Taghazout
 
+<<< Open in Google Maps<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Abrir en Google Maps<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+

@@ -120,3 +120,5 @@
 <<< Coming by train, coach or car? <a href="../routes.html?to=ouarzazate">See how to get to Ouarzazate</a>, with or without a car.
 >>> Vous venez en train, en autocar ou en voiture&nbsp;? <a href="../routes.html?to=ouarzazate">Voyez comment rejoindre Ouarzazate</a>, avec ou sans voiture.
 
+
+

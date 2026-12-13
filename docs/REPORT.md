@@ -394,3 +394,24 @@ GDPR, hotlinked photos).
   without credit.
 - **Not done:** fees and hours for the ministry-run monuments (no official source online); the same
   depth for the other city guides; ads.txt (no ads).
+
+## 19. Planner: a real day-by-day plan (December 2026)
+
+Feedback: a printed one-stop plan (3 nights in Marrakech) showed only the form, "Nights 1–3: Marrakech"
+and a Google Maps link that merely searched for the city. That is not a plan.
+
+- **Day-by-day itinerary.** The planner now builds "4. Your day-by-day itinerary": arrival, full days,
+  travel days and departure. It reads the sights from the guide pages themselves (the grid marked
+  `data-plan-sights`), in the page's language, with the guide's own "Time to allow" and "Tickets and hours"
+  lines, so it never says more than the guides do.
+- **Days follow the guides, or say they cannot.** Where a guide says how to group its sights (Marrakech:
+  palaces south of the square one morning, souks and Ben Youssef one afternoon, Majorelle with a booked
+  slot, evenings at Jemaa el-Fnaa), the days follow it, with a Google Maps **walking route** for each part
+  of the day. Elsewhere the day says "choose from the sights listed below; our guide does not split them by day".
+- **Transfers.** Travel days quote the matching route-finder card (best option, where you board, ONCF link)
+  plus a road route link; pairs the route finder does not cover say so.
+- **Google Maps.** The "Open route" button only appears with two or more stops; a single place is not a route.
+- **Print.** The form, page header and status are hidden; the printout starts with "My Morocco trip · 3 nights ·
+  2 travellers · Budget", then the budget, the days and what to see at each stop.
+- **Guides.** Place-like sight cards in 13 guides gained an "Open in Google Maps" search link (generic cards such
+  as "Beach and wind" or "Artisan quarters" did not), translated into French and Spanish.

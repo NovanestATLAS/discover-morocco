@@ -201,3 +201,12 @@
 <<< Suggested stays (scrolls sideways on small screens)
 >>> Estancias recomendadas (se desplaza en horizontal en pantallas pequeñas)
 
+<<< Add your stops in order and give each a number of nights. The planner turns them into a day-by-day itinerary with the sights, transfers and walking routes from our guides, ready to share or print.
+>>> Añade tus etapas en orden y da a cada una un número de noches. El planificador las convierte en un itinerario día a día con los lugares, los trayectos y las rutas a pie de nuestras guías, listo para compartir o imprimir.
+
+<<< 4. Your day-by-day itinerary
+>>> 4. Tu itinerario día a día
+
+<<< Sights, practical details and transfers come from our destination guides and route finder. Where a guide says how to group its sights, the days follow it; elsewhere we list the sights and leave the order to you. Check opening hours and timetables before you go.
+>>> Los lugares, los datos prácticos y los trayectos proceden de nuestras guías de destinos y de nuestro buscador de rutas. Cuando una guía indica cómo agrupar sus lugares, los días siguen su consejo; en los demás casos, listamos los lugares y te dejamos elegir el orden. Comprueba los horarios de apertura y de transporte antes de ir.
+
