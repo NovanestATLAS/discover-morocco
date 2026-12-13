@@ -1,0 +1,404 @@
+# arabic-words.html — English → es
+
+<<< Words from Arabic in English &amp; Spanish | Discover Morocco
+>>> Arabismos en inglés y español | Discover Morocco
+
+<<< Words from Arabic
+>>> Palabras de origen árabe
+
+<<< English and Spanish words that come from Arabic
+>>> Palabras inglesas y españolas que vienen del árabe
+
+<<< Sugar, coffee, zero, algebra, tangerine: you already speak some Arabic. Many of these words reached Europe through al-Andalus and the trade of the western Mediterranean, and several lead straight back to Morocco.
+>>> Azúcar, café, cero, álgebra, aceite: ya habla algo de árabe. Muchas de estas palabras llegaron a Europa a través de al-Ándalus y del comercio del Mediterráneo occidental, y varias llevan directamente a Marruecos.
+
+<<< Zellige, Marrakech Museum · Photo: <a href="gallery.html#zellige-pattern-marrakech">J.Ligero &amp; I.Barrios, CC BY-SA 3.0</a>
+>>> Zellige, Museo de Marrakech · Foto: <a href="gallery.html#zellige-pattern-marrakech">J.Ligero &amp; I.Barrios, CC BY-SA 3.0</a>
+
+<<< Words that lead to Morocco
+>>> Palabras que llevan a Marruecos
+
+<<< In English
+>>> En inglés
+
+<<< In Spanish
+>>> En español
+
+<<< Place names in Spain
+>>> Topónimos en España
+
+<<< Words to use in Morocco
+>>> Palabras para usar en Marruecos
+
+<<< Tangerine
+>>> Tangerine (mandarina)
+
+<<< The fruit is named after <a href="destinations/tangier.html">Tangier</a>: the English word appeared in the early 1840s, from shipments of these oranges from the port of Tangier.
+>>> El nombre inglés de la mandarina viene de <a href="destinations/tangier.html">Tánger</a>: la palabra apareció a principios de la década de 1840, por los cargamentos de estos cítricos enviados desde el puerto de Tánger.
+
+<<< Sugar
+>>> Sugar (azúcar)
+
+<<< From Arabic <em>sukkar</em>. Among the earliest English records are the account books of a Durham abbey, which in 1302 recorded "Zuker Marok", sugar from Morocco.
+>>> Del árabe <em>sukkar</em>, como el español «azúcar». Entre las primeras menciones en Inglaterra están los libros de cuentas de una abadía de Durham, que en 1302 anotaban «Zuker Marok», azúcar de Marruecos.
+
+<<< Azulejo
+>>> Azulejo
+
+<<< The Spanish and Portuguese word for glazed tiles comes from <em>az-zellīj</em>, the same word as Morocco's <em>zellige</em>, the hand-cut tile mosaics you will see in every palace and madrasa.
+>>> La palabra española y portuguesa para los azulejos viene de <em>az-zellīj</em>, la misma palabra que el <em>zellige</em> marroquí, los mosaicos de piezas cortadas a mano que verá en cada palacio y cada madrasa.
+
+<<< Magazine and almacén
+>>> Almacén y magazine
+
+<<< Both come from Arabic <em>makhzan</em>, "storehouse": a shop or warehouse in Spanish, a magazine in English. In Morocco, the word <em>Makhzen</em> is still used for the state.
+>>> Ambas vienen del árabe <em>makhzan</em>, «depósito»: un almacén o tienda en español, una revista en inglés («magazine»). En Marruecos, la palabra <em>Majzén</em> sigue designando al Estado.
+
+<<< Everyday English words from Arabic
+>>> Palabras inglesas corrientes de origen árabe
+
+<<< Most of these words passed through Latin, Spanish, Italian, French or Turkish before reaching English.
+>>> La mayoría pasaron por el latín, el español, el italiano, el francés o el turco antes de llegar al inglés.
+
+<<< English
+>>> Inglés
+
+<<< Arabic
+>>> Árabe
+
+<<< Original meaning
+>>> Significado original
+
+<<< admiral
+>>> admiral
+
+<<< amīr
+>>> amīr
+
+<<< commander
+>>> comandante
+
+<<< alchemy, chemistry
+>>> alchemy, chemistry
+
+<<< al-kīmiyāʾ
+>>> al-kīmiyāʾ
+
+<<< alchemy
+>>> alquimia
+
+<<< alcohol
+>>> alcohol
+
+<<< al-kuḥl
+>>> al-kuḥl
+
+<<< a fine powder (kohl)
+>>> un polvo fino (el kohl)
+
+<<< algebra
+>>> algebra
+
+<<< al-jabr
+>>> al-jabr
+
+<<< restoring, completing; from the title of a 9th-century mathematics book by al-Khwarizmi
+>>> restaurar, completar; del título de un libro de matemáticas de al-Juarismi del siglo IX
+
+<<< arsenal
+>>> arsenal
+
+<<< dār ṣināʿa
+>>> dār ṣināʿa
+
+<<< house of manufacture
+>>> casa de fabricación
+
+<<< coffee
+>>> coffee
+
+<<< qahwa
+>>> qahwa
+
+<<< cotton
+>>> cotton
+
+<<< quṭn
+>>> quṭn
+
+<<< lemon
+>>> lemon
+
+<<< līmūn
+>>> līmūn
+
+<<< magazine
+>>> magazine
+
+<<< makhāzin
+>>> makhāzin
+
+<<< storehouses
+>>> depósitos
+
+<<< mattress
+>>> mattress
+
+<<< maṭraḥ
+>>> maṭraḥ
+
+<<< a large cushion to lie on
+>>> un gran cojín para tumbarse
+
+<<< saffron
+>>> saffron
+
+<<< zaʿfarān
+>>> zaʿfarān
+
+<<< sofa
+>>> sofa
+
+<<< ṣuffa
+>>> ṣuffa
+
+<<< a low platform with cushions
+>>> una tarima baja con cojines
+
+<<< sugar
+>>> sugar
+
+<<< sukkar
+>>> sukkar
+
+<<< syrup, sherbet, sorbet
+>>> syrup, sherbet, sorbet
+
+<<< sharāb
+>>> sharāb
+
+<<< a drink, syrup
+>>> una bebida, un jarabe
+
+<<< tariff
+>>> tariff
+
+<<< taʿrīf
+>>> taʿrīf
+
+<<< notification
+>>> notificación
+
+<<< zero, cipher
+>>> zero, cipher
+
+<<< ṣifr
+>>> ṣifr
+
+<<< zero, empty
+>>> cero, vacío
+
+<<< Spanish: around 4,000 words from Arabic
+>>> El español: unas 4.000 palabras de origen árabe
+
+<<< After almost eight centuries of al-Andalus (711–1492), Spanish counts some four thousand words of Arabic origin, about 8% of its dictionary. Many begin with <em>a-</em> or <em>al-</em>, from the Arabic article <em>al</em>.
+>>> Tras casi ocho siglos de al-Ándalus (711-1492), el español cuenta con unas cuatro mil palabras de origen árabe, cerca del 8 % de su diccionario. Muchas empiezan por <em>a-</em> o <em>al-</em>, del artículo árabe <em>al</em>.
+
+<<< Spanish
+>>> Español
+
+<<< Meaning
+>>> Significado
+
+<<< aceite, aceituna
+>>> aceite, aceituna
+
+<<< oil, olive
+>>> aceite, aceituna
+
+<<< <em>az-zayt</em>, <em>az-zaytūn</em>
+>>> <em>az-zayt</em>, <em>az-zaytūn</em>
+
+<<< ajedrez
+>>> ajedrez
+
+<<< chess
+>>> ajedrez
+
+<<< ash-shaṭranj
+>>> ash-shaṭranj
+
+<<< albañil
+>>> albañil
+
+<<< builder
+>>> albañil
+
+<<< <em>al-bannī</em> (Andalusi Arabic)
+>>> <em>al-bannī</em> (árabe andalusí)
+
+<<< alcalde
+>>> alcalde
+
+<<< mayor
+>>> alcalde
+
+<<< <em>al-qāḍī</em>, the judge
+>>> <em>al-qāḍī</em>, el juez
+
+<<< alfombra
+>>> alfombra
+
+<<< carpet
+>>> alfombra
+
+<<< <em>al-ḥumra</em> or <em>al-jumra</em>
+>>> <em>al-ḥumra</em> o <em>al-jumra</em>
+
+<<< algodón
+>>> algodón
+
+<<< al-quṭn
+>>> al-quṭn
+
+<<< almacén
+>>> almacén
+
+<<< warehouse, shop
+>>> almacén, tienda
+
+<<< al-makhzan
+>>> al-makhzan
+
+<<< almohada
+>>> almohada
+
+<<< pillow
+>>> almohada
+
+<<< al-mikhadda
+>>> al-mikhadda
+
+<<< arroz
+>>> arroz
+
+<<< rice
+>>> arroz
+
+<<< ar-ruzz
+>>> ar-ruzz
+
+<<< azúcar
+>>> azúcar
+
+<<< as-sukkar
+>>> as-sukkar
+
+<<< azulejo
+>>> azulejo
+
+<<< glazed tile
+>>> azulejo
+
+<<< az-zellīj
+>>> az-zellīj
+
+<<< hasta
+>>> hasta
+
+<<< until
+>>> hasta
+
+<<< ḥattā
+>>> ḥattā
+
+<<< naranja
+>>> naranja
+
+<<< orange
+>>> naranja
+
+<<< nāranj
+>>> nāranj
+
+<<< ojalá
+>>> ojalá
+
+<<< I hope so
+>>> ojalá
+
+<<< <em>law shāʾ Allāh</em>, if God wills
+>>> <em>law shāʾ Allāh</em>, si Dios quiere
+
+<<< tarea
+>>> tarea
+
+<<< task
+>>> tarea
+
+<<< ṭarīḥa
+>>> ṭarīḥa
+
+<<< taza
+>>> taza
+
+<<< cup
+>>> taza
+
+<<< ṭāsa
+>>> ṭāsa
+
+<<< zumo
+>>> zumo
+
+<<< fruit juice
+>>> zumo
+
+<<< zūm
+>>> zūm
+
+<<< Gibraltar
+>>> Gibraltar
+
+<<< <em>Jabal Ṭāriq</em>, "the mountain of Tariq", after Tariq ibn Ziyad, who crossed from Morocco in 711.
+>>> <em>Jabal Ṭāriq</em>, «la montaña de Tariq», por Tariq ibn Ziyad, que cruzó desde Marruecos en 711.
+
+<<< Guadalquivir
+>>> Guadalquivir
+
+<<< <em>al-wādī al-kabīr</em>, "the great river", Andalusia's river through Córdoba and Seville.
+>>> <em>al-wādī al-kabīr</em>, «el río grande», el río andaluz que pasa por Córdoba y Sevilla.
+
+<<< Algeciras
+>>> Algeciras
+
+<<< <em>al-jazīra al-khaḍrāʾ</em>, "the green island", the port facing Morocco across the Strait.
+>>> <em>al-jazīra al-khaḍrāʾ</em>, «la isla verde», el puerto frente a Marruecos al otro lado del Estrecho.
+
+<<< Trafalgar
+>>> Trafalgar
+
+<<< <em>ṭaraf al-gharb</em>, "the cape of the west".
+>>> <em>ṭaraf al-gharb</em>, «el cabo del oeste».
+
+<<< Moroccans speak Darija, Moroccan Arabic, as well as Amazigh, and many also speak French and Spanish. For a few words that will make people smile, see the <a href="in-morocco.html#words">Darija words in our pocket guide</a>.
+>>> Los marroquíes hablan darija, el árabe marroquí, además de amazigh, y muchos hablan también francés y español. Para unas cuantas palabras que harán sonreír a la gente, vea las <a href="in-morocco.html#words">palabras en darija de nuestra guía de bolsillo</a>.
+
+<<< Wikipedia, "List of English words of Arabic origin" (with its alphabetical sublists) and "Influence of Arabic on Spanish" (checked December 2026), which draw on etymological dictionaries and the dictionary of the Real Academia Española.
+>>> Wikipedia en inglés, «List of English words of Arabic origin» (con sus sublistas alfabéticas) e «Influence of Arabic on Spanish» (consultados en diciembre de 2026), que se basan en diccionarios etimológicos y en el diccionario de la Real Academia Española.
+
+<<< Sugar, coffee, zero, algebra and tangerine: everyday English and Spanish words that come from Arabic, several of them straight from Morocco, with their origins.
+>>> Azúcar, café, cero, álgebra, aceite: palabras inglesas y españolas corrientes que vienen del árabe, varias de ellas directamente de Marruecos, con su origen.
+
+<<< Sugar, coffee, zero, algebra, tangerine: words from Arabic, and the ones that lead back to Morocco.
+>>> Azúcar, café, cero, álgebra: palabras de origen árabe, y las que llevan a Marruecos.
+
+<<< Geometric zellige tilework pattern in the Marrakech Museum
+>>> Motivo geométrico de zellige en el Museo de Marrakech
+
+<<< English words from Arabic (scrolls sideways on small screens)
+>>> Palabras inglesas de origen árabe (se desplaza en horizontal en pantallas pequeñas)
+
+<<< Spanish words from Arabic (scrolls sideways on small screens)
+>>> Palabras españolas de origen árabe (se desplaza en horizontal en pantallas pequeñas)
+

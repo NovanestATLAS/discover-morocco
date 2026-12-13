@@ -1,0 +1,131 @@
+# economy.html — English → es
+
+<<< Morocco&#x27;s economy: ports, cars and solar | Discover Morocco
+>>> La economía de Marruecos hoy | Discover Morocco
+
+<<< Morocco's economy
+>>> La economía de Marruecos
+
+<<< Phosphates, Africa's biggest port, car factories, one of the world's largest solar complexes and Africa's first high-speed train: a short guide to how Morocco works today, and what you will see of it on your trip.
+>>> Fosfatos, el mayor puerto de África, fábricas de coches, uno de los mayores complejos solares del mundo y el primer tren de alta velocidad de África: una breve guía de cómo funciona hoy Marruecos y de lo que verá de ello en su viaje.
+
+<<< Noor solar complex, Ouarzazate · Photo: <a href="gallery.html#noor-ouarzazate">Richard Allaway, CC BY 2.0</a>
+>>> Complejo solar Noor, Uarzazate · Foto: <a href="gallery.html#noor-ouarzazate">Richard Allaway, CC BY 2.0</a>
+
+<<< Key figures
+>>> Cifras clave
+
+<<< Phosphates
+>>> Fosfatos
+
+<<< Cars and industry
+>>> Coches e industria
+
+<<< Tanger Med
+>>> Tanger Med
+
+<<< Solar energy
+>>> Energía solar
+
+<<< High-speed rail
+>>> Alta velocidad
+
+<<< What visitors see
+>>> Lo que ven los visitantes
+
+<<< Figure
+>>> Indicador
+
+<<< Value
+>>> Valor
+
+<<< Size
+>>> Tamaño
+
+<<< The fifth-largest economy in Africa by GDP.
+>>> La quinta economía de África por PIB.
+
+<<< Growth
+>>> Crecimiento
+
+<<< About 4.9% in 2025, according to the IMF's estimate.
+>>> Alrededor del 4,9 % en 2025, según la estimación del FMI.
+
+<<< Structure
+>>> Estructura
+
+<<< Services make up just over half of GDP; industry, mining and construction about a quarter; agriculture about a tenth.
+>>> Los servicios suponen algo más de la mitad del PIB; la industria, la minería y la construcción, alrededor de una cuarta parte; la agricultura, cerca de una décima parte.
+
+<<< OCP, the state phosphate group, has access to more than 70% of the world's phosphate rock reserves.
+>>> OCP, el grupo público de fosfatos, tiene acceso a más del 70 % de las reservas mundiales de roca fosfática.
+
+<<< Cars
+>>> Coches
+
+<<< Africa's leading car manufacturer; cars are the country's leading export sector.
+>>> Primer fabricante de coches de África; el automóvil es el primer sector exportador del país.
+
+<<< The Moroccan dirham (MAD).
+>>> El dírham marroquí (MAD).
+
+<<< Phosphates: feeding the world's farms
+>>> Fosfatos: abono para los campos de todo el mundo
+
+<<< Phosphate rock is the raw material of fertiliser, and Morocco holds most of the world's reserves. The Office Chérifien des Phosphates, now the <strong>OCP Group</strong>, was founded in 1920 and began mining at Khouribga in 1921. It has since become the world's largest producer of phosphate and phosphate-based products, with chemical plants at Safi and Jorf Lasfar, and revenues of US$9.76 billion in 2024. The group also founded the Mohammed VI Polytechnic University in Benguerir, inaugurated in 2017.
+>>> La roca fosfática es la materia prima de los abonos, y Marruecos tiene la mayor parte de las reservas mundiales. La Office Chérifien des Phosphates, hoy <strong>Grupo OCP</strong>, se fundó en 1920 y empezó a extraer en Khouribga en 1921. Se ha convertido en el mayor productor mundial de fosfato y derivados, con plantas químicas en Safi y Jorf Lasfar e ingresos de 9.760 millones de dólares en 2024. El grupo fundó también la Universidad Politécnica Mohammed VI de Benguerir, inaugurada en 2017.
+
+<<< Morocco is Africa's leading car manufacturer, and cars are its leading export sector. The SOMACA plant in Casablanca has built cars since 1959; Renault opened a large plant at Melloussa, near Tangier, in 2012, half an hour from the port of Tanger Med; PSA (now part of Stellantis) opened a plant at Kenitra in 2019; and the Chinese maker BYD is setting up in Morocco as a gateway to Europe and Africa. Aeronautics, textiles, food processing and fishing are other important industries.
+>>> Marruecos es el primer fabricante de coches de África, y el automóvil es su primer sector exportador. La planta de SOMACA en Casablanca fabrica coches desde 1959; Renault abrió en 2012 una gran planta en Melloussa, cerca de Tánger, a media hora del puerto de Tanger Med; PSA (hoy parte de Stellantis) abrió una planta en Kenitra en 2019; y el fabricante chino BYD se instala en Marruecos como puerta de Europa y África. La aeronáutica, el textil, la industria alimentaria y la pesca son otras industrias importantes.
+
+<<< Tanger Med: Africa's largest port
+>>> Tanger Med, el mayor puerto de África
+
+<<< Built on the Strait of Gibraltar, 45 km from Tangier and only 15 km from Spain, <strong>Tanger Med</strong> is the largest port in Africa and on the Mediterranean, with a capacity of about 11 million containers. Around it, an industrial zone hosts some 1,100 companies in the car, aeronautics, food and textile industries. The port also serves passengers and trucks crossing the Strait between Morocco and Europe.
+>>> Construido en el estrecho de Gibraltar, a 45 km de Tánger y a solo 15 km de España, <strong>Tanger Med</strong> es el mayor puerto de África y del Mediterráneo, con una capacidad de unos 11 millones de contenedores. A su alrededor, una zona industrial reúne a unas 1.100 empresas del automóvil, la aeronáutica, la alimentación y el textil. El puerto atiende también a los pasajeros y camiones que cruzan el Estrecho entre Marruecos y Europa.
+
+<<< <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Tanger+Med+port" target="_blank" rel="noopener">Tanger Med on the map<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="destinations/tangier.html">Tangier guide</a>
+>>> <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Tanger+Med+port" target="_blank" rel="noopener">Tanger Med en el mapa<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a> · <a href="destinations/tangier.html">Guía de Tánger</a>
+
+<<< Solar energy: the Noor complex
+>>> Energía solar: el complejo Noor
+
+<<< Morocco imports most of its energy, so it has invested heavily in renewables. The <strong>Noor</strong> complex ("light" in Arabic), 10 km from Ouarzazate, is the world's largest concentrated solar power plant at 510 MW, with about two million mirrors over more than 3,000 hectares. Noor I was connected to the grid on 5 February 2016, and the plants store the sun's heat in molten salt to keep producing electricity after dark.
+>>> Marruecos importa la mayor parte de su energía, por lo que ha invertido mucho en renovables. El complejo <strong>Noor</strong> («luz» en árabe), a 10 km de Uarzazate, es la mayor central termosolar del mundo, con 510 MW y unos dos millones de espejos en más de 3.000 hectáreas. Noor I se conectó a la red el 5 de febrero de 2016, y las centrales almacenan el calor del sol en sales fundidas para seguir produciendo electricidad de noche.
+
+<<< Visiting the area? See our <a href="destinations/ouarzazate.html">Ouarzazate and Aït Benhaddou guide</a>. <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Noor+Ouarzazate+Solar+Complex" target="_blank" rel="noopener">Noor on the map<span class="visually-hidden"> (opens in a new tab)</span></a>
+>>> ¿Visita la zona? Consulte nuestra <a href="destinations/ouarzazate.html">guía de Uarzazate y Aït Benhaddou</a>. <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Noor+Ouarzazate+Solar+Complex" target="_blank" rel="noopener">Noor en el mapa<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
+
+<<< Al Boraq: Africa's first high-speed train
+>>> Al Boraq, el primer tren de alta velocidad de África
+
+<<< <strong>Al Boraq</strong>, named by King Mohammed VI, opened on 15 November 2018 between Tangier and Casablanca: 323 km, with trains reaching 320 km/h on the new line between Tangier and Kenitra. It cut the journey from 4 hours 45 minutes to about 2 hours 10 minutes, and it is the first part of a planned 1,500 km high-speed network, with new tracks planned towards Marrakech.
+>>> <strong>Al Boraq</strong>, bautizado por el rey Mohammed VI, se inauguró el 15 de noviembre de 2018 entre Tánger y Casablanca: 323 km, con trenes a 320 km/h en la nueva línea entre Tánger y Kenitra. Redujo el viaje de 4 h 45 min a unas 2 h 10 min, y es la primera parte de una red de alta velocidad prevista de 1.500 km, con nuevas vías previstas hacia Marrakech.
+
+<<< Taking the train? See <a href="getting-around.html#trains">trains in our Getting around guide</a> and the <a href="routes.html">route finder</a>.
+>>> ¿Va a tomar el tren? Consulte <a href="getting-around.html#trains">los trenes en nuestra guía Cómo moverse</a> y el <a href="routes.html">buscador de rutas</a>.
+
+<<< <strong>Fast connections:</strong> the high-speed train between Tangier, Rabat and Casablanca, and motorways between the main cities.
+>>> <strong>Conexiones rápidas:</strong> el tren de alta velocidad entre Tánger, Rabat y Casablanca, y autopistas entre las principales ciudades.
+
+<<< <strong>The Strait of Gibraltar:</strong> Tanger Med links Morocco to Europe, 15 km away.
+>>> <strong>El estrecho de Gibraltar:</strong> Tanger Med une Marruecos con Europa, a 15 km.
+
+<<< <strong>Craftsmanship:</strong> carpets, leather, ceramics and metalwork are still made by hand in the medinas; see our <a href="moroccan-food.html">food and culture guide</a>.
+>>> <strong>Artesanía:</strong> alfombras, cuero, cerámica y metal se siguen trabajando a mano en las medinas; vea nuestra <a href="moroccan-food.html">guía de cocina y cultura</a>.
+
+<<< Wikipedia articles on the economy of Morocco, the OCP Group, the automotive industry in Morocco, Tanger Med, the Ouarzazate Solar Power Station and Al Boraq (checked December 2026). Figures are as reported there, with their dates.
+>>> Artículos de Wikipedia en inglés sobre la economía de Marruecos, el Grupo OCP, la industria del automóvil en Marruecos, Tanger Med, la central solar de Uarzazate y Al Boraq (consultados en diciembre de 2026). Las cifras son las que allí figuran, con su fecha.
+
+<<< How Morocco's economy works today: phosphates, Tanger Med, Africa's largest port, car plants, the Noor solar complex and Africa's first high-speed train.
+>>> La economía de Marruecos hoy: fosfatos, Tanger Med (el mayor puerto de África), fábricas de coches, el complejo solar Noor y el primer tren rápido de África.
+
+<<< Phosphates, Tanger Med, car plants, the Noor solar complex and the Al Boraq high-speed train.
+>>> Fosfatos, Tanger Med, fábricas de coches, el complejo solar Noor y el tren de alta velocidad Al Boraq.
+
+<<< Rows of solar mirrors at the Noor 1 and Noor 2 plants near Ouarzazate
+>>> Filas de espejos solares de las centrales Noor 1 y Noor 2 cerca de Uarzazate
+
+<<< Key figures (scrolls sideways on small screens)
+>>> Cifras clave (se desplaza en horizontal en pantallas pequeñas)
+
