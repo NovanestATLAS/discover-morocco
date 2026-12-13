@@ -297,3 +297,27 @@
 <<< Pick any two places in the <a href="routes.html">route finder</a>, plan your stops and nights in the <a href="planner.html">trip planner</a>, or start from a <a href="itineraries.html">suggested itinerary</a>.
 >>> Choisissez deux lieux dans le <a href="routes.html">calculateur d’itinéraire</a>, organisez vos étapes et vos nuits dans le <a href="planner.html">planificateur</a>, ou partez d’un <a href="itineraries.html">itinéraire suggéré</a>.
 
+<<< Long-distance coaches go where the trains do not: Essaouira, Agadir, Chefchaouen, the Atlas and the south. CTM, the oldest transport company in Morocco (founded in 1919), runs intercity coaches to more than 100 destinations in the country; Supratours, linked to the railway company ONCF, and other private companies run coaches too, and local companies serve smaller towns. Check where your coach leaves from: company stations and the main city bus station are often in different places.
+>>> Les autocars desservent les villes où le train ne va pas&nbsp;: Essaouira, Agadir, Chefchaouen, l’Atlas et le Sud. La CTM, la plus ancienne compagnie de transport du Maroc (fondée en 1919), relie plus de 100 destinations dans le pays&nbsp;; Supratours, filiale du groupe ferroviaire ONCF, et d’autres compagnies privées exploitent aussi des lignes, et des compagnies locales desservent les petites villes. Vérifiez d’où part votre autocar&nbsp;: les gares des compagnies et la gare routière principale sont souvent à des endroits différents.
+
+<<< You can buy tickets at the coach station, on the companies' own websites, or on booking platforms such as Markoub (markoub.ma), which sells tickets for several coach companies in one place. Wherever you book, make sure you receive your ticket or booking confirmation before you travel, and keep it on your phone.
+>>> Vous pouvez acheter vos billets à la gare routière, sur les sites des compagnies ou sur des plateformes de réservation comme Markoub (markoub.ma), qui vend des billets de plusieurs compagnies au même endroit. Où que vous réserviez, assurez-vous de recevoir votre billet ou votre confirmation de réservation avant le départ, et gardez-le sur votre téléphone.
+
+<<< Larger shared taxis, usually seven-seat cars or vans, that run on more or less fixed routes between towns and villages; in some cities they also run shared routes along main roads and out to the suburbs. There is no timetable: the car leaves from the grand taxi stand when it is full, with up to six passengers (four in the back and two in the front). You pay per seat, which makes them a cheap way to travel, or you can pay for the whole car and agree the price before departure.
+>>> De grands taxis partagés, généralement des voitures ou des monospaces à sept places, qui suivent des trajets plus ou moins fixes entre villes et villages&nbsp;; dans certaines villes, ils assurent aussi des trajets partagés le long des grands axes et vers la banlieue. Il n’y a pas d’horaire&nbsp;: la voiture quitte la station de grands taxis quand elle est pleine, avec jusqu’à six passagers (quatre à l’arrière et deux à l’avant). On paie à la place, ce qui en fait un moyen de transport bon marché, ou l’on peut prendre la voiture entière en convenant du prix avant le départ.
+
+<<< <strong>Luggage in grand taxis:</strong> space is limited when the car is full. If you have large suitcases, say so before you set off: you may need to pay for an extra seat or take the whole car.
+>>> <strong>Bagages en grand taxi&nbsp;:</strong> la place est limitée quand la voiture est pleine. Si vous avez de grosses valises, dites-le avant de partir&nbsp;: vous devrez peut-être payer une place supplémentaire ou prendre la voiture entière.
+
+<<< <strong>Taxis waiting outside hotels, airports and stations</strong> may ask more than the usual fare. Ask for the meter in a petit taxi, or agree the price before you get in; if it seems too high, take the official rank or hail a taxi passing in the street.
+>>> <strong>Les taxis qui attendent devant les hôtels, les aéroports et les gares</strong> peuvent demander plus que le tarif habituel. Demandez le compteur dans un petit taxi, ou convenez du prix avant de monter&nbsp;; s’il vous semble trop élevé, allez à la station officielle ou arrêtez un taxi qui passe dans la rue.
+
+<<< Petit taxi fares are higher at night: where meters are used, fares are generally about 50% higher after 9 pm.
+>>> Les petits taxis sont plus chers la nuit&nbsp;: là où le compteur est utilisé, les tarifs sont en général majorés d’environ 50 % après 21 h.
+
+<<< Wikipedia, "Al Boraq" (opening date, top speed); "Taxis of Morocco" (grand taxi routes and seats, night fares); "Supratours" (French).
+>>> Wikipédia, «&nbsp;Al Boraq&nbsp;» (date d’ouverture, vitesse maximale)&nbsp;; «&nbsp;Taxis of Morocco&nbsp;» (trajets et places des grands taxis, tarifs de nuit)&nbsp;; «&nbsp;Supratours&nbsp;».
+
+<<< Markoub: public review and app-store pages describing it as a booking platform for several coach companies (checked December 2026). We have no commercial relationship with any coach company or booking platform.
+>>> Markoub&nbsp;: pages d’avis et de boutiques d’applications publiques qui la décrivent comme une plateforme de réservation pour plusieurs compagnies d’autocars (consultées en décembre 2026). Nous n’avons aucune relation commerciale avec une compagnie d’autocars ou une plateforme de réservation.
+

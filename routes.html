@@ -77,8 +77,8 @@
 <section class="panel route-finder no-print" aria-labelledby="finder-title" id="finder" data-rail="casablanca cmn fes marrakech meknes rabat tangier">
 <h2 id="finder-title">Find your route</h2>
 <form class="field-row" id="route-form" action="routes.html" method="get">
-<div class="field"><label for="route-from">From</label><select id="route-from" name="from"><option value="">Choose a place</option><option value="casablanca">Casablanca</option><option value="cmn">Casablanca airport (Mohammed V)</option><option value="rabat">Rabat</option><option value="tangier">Tangier</option><option value="fes">Fes</option><option value="meknes">Meknes</option><option value="marrakech">Marrakech</option><option value="chefchaouen">Chefchaouen</option><option value="essaouira">Essaouira</option><option value="agadir">Agadir</option><option value="ouarzazate">Ouarzazate and Aït Benhaddou</option><option value="imlil">Imlil (High Atlas)</option><option value="merzouga">Merzouga (Sahara)</option></select></div>
-<div class="field"><label for="route-to">To</label><select id="route-to" name="to"><option value="">Choose a place</option><option value="casablanca">Casablanca</option><option value="cmn">Casablanca airport (Mohammed V)</option><option value="rabat">Rabat</option><option value="tangier">Tangier</option><option value="fes">Fes</option><option value="meknes">Meknes</option><option value="marrakech">Marrakech</option><option value="chefchaouen">Chefchaouen</option><option value="essaouira">Essaouira</option><option value="agadir">Agadir</option><option value="ouarzazate">Ouarzazate and Aït Benhaddou</option><option value="imlil">Imlil (High Atlas)</option><option value="merzouga">Merzouga (Sahara)</option></select></div>
+<div class="field"><label for="route-from">From</label><select id="route-from" name="from"><option value="">Choose a place</option><option value="casablanca">Casablanca</option><option value="cmn">Casablanca airport (Mohammed V)</option><option value="rabat">Rabat</option><option value="tangier">Tangier</option><option value="fes">Fes</option><option value="meknes">Meknes</option><option value="marrakech">Marrakech</option><option value="chefchaouen">Chefchaouen</option><option value="essaouira">Essaouira</option><option value="agadir">Agadir and Taghazout</option><option value="ouarzazate">Ouarzazate and Aït Benhaddou</option><option value="imlil">Imlil (High Atlas)</option><option value="merzouga">Merzouga (Sahara)</option><option value="al-hoceima">Al Hoceima</option><option value="dakhla">Dakhla</option><option value="ifrane">Ifrane and Michlifen (snow)</option><option value="oukaimeden">Oukaïmeden (ski)</option></select></div>
+<div class="field"><label for="route-to">To</label><select id="route-to" name="to"><option value="">Choose a place</option><option value="casablanca">Casablanca</option><option value="cmn">Casablanca airport (Mohammed V)</option><option value="rabat">Rabat</option><option value="tangier">Tangier</option><option value="fes">Fes</option><option value="meknes">Meknes</option><option value="marrakech">Marrakech</option><option value="chefchaouen">Chefchaouen</option><option value="essaouira">Essaouira</option><option value="agadir">Agadir and Taghazout</option><option value="ouarzazate">Ouarzazate and Aït Benhaddou</option><option value="imlil">Imlil (High Atlas)</option><option value="merzouga">Merzouga (Sahara)</option><option value="al-hoceima">Al Hoceima</option><option value="dakhla">Dakhla</option><option value="ifrane">Ifrane and Michlifen (snow)</option><option value="oukaimeden">Oukaïmeden (ski)</option></select></div>
 <div class="field route-go"><button class="btn" type="submit">Show the route</button><button class="icon-btn" type="button" id="route-swap" aria-label="Swap from and to">⇄</button></div>
 </form>
 <div id="route-result" aria-live="polite"></div>
@@ -198,6 +198,34 @@
 <ul class="route-notes"><li>Driving at night is more dangerous because of poor lighting: plan daylight stages.</li></ul>
 <p class="route-map"><a class="ext" href="https://www.google.com/maps/dir/?api=1&amp;origin=Marrakech%2C+Morocco&amp;destination=Merzouga%2C+Morocco&amp;travelmode=driving" target="_blank" rel="noopener">Road route and driving time in Google Maps<span class="visually-hidden"> (opens in a new tab)</span></a></p>
 </article>
+<article class="card route-card" id="casablanca-dakhla" data-pairs="casablanca|dakhla cmn|dakhla marrakech|dakhla">
+<h3>Casablanca or Marrakech ↔ Dakhla</h3>
+<span class="car-badge car-no">No car needed</span>
+<dl class="route-facts"><dt>Best option</dt><dd>Fly: Royal Air Maroc flies from Casablanca to Dakhla. Supratours coaches also run from Marrakech, a very long journey.</dd><dt>Where you board</dt><dd>Casablanca Mohammed V airport; for the coach, the Supratours station in Marrakech.</dd></dl>
+<ul class="route-notes"><li>Dakhla is about 1,690 km south of Rabat by road. Many hotels and kite camps arrange airport transfers.</li></ul>
+<p class="route-map"><a class="ext" href="https://www.google.com/maps/dir/?api=1&amp;origin=Casablanca%2C+Morocco&amp;destination=Dakhla%2C+Morocco&amp;travelmode=driving" target="_blank" rel="noopener">Road route and driving time in Google Maps<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+</article>
+<article class="card route-card" id="tangier-al-hoceima" data-pairs="tangier|al-hoceima chefchaouen|al-hoceima">
+<h3>Tangier or Chefchaouen ↔ Al Hoceima</h3>
+<span class="car-badge car-no">No car needed</span>
+<dl class="route-facts"><dt>Best option</dt><dd>Coach or grand taxi. There is no railway to Al Hoceima, which also has its own airport, Cherif Al Idrissi.</dd><dt>Where you board</dt><dd>The coach company&#x27;s station or the grand taxi stand; check where it leaves from.</dd></dl>
+<ul class="route-notes"><li>Tangier is about 291 km away by road. The roads through the Rif are winding: allow time and travel by day.</li></ul>
+<p class="route-map"><a class="ext" href="https://www.google.com/maps/dir/?api=1&amp;origin=Tangier%2C+Morocco&amp;destination=Al+Hoceima%2C+Morocco&amp;travelmode=driving" target="_blank" rel="noopener">Road route and driving time in Google Maps<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+</article>
+<article class="card route-card" id="fes-ifrane" data-pairs="fes|ifrane meknes|ifrane">
+<h3>Fes or Meknes ↔ Ifrane and Michlifen</h3>
+<span class="car-badge car-possible">Possible without a car</span>
+<dl class="route-facts"><dt>Best option</dt><dd>Grand taxi, coach, private driver or hired car. There is no railway to Ifrane: take the train to Fes or Meknes first.</dd><dt>Where you board</dt><dd>The grand taxi stand or the coach company&#x27;s station in Fes or Meknes.</dd></dl>
+<ul class="route-notes"><li>Mountain roads can be icy or closed after heavy snow: check the weather and drive in daylight.</li></ul>
+<p class="route-map"><a class="ext" href="https://www.google.com/maps/dir/?api=1&amp;origin=Fes%2C+Morocco&amp;destination=Ifrane%2C+Morocco&amp;travelmode=driving" target="_blank" rel="noopener">Road route and driving time in Google Maps<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+</article>
+<article class="card route-card" id="marrakech-oukaimeden" data-pairs="marrakech|oukaimeden">
+<h3>Marrakech ↔ Oukaïmeden</h3>
+<span class="car-badge car-possible">Possible without a car</span>
+<dl class="route-facts"><dt>Best option</dt><dd>Grand taxi, private driver or organised day trip, by a mountain road into the High Atlas. There is no train or regular coach.</dd><dt>Where you board</dt><dd>Tours and drivers usually pick you up at your accommodation in Marrakech.</dd></dl>
+<ul class="route-notes"><li>Snow cover changes from week to week: check conditions before you go, and allow for slow roads in winter.</li></ul>
+<p class="route-map"><a class="ext" href="https://www.google.com/maps/dir/?api=1&amp;origin=Marrakech%2C+Morocco&amp;destination=Oukaimeden%2C+Morocco&amp;travelmode=driving" target="_blank" rel="noopener">Road route and driving time in Google Maps<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+</article>
 </div>
 </section>
 
@@ -251,10 +279,10 @@
 <dl class="route-facts"><dt>Railway</dt><dd>No railway.</dd><dt>How to get there</dt><dd>Coach or private transfer, most often from Marrakech.</dd></dl>
 <p><a href="destinations/essaouira.html">Read the Essaouira guide</a></p></article>
 <article class="card city-card" id="to-agadir" data-place="agadir" data-map="Agadir, Morocco">
-<h3>Agadir</h3>
+<h3>Agadir and Taghazout</h3>
 <span class="car-badge car-no">No car needed</span>
-<dl class="route-facts"><dt>Railway</dt><dd>No railway yet.</dd><dt>How to get there</dt><dd>Coach from Marrakech; Al Massira airport is 23 km from the city.</dd></dl>
-</article>
+<dl class="route-facts"><dt>Railway</dt><dd>No railway yet.</dd><dt>How to get there</dt><dd>Coach from Marrakech; Al Massira airport is 23 km from the city. Taghazout is 19 km north by road.</dd></dl>
+<p><a href="destinations/agadir.html">Read the Agadir and Taghazout guide</a></p></article>
 <article class="card city-card" id="to-ouarzazate" data-place="ouarzazate" data-map="Ouarzazate, Morocco">
 <h3>Ouarzazate and Aït Benhaddou</h3>
 <span class="car-badge car-possible">Possible without a car</span>
@@ -270,6 +298,26 @@
 <span class="car-badge car-tour">Easiest with a tour or driver</span>
 <dl class="route-facts"><dt>Railway</dt><dd>No railway.</dd><dt>How to get there</dt><dd>Organised tour, private driver or hired car; a long drive over the Atlas.</dd></dl>
 <p><a href="destinations/merzouga.html">Read the Merzouga (Sahara) guide</a></p></article>
+<article class="card city-card" id="to-al-hoceima" data-place="al-hoceima" data-map="Al Hoceima, Morocco">
+<h3>Al Hoceima</h3>
+<span class="car-badge car-no">No car needed</span>
+<dl class="route-facts"><dt>Railway</dt><dd>No railway.</dd><dt>How to get there</dt><dd>Coach or grand taxi from Tangier, Tetouan, Chefchaouen or Nador; Cherif Al Idrissi airport.</dd></dl>
+<p><a href="destinations/al-hoceima.html">Read the Al Hoceima guide</a></p></article>
+<article class="card city-card" id="to-dakhla" data-place="dakhla" data-map="Dakhla, Morocco">
+<h3>Dakhla</h3>
+<span class="car-badge car-no">No car needed</span>
+<dl class="route-facts"><dt>Railway</dt><dd>No railway.</dd><dt>How to get there</dt><dd>Flights from Casablanca with Royal Air Maroc; Supratours coaches from Marrakech, a very long journey.</dd></dl>
+<p><a href="destinations/dakhla.html">Read the Dakhla guide</a></p></article>
+<article class="card city-card" id="to-ifrane" data-place="ifrane" data-map="Ifrane, Morocco">
+<h3>Ifrane and Michlifen (snow)</h3>
+<span class="car-badge car-possible">Possible without a car</span>
+<dl class="route-facts"><dt>Railway</dt><dd>No railway: the nearest stations are Fes and Meknes.</dd><dt>How to get there</dt><dd>Grand taxi, coach, driver or hired car from Fes or Meknes, then on by road to the Michlifen ski station.</dd></dl>
+<p><a href="destinations/ski.html">Read the Ifrane and Michlifen (snow) guide</a></p></article>
+<article class="card city-card" id="to-oukaimeden" data-place="oukaimeden" data-map="Oukaimeden, Morocco">
+<h3>Oukaïmeden (ski)</h3>
+<span class="car-badge car-possible">Possible without a car</span>
+<dl class="route-facts"><dt>Railway</dt><dd>No railway.</dd><dt>How to get there</dt><dd>Grand taxi, private driver or day trip from Marrakech, by a mountain road.</dd></dl>
+<p><a href="destinations/ski.html">Read the Oukaïmeden (ski) guide</a></p></article>
 </div>
 </section>
 
@@ -312,6 +360,10 @@
         <li><a href="destinations/ouarzazate.html">Ouarzazate &amp; Aït Benhaddou</a></li>
         <li><a href="destinations/high-atlas.html">Imlil, Toubkal &amp; Ouzoud</a></li>
         <li><a href="destinations/merzouga.html">Merzouga &amp; the Sahara</a></li>
+        <li><a href="destinations/agadir.html">Agadir &amp; Taghazout</a></li>
+        <li><a href="destinations/al-hoceima.html">Al Hoceima</a></li>
+        <li><a href="destinations/dakhla.html">Dakhla</a></li>
+        <li><a href="destinations/ski.html">Skiing in Morocco</a></li>
         <li><a href="history.html">History &amp; monuments</a></li>
         <li><a href="gallery.html">Morocco in photos</a></li>
       </ul>

@@ -414,3 +414,93 @@
 <<< Swap from and to
 >>> Intercambiar origen y destino
 
+<<< Agadir and Taghazout
+>>> Agadir y Taghazout
+
+<<< Ifrane and Michlifen (snow)
+>>> Ifrán y Michlifen (nieve)
+
+<<< Oukaïmeden (ski)
+>>> Oukaïmeden (esquí)
+
+<<< Casablanca or Marrakech ↔ Dakhla
+>>> Casablanca o Marrakech ↔ Dajla
+
+<<< Fly: Royal Air Maroc flies from Casablanca to Dakhla. Supratours coaches also run from Marrakech, a very long journey.
+>>> En avión: Royal Air Maroc vuela de Casablanca a Dajla. También hay autocares de Supratours desde Marrakech, un viaje muy largo.
+
+<<< Casablanca Mohammed V airport; for the coach, the Supratours station in Marrakech.
+>>> El aeropuerto Mohammed V de Casablanca; para el autocar, la estación de Supratours en Marrakech.
+
+<<< Dakhla is about 1,690 km south of Rabat by road. Many hotels and kite camps arrange airport transfers.
+>>> Dajla está a unos 1690 km al sur de Rabat por carretera. Muchos hoteles y campamentos de kite organizan traslados desde el aeropuerto.
+
+<<< Tangier or Chefchaouen ↔ Al Hoceima
+>>> Tánger o Chefchaouen ↔ Alhucemas
+
+<<< Coach or grand taxi. There is no railway to Al Hoceima, which also has its own airport, Cherif Al Idrissi.
+>>> Autocar o grand taxi. No hay tren a Alhucemas, que también tiene su propio aeropuerto, Cherif Al Idrissi.
+
+<<< The coach company&#x27;s station or the grand taxi stand; check where it leaves from.
+>>> La estación de la compañía de autocares o la parada de grands taxis; comprueba desde dónde sale.
+
+<<< Tangier is about 291 km away by road. The roads through the Rif are winding: allow time and travel by day.
+>>> Tánger está a unos 291 km por carretera. Las carreteras del Rif son sinuosas: date tiempo y viaja de día.
+
+<<< Fes or Meknes ↔ Ifrane and Michlifen
+>>> Fez o Mequinez ↔ Ifrán y Michlifen
+
+<<< Grand taxi, coach, private driver or hired car. There is no railway to Ifrane: take the train to Fes or Meknes first.
+>>> Grand taxi, autocar, conductor privado o coche de alquiler. No hay tren a Ifrán: toma primero el tren hasta Fez o Mequinez.
+
+<<< The grand taxi stand or the coach company&#x27;s station in Fes or Meknes.
+>>> La parada de grands taxis o la estación de la compañía de autocares en Fez o Mequinez.
+
+<<< Mountain roads can be icy or closed after heavy snow: check the weather and drive in daylight.
+>>> Las carreteras de montaña pueden helarse o cerrarse tras fuertes nevadas: consulta el tiempo y conduce de día.
+
+<<< Marrakech ↔ Oukaïmeden
+>>> Marrakech ↔ Oukaïmeden
+
+<<< Grand taxi, private driver or organised day trip, by a mountain road into the High Atlas. There is no train or regular coach.
+>>> Grand taxi, conductor privado o excursión organizada de un día, por una carretera de montaña hacia el Alto Atlas. No hay tren ni autocar regular.
+
+<<< Tours and drivers usually pick you up at your accommodation in Marrakech.
+>>> Las excursiones y los conductores suelen recogerte en tu alojamiento de Marrakech.
+
+<<< Snow cover changes from week to week: check conditions before you go, and allow for slow roads in winter.
+>>> La nieve cambia de una semana a otra: consulta las condiciones antes de ir y cuenta con carreteras lentas en invierno.
+
+<<< Coach from Marrakech; Al Massira airport is 23 km from the city. Taghazout is 19 km north by road.
+>>> Autocar desde Marrakech; el aeropuerto Al Massira está a 23 km de la ciudad. Taghazout está a 19 km al norte por carretera.
+
+<<< Read the Agadir and Taghazout guide
+>>> Leer la guía de Agadir y Taghazout
+
+<<< Coach or grand taxi from Tangier, Tetouan, Chefchaouen or Nador; Cherif Al Idrissi airport.
+>>> Autocar o grand taxi desde Tánger, Tetuán, Chefchaouen o Nador; aeropuerto Cherif Al Idrissi.
+
+<<< Read the Al Hoceima guide
+>>> Leer la guía de Alhucemas
+
+<<< Flights from Casablanca with Royal Air Maroc; Supratours coaches from Marrakech, a very long journey.
+>>> Vuelos desde Casablanca con Royal Air Maroc; autocares de Supratours desde Marrakech, un viaje muy largo.
+
+<<< Read the Dakhla guide
+>>> Leer la guía de Dajla
+
+<<< No railway: the nearest stations are Fes and Meknes.
+>>> No hay tren: las estaciones más cercanas son Fez y Mequinez.
+
+<<< Grand taxi, coach, driver or hired car from Fes or Meknes, then on by road to the Michlifen ski station.
+>>> Grand taxi, autocar, conductor o coche de alquiler desde Fez o Mequinez, y luego por carretera hasta la estación de esquí de Michlifen.
+
+<<< Read the Ifrane and Michlifen (snow) guide
+>>> Leer la guía del esquí en Marruecos
+
+<<< Grand taxi, private driver or day trip from Marrakech, by a mountain road.
+>>> Grand taxi, conductor privado o excursión de un día desde Marrakech, por una carretera de montaña.
+
+<<< Read the Oukaïmeden (ski) guide
+>>> Leer la guía del esquí en Marruecos
+

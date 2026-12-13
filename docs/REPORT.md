@@ -324,3 +324,23 @@ Prices of SIM plans, taxis, transfers or entry tickets; opening hours; named res
 ### Not done, and why
 - **Ratings filter (4.5+, 500+ reviews, recent reviews):** needs a Google Maps API key and Google's terms forbid storing ratings in the page, so the free links leave filtering to Google Maps. A live, filtered list is possible later with a new, restricted key.
 - **Coach company websites:** only ONCF's website could be verified, so CTM and Supratours are named without links.
+
+## 16. Update: beach and ski guides, souks, grand taxis (December 2026)
+
+**Branch:** `claude/coast-guides`.
+
+| Area | Change |
+|---|---|
+| New guides | Agadir & Taghazout (beaches, Kasbah of Agadir Oufella, Souk El Had, Taghazout surf, beaches north of Agadir with distances, Imsouane, Souss-Massa, Paradise Valley); Dakhla (lagoon, kitesurfing, Asmaa hot spring, oysters, birds; described as the capital of the Dakhla-Oued Ed-Dahab region in Morocco's Southern Provinces); Al Hoceima (Quemado, Asfiha, Tala Youssef, Cala Iris, Torres de Alcalá, the national park); Skiing in Morocco (Oukaïmeden, Michlifen, Ifrane, cedar forests). Same template as the other guides: FAQ, Google Maps place links, route-finder link, planner link, JSON-LD. |
+| Existing guides | Tangier: a souks section (Grand Socco / Souk Barra, Petit Socco / Souk Dakhel, medina crafts) and a beaches section (city beach of more than 7 km towards Cap Malabata, Sidi Kacem photo). Marrakech: a "Shopping in the souks" section (18 souks, 40,000 craft workers, Ensemble Artisanal). Fes: "The souks of Fes" (souk streets from the gates to the Qarawiyyin, Place Seffarine coppersmiths, Chouara tannery). Meknes: a Place el-Hedim card. Each links to the bargaining words in the pocket guide. |
+| Getting around and pocket guide | Grand taxis: shared, more or less fixed routes, leave when full with up to six passengers, pay per seat or for the whole car, limited luggage space. Taxis waiting at hotels, airports and stations may ask more: meter or agree the fare first. Night fares about 50% higher after 9 pm where meters are used. Coach tickets: at the station, on company websites or on platforms such as Markoub (markoub.ma); check that the confirmation arrives. Supratours named as the ONCF group's coach company. |
+| Route finder | Four new places (Al Hoceima, Dakhla, Ifrane and Michlifen, Oukaïmeden) and four new answers; Agadir now links to its guide. |
+| Wiring | Planner (4 new stops, fr/es names and hints), destinations hub (4 cards, updated lead and description), footer, "More destination guides" in every guide, sitemap (en, fr, es), `llms.txt`, search aliases (beach, surf, kitesurf, ski, snow, souk, Alhucemas, Dajla), `data/top-places.config.json`, test page list. |
+| Photos | 17 new photos from Wikimedia Commons, credited in the gallery (author, licence, file link). |
+| Languages | French and Spanish translations of all new text. |
+
+### Sources and limits
+- Facts come from Wikipedia (English and French) articles on each place, checked December 2026; beach safety from UK government travel advice. Statements we could not source (for example "Africa's best-known ski area", luggage rules for grand taxis) were removed or written as advice.
+- Markoub's website could not be opened from our checking environment; it is named as an example, without a link, and readers are told to check that their ticket confirmation arrives.
+- No prices, timetables or opening hours were added.
+

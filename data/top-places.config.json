@@ -31,6 +31,10 @@
     "essaouira": { "name": "Essaouira", "where": "Essaouira, Morocco", "scale": 0.5 },
     "ouarzazate": { "name": "Ouarzazate", "where": "Ouarzazate, Morocco", "scale": 0.4 },
     "high-atlas": { "name": "Imlil", "where": "Imlil, Morocco", "scale": 0.2, "categories": ["riad", "restaurant", "cafe"] },
-    "merzouga": { "name": "Merzouga", "where": "Merzouga, Morocco", "scale": 0.3, "categories": ["riad", "hotel", "restaurant", "cafe"] }
+    "merzouga": { "name": "Merzouga", "where": "Merzouga, Morocco", "scale": 0.3, "categories": ["riad", "hotel", "restaurant", "cafe"] },
+    "agadir": { "name": "Agadir", "where": "Agadir, Morocco", "scale": 0.6 },
+    "al-hoceima": { "name": "Al Hoceima", "where": "Al Hoceima, Morocco", "scale": 0.3, "categories": ["hotel", "restaurant", "cafe"] },
+    "dakhla": { "name": "Dakhla", "where": "Dakhla, Morocco", "scale": 0.3, "categories": ["hotel", "restaurant", "cafe"] },
+    "ski": { "name": "Ifrane", "where": "Ifrane, Morocco", "scale": 0.2, "categories": ["hotel", "restaurant", "cafe"] }
   }
 }

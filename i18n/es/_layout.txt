@@ -129,3 +129,15 @@
 <<< Route finder: train, coach or car?
 >>> Buscador de rutas: ¿tren, autocar o coche?
 
+<<< Agadir &amp; Taghazout
+>>> Agadir y Taghazout
+
+<<< Al Hoceima
+>>> Alhucemas
+
+<<< Dakhla
+>>> Dajla
+
+<<< Skiing in Morocco
+>>> Esquí en Marruecos
+
