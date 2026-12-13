@@ -59,3 +59,32 @@ test.describe('SEO metadata', () => {
     }
   });
 });
+
+test.describe('HTTPS', () => {
+  // GitHub Pages answers plain http until "Enforce HTTPS" is ticked; site.js then moves visitors
+  // to https. The live domain is served here from the local copy, so no request leaves the machine.
+  test('sends http visits on the live domain to the same page over https', async ({ page, baseURL }) => {
+    const hits = [];
+    await page.route(/^https?:\/\/(www\.)?godiscovermorocco\.com\//, async (route) => {
+      const url = new URL(route.request().url());
+      if (route.request().isNavigationRequest()) hits.push(`${url.protocol}//${url.host}`);
+      const response = await route.fetch({ url: new URL(url.pathname.slice(1) + url.search, baseURL).href });
+      await route.fulfill({ response });
+    });
+    await page.route(/googletagmanager\.com|google-analytics\.com|analytics\.google\.com/, (route) => route.abort());
+    for (const host of ['godiscovermorocco.com', 'www.godiscovermorocco.com']) {
+      hits.length = 0;
+      await page.goto(`http://${host}/destinations/agadir.html?from=test#faq-title`);
+      await page.waitForURL('https://godiscovermorocco.com/destinations/agadir.html?from=test#faq-title');
+      await expect(page.locator('h1')).toBeVisible();
+      expect(hits).toEqual([`http://${host}`, 'https://godiscovermorocco.com']);
+    }
+  });
+
+  test('leaves https and local previews where they are', async ({ page }) => {
+    await page.goto('destinations/agadir.html');
+    await page.waitForTimeout(300);
+    expect(new URL(page.url()).protocol).toBe('http:');
+    expect(page.url()).toContain('/destinations/agadir.html');
+  });
+});
