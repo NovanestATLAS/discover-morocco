@@ -195,3 +195,86 @@ test.describe('French privacy notice', () => {
     expect(text).not.toMatch(/si vous acceptez|bandeau vous demande|Paramètres des cookies|dm-analytics-consent/i);
   });
 });
+
+test.describe('Spanish version', () => {
+  const results = (page) => page.locator('#search-results li');
+  const hrefs = (page) => results(page).locator('a').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
+
+  test('the language menu switches to Spanish and back', async ({ page }) => {
+    await page.goto('destinations/fes.html');
+    const menu = page.locator('details.langs');
+    const summary = menu.locator('summary');
+    await summary.click();
+    await menu.getByRole('link', { name: 'Español' }).click();
+    await expect(page).toHaveURL(/\/es\/destinations\/fes\.html$/);
+    await expect(page.locator('html')).toHaveAttribute('lang', 'es');
+    await expect(page.locator('h1')).toContainText('Fez');
+    await expect(summary).toHaveAccessibleName(/^Idioma: Español, ES$/);
+
+    await summary.click();
+    await expect(menu.getByRole('link', { name: 'Español' })).toHaveAttribute('aria-current', 'true');
+    await menu.getByRole('link', { name: 'Français' }).click();
+    await expect(page).toHaveURL(/\/fr\/destinations\/fes\.html$/);
+  });
+
+  test('a page that exists only in English offers the Spanish home page', async ({ page }) => {
+    await page.goto('gallery.html');
+    const menu = page.locator('details.langs');
+    await menu.locator('summary').click();
+    await menu.getByRole('link', { name: 'Español (inicio)' }).click();
+    await expect(page).toHaveURL(/\/es\/$/);
+    await expect(page.locator('html')).toHaveAttribute('lang', 'es');
+  });
+
+  test('search uses the Spanish index and Spanish messages', async ({ page }) => {
+    await page.goto('es/search.html?q=emergencia');
+    await expect(results(page).first()).toBeVisible();
+    await expect(page.locator('#search-status')).toContainText('para «emergencia»');
+    expect((await hrefs(page)).some((h) => /^(in-morocco|essentials)\.html#emergency/.test(h))).toBe(true);
+    await expect(results(page).locator('.r-url').first()).toHaveText(/^Lo esencial del viaje|^Destinos|^Historia/);
+
+    await page.goto('es/search.html');
+    await page.getByRole('link', { name: 'Enchufes y voltaje' }).click();
+    await expect(page).toHaveURL(/es\/search\.html\?q=enchufe$/);
+    await expect(results(page).first()).toBeVisible();
+    expect((await hrefs(page)).some((h) => h.startsWith('essentials.html#power'))).toBe(true);
+
+    await page.fill('#q', 'meknes'); // the English spelling still finds the Spanish guide to Mequinez
+    await page.getByRole('button', { name: 'Buscar' }).click();
+    expect((await hrefs(page)).some((h) => h.startsWith('destinations/meknes.html'))).toBe(true);
+
+    await page.fill('#q', 'xqzw');
+    await page.getByRole('button', { name: 'Buscar' }).click();
+    await expect(page.locator('#search-status')).toContainText('No hay resultados para «xqzw»');
+  });
+
+  test('budget estimator writes Spanish text and Spanish number formats', async ({ page }) => {
+    await page.goto('es/');
+    const result = page.locator('#result');
+    await expect(result).toHaveText('Elige tus preferencias para ver un total orientativo.');
+    await page.getByRole('button', { name: 'Calcular mi viaje →' }).click();
+    const [lo, hi] = await page.evaluate(() => [7000, 11900].map((n) => new Intl.NumberFormat('es-ES').format(n)));
+    await expect(result).toContainText(`Total orientativo: ${lo}–${hi} MAD para 2 viajeros durante 7 días`);
+  });
+
+  test('trip planner works in Spanish', async ({ page }) => {
+    await page.goto('es/planner.html');
+    await page.evaluate(() => localStorage.removeItem('dm-trip-plan'));
+    await page.goto('es/planner.html?add=marrakech');
+    await expect(page.locator('#copy-status')).toHaveText('Se ha añadido Marrakech a tu plan.');
+    await expect(page).toHaveURL(/\/es\/planner\.html\?(.+&)?r=marrakech\b/);
+    await page.selectOption('#add-place', 'fes');
+    await page.getByRole('button', { name: 'Añadir parada' }).click();
+    await expect(page.locator('#stop-list > li').nth(1)).toContainText('Fez');
+    await page.getByRole('button', { name: 'Borrar el plan' }).click();
+    await expect(page.locator('#plan-status')).toHaveText('Añade tu primera parada para empezar a crear una ruta.');
+  });
+
+  test('the privacy notice says analytics is on and how to opt out', async ({ page }) => {
+    await page.goto('es/privacy.html');
+    const analytics = page.locator('#analytics').locator('xpath=following-sibling::ul[1]');
+    await expect(analytics).toContainText('No hay banner de cookies');
+    await expect(analytics.getByRole('link', { name: /complemento del navegador de inhabilitación de Google/ })).toHaveAttribute('href', 'https://tools.google.com/dlpage/gaoptout');
+    await expect(page.locator('.consent')).toHaveCount(0);
+  });
+});

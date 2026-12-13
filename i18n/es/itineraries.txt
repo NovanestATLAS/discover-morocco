@@ -40,7 +40,7 @@
 >>> <strong>Hazla tuya:</strong> usa el <a href="planner.html">planificador de viaje</a> para ordenar las paradas, repartir las noches, calcular un presupuesto y abrir tu ruta en Google Maps.
 
 <<< Between stops: see <a href="getting-around.html">getting around Morocco</a> for trains, coaches and taxis, and <a href="destinations/#more-places">more places</a> such as <a href="destinations/ouarzazate.html">Aït Benhaddou and the Todra Gorge</a> or <a href="destinations/high-atlas.html#ouzoud-title">Ouzoud Falls</a> to add to a route. To understand what you are seeing in Fes, Meknes or Marrakech, read the <a href="history.html">history of Morocco</a>.
->>> Entre paradas: consulta <a href="getting-around.html">cómo moverse por Marruecos</a> para trenes, autocares y taxis, y <a href="destinations/#more-places">más lugares</a>, como <a href="destinations/ouarzazate.html">Ait Benhaddou y la garganta del Todra</a> o las <a href="destinations/high-atlas.html#ouzoud-title">cascadas de Ouzoud</a>, para añadir a tu ruta. Para entender lo que ves en Fez, Mequinez o Marrakech, lee la <a href="history.html">historia de Marruecos</a>.
+>>> Entre paradas: consulta <a href="getting-around.html">cómo moverse por Marruecos</a> para trenes, autocares y taxis, y <a href="destinations/#more-places">más lugares</a>, como <a href="destinations/ouarzazate.html">Aït Benhaddou y la garganta del Todra</a> o las <a href="destinations/high-atlas.html#ouzoud-title">cascadas de Ouzoud</a>, para añadir a tu ruta. Para entender lo que ves en Fez, Mequinez o Marrakech, lee la <a href="history.html">historia de Marruecos</a>.
 
 <<< Route planning principles
 >>> Principios para planificar la ruta

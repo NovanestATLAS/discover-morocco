@@ -37,7 +37,7 @@
 >>> Alauíes
 
 <<< Kasbahs of the south
->>> Kasbas del sur
+>>> Kasbahs del sur
 
 <<< Museums
 >>> Museos
@@ -178,7 +178,7 @@
 >>> Los almohades: minaretes y puertas monumentales
 
 <<< The Almohads, a reform movement born among the Masmuda Amazigh of the High Atlas, replaced the Almoravids in the 12th century and ruled from Marrakech over North Africa and al-Andalus. Their architecture is restrained and monumental: the <strong>Koutoubia</strong> minaret in Marrakech, the unfinished <strong>Hassan Tower</strong> in Rabat and great stone gates such as Bab Agnaou and the gate of the Kasbah of the Udayas.
->>> Los almohades, un movimiento reformista nacido entre los masmuda amazigh del Alto Atlas, sustituyeron a los almorávides en el siglo XII y gobernaron desde Marrakech el norte de África y al-Ándalus. Su arquitectura es sobria y monumental: el minarete de la <strong>Kutubía</strong> en Marrakech, la inacabada <strong>Torre Hassan</strong> en Rabat y grandes puertas de piedra como Bab Agnaou y la puerta de la Kasba de los Udaya.
+>>> Los almohades, un movimiento reformista nacido entre los masmuda amazigh del Alto Atlas, sustituyeron a los almorávides en el siglo XII y gobernaron desde Marrakech el norte de África y al-Ándalus. Su arquitectura es sobria y monumental: el minarete de la <strong>Kutubía</strong> en Marrakech, la inacabada <strong>Torre Hassan</strong> en Rabat y grandes puertas de piedra como Bab Agnaou y la puerta de la Kasbah de los Udaya.
 
 <<< Rabat · Photo: <a href="gallery.html#hassan-tower-rabat">Petar Milošević, CC BY-SA 4.0</a>
 >>> Rabat · Foto: <a href="gallery.html#hassan-tower-rabat">Petar Milošević, CC BY-SA 4.0</a>
@@ -190,7 +190,7 @@
 >>> <strong>Mezquita de la Kutubía</strong>, Marrakech — admira el minarete y los jardines desde fuera — <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Koutoubia+Mosque+Marrakech" target="_blank" rel="noopener">mapa<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
 
 <<< <strong>Hassan Tower</strong> and the Kasbah of the Udayas, Rabat (UNESCO, 2012) — <a class="ext" href="https://whc.unesco.org/en/list/1401" target="_blank" rel="noopener">UNESCO entry<span class="visually-hidden"> (opens in a new tab)</span></a> · <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Hassan+Tower+Rabat" target="_blank" rel="noopener">map<span class="visually-hidden"> (opens in a new tab)</span></a>
->>> <strong>Torre Hassan</strong> y la Kasba de los Udaya, Rabat (UNESCO, 2012) — <a class="ext" href="https://whc.unesco.org/en/list/1401" target="_blank" rel="noopener">ficha de la UNESCO<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a> · <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Hassan+Tower+Rabat" target="_blank" rel="noopener">mapa<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
+>>> <strong>Torre Hassan</strong> y la Kasbah de los Udaya, Rabat (UNESCO, 2012) — <a class="ext" href="https://whc.unesco.org/en/list/1401" target="_blank" rel="noopener">ficha de la UNESCO<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a> · <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Hassan+Tower+Rabat" target="_blank" rel="noopener">mapa<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
 
 <<< Fes medina · Photo: <a href="gallery.html#fes-medina-street">Reda Kerbouche, CC BY-SA 4.0</a>
 >>> Medina de Fez · Foto: <a href="gallery.html#fes-medina-street">Reda Kerbouche, CC BY-SA 4.0</a>
@@ -256,28 +256,28 @@
 >>> <strong>Mezquita Hassan II</strong>, Casablanca, terminada en 1993 en un promontorio sobre el Atlántico, con un minarete de 210 metros — <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Hassan+II+Mosque+Casablanca" target="_blank" rel="noopener">mapa<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
 
 <<< Ait Benhaddou · Photo: <a href="gallery.html#ait-benhaddou">Petar Milošević, CC BY-SA 4.0</a>
->>> Ait Benhaddou · Foto: <a href="gallery.html#ait-benhaddou">Petar Milošević, CC BY-SA 4.0</a>
+>>> Aït Benhaddou · Foto: <a href="gallery.html#ait-benhaddou">Petar Milošević, CC BY-SA 4.0</a>
 
 <<< Across the centuries
 >>> A lo largo de los siglos
 
 <<< Kasbahs and ksour: the earthen architecture of the south
->>> Kasbas y ksur: la arquitectura de tierra del sur
+>>> Kasbahs y ksur: la arquitectura de tierra del sur
 
 <<< Beyond the imperial cities, the valleys south of the High Atlas are lined with fortified villages (<em>ksour</em>) and family fortresses (<em>kasbahs</em>) built of rammed earth and mud brick. The most famous, <strong>Ait Benhaddou</strong>, stood on the caravan route between the Sahara and Marrakech.
->>> Más allá de las ciudades imperiales, los valles al sur del Alto Atlas están salpicados de pueblos fortificados (<em>ksur</em>) y fortalezas familiares (<em>kasbas</em>) construidos con tapial y adobe. El más famoso, <strong>Ait Benhaddou</strong>, se alzaba en la ruta de caravanas entre el Sáhara y Marrakech.
+>>> Más allá de las ciudades imperiales, los valles al sur del Alto Atlas están salpicados de pueblos fortificados (<em>ksur</em>) y fortalezas familiares (<em>kasbahs</em>) construidos con tapial y adobe. El más famoso, <strong>Aït Benhaddou</strong>, se alzaba en la ruta de caravanas entre el Sáhara y Marrakech.
 
 <<< Ouarzazate · Photo: <a href="gallery.html#taourirt-kasbah-ouarzazate">Petar Milošević, CC BY-SA 4.0</a>
->>> Uarzazate · Foto: <a href="gallery.html#taourirt-kasbah-ouarzazate">Petar Milošević, CC BY-SA 4.0</a>
+>>> Ouarzazate · Foto: <a href="gallery.html#taourirt-kasbah-ouarzazate">Petar Milošević, CC BY-SA 4.0</a>
 
 <<< Skoura, near Ouarzazate · Photo: <a href="gallery.html#kasbah-amridil-skoura">Petar Milošević, CC BY-SA 4.0</a>
->>> Skoura, cerca de Uarzazate · Foto: <a href="gallery.html#kasbah-amridil-skoura">Petar Milošević, CC BY-SA 4.0</a>
+>>> Skoura, cerca de Ouarzazate · Foto: <a href="gallery.html#kasbah-amridil-skoura">Petar Milošević, CC BY-SA 4.0</a>
 
 <<< <strong>Ksar of Ait-Ben-Haddou</strong> (UNESCO, 1987) — <a class="ext" href="https://whc.unesco.org/en/list/444" target="_blank" rel="noopener">UNESCO entry<span class="visually-hidden"> (opens in a new tab)</span></a> · <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Ait+Benhaddou" target="_blank" rel="noopener">map<span class="visually-hidden"> (opens in a new tab)</span></a>
 >>> <strong>Ksar de Ait-Ben-Haddou</strong> (UNESCO, 1987) — <a class="ext" href="https://whc.unesco.org/en/list/444" target="_blank" rel="noopener">ficha de la UNESCO<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a> · <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Ait+Benhaddou" target="_blank" rel="noopener">mapa<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
 
 <<< <strong>Taourirt Kasbah</strong> in Ouarzazate and <strong>Kasbah Amridil</strong> in the Skoura oasis — <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Kasbah+Amridil+Skoura" target="_blank" rel="noopener">map<span class="visually-hidden"> (opens in a new tab)</span></a>
->>> <strong>Kasba de Taourirt</strong> en Uarzazate y <strong>Kasba Amridil</strong> en el oasis de Skoura — <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Kasbah+Amridil+Skoura" target="_blank" rel="noopener">mapa<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
+>>> <strong>Kasbah de Taourirt</strong> en Ouarzazate y <strong>Kasbah Amridil</strong> en el oasis de Skoura — <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Kasbah+Amridil+Skoura" target="_blank" rel="noopener">mapa<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
 
 <<< Museums that tell the story
 >>> Museos que cuentan la historia
@@ -340,7 +340,7 @@
 >>> Última revisión: diciembre de 2026. ¿Has visto un error? Cuéntanoslo en la <a href="about.html">página «Acerca de»</a>.
 
 <<< A short history of Morocco from the Idrisids to the Alaouites, with the monuments, madrasas, kasbahs and museums where you can still see each era.
->>> Breve historia de Marruecos desde los idrisíes hasta los alauíes, con los monumentos, madrasas, kasbas y museos donde aún se puede ver cada época.
+>>> Breve historia de Marruecos desde los idrisíes hasta los alauíes, con los monumentos, madrasas, kasbahs y museos donde aún se puede ver cada época.
 
 <<< From the Idrisids to the Alaouites: Morocco's dynasties and the monuments you can visit today.
 >>> De los idrisíes a los alauíes: las dinastías de Marruecos y los monumentos que se pueden visitar hoy.

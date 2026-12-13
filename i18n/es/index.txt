@@ -271,7 +271,7 @@
 >>> Elige tu estilo de viaje y la duración de tu estancia para tener un punto de partida sencillo. Las cifras son horquillas orientativas, no precios en tiempo real ni presupuestos cerrados.
 
 <<< Planning several stops? <a href="planner.html">Use the trip planner</a> to allocate nights per city, check them against our guides and open your route in Google Maps.
->>> ¿Varias etapas? <a href="planner.html">Usa el planificador de viaje</a> para repartir las noches por ciudad, compararlas con nuestras guías y abrir tu ruta en Google Maps.
+>>> ¿Varias paradas? <a href="planner.html">Usa el planificador de viaje</a> para repartir las noches por ciudad, compararlas con nuestras guías y abrir tu ruta en Google Maps.
 
 <<< Morocco trip starter
 >>> Primeros pasos para tu viaje a Marruecos

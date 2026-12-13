@@ -139,7 +139,7 @@
 >>> <strong>Guías:</strong> paga solo a guías con credencial oficial y rechaza con educación las ofertas no solicitadas.
 
 <<< <strong>Free to enjoy:</strong> walking the medinas, Jemaa el-Fna square in Marrakech, the blue streets of Chefchaouen, the lanes of the Kasbah of the Udayas in Rabat, and the beaches of Essaouira and Asilah.
->>> <strong>Gratis para disfrutar:</strong> pasear por las medinas, la plaza de Jemaa el-Fna en Marrakech, las calles azules de Chefchaouen, los callejones de la Kasba de los Udaya en Rabat y las playas de Essaouira y Asilah.
+>>> <strong>Gratis para disfrutar:</strong> pasear por las medinas, la plaza de Jemaa el-Fna en Marrakech, las calles azules de Chefchaouen, los callejones de la Kasbah de los Udaya en Rabat y las playas de Essaouira y Asilah.
 
 <<< How do I get a local SIM or Wi-Fi?
 >>> ¿Cómo consigo una SIM local o wifi?

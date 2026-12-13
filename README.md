@@ -1,6 +1,6 @@
 # Discover Morocco
 
-Independent travel discovery and trip-planning website for visitors to Morocco, in English and French (`/fr/`).
+Independent travel discovery and trip-planning website for visitors to Morocco, in English, French (`/fr/`) and Spanish (`/es/`).
 
 - **Live site:** https://godiscovermorocco.com/ (the old address https://novanest-atlas.net/discover-morocco/ redirects here)
 - **Hosting:** GitHub Pages, deployed from branch `main`, folder `/(root)`. There is **no build step**: the files in the repository are exactly what is served.
@@ -20,8 +20,8 @@ Independent travel discovery and trip-planning website for visitors to Morocco, 
 | `gallery.html` | Photo gallery and the credits/licence table for every self-hosted photo |
 | `about.html`, `privacy.html` | Editorial policy and privacy notice |
 | `search.html`, `search-index.json` | Site search (runs in the browser; the index is built by `npm run search`) |
-| `fr/` | French version, **generated** from the English pages and `i18n/fr/` by `npm run sync`. Do not edit these files by hand |
-| `i18n/fr/*.txt` | French translations, one catalogue per page (`_layout.txt` for the header and footer) |
+| `fr/`, `es/` | French and Spanish versions, **generated** from the English pages and `i18n/<lang>/` by `npm run sync`. Do not edit these files by hand |
+| `i18n/fr/*.txt`, `i18n/es/*.txt` | French and Spanish translations, one catalogue per page (`_layout.txt` for the header and footer) |
 | `404.html` | Not-found page (uses `<base href>` so links work at any depth) |
 | `assets/css/site.css` | The single shared stylesheet |
 | `assets/js/` | `site.js` (menu, language menu, analytics loader), `analytics.js` (Google Analytics 4), `budget.js` (shared budget ranges), `estimator.js`, `planner.js`, `search.js`, `i18n.js` (the scripts' interface text in each language) |
@@ -38,7 +38,7 @@ Requires Node.js 20+.
 ```bash
 npm install                 # dev tools only (validator, Playwright, axe)
 npm run serve               # http://127.0.0.1:4173/ — mirrors production paths
-npm run sync                # stamp partials/ into every page, then rebuild the language versions (fr/)
+npm run sync                # stamp partials/ into every page, then rebuild the language versions (fr/, es/)
 npm run search              # rebuild the search indexes after changing page text
 npm run i18n:missing        # list English text that has no translation yet
 npm test                    # layout check + HTML validation + browser tests (desktop & mobile)
@@ -52,14 +52,14 @@ npm test                    # layout check + HTML validation + browser tests (de
 - **No inline scripts or `style` attributes:** the Content-Security-Policy blocks them.
 
 ### Languages
-The English pages are the source; the French pages in `fr/` are generated from them, so the two never drift apart in layout, photos, links or scripts.
+The English pages are the source; the French pages in `fr/` and the Spanish pages in `es/` are generated from them, so the versions never drift apart in layout, photos, links or scripts.
 
-1. Edit the **English** page (or a partial), then run `npm run sync`. This rewrites `fr/` with the translations from `i18n/fr/`.
-2. A sentence that has no translation yet appears **in English** on the French page; nothing breaks. `npm run i18n:missing` lists those sentences (and `npm run i18n:missing -- fr essentials.html` for one page) in catalogue format, ready to translate.
-3. Add the translation to `i18n/fr/<page>.txt` as a pair: `<<< English text` on one line, `>>> traduction` on the next. Keep the inline HTML of the English line (the same links and tags), translate only the text. Use `&nbsp;` before `?`, `!`, `:` and `;` and inside « », as French typography requires. When one English word needs two translations, add an entry for the element: `<<< [button] Search` / `>>> Rechercher` applies to the search button only, while `<<< Search` / `>>> Recherche` covers the page title.
-4. Run `npm run sync` and `npm run search` (each language has its own index, `search-index.fr.json`), then `npm test`.
+1. Edit the **English** page (or a partial), then run `npm run sync`. This rewrites `fr/` and `es/` with the translations from `i18n/fr/` and `i18n/es/`.
+2. A sentence that has no translation yet appears **in English** on the French or Spanish page; nothing breaks. `npm run i18n:missing` lists those sentences (and `npm run i18n:missing -- es essentials.html` for one language and page) in catalogue format, ready to translate.
+3. Add the translation to `i18n/<lang>/<page>.txt` (for example `i18n/es/essentials.txt`) as a pair: `<<< English text` on one line, `>>> traduction` on the next. Keep the inline HTML of the English line (the same links and tags), translate only the text. Use `&nbsp;` before `?`, `!`, `:` and `;` and inside « », as French typography requires (Spanish uses plain spaces, with ¿…? and «»). When one English word needs two translations, add an entry for the element: `<<< [button] Search` / `>>> Rechercher` applies to the search button only, while `<<< Search` / `>>> Recherche` covers the page title.
+4. Run `npm run sync` and `npm run search` (each language has its own index, `search-index.fr.json`, `search-index.es.json`), then `npm test`.
 
-Text written by the scripts (estimator results, planner messages, search) is in `assets/js/i18n.js`; numbers and dates use the page's locale. Pages listed in `i18nExclude` in `site.config.json` (the 404 page and the photo gallery) exist in English only, and French links to them say so. Every page carries `hreflang` links to its other versions, and the language menu in the header leads to the same page in the other language. To add a language: add it to `languages` in `site.config.json`, add its strings to `assets/js/i18n.js`, create `i18n/<lang>/`, add its folder to `lint:html` in `package.json` and its pages to `sitemap.xml`, and check that the header still fits on a phone.
+Text written by the scripts (estimator results, planner messages, search) is in `assets/js/i18n.js`; numbers and dates use the page's locale. Pages listed in `i18nExclude` in `site.config.json` (the 404 page and the photo gallery) exist in English only, and translated links to them say so. Every page carries `hreflang` links to its other versions, and the language menu in the header leads to the same page in the other language. To add a language: add it to `languages` in `site.config.json`, add its strings to `assets/js/i18n.js`, create `i18n/<lang>/`, add its folder to `lint:html` in `package.json` and its pages to `sitemap.xml`, and check that the header still fits on a phone.
 
 ### Domain
 The site is served at **godiscovermorocco.com** (registered at Spaceship). The `CNAME` file tells GitHub Pages to use it; its DNS has four `A` records for `@` (185.199.108.153, .109.153, .110.153, .111.153) and `www` as a `CNAME` to `novanestatlas.github.io`. `site.config.json` holds the base URL.

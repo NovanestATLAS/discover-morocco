@@ -187,7 +187,7 @@
 >>> Conducir y alquilar un coche
 
 <<< Traffic drives on the right. A car is the most flexible way to explore the Atlas, the kasbah valleys and the coast.
->>> Se conduce por la derecha. El coche es la forma más flexible de explorar el Atlas, los valles de las kasbas y la costa.
+>>> Se conduce por la derecha. El coche es la forma más flexible de explorar el Atlas, los valles de las kasbahs y la costa.
 
 <<< Carry your licence, an international driving permit if your country requires it (the 1968 version for UK drivers), insurance and the rental papers at all times.
 >>> Lleva siempre contigo tu carnet de conducir, un permiso internacional de conducción si tu país lo exige (la versión de 1968 para los conductores del Reino Unido), el seguro y la documentación del alquiler.
@@ -214,7 +214,7 @@
 >>> ¿Se puede viajar por Marruecos sin coche?
 
 <<< Yes. Trains link Tangier, Rabat, Casablanca, Meknes, Fes and Marrakech; coaches go where the railway does not; and grand taxis, private drivers or tours cover the mountains, kasbah valleys and desert.
->>> Sí. Los trenes unen Tánger, Rabat, Casablanca, Mequinez, Fez y Marrakech; los autocares van adonde no llega el ferrocarril; y los taxis grandes, los conductores privados o las excursiones cubren las montañas, los valles de las kasbas y el desierto.
+>>> Sí. Los trenes unen Tánger, Rabat, Casablanca, Mequinez, Fez y Marrakech; los autocares van adonde no llega el ferrocarril; y los taxis grandes, los conductores privados o las excursiones cubren las montañas, los valles de las kasbahs y el desierto.
 
 <<< A route that needs no car, using only trains and a coach:
 >>> Una ruta que no necesita coche, solo con trenes y un autocar:
@@ -232,7 +232,7 @@
 >>> Marrakech → <a href="destinations/essaouira.html">Essaouira</a>: autocar.
 
 <<< For <a href="destinations/chefchaouen.html">Chefchaouen</a>, take a coach, for example from Fes. For <a href="destinations/ouarzazate.html">Aït Benhaddou</a>, <a href="destinations/high-atlas.html">Imlil</a> and <a href="destinations/merzouga.html">Merzouga</a>, a tour or a private driver is usually simplest. Check current timetables with ONCF and the coach companies before you travel.
->>> Para <a href="destinations/chefchaouen.html">Chefchaouen</a>, toma un autocar, por ejemplo desde Fez. Para <a href="destinations/ouarzazate.html">Ait Benhaddou</a>, <a href="destinations/high-atlas.html">Imlil</a> y <a href="destinations/merzouga.html">Merzouga</a>, lo más sencillo suele ser una excursión o un conductor privado. Consulta los horarios vigentes con la ONCF y las empresas de autocares antes de viajar.
+>>> Para <a href="destinations/chefchaouen.html">Chefchaouen</a>, toma un autocar, por ejemplo desde Fez. Para <a href="destinations/ouarzazate.html">Aït Benhaddou</a>, <a href="destinations/high-atlas.html">Imlil</a> y <a href="destinations/merzouga.html">Merzouga</a>, lo más sencillo suele ser una excursión o un conductor privado. Consulta los horarios vigentes con la ONCF y las empresas de autocares antes de viajar.
 
 <<< Which transport should you choose?
 >>> ¿Qué transporte conviene elegir?
@@ -268,7 +268,7 @@
 >>> Fez ↔ Chefchaouen
 
 <<< Marrakech ↔ Ouarzazate and Aït Benhaddou
->>> Marrakech ↔ Uarzazate y Ait Benhaddou
+>>> Marrakech ↔ Ouarzazate y Aït Benhaddou
 
 <<< Coach, organised tour, private driver or rental car (over the Tizi n'Tichka pass)
 >>> Autocar, excursión organizada, conductor privado o coche de alquiler (por el puerto de Tizi n'Tichka)
