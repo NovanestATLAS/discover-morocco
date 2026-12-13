@@ -105,8 +105,6 @@
 <<< The dirham is a closed currency: change back or spend what you have left before you leave.
 >>> El dírham es una moneda cerrada: vuelve a cambiar o gasta lo que te sobre antes de irte.
 
-<<< Card fraud and scams are common. Keep your card in sight and be careful at ATMs, where aggressive begging is common.
->>> El fraude con tarjetas y las estafas son frecuentes. Mantén la tarjeta a la vista y ten cuidado en los cajeros, donde es común la mendicidad insistente.
 
 <<< To change money at a bank or exchange office, take your passport.
 >>> Para cambiar dinero en un banco o en una oficina de cambio, lleva el pasaporte.
@@ -153,8 +151,8 @@
 <<< What scams should I watch for?
 >>> ¿De qué estafas debo cuidarme?
 
-<<< The most common are people posing as official guides, card fraud and goods swapped for cheaper ones after you pay. Pickpocketing and bag-snatching happen in medinas and on beaches.
->>> Las más habituales son las personas que se hacen pasar por guías oficiales, el fraude con tarjetas y los productos cambiados por otros más baratos después de pagar. Los carteristas y los tirones de bolso ocurren en las medinas y en las playas.
+<<< The most common are people posing as official guides and goods swapped for cheaper ones after you pay. Pickpocketing and bag-snatching happen in medinas and on beaches.
+>>> Las más habituales son las personas que se hacen pasar por guías oficiales y los productos cambiados por otros más baratos después de pagar. Los carteristas y los tirones de bolso ocurren en las medinas y en las playas.
 
 <<< <strong>Guides:</strong> in a medina, only use a guide with an official badge. Decline unsolicited offers politely and keep walking.
 >>> <strong>Guías:</strong> en una medina, usa solo un guía con credencial oficial. Rechaza con educación las ofertas no solicitadas y sigue caminando.
@@ -240,6 +238,6 @@
 <<< What are common scams in Morocco?
 >>> ¿Cuáles son las estafas habituales en Marruecos?
 
-<<< People posing as official guides, card fraud and goods swapped for cheaper ones after you pay. In a medina, only use a guide with an official badge.
->>> Personas que se hacen pasar por guías oficiales, fraude con tarjetas y productos cambiados por otros más baratos después de pagar. En una medina, usa solo un guía con credencial oficial.
+<<< People posing as official guides and goods swapped for cheaper ones after you pay. In a medina, only use a guide with an official badge.
+>>> Personas que se hacen pasar por guías oficiales y productos cambiados por otros más baratos después de pagar. En una medina, usa solo un guía con credencial oficial.
 
