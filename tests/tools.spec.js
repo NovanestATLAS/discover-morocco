@@ -216,9 +216,71 @@ test.describe('trip planner', () => {
     await expect(page.locator('#print-maps')).toBeVisible();
     await expect(page.locator('#print-maps')).toContainText('https://www.google.com/maps/dir/?api=1&origin=Marrakech');
     await expect(page.locator('#print-link')).toContainText('planner.html?n=7');
-    await expect(page.locator('#plan-days')).toBeVisible();
+    await expect(page.locator('#itin-days > li').first()).toBeVisible();
     await expect(page.locator('.add-stop')).toBeHidden();
+    await expect(page.locator('.plan-form')).toBeHidden();
+    await expect(page.locator('#print-head')).toHaveText('My Morocco trip · 7 nights · 2 travellers · Mid-range');
   });
+
+  test('turns one stop into a day-by-day plan with walking routes, without a pointless trip route', async ({ page }) => {
+    await page.goto('planner.html?n=3&p=2&s=budget&r=marrakech.3');
+    const days = page.locator('#itin-days > li');
+    await expect(days).toHaveCount(4);
+    await expect(days.nth(0)).toContainText('Day 1 · Marrakech');
+    await expect(days.nth(0)).toContainText('Evening: Jemaa el-Fnaa');
+    await expect(days.nth(1)).toContainText('Morning on foot');
+    await expect(days.nth(1)).toContainText('Bahia Palace');
+    await expect(days.nth(1)).toContainText('Time to allow: About an hour.');
+    await expect(days.nth(1)).toContainText('Afternoon on foot');
+    await expect(days.nth(2)).toContainText('Majorelle Garden');
+    await expect(days.nth(3)).toContainText('Leave Marrakech');
+    const walk = new URL(await days.nth(1).locator('.itin-walk a').first().getAttribute('href'));
+    expect(walk.searchParams.get('travelmode')).toBe('walking');
+    expect(walk.searchParams.get('origin')).toBe('Jemaa el-Fnaa Marrakech');
+    expect(walk.searchParams.get('waypoints')).toBe('Koutoubia Mosque Marrakech|Bahia Palace Marrakech|El Badi Palace Marrakech');
+    expect(walk.searchParams.get('destination')).toBe('Saadian Tombs Marrakech');
+    // The guide's details come with it, links included.
+    const stop = page.locator('#itin-stops .itin-stop');
+    await expect(stop).toContainText('What to see in Marrakech');
+    await expect(stop).toContainText('tickets.jardinmajorelle.com');
+    await expect(stop).not.toContainText('opens in a new tab)tickets');
+    // A single place is not a route: no "open route" button, and nothing about it in print.
+    await expect(page.locator('#open-maps-wrap')).toBeHidden();
+    await page.emulateMedia({ media: 'print' });
+    await expect(page.locator('#print-maps')).toHaveText('');
+    await expect(days.nth(1)).toBeVisible();
+  });
+
+  test('adds the transfer between stops from the route finder', async ({ page }) => {
+    await page.goto('planner.html?n=5&p=2&s=mid&r=marrakech.2_fes.2_o-Ifrane%20lake.1');
+    const days = page.locator('#itin-days > li');
+    await expect(days).toHaveCount(6);
+    await expect(days.nth(2)).toContainText('Travel from Marrakech to Fes.');
+    await expect(days.nth(2).locator('.itin-leg')).toContainText('ONCF train');
+    await expect(days.nth(2).locator('.itin-leg a[href="https://www.oncf.ma/"]')).toHaveCount(1);
+    await expect(days.nth(3)).toContainText('Explore Fes: choose from the sights listed below.');
+    // Two nights in Marrakech: one full day, so the Majorelle half-day is offered as an extra.
+    await expect(days.nth(1)).toContainText('If you have more time: Majorelle Garden');
+    await expect(days.nth(4)).toContainText('Our route finder does not cover this journey yet.');
+    await expect(page.locator('#itin-stops')).toContainText('No Discover Morocco guide yet');
+    await expect(page.locator('#itin-stops')).toContainText('Bou Inania Madrasa');
+  });
+});
+
+test.describe('guide pages feed the planner', () => {
+  for (const g of ['agadir', 'al-hoceima', 'chefchaouen', 'dakhla', 'essaouira', 'fes', 'high-atlas', 'marrakech', 'meknes', 'merzouga', 'ouarzazate', 'rabat', 'ski', 'tangier']) {
+    test(`${g}: sights grid is marked and its map links are valid`, async ({ request }) => {
+      const html = await (await request.get(`destinations/${g}.html`)).text();
+      const grid = html.match(/data-plan-sights>([\s\S]*?)<\/div>/);
+      expect(grid, 'sights grid').toBeTruthy();
+      expect((grid[1].match(/<article class="card/g) || []).length).toBeGreaterThanOrEqual(4);
+      for (const [, href] of grid[1].matchAll(/href="(https:\/\/www\.google\.com\/maps\/[^"]+)"/g)) {
+        const u = new URL(href.replaceAll('&amp;', '&'));
+        expect(u.pathname).toBe('/maps/search/');
+        expect(u.searchParams.get('query')).toBeTruthy();
+      }
+    });
+  }
 });
 
 test.describe('trip planner without JavaScript', () => {

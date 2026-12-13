@@ -70,7 +70,7 @@ test('every interface string the scripts use is translated', ({ isMobile }) => {
       }
     }
     if (f === 'planner.js' || f === 'budget.js') {
-      for (const m of js.matchAll(/\b(?:name|hint|label): ('(?:\\.|[^'\\])*')/g)) keys.add(unquote(m[1]));
+      for (const m of js.matchAll(/\b(?:name|hint|label|title): ('(?:\\.|[^'\\])*')/g)) keys.add(unquote(m[1]));
     }
   }
   expect(keys.size).toBeGreaterThan(60);
@@ -176,6 +176,9 @@ test.describe('French scripts', () => {
     await expect(page.locator('#stop-list > li')).toHaveCount(2);
     await expect(page.locator('#stop-list > li').nth(1)).toContainText('Fès');
     await expect(page.locator('#open-maps')).not.toHaveAttribute('aria-disabled', 'true');
+    await expect(page.locator('#itin-days > li').nth(1)).toContainText('Jour 2 · Marrakech');
+    await expect(page.locator('#itin-days > li').nth(1)).toContainText('Temps à prévoir\u00a0:');
+    await expect(page.locator('#itin-days')).toContainText('Trajet de Marrakech à Fès.');
     const guide = await page.locator('#stop-list a[href*="destinations/"]').first().getAttribute('href');
     expect(guide).toMatch(/^destinations\/marrakech\.html/);
 

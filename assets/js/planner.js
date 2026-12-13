@@ -3,6 +3,8 @@
 //
 // Stay suggestions below are taken from the published destination guides on this site.
 // Do not add travel times or distances here: the Google Maps link computes those live.
+// The day-by-day itinerary reads its sights from the guide pages themselves (the grid marked
+// data-plan-sights) and its transfers from the route finder, so it never says more than they do.
 import { t, LOCALE } from './i18n.js';
 import { STYLES, estimate, describe, fmt } from './budget.js';
 
@@ -21,6 +23,24 @@ export const GUIDES = {
   'al-hoceima': { name: 'Al Hoceima', url: 'destinations/al-hoceima.html', map: 'Al Hoceima, Morocco', min: 2, max: 4, hint: 'Guide suggests two or three nights, longer for a summer beach break.' },
   dakhla: { name: 'Dakhla', url: 'destinations/dakhla.html', map: 'Dakhla, Morocco', min: 3, max: 7, hint: 'Guide suggests three or four nights, a week or more for kitesurfing.' },
   ski: { name: 'Ifrane & Michlifen (snow)', url: 'destinations/ski.html', map: 'Ifrane, Morocco', min: 1, max: 2, hint: 'Guide suggests one or two nights, often combined with Fes or Meknes.' },
+};
+
+// Route finder place ids where they differ from the planner's.
+const ROUTE_IDS = { 'high-atlas': 'imlil', ski: 'ifrane' };
+
+// Day plans, only where a guide says how to group its sights (ids are the guide's card ids).
+// Marrakech: "Bahia Palace, El Badi Palace and the Saadian Tombs … one morning, on foot. The souks
+// and the Ben Youssef Madrasa … an afternoon. Majorelle Garden … needs a booked time slot. Keep the
+// evenings for Jemaa el-Fnaa." The Koutoubia is "on the way between the square and the kasbah".
+export const DAY_PLANS = {
+  marrakech: {
+    evening: { title: 'Evening: Jemaa el-Fnaa', ids: ['sight-jemaa'] },
+    blocks: [
+      { title: 'Morning on foot: the Koutoubia and the palaces south of the square', ids: ['sight-koutoubia', 'sight-bahia', 'sight-badi', 'sight-saadian'], from: 'sight-jemaa' },
+      { title: 'Afternoon on foot: the souks and the Ben Youssef Madrasa', ids: ['sight-souks', 'sight-ben-youssef'], from: 'sight-jemaa' },
+      { title: 'Majorelle Garden, outside the walls (book a time slot online first)', ids: ['sight-majorelle'] },
+    ],
+  },
 };
 
 const MAX_STOPS = 10;
@@ -73,6 +93,40 @@ export function mapsUrl(stops) {
   const mid = places.slice(1, -1).slice(0, MAPS_WAYPOINT_LIMIT);
   if (mid.length) q.set('waypoints', mid.join('|'));
   return `https://www.google.com/maps/dir/?${q.toString()}`;
+}
+
+/** Google Maps walking route through places (search queries), in order; null for fewer than two. */
+export function walkingUrl(places) {
+  if (places.length < 2) return null;
+  const q = new URLSearchParams({ api: '1', origin: places[0], destination: places[places.length - 1], travelmode: 'walking' });
+  const mid = places.slice(1, -1).slice(0, MAPS_WAYPOINT_LIMIT);
+  if (mid.length) q.set('waypoints', mid.join('|'));
+  return `https://www.google.com/maps/dir/?${q.toString()}`;
+}
+
+/**
+ * Day-by-day outline. Night k is spent at the stop that covers it, so a stop with nights a..b
+ * arrives on day a, has full days a+1..b and leaves on day b+1 (the next stop's arrival day).
+ * Returns [{ day, kind: 'arrive'|'travel'|'full'|'depart'|'unplanned', stop, prev, blocks }].
+ * blocks: the guide's half-day groups for that day (two per full day, in the guide's order).
+ */
+export function dayPlan(s) {
+  const days = [];
+  let day = 1;
+  s.stops.forEach((stop, i) => {
+    const plan = DAY_PLANS[stop.id];
+    const queue = plan ? plan.blocks.slice() : [];
+    days.push({ day, kind: i === 0 ? 'arrive' : 'travel', stop, prev: s.stops[i - 1] || null, blocks: plan?.evening ? [plan.evening] : [] });
+    for (let k = 1; k < stop.nights; k++) days.push({ day: day + k, kind: 'full', stop, blocks: queue.splice(0, 2) });
+    if (queue.length) days[days.length - 1].leftover = queue;
+    day += stop.nights;
+  });
+  const last = s.stops[s.stops.length - 1];
+  if (last) {
+    if (day <= s.nights) days.push({ day, kind: 'unplanned', stop: null, blocks: [], to: s.nights });
+    days.push({ day: Math.max(day, s.nights + 1), kind: 'depart', stop: last, blocks: [] });
+  }
+  return days;
 }
 
 /** Night-by-night schedule: [{ from, to, label }]; label null marks nights not yet planned. */
@@ -138,7 +192,10 @@ function initUI(rootEl) {
     maps: $('open-maps'), mapsNote: $('maps-note'), copy: $('copy-link'), copyStatus: $('copy-status'), print: $('print-plan'), reset: $('reset-plan'),
     fixWrap: $('fix-nights-wrap'), fix: $('fix-nights'), days: $('plan-days'), daysTitle: $('plan-days-title'),
     share: $('share-plan'), printMaps: $('print-maps'), printLink: $('print-link'),
+    itin: $('itinerary'), itinDays: $('itin-days'), itinStops: $('itin-stops'), printHead: $('print-head'), mapsWrap: $('open-maps-wrap'),
   };
+  let itineraryReady = Promise.resolve();
+  let itineraryRun = 0;
 
   const persist = () => {
     const qs = encodeState(state);
@@ -233,7 +290,9 @@ function initUI(rootEl) {
       els.budget.textContent = '—';
       els.budgetNote.textContent = t('Enter your own daily amount per person (MAD) to see a budget.');
     }
-    const url = mapsUrl(state.stops);
+    const url = state.stops.length > 1 ? mapsUrl(state.stops) : null;
+    els.mapsWrap.hidden = state.stops.length < 2;
+    els.mapsNote.hidden = state.stops.length < 2;
     els.printMaps.textContent = url ? `${t('Route in Google Maps')}: ${url}` : '';
     els.printLink.textContent = `${t('This plan online')}: ${location.href} · ${new Date().toLocaleDateString(LOCALE, { year: 'numeric', month: 'long', day: 'numeric' })}`;
     if (url) {
@@ -247,6 +306,10 @@ function initUI(rootEl) {
       ? t('Google Maps links support up to {n} stops between start and finish; later middle stops are left out of the map link.', { n: MAPS_WAYPOINT_LIMIT })
       : t('Opens Google Maps with your stops in order. Check travel times and transport options there.');
     els.addBtn.disabled = state.stops.length >= MAX_STOPS;
+    els.printHead.textContent = [t('My Morocco trip'), t(state.nights > 1 ? '{n} nights' : '{n} night', { n: state.nights }),
+      t(state.people > 1 ? '{n} travellers' : '{n} traveller', { n: state.people }),
+      state.style === 'custom' ? t('your own daily amount') : t(STYLES[state.style].label)].join(' · ');
+    itineraryReady = renderItinerary();
     for (const sel of [].concat(focus || [])) {
       const el = rootEl.querySelector(sel);
       if (el && !el.disabled) { el.focus(); break; }
@@ -310,7 +373,12 @@ function initUI(rootEl) {
       }
     });
   }
-  els.print.addEventListener('click', () => { persist(); render(); window.print(); });
+  els.print.addEventListener('click', async () => {
+    persist(); render();
+    els.print.disabled = true;
+    try { await itineraryReady; } finally { els.print.disabled = false; }
+    window.print();
+  });
   els.reset.addEventListener('click', () => {
     state = decodeState('');
     try { localStorage.removeItem(STORAGE_KEY); } catch { /* ignore */ }
@@ -318,6 +386,186 @@ function initUI(rootEl) {
     els.copyStatus.textContent = t('Plan cleared.');
     syncInputs(); render({ focus: '#trip-nights' });
   });
+
+  // ---------- Day-by-day itinerary ----------
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const extLink = (href, label) => {
+    const a = el('a', 'ext', label);
+    Object.assign(a, { href, target: '_blank', rel: 'noopener' });
+    a.append(el('span', 'visually-hidden', ` ${t('(opens in a new tab)')}`));
+    return a;
+  };
+  const guideLink = (id, label) => { const a = el('a', null, label); a.href = GUIDES[id].url; return a; };
+  const placeName = (x) => (x.id === 'other' ? `${x.label}, Morocco` : GUIDES[x.id].map);
+
+  const docs = new Map();
+  const fetchDoc = (url) => {
+    if (!docs.has(url)) {
+      docs.set(url, fetch(url, { credentials: 'same-origin' })
+        .then((r) => (r.ok ? r.text() : Promise.reject(new Error(String(r.status)))))
+        .then((h) => new DOMParser().parseFromString(h, 'text/html'))
+        .catch(() => { docs.delete(url); return null; }));
+    }
+    return docs.get(url);
+  };
+  const fact = (card, k) => {
+    const dt = card.querySelector(`dt[data-k="${k}"]`);
+    const dd = dt?.nextElementSibling?.cloneNode(true);
+    dd?.querySelectorAll('.visually-hidden').forEach((s) => s.remove());
+    return dd ? t('{label}: {value}', { label: dt.textContent.trim(), value: dd.textContent.replace(/\s+/g, ' ').trim() }) : '';
+  };
+  const readGuide = (doc) => {
+    const grid = doc?.querySelector('[data-plan-sights]');
+    if (!grid) return null;
+    return [...grid.querySelectorAll(':scope > article.card')].map((c) => {
+      const a = c.querySelector('a[href^="https://www.google.com/maps/"]');
+      let query = null;
+      try { query = a ? new URL(a.getAttribute('href')).searchParams.get('query') : null; } catch { /* ignore */ }
+      return {
+        id: c.id, name: c.querySelector('h3')?.textContent.trim() || '',
+        text: c.querySelector(':scope > p:not(.card-map)')?.textContent.replace(/\s+/g, ' ').trim() || '',
+        time: fact(c, 'time'), tickets: fact(c, 'tickets'), map: a?.getAttribute('href') || null, query,
+      };
+    });
+  };
+  const readLeg = (doc, a, b) => {
+    if (!doc || a.id === 'other' || b.id === 'other') return null;
+    const ra = ROUTE_IDS[a.id] || a.id; const rb = ROUTE_IDS[b.id] || b.id;
+    const card = [...doc.querySelectorAll('.route-card')].find((c) => (c.dataset.pairs || '').split(' ').some((p) => p === `${ra}|${rb}` || p === `${rb}|${ra}`));
+    if (!card) return null;
+    const textOf = (n) => { const c = n.cloneNode(true); c.querySelectorAll('.visually-hidden').forEach((s) => s.remove()); return c.textContent.replace(/\s+/g, ' ').trim(); };
+    return {
+      badge: card.querySelector('.car-badge')?.textContent.trim() || '',
+      facts: [...card.querySelectorAll('.route-facts dt')].map((dt) => [dt.textContent.trim(), dt.nextElementSibling ? textOf(dt.nextElementSibling) : '']),
+      notes: [...card.querySelectorAll('.route-notes li')].map((li) => ({
+        text: textOf(li),
+        links: [...li.querySelectorAll('a[href^="https://"]')].map((x) => ({ href: x.getAttribute('href'), text: textOf(x) })),
+      })),
+    };
+  };
+
+  const sightLine = (s, withDetails) => {
+    const li = el('li');
+    li.append(el('strong', null, s.name));
+    if (s.map) { li.append(' '); li.append(extLink(s.map, 'Google Maps')); }
+    if (s.time) li.append(el('span', 'itin-detail', s.time));
+    if (withDetails) {
+      if (s.tickets) li.append(el('span', 'itin-detail', s.tickets));
+      else if (s.text) li.append(el('span', 'itin-detail', s.text));
+    }
+    return li;
+  };
+
+  const blockEl = (block, sights) => {
+    const wrap = el('div', 'itin-block');
+    wrap.append(el('p', 'itin-block-title', t(block.title)));
+    const byId = new Map(sights.map((s) => [s.id, s]));
+    const list = el('ul', 'itin-sights');
+    const queries = [];
+    if (block.from && byId.get(block.from)?.query) queries.push(byId.get(block.from).query);
+    for (const id of block.ids) {
+      const s = byId.get(id);
+      if (!s) continue;
+      list.append(sightLine(s, false));
+      if (s.query) queries.push(s.query);
+    }
+    wrap.append(list);
+    const walk = walkingUrl(queries);
+    if (walk) { const p = el('p', 'itin-walk'); p.append(extLink(walk, t('Walking route for this part of the day in Google Maps'))); wrap.append(p); }
+    return wrap;
+  };
+
+  const legEl = (leg, prev, stop) => {
+    const box = el('div', 'itin-leg');
+    if (!leg) {
+      box.append(el('p', null, t('Our route finder does not cover this journey yet. Compare trains, coaches and driving before you book.')));
+    } else {
+      if (leg.badge) box.append(el('p', 'itin-badge', leg.badge));
+      const dl = el('dl', 'route-facts');
+      for (const [k, v] of leg.facts) dl.append(el('dt', null, k), el('dd', null, v));
+      box.append(dl);
+      for (const n of leg.notes) {
+        const p = el('p', 'itin-note');
+        if (n.links.length === 1 && n.text.includes(n.links[0].text)) {
+          const [before, ...after] = n.text.split(n.links[0].text);
+          p.append(before, extLink(n.links[0].href, n.links[0].text), after.join(n.links[0].text));
+        } else p.textContent = n.text;
+        box.append(p);
+      }
+    }
+    const q = new URLSearchParams({ api: '1', origin: placeName(prev), destination: placeName(stop), travelmode: 'driving' });
+    const p = el('p', 'itin-walk');
+    p.append(extLink(`https://www.google.com/maps/dir/?${q}`, t('Road route and driving time in Google Maps')));
+    box.append(p);
+    return box;
+  };
+
+  async function renderItinerary() {
+    const run = ++itineraryRun;
+    els.itin.hidden = state.stops.length === 0;
+    if (!state.stops.length) { els.itinDays.replaceChildren(); els.itinStops.replaceChildren(); return; }
+    const ids = [...new Set(state.stops.filter((x) => x.id !== 'other').map((x) => x.id))];
+    const [routesDoc, ...guideDocs] = await Promise.all([state.stops.length > 1 ? fetchDoc('routes.html') : null, ...ids.map((id) => fetchDoc(GUIDES[id].url))]);
+    if (run !== itineraryRun) return; // a newer render started meanwhile
+    const sightsOf = new Map(ids.map((id, i) => [id, readGuide(guideDocs[i])]));
+    const days = dayPlan(state);
+    const frag = document.createDocumentFragment();
+    for (const d of days) {
+      const li = el('li', 'itin-day');
+      const range = d.kind === 'unplanned' && d.to > d.day ? t('Days {a}–{b}', { a: d.day, b: d.to }) : t('Day {a}', { a: d.day });
+      li.append(el('h3', null, d.stop ? `${range} · ${d.stop.label}` : range));
+      const name = d.stop?.label;
+      const sights = d.stop && d.stop.id !== 'other' ? sightsOf.get(d.stop.id) || [] : [];
+      if (d.kind === 'arrive') li.append(el('p', null, t('Arrive in {place} and settle in.', { place: name })));
+      if (d.kind === 'travel') {
+        li.append(el('p', null, t('Travel from {from} to {to}.', { from: d.prev.label, to: name })));
+        li.append(legEl(readLeg(routesDoc, d.prev, d.stop), d.prev, d.stop));
+      }
+      if (d.kind === 'full') {
+        if (d.blocks.length) d.blocks.forEach((b) => li.append(blockEl(b, sights)));
+        else if (DAY_PLANS[d.stop.id]) {
+          const p = el('p', null, t('Free day: rest, take a day trip or pick another idea from the guide.') + ' ');
+          p.append(guideLink(d.stop.id, t('Read the {place} guide', { place: name })));
+          li.append(p);
+        } else if (d.stop.id === 'other') li.append(el('p', null, t('Explore {place}.', { place: name })));
+        else li.append(el('p', null, t('Explore {place}: choose from the sights listed below. Our guide does not split them by day.', { place: name })));
+      }
+      if ((d.kind === 'arrive' || d.kind === 'travel') && d.blocks.length) d.blocks.forEach((b) => li.append(blockEl(b, sights)));
+      if (d.leftover?.length) {
+        const p = el('p', 'itin-more', `${t('If you have more time')}: `);
+        p.append(d.leftover.map((b) => t(b.title)).join(' · '));
+        li.append(p);
+      }
+      if (d.kind === 'unplanned') { li.classList.add('warn'); li.append(el('p', null, t('Not planned yet: add a stop or give more nights to one.'))); }
+      if (d.kind === 'depart') li.append(el('p', null, t('Leave {place}. Check your train, coach or flight times the day before.', { place: name })));
+      frag.append(li);
+    }
+    els.itinDays.replaceChildren(frag);
+
+    const stops = document.createDocumentFragment();
+    for (const id of [...new Set(state.stops.map((x) => (x.id === 'other' ? `other:${x.label}` : x.id)))]) {
+      const sec = el('section', 'itin-stop');
+      if (id.startsWith('other:')) {
+        const label = id.slice(6);
+        sec.append(el('h3', null, label));
+        sec.append(el('p', null, t('No Discover Morocco guide yet — research this stop separately.')));
+      } else {
+        const label = t(GUIDES[id].name);
+        sec.append(el('h3', null, t('What to see in {place}', { place: label })));
+        const sights = sightsOf.get(id);
+        if (sights?.length) {
+          const ul = el('ul', 'itin-sights');
+          sights.forEach((s) => ul.append(sightLine(s, true)));
+          sec.append(ul);
+        } else sec.append(el('p', 'warn', t('The guide could not be loaded. Check your connection, or open the guide.')));
+        const p = el('p', 'itin-guide');
+        p.append(guideLink(id, t('Read the full {place} guide', { place: label })));
+        sec.append(p);
+      }
+      stops.append(sec);
+    }
+    els.itinStops.replaceChildren(stops);
+  }
 
   syncInputs();
   render();

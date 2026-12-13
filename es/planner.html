@@ -64,12 +64,12 @@
 <nav class="breadcrumbs no-print" aria-label="Ruta de navegación"><ol><li><a href="./">Inicio</a></li><li aria-current="page">Planificador</li></ol></nav>
 <span class="ey">Planificador</span>
 <h1>Crea tu ruta por Marruecos</h1>
-<p class="lead">Añade tus paradas en orden, asigna a cada una un número de noches y mira cómo se compara el plan con nuestras guías de destinos. Después abre la ruta en Google Maps, compártela o imprímela.</p>
+<p class="lead">Añade tus etapas en orden y da a cada una un número de noches. El planificador las convierte en un itinerario día a día con los lugares, los trayectos y las rutas a pie de nuestras guías, listo para compartir o imprimir.</p>
 </div></header>
 <div class="content">
  <noscript><div class="note"><strong>El planificador interactivo necesita JavaScript.</strong> Usa la tabla de estancias recomendadas más abajo junto con los <a href="itineraries.html">itinerarios sugeridos</a> y las <a href="destinations/">guías de destinos</a>.</div></noscript>
  <div class="planner-tool" id="route-planner" hidden>
-  <section class="panel" aria-labelledby="route-title">
+  <section class="panel plan-form" aria-labelledby="route-title">
    <h2 id="route-title">1. Tu viaje</h2>
    <div class="field-row">
     <div class="field"><label for="trip-nights">Duración del viaje (noches)</label><input id="trip-nights" type="number" inputmode="numeric" min="1" max="30" step="1" value="7"></div>
@@ -114,6 +114,7 @@
 
   <section class="panel summary" aria-labelledby="summary-title">
    <h2 id="summary-title">3. Tu plan</h2>
+   <p class="print-only print-head" id="print-head"></p>
    <p class="summary-status" id="plan-status" role="status" aria-live="polite">Añade tu primera parada para empezar a crear una ruta.</p>
    <dl>
     <dt>Noches asignadas</dt><dd id="sum-allocated">0 de 7</dd>
@@ -121,11 +122,11 @@
     <dt>Presupuesto estimado</dt><dd id="sum-budget">—</dd>
    </dl>
    <div class="tool-actions no-print" id="fix-nights-wrap" hidden><button class="btn ghost small" type="button" id="fix-nights"></button></div>
-   <h3 class="plan-days-title" id="plan-days-title" hidden>Noche a noche</h3>
-   <ol class="plan-days" id="plan-days" aria-labelledby="plan-days-title"></ol>
+   <h3 class="plan-days-title no-print" id="plan-days-title" hidden>Noche a noche</h3>
+   <ol class="plan-days no-print" id="plan-days" aria-labelledby="plan-days-title"></ol>
    <p class="fineprint" id="sum-budget-note"></p>
    <p class="fineprint">Los rangos de presupuesto son supuestos orientativos de planificación, no presupuestos cerrados. Las sugerencias de estancia proceden de nuestras guías de destinos. Comprueba siempre los horarios de transporte y los tiempos de viaje vigentes antes de reservar.</p>
-   <div class="tool-actions no-print">
+   <div class="tool-actions no-print" id="open-maps-wrap" hidden>
     <a class="btn is-disabled" id="open-maps" aria-disabled="true">Abrir la ruta en Google Maps<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
    </div>
    <p class="fineprint no-print" id="maps-note">Abre Google Maps con tus paradas en orden. Consulta allí los tiempos de viaje y los transportes, o mira qué tren o autocar une dos paradas en el <a href="routes.html">buscador de rutas</a>.</p>
@@ -136,9 +137,15 @@
     <button class="btn ghost small" type="button" id="reset-plan">Borrar el plan</button>
    </div>
    <p class="copy-status no-print" id="copy-status" role="status" aria-live="polite"></p>
+   <p class="fineprint no-print">Tu plan se guarda solo en la dirección de la página y en este navegador. No se nos envía nada. Consulta el <a href="privacy.html">aviso de privacidad</a>.</p>
+  </section>
+  <section class="panel itinerary" id="itinerary" aria-labelledby="itin-title" hidden>
+   <h2 id="itin-title">4. Tu itinerario día a día</h2>
+   <p class="fineprint">Los lugares, los datos prácticos y los trayectos proceden de nuestras guías de destinos y de nuestro buscador de rutas. Cuando una guía indica cómo agrupar sus lugares, los días siguen su consejo; en los demás casos, listamos los lugares y te dejamos elegir el orden. Comprueba los horarios de apertura y de transporte antes de ir.</p>
+   <ol class="itin-days" id="itin-days"></ol>
+   <div class="itin-stops" id="itin-stops"></div>
    <p class="print-only" id="print-maps"></p>
    <p class="print-only" id="print-link"></p>
-   <p class="fineprint no-print">Tu plan se guarda solo en la dirección de la página y en este navegador. No se nos envía nada. Consulta el <a href="privacy.html">aviso de privacidad</a>.</p>
   </section>
  </div>
 
