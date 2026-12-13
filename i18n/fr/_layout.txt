@@ -108,9 +108,6 @@
 <<< Privacy
 >>> Confidentialité
 
-<<< Cookie settings
->>> Paramètres des cookies
-
 <<< Contact: support@<wbr>godiscovermorocco.com
 >>> Contact&nbsp;: support@<wbr>godiscovermorocco.com
 
