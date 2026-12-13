@@ -313,6 +313,10 @@ test.describe('route finder', () => {
     await page.goto('fr/routes.html?from=fes&to=chefchaouen');
     await expect(page.locator('#route-result h3')).toHaveText('Fès ↔ Chefchaouen');
     await expect(page.locator('#route-result')).toContainText('Pas besoin de voiture');
+    // The rail note comes from a <template>; it is translated and links to ONCF's booking site.
+    await page.goto('fr/routes.html?from=tangier&to=fes');
+    await expect(page.locator('#route-result .note').first()).toContainText('prenez le train');
+    await expect(page.locator('#route-result a[href="https://www.oncf-voyages.ma/"]')).toHaveCount(1);
   });
 });
 

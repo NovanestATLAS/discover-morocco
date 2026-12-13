@@ -124,6 +124,8 @@ function walk(node, onSegment, onElement) {
     if (isLayoutClose(c)) { inLayout = false; continue; }
     if (inLayout) continue;
     if (c.nodeName === '#comment') { flush(); continue; }
+    // <template> content (route finder notes) is shown by script, so it is translated too.
+    if (c.tagName === 'template') { flush(); onElement(c); walk(c, onSegment, onElement); continue; }
     if (c.tagName && SKIP.has(c.tagName)) { flush(); onElement(c); continue; }
     if (c.tagName && (BLOCK.has(c.tagName) || hasBlock(c))) {
       flush();
