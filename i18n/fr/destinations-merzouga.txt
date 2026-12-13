@@ -84,3 +84,9 @@
 <<< Heat and health
 >>> Chaleur et santé
 
+<<< Desert camps<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Bivouacs dans le désert<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span>
+
+<<< Coming by train, coach or car? <a href="../routes.html?to=merzouga">See how to get to Merzouga</a>, with or without a car.
+>>> Vous venez en train, en autocar ou en voiture&nbsp;? <a href="../routes.html?to=merzouga">Voyez comment rejoindre Merzouga</a>, avec ou sans voiture.
+

@@ -120,3 +120,6 @@
 <<< Sultan Moulay Ismail's 17th-century capital, with monumental gates and vast granaries, and the Amazigh-Roman city of Volubilis nearby.
 >>> La capitale du sultan Moulay Ismaïl au XVIIe siècle, avec ses portes monumentales et ses immenses greniers, et la cité amazighe et romaine de Volubilis à proximité.
 
+<<< Coming by train, coach or car? <a href="../routes.html?to=meknes">See how to get to Meknes</a>, with or without a car.
+>>> Vous venez en train, en autocar ou en voiture&nbsp;? <a href="../routes.html?to=meknes">Voyez comment rejoindre Meknès</a>, avec ou sans voiture.
+

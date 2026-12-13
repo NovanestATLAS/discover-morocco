@@ -24,7 +24,7 @@ test.describe('navigation and links', () => {
 
   test('main navigation is identical on every page and marks the current section', async ({ page }) => {
     // Travel tips and Getting around sit under Essentials; About is linked from the footer only.
-    const expected = { 'destinations/': 'destinations', 'history.html': 'history', 'itineraries.html': 'itineraries', 'planner.html': 'planner', 'essentials.html': 'essentials', 'getting-around.html': 'essentials', 'in-morocco.html': 'essentials', 'travel-tips.html': 'essentials', 'moroccan-food.html': 'food', 'gallery.html': 'gallery' };
+    const expected = { 'destinations/': 'destinations', 'history.html': 'history', 'itineraries.html': 'itineraries', 'planner.html': 'planner', 'essentials.html': 'essentials', 'getting-around.html': 'essentials', 'routes.html': 'essentials', 'in-morocco.html': 'essentials', 'travel-tips.html': 'essentials', 'moroccan-food.html': 'food', 'gallery.html': 'gallery' };
     const reference = {};
     for (const p of ALL_PAGES) {
       const lang = langOf(p);

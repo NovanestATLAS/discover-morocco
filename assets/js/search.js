@@ -48,6 +48,7 @@ const ALIASES = {
   autocar: ['autobus', 'autocares'], aeropuerto: ['aeropuertos'], dinero: ['dirham', 'efectivo', 'cajero'], efectivo: ['dinero', 'cajero'], cajero: ['cajeros', 'efectivo'],
   ahorrar: ['ahorro', 'presupuesto', 'gratis'], barato: ['ahorrar', 'presupuesto', 'gratis'], regatear: ['precio', 'zocos'], estafa: ['estafas'], propina: ['propinas'],
   mezquita: ['mezquitas'], desierto: ['sahara', 'merzouga'], medico: ['urgencias', 'farmacia'], taximetro: ['compteur'], ouarzazate: ['uarzazate'], uarzazate: ['ouarzazate'],
+  route: ['routes', 'train', 'coach'], routes: ['route'], car: ['driving', 'rental', 'routes'], trajet: ['trajets', 'train', 'autocar'], ruta: ['rutas', 'tren', 'autocar'],
   aerobus: ['aerobus'], haggle: ['price', 'souks'], bargain: ['price', 'souks'], haggling: ['price', 'souks'], bargaining: ['price', 'souks'],
 };
 const variants = (t) => [t, ...(ALIASES[t] || [])];

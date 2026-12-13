@@ -10,7 +10,7 @@ export const PAGES = [
   'destinations/essaouira.html', 'destinations/merzouga.html', 'destinations/rabat.html', 'destinations/meknes.html', 'destinations/tangier.html', 'destinations/ouarzazate.html', 'destinations/high-atlas.html',
   'itineraries.html', 'planner.html',
   'moroccan-food.html', 'travel-tips.html', 'about.html', 'privacy.html',
-  'history.html', 'essentials.html', 'getting-around.html', 'gallery.html', 'in-morocco.html',
+  'history.html', 'essentials.html', 'getting-around.html', 'routes.html', 'gallery.html', 'in-morocco.html',
 ];
 
 // Language versions (site.config.json "languages"): the same paths under <lang>/, except pages

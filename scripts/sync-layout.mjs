@@ -29,7 +29,7 @@ export function listPages(dir = ROOT) {
 function currentNav(page) {
   if (page === 'destinations/index.html') return ['destinations', 'page'];
   if (page.startsWith('destinations/')) return ['destinations', 'true'];
-  const map = { 'history.html': 'history', 'itineraries.html': 'itineraries', 'planner.html': 'planner', 'essentials.html': 'essentials', 'getting-around.html': 'essentials', 'in-morocco.html': 'essentials', 'travel-tips.html': 'essentials', 'moroccan-food.html': 'food', 'gallery.html': 'gallery' };
+  const map = { 'history.html': 'history', 'itineraries.html': 'itineraries', 'planner.html': 'planner', 'essentials.html': 'essentials', 'getting-around.html': 'essentials', 'routes.html': 'essentials', 'in-morocco.html': 'essentials', 'travel-tips.html': 'essentials', 'moroccan-food.html': 'food', 'gallery.html': 'gallery' };
   return map[page] ? [map[page], 'page'] : [null, null];
 }
 

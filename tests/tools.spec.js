@@ -188,3 +188,85 @@ test.describe('trip planner', () => {
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   });
 });
+
+test.describe('route finder', () => {
+  test('shows the written answer for a listed route, in either direction, and keeps it in the address', async ({ page }) => {
+    await page.goto('routes.html');
+    const result = page.locator('#route-result');
+    await expect(result).toBeEmpty();
+    await page.selectOption('#route-from', 'casablanca');
+    await page.selectOption('#route-to', 'marrakech');
+    await expect(result.locator('h3')).toHaveText('Casablanca ↔ Marrakech');
+    await expect(result).toContainText('No car needed');
+    await expect(result).toContainText('Al Boraq high-speed train does not reach Marrakech yet');
+    await expect(page).toHaveURL(/routes\.html\?from=casablanca&to=marrakech$/);
+    // Reverse direction and the swap button find the same card.
+    await page.getByRole('button', { name: 'Swap from and to' }).click();
+    await expect(page.locator('#route-from')).toHaveValue('marrakech');
+    await expect(result.locator('h3')).toHaveText('Casablanca ↔ Marrakech');
+    // A card that covers several pairs.
+    await page.selectOption('#route-from', 'rabat');
+    await page.selectOption('#route-to', 'tangier');
+    await expect(result.locator('h3')).toHaveText('Tangier ↔ Rabat ↔ Casablanca');
+    // No duplicate ids after cloning.
+    expect(await result.locator('[id]').count()).toBe(0);
+  });
+
+  test('falls back to the two place cards and a Google Maps link for other pairs', async ({ page }) => {
+    await page.goto('routes.html?from=meknes&to=tangier');
+    const result = page.locator('#route-result');
+    await expect(result).toContainText('Both places are on the ONCF rail network');
+    await expect(result.locator('.city-card h3')).toHaveText(['Meknes', 'Tangier']);
+    const href = await result.locator('.route-map a').getAttribute('href');
+    const u = new URL(href);
+    expect(u.origin + u.pathname).toBe('https://www.google.com/maps/dir/');
+    expect(u.searchParams.get('origin')).toBe('Meknes, Morocco');
+    expect(u.searchParams.get('destination')).toBe('Tangier, Morocco');
+    await page.selectOption('#route-to', 'essaouira');
+    await expect(result).toContainText('no ready-made answer for this pair');
+    await expect(result.locator('.city-card h3')).toHaveText(['Meknes', 'Essaouira']);
+    await page.selectOption('#route-to', 'meknes');
+    await expect(result).toHaveText('Choose two different places.');
+  });
+
+  test('ignores unknown places in the address and works from the guide links', async ({ page }) => {
+    await page.goto('routes.html?from=atlantis&to=fes');
+    await expect(page.locator('#route-from')).toHaveValue('');
+    await expect(page.locator('#route-to')).toHaveValue('fes');
+    await page.goto('destinations/chefchaouen.html');
+    await page.getByRole('link', { name: 'See how to get to Chefchaouen' }).click();
+    await expect(page.locator('#route-to')).toHaveValue('chefchaouen');
+    await page.selectOption('#route-from', 'fes');
+    await expect(page.locator('#route-result h3')).toHaveText('Fes ↔ Chefchaouen');
+  });
+
+  test('every listed pair and place uses known place ids', async ({ page }) => {
+    await page.goto('routes.html');
+    const ids = await page.locator('#route-from option').evaluateAll((os) => os.map((o) => o.value).filter(Boolean));
+    const pairs = await page.locator('.route-card').evaluateAll((cs) => cs.flatMap((c) => c.dataset.pairs.split(' ')));
+    for (const p of pairs) for (const id of p.split('|')) expect(ids).toContain(id);
+    const places = await page.locator('.city-card').evaluateAll((cs) => cs.map((c) => c.dataset.place));
+    expect(places.sort()).toEqual([...ids].sort());
+    // Every pair is listed once.
+    const norm = pairs.map((p) => p.split('|').sort().join('|'));
+    expect(new Set(norm).size).toBe(norm.length);
+  });
+
+  test('works in French', async ({ page }) => {
+    await page.goto('fr/routes.html?from=fes&to=chefchaouen');
+    await expect(page.locator('#route-result h3')).toHaveText('Fès ↔ Chefchaouen');
+    await expect(page.locator('#route-result')).toContainText('Pas besoin de voiture');
+  });
+});
+
+test('guides link to Google Maps searches for places to stay, eat and visit', async ({ page }) => {
+  await page.goto('destinations/marrakech.html');
+  const links = page.locator('.maps-links a');
+  await expect(links).toHaveCount(6);
+  for (const href of await links.evaluateAll((as) => as.map((a) => a.href))) {
+    const u = new URL(href);
+    expect(u.origin + u.pathname).toBe('https://www.google.com/maps/search/');
+    expect(u.searchParams.get('query')).toMatch(/ Marrakech Morocco$/);
+  }
+  await expect(links.first()).toHaveAttribute('rel', 'noopener');
+});

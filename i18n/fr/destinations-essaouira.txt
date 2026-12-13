@@ -102,3 +102,6 @@
 <<< A market stall hung with colourful bead necklaces in Essaouira
 >>> Un étal de marché garni de colliers de perles colorées à Essaouira
 
+<<< Coming by train, coach or car? <a href="../routes.html?to=essaouira">See how to get to Essaouira</a>, with or without a car.
+>>> Vous venez en train, en autocar ou en voiture&nbsp;? <a href="../routes.html?to=essaouira">Voyez comment rejoindre Essaouira</a>, avec ou sans voiture.
+

@@ -291,9 +291,6 @@
 <<< Petit taxi on the meter, tram where available, or on foot
 >>> Petit taxi con taxímetro, tranvía donde lo haya, o a pie
 
-<<< Plan your stops and nights in the <a href="planner.html">trip planner</a>, or start from a <a href="itineraries.html">suggested itinerary</a>.
->>> Planifica tus paradas y tus noches en el <a href="planner.html">planificador de viaje</a> o parte de un <a href="itineraries.html">itinerario propuesto</a>.
-
 <<< ONDA, Mohammed V airport: <a class="ext" href="https://www.aeroportcasablanca.ma/fr/Nos-A%C3%A9roports/A%C3%A9roport-Casablanca-Mohammed-V/Acc%C3%A8s-Facilitations/Par-A%C3%A9robus" target="_blank" rel="noopener">access by Aérobus<span class="visually-hidden"> (opens in a new tab)</span></a>; Médias24, <a class="ext" href="https://medias24.com/2025/12/01/aerobus-une-nouvelle-ligne-de-bus-au-depart-de-laeroport-mohammed-v-1587241/" target="_blank" rel="noopener">launch of the Aérobus line<span class="visually-hidden"> (opens in a new tab)</span></a> (1 December 2025).
 >>> ONDA, aeropuerto Mohammed V: <a class="ext" href="https://www.aeroportcasablanca.ma/fr/Nos-A%C3%A9roports/A%C3%A9roport-Casablanca-Mohammed-V/Acc%C3%A8s-Facilitations/Par-A%C3%A9robus" target="_blank" rel="noopener">acceso en Aérobus<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>; Médias24, <a class="ext" href="https://medias24.com/2025/12/01/aerobus-une-nouvelle-ligne-de-bus-au-depart-de-laeroport-mohammed-v-1587241/" target="_blank" rel="noopener">lanzamiento de la línea Aérobus<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a> (1 de diciembre de 2025).
 
@@ -344,4 +341,10 @@
 
 <<< Transport comparison table (scrolls sideways on small screens)
 >>> Tabla comparativa de transportes (se desplaza hacia los lados en pantallas pequeñas)
+
+<<< <strong>Going from one city to another?</strong> The <a href="routes.html">route finder</a> tells you which train or coach to take, where to board and whether you need a car.
+>>> <strong>¿Vas de una ciudad a otra?</strong> El <a href="routes.html">buscador de rutas</a> te dice qué tren o autocar tomar, dónde subir y si necesitas coche.
+
+<<< Pick any two places in the <a href="routes.html">route finder</a>, plan your stops and nights in the <a href="planner.html">trip planner</a>, or start from a <a href="itineraries.html">suggested itinerary</a>.
+>>> Elige dos lugares en el <a href="routes.html">buscador de rutas</a>, organiza tus paradas y noches en el <a href="planner.html">planificador</a> o parte de un <a href="itineraries.html">itinerario sugerido</a>.
 

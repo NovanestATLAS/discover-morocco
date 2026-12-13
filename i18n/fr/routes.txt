@@ -1,0 +1,416 @@
+# routes.html — English → fr
+
+<<< Morocco routes: train, coach or car? | Discover Morocco
+>>> Trajets au Maroc&nbsp;: train ou autocar&nbsp;? | Discover Morocco
+
+<<< Route finder
+>>> Calculateur d’itinéraire
+
+<<< How do I get from A to B in Morocco?
+>>> Comment aller d’une ville à l’autre au Maroc&nbsp;?
+
+<<< Pick where you are and where you are going: see whether there is a train, which station to use, when a coach or grand taxi takes over, and whether you need a car.
+>>> Choisissez votre point de départ et votre destination&nbsp;: voyez s’il y a un train, quelle gare prendre, quand l’autocar ou le grand taxi prend le relais, et si vous avez besoin d’une voiture.
+
+<<< Find your route
+>>> Trouvez votre trajet
+
+<<< From
+>>> Départ
+
+<<< Choose a place
+>>> Choisissez un lieu
+
+<<< Casablanca airport (Mohammed V)
+>>> Aéroport de Casablanca (Mohammed V)
+
+<<< Tangier
+>>> Tanger
+
+<<< Meknes
+>>> Meknès
+
+<<< Agadir
+>>> Agadir
+
+<<< Imlil (High Atlas)
+>>> Imlil (Haut Atlas)
+
+<<< Merzouga (Sahara)
+>>> Merzouga (Sahara)
+
+<<< To
+>>> Arrivée
+
+<<< Show the route
+>>> Voir le trajet
+
+<<< ⇄
+>>> ⇄
+
+<<< Google Maps works out the distance and driving time live. We do not publish timetables or fares, which change: check them with the operator.
+>>> Google Maps calcule en direct la distance et le temps de route. Nous ne publions ni horaires ni tarifs, qui changent&nbsp;: vérifiez-les auprès de l’opérateur.
+
+<<< The route finder needs JavaScript. All the answers are listed below.
+>>> Le calculateur d’itinéraire nécessite JavaScript. Toutes les réponses figurent ci-dessous.
+
+<<< Popular routes
+>>> Trajets les plus demandés
+
+<<< Casablanca ↔ Marrakech
+>>> Casablanca ↔ Marrakech
+
+<<< No car needed
+>>> Pas besoin de voiture
+
+<<< Best option
+>>> Meilleure option
+
+<<< ONCF intercity train. Marrakech station has direct trains to and from Casa-Voyageurs.
+>>> Train grandes lignes de l’ONCF. La gare de Marrakech a des trains directs depuis et vers Casa-Voyageurs.
+
+<<< Where you board
+>>> Où monter
+
+<<< Casa-Voyageurs station in Casablanca; Marrakech station on Avenue Hassan II, opposite the Royal Theatre.
+>>> Gare de Casa-Voyageurs à Casablanca&nbsp;; gare de Marrakech sur l’avenue Hassan II, face au Théâtre royal.
+
+<<< The Al Boraq high-speed train does not reach Marrakech yet. An extension from Kenitra to Marrakech via Rabat and Casablanca began construction in April 2025 and is planned for 2029.
+>>> Le TGV Al Boraq ne dessert pas encore Marrakech. Une extension de Kénitra à Marrakech via Rabat et Casablanca est en chantier depuis avril 2025 et prévue pour 2029.
+
+<<< Buy tickets at the station or on the <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">ONCF website<span class="visually-hidden"> (opens in a new tab)</span></a>, where you can also check current times and fares.
+>>> Achetez vos billets en gare ou sur le <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">site de l’ONCF<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span></a>, où vous pouvez aussi vérifier les horaires et tarifs actuels.
+
+<<< Road route and driving time in Google Maps<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Itinéraire routier et temps de trajet dans Google Maps<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span>
+
+<<< Casablanca airport ↔ Casablanca city
+>>> Aéroport de Casablanca ↔ centre de Casablanca
+
+<<< Train or Aérobus. ONCF Al Bidaoui trains run from the airport&#x27;s own station to Casa-Voyageurs and Casa-Port; the Aérobus links terminals 1 and 2 with Casa-Port station.
+>>> Train ou Aérobus. Les trains Al Bidaoui de l’ONCF partent de la gare de l’aéroport vers Casa-Voyageurs et Casa-Port&nbsp;; l’Aérobus relie les terminaux 1 et 2 à la gare de Casa-Port.
+
+<<< Mohammed V airport railway station or the Aérobus stop at terminals 1 and 2.
+>>> Gare ferroviaire de l’aéroport Mohammed V, ou arrêt de l’Aérobus aux terminaux 1 et 2.
+
+<<< The Aérobus single fare was 50 dirhams when the line opened in December 2025.
+>>> Le billet de l’Aérobus coûtait 50 dirhams à l’ouverture de la ligne, en décembre 2025.
+
+<<< Official taxis wait at the airport rank: ask for the fare before you get in.
+>>> Les taxis officiels attendent à la station de l’aéroport&nbsp;: demandez le prix avant de monter.
+
+<<< Casablanca airport ↔ Marrakech
+>>> Aéroport de Casablanca ↔ Marrakech
+
+<<< Train with one change: take the airport train to Casa-Voyageurs, then an ONCF intercity train to Marrakech.
+>>> Train avec une correspondance&nbsp;: train de l’aéroport jusqu’à Casa-Voyageurs, puis train grandes lignes de l’ONCF jusqu’à Marrakech.
+
+<<< Mohammed V airport railway station; change at Casa-Voyageurs.
+>>> Gare de l’aéroport Mohammed V&nbsp;; correspondance à Casa-Voyageurs.
+
+<<< Check connections on the <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">ONCF website<span class="visually-hidden"> (opens in a new tab)</span></a>. Many travellers also fly straight into Marrakech Menara airport instead.
+>>> Vérifiez les correspondances sur le <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">site de l’ONCF<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span></a>. Beaucoup de voyageurs choisissent aussi d’atterrir directement à l’aéroport de Marrakech-Ménara.
+
+<<< Al Boraq, Africa&#x27;s first high-speed train (opened in 2018). Tangier to Casablanca takes about 2 h 10.
+>>> Al Boraq, le premier TGV d’Afrique (mis en service en 2018). Tanger–Casablanca prend environ 2 h 10.
+
+<<< Tanger-Ville, Kenitra, Rabat-Agdal and Casa-Voyageurs stations.
+>>> Gares de Tanger-Ville, Kénitra, Rabat-Agdal et Casa-Voyageurs.
+
+<<< Between Rabat and Casablanca, ordinary ONCF trains also run.
+>>> Entre Rabat et Casablanca circulent aussi des trains classiques de l’ONCF.
+
+<<< Book ahead for weekends and holidays on the <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">ONCF website<span class="visually-hidden"> (opens in a new tab)</span></a>.
+>>> Réservez à l’avance pour les week-ends et les vacances sur le <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">site de l’ONCF<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span></a>.
+
+<<< Tangier ↔ Marrakech
+>>> Tanger ↔ Marrakech
+
+<<< Al Boraq from Tangier to Casa-Voyageurs, then an ONCF intercity train to Marrakech. A few direct trains also run, including an overnight train with couchettes.
+>>> Al Boraq de Tanger à Casa-Voyageurs, puis un train grandes lignes de l’ONCF jusqu’à Marrakech. Quelques trains directs circulent aussi, dont un train de nuit avec couchettes.
+
+<<< Tanger-Ville station; change at Casa-Voyageurs unless you take a direct train.
+>>> Gare de Tanger-Ville&nbsp;; correspondance à Casa-Voyageurs, sauf si vous prenez un train direct.
+
+<<< Check which trains are direct on the <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">ONCF website<span class="visually-hidden"> (opens in a new tab)</span></a>.
+>>> Vérifiez quels trains sont directs sur le <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">site de l’ONCF<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span></a>.
+
+<<< Rabat or Meknes ↔ Marrakech
+>>> Rabat ou Meknès ↔ Marrakech
+
+<<< ONCF train. Some journeys are direct; others need a change at Casa-Voyageurs.
+>>> Train de l’ONCF. Certains trajets sont directs&nbsp;; d’autres demandent une correspondance à Casa-Voyageurs.
+
+<<< Rabat or Meknes station; Marrakech station on Avenue Hassan II.
+>>> Gare de Rabat ou de Meknès&nbsp;; gare de Marrakech sur l’avenue Hassan II.
+
+<<< The <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">ONCF website<span class="visually-hidden"> (opens in a new tab)</span></a> shows which trains are direct.
+>>> Le <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">site de l’ONCF<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span></a> indique quels trains sont directs.
+
+<<< Fes ↔ Marrakech
+>>> Fès ↔ Marrakech
+
+<<< ONCF train. Direct trains link Fes and Marrakech via Casa-Voyageurs; it is a long ride, so many travellers break the journey in Rabat or Casablanca.
+>>> Train de l’ONCF. Des trains directs relient Fès et Marrakech via Casa-Voyageurs&nbsp;; le trajet est long, et beaucoup de voyageurs font étape à Rabat ou Casablanca.
+
+<<< Fes station; Marrakech station on Avenue Hassan II.
+>>> Gare de Fès&nbsp;; gare de Marrakech sur l’avenue Hassan II.
+
+<<< Check times and fares on the <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">ONCF website<span class="visually-hidden"> (opens in a new tab)</span></a>.
+>>> Vérifiez horaires et tarifs sur le <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">site de l’ONCF<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span></a>.
+
+<<< Fes ↔ Meknes ↔ Rabat ↔ Casablanca
+>>> Fès ↔ Meknès ↔ Rabat ↔ Casablanca
+
+<<< ONCF train on the east–west line from Fes to Rabat, continuing to Casablanca.
+>>> Train de l’ONCF sur la ligne est-ouest de Fès à Rabat, qui continue jusqu’à Casablanca.
+
+<<< Fes, Meknes, Rabat and Casablanca stations.
+>>> Gares de Fès, Meknès, Rabat et Casablanca.
+
+<<< For Volubilis and Moulay Idriss, there is no train: take a grand taxi from Meknes, go with a driver or join a tour.
+>>> Pour Volubilis et Moulay Idriss, il n’y a pas de train&nbsp;: prenez un grand taxi depuis Meknès, un chauffeur ou une excursion.
+
+<<< Coach or private transfer. There is no railway to Chefchaouen.
+>>> Autocar ou transfert privé. Il n’y a pas de voie ferrée jusqu’à Chefchaouen.
+
+<<< The coach company&#x27;s station in Fes; check where it leaves from, as company stations and the main bus station are often in different places.
+>>> La gare de la compagnie d’autocars à Fès&nbsp;; vérifiez d’où part le car, car les gares des compagnies et la gare routière principale sont souvent à des endroits différents.
+
+<<< Road times vary with traffic and weather; check the current timetable with the coach company.
+>>> Les temps de route varient selon la circulation et la météo&nbsp;; vérifiez l’horaire actuel auprès de la compagnie.
+
+<<< Tangier ↔ Chefchaouen
+>>> Tanger ↔ Chefchaouen
+
+<<< Coach or private transfer from Tangier and the other larger northern cities. There is no railway to Chefchaouen.
+>>> Autocar ou transfert privé depuis Tanger et les autres grandes villes du Nord. Il n’y a pas de voie ferrée jusqu’à Chefchaouen.
+
+<<< The coach company&#x27;s station in Tangier.
+>>> La gare de la compagnie d’autocars à Tanger.
+
+<<< Combine it with Al Boraq: train to Tangier, then coach to Chefchaouen.
+>>> Combinez avec Al Boraq&nbsp;: train jusqu’à Tanger, puis autocar jusqu’à Chefchaouen.
+
+<<< Coach or private transfer. There is no railway to Essaouira.
+>>> Autocar ou transfert privé. Il n’y a pas de voie ferrée jusqu’à Essaouira.
+
+<<< The coach company&#x27;s station in Marrakech. Supratours, the coach company of the ONCF group, has its network centred on Marrakech.
+>>> La gare de la compagnie d’autocars à Marrakech. Supratours, la compagnie d’autocars du groupe ONCF, a son réseau centré sur Marrakech.
+
+<<< From Casablanca or Fes, take the train to Marrakech first, then the coach.
+>>> Depuis Casablanca ou Fès, prenez d’abord le train jusqu’à Marrakech, puis l’autocar.
+
+<<< Marrakech ↔ Agadir
+>>> Marrakech ↔ Agadir
+
+<<< Coach. There is no railway to Agadir yet; a line from Marrakech is planned.
+>>> Autocar. Il n’y a pas encore de voie ferrée jusqu’à Agadir&nbsp;; une ligne depuis Marrakech est prévue.
+
+<<< The coach company&#x27;s station in Marrakech.
+>>> La gare de la compagnie d’autocars à Marrakech.
+
+<<< Agadir also has its own airport, Al Massira, at Temsia, 23 km from the city.
+>>> Agadir a aussi son aéroport, Al Massira, à Temsia, à 23 km de la ville.
+
+<<< Possible without a car
+>>> Possible sans voiture
+
+<<< Coach towards Ouarzazate, an organised tour, a private driver or a hired car, over the High Atlas by the Tizi n&#x27;Tichka pass. There is no train.
+>>> Autocar vers Ouarzazate, excursion organisée, chauffeur privé ou voiture de location, par le col du Tizi n’Tichka dans le Haut Atlas. Il n’y a pas de train.
+
+<<< The mountain road is winding: allow extra time and avoid driving at night.
+>>> La route de montagne est sinueuse&nbsp;: prévoyez de la marge et évitez de rouler de nuit.
+
+<<< Ouarzazate also has an airport (OZZ).
+>>> Ouarzazate a aussi un aéroport (OZZ).
+
+<<< Marrakech ↔ Imlil
+>>> Marrakech ↔ Imlil
+
+<<< Grand taxi, private driver or organised tour. There is no train or regular coach to the village.
+>>> Grand taxi, chauffeur privé ou excursion organisée. Aucun train ni autocar régulier ne dessert le village.
+
+<<< Grand taxis leave from Marrakech; your guesthouse or trek organiser can often arrange a transfer.
+>>> Les grands taxis partent de Marrakech&nbsp;; votre maison d’hôtes ou l’organisateur du trek peut souvent organiser un transfert.
+
+<<< For Ouzoud Falls, about 150 km from Marrakech, the options are the same: grand taxi, driver or tour.
+>>> Pour les cascades d’Ouzoud, à environ 150 km de Marrakech, les options sont les mêmes&nbsp;: grand taxi, chauffeur ou excursion.
+
+<<< Marrakech ↔ Merzouga
+>>> Marrakech ↔ Merzouga
+
+<<< Easiest with a tour or driver
+>>> Plus simple en excursion ou avec chauffeur
+
+<<< Organised tour, private driver or hired car. It is a long drive over the Atlas: break the journey, for example in Ouarzazate or the Dades valley.
+>>> Excursion organisée, chauffeur privé ou voiture de location. La route est longue à travers l’Atlas&nbsp;: faites étape, par exemple à Ouarzazate ou dans la vallée du Dadès.
+
+<<< Tours and drivers usually pick you up at your accommodation.
+>>> Les excursions et chauffeurs viennent généralement vous chercher à votre hébergement.
+
+<<< Driving at night is more dangerous because of poor lighting: plan daylight stages.
+>>> Rouler de nuit est plus dangereux à cause du faible éclairage&nbsp;: prévoyez des étapes de jour.
+
+<<< Getting to each place
+>>> Comment rejoindre chaque lieu
+
+<<< Is there a train? If not, what takes over? Use these when your route is not listed above.
+>>> Y a-t-il un train&nbsp;? Sinon, qu’est-ce qui prend le relais&nbsp;? Utilisez ces fiches quand votre trajet ne figure pas ci-dessus.
+
+<<< Railway
+>>> Train
+
+<<< Yes: Casa-Voyageurs for main-line trains and Al Boraq; Casa-Port in the city centre.
+>>> Oui&nbsp;: Casa-Voyageurs pour les grandes lignes et Al Boraq&nbsp;; Casa-Port dans le centre-ville.
+
+<<< How to get there
+>>> Comment y aller
+
+<<< Trains from Tangier, Rabat, Fes and Marrakech; trams and petit taxis in town.
+>>> Trains depuis Tanger, Rabat, Fès et Marrakech&nbsp;; tramway et petits taxis en ville.
+
+<<< Yes: the airport has its own station, with Al Bidaoui trains to Casa-Voyageurs and Casa-Port.
+>>> Oui&nbsp;: l’aéroport a sa propre gare, avec des trains Al Bidaoui vers Casa-Voyageurs et Casa-Port.
+
+<<< Train or Aérobus into Casablanca; change at Casa-Voyageurs for Marrakech, Rabat, Tangier or Fes.
+>>> Train ou Aérobus jusqu’à Casablanca&nbsp;; correspondance à Casa-Voyageurs pour Marrakech, Rabat, Tanger ou Fès.
+
+<<< Yes: Al Boraq stops at Rabat-Agdal; other ONCF trains run to Casablanca, Meknes, Fes, Marrakech and Tangier.
+>>> Oui&nbsp;: Al Boraq s’arrête à Rabat-Agdal&nbsp;; d’autres trains de l’ONCF desservent Casablanca, Meknès, Fès, Marrakech et Tanger.
+
+<<< Train; Rabat–Salé airport is about 8 km from the city; the tram links Rabat and Salé.
+>>> Train&nbsp;; l’aéroport de Rabat-Salé est à environ 8 km de la ville&nbsp;; le tramway relie Rabat et Salé.
+
+<<< Read the Rabat guide
+>>> Lire le guide de Rabat
+
+<<< Yes: Tanger-Ville is the northern end of Al Boraq.
+>>> Oui&nbsp;: Tanger-Ville est le terminus nord d’Al Boraq.
+
+<<< High-speed train from Casablanca and Rabat; ferries from Spain.
+>>> TGV depuis Casablanca et Rabat&nbsp;; ferries depuis l’Espagne.
+
+<<< Read the Tangier guide
+>>> Lire le guide de Tanger
+
+<<< Yes: ONCF trains to Meknes, Rabat, Casablanca and Marrakech.
+>>> Oui&nbsp;: trains de l’ONCF vers Meknès, Rabat, Casablanca et Marrakech.
+
+<<< Train from the big cities; coaches for Chefchaouen.
+>>> Train depuis les grandes villes&nbsp;; autocars pour Chefchaouen.
+
+<<< Read the Fes guide
+>>> Lire le guide de Fès
+
+<<< Yes: ONCF trains to Fes, Rabat, Casablanca, Marrakech and Tangier.
+>>> Oui&nbsp;: trains de l’ONCF vers Fès, Rabat, Casablanca, Marrakech et Tanger.
+
+<<< Train; grand taxi, driver or tour for Volubilis and Moulay Idriss.
+>>> Train&nbsp;; grand taxi, chauffeur ou excursion pour Volubilis et Moulay Idriss.
+
+<<< Read the Meknes guide
+>>> Lire le guide de Meknès
+
+<<< Yes: the southern end of the rail network, with direct trains to Casablanca and Fes.
+>>> Oui&nbsp;: c’est le terminus sud du réseau, avec des trains directs vers Casablanca et Fès.
+
+<<< Train from the north; coaches go on to Essaouira, Agadir and Ouarzazate. City bus line 19 links Menara airport with the centre.
+>>> Train depuis le nord&nbsp;; les autocars continuent vers Essaouira, Agadir et Ouarzazate. La ligne de bus 19 relie l’aéroport de Ménara au centre.
+
+<<< Read the Marrakech guide
+>>> Lire le guide de Marrakech
+
+<<< No railway.
+>>> Pas de train.
+
+<<< Coach or private transfer from Fes, Tangier and other northern cities.
+>>> Autocar ou transfert privé depuis Fès, Tanger et d’autres villes du Nord.
+
+<<< Read the Chefchaouen guide
+>>> Lire le guide de Chefchaouen
+
+<<< Coach or private transfer, most often from Marrakech.
+>>> Autocar ou transfert privé, le plus souvent depuis Marrakech.
+
+<<< Read the Essaouira guide
+>>> Lire le guide d’Essaouira
+
+<<< No railway yet.
+>>> Pas encore de train.
+
+<<< Coach from Marrakech; Al Massira airport is 23 km from the city.
+>>> Autocar depuis Marrakech&nbsp;; l’aéroport d’Al Massira est à 23 km de la ville.
+
+<<< Coach, tour, driver or hired car from Marrakech over the Tizi n&#x27;Tichka pass; Ouarzazate airport (OZZ).
+>>> Autocar, excursion, chauffeur ou voiture de location depuis Marrakech par le col du Tizi n’Tichka&nbsp;; aéroport de Ouarzazate (OZZ).
+
+<<< Read the Ouarzazate and Aït Benhaddou guide
+>>> Lire le guide d’Ouarzazate et Aït Benhaddou
+
+<<< Grand taxi, private driver or tour from Marrakech.
+>>> Grand taxi, chauffeur privé ou excursion depuis Marrakech.
+
+<<< Read the Imlil (High Atlas) guide
+>>> Lire le guide d’Imlil (Haut Atlas)
+
+<<< Organised tour, private driver or hired car; a long drive over the Atlas.
+>>> Excursion organisée, chauffeur privé ou voiture de location&nbsp;; une longue route à travers l’Atlas.
+
+<<< Read the Merzouga (Sahara) guide
+>>> Lire le guide de Merzouga (Sahara)
+
+<<< Do I need a car?
+>>> Ai-je besoin d’une voiture&nbsp;?
+
+<<< No, not for the classic route. Trains link Tangier, Rabat, Casablanca, Meknes, Fes and Marrakech; coaches reach Chefchaouen, Essaouira, Agadir and Ouarzazate. For the Atlas villages and the Sahara, a tour or a private driver is usually simpler than driving yourself.
+>>> Non, pas pour le circuit classique. Le train relie Tanger, Rabat, Casablanca, Meknès, Fès et Marrakech&nbsp;; les autocars desservent Chefchaouen, Essaouira, Agadir et Ouarzazate. Pour les villages de l’Atlas et le Sahara, une excursion ou un chauffeur privé est en général plus simple que de conduire soi-même.
+
+<<< See the <a href="getting-around.html#car-free">car-free route</a>, <a href="getting-around.html#driving">driving and car rental</a> and <a href="getting-around.html#airport">airport transfers</a>, or build your trip in the <a href="planner.html">trip planner</a>.
+>>> Voir l’<a href="getting-around.html#car-free">itinéraire sans voiture</a>, <a href="getting-around.html#driving">la conduite et la location de voiture</a> et <a href="getting-around.html#airport">les transferts depuis l’aéroport</a>, ou construisez votre voyage dans le <a href="planner.html">planificateur</a>.
+
+<<< Which train should I take from Casablanca to Marrakech?
+>>> Quel train prendre de Casablanca à Marrakech&nbsp;?
+
+<<< An ONCF intercity train from Casa-Voyageurs station to Marrakech; there are direct trains. The Al Boraq high-speed train does not reach Marrakech yet: the extension is planned for 2029.
+>>> Un train grandes lignes de l’ONCF depuis la gare de Casa-Voyageurs jusqu’à Marrakech&nbsp;; il existe des trains directs. Le TGV Al Boraq ne dessert pas encore Marrakech&nbsp;: l’extension est prévue pour 2029.
+
+<<< Can I visit Chefchaouen without renting a car?
+>>> Peut-on visiter Chefchaouen sans louer de voiture&nbsp;?
+
+<<< Yes. There is no railway, but coaches and private transfers run from Fes, Tangier and other northern cities.
+>>> Oui. Il n’y a pas de train, mais des autocars et des transferts privés partent de Fès, de Tanger et d’autres villes du Nord.
+
+<<< Do I need a car to travel around Morocco?
+>>> Faut-il une voiture pour voyager au Maroc&nbsp;?
+
+<<< No, not for the classic route: trains link Tangier, Rabat, Casablanca, Meknes, Fes and Marrakech, and coaches reach Chefchaouen, Essaouira, Agadir and Ouarzazate. For the Atlas villages and the Sahara, a tour or private driver is usually simpler.
+>>> Non, pas pour le circuit classique&nbsp;: le train relie Tanger, Rabat, Casablanca, Meknès, Fès et Marrakech, et les autocars desservent Chefchaouen, Essaouira, Agadir et Ouarzazate. Pour les villages de l’Atlas et le Sahara, une excursion ou un chauffeur privé est en général plus simple.
+
+<<< Wikipedia: "Rail transport in Morocco", "Al Boraq", "Marrakesh railway station", "Supratours" (French), "Agadir" (checked December 2026).
+>>> Wikipédia&nbsp;: «&nbsp;Rail transport in Morocco&nbsp;», «&nbsp;Al Boraq&nbsp;», «&nbsp;Marrakesh railway station&nbsp;» (en anglais), «&nbsp;Supratours&nbsp;», «&nbsp;Agadir&nbsp;» (consultés en décembre 2026).
+
+<<< Moroccan National Tourist Office: <a class="ext" href="https://www.visitmorocco.com/en/travel-info/getting-around-morocco" target="_blank" rel="noopener">getting around Morocco<span class="visually-hidden"> (opens in a new tab)</span></a>.
+>>> Office national marocain du tourisme&nbsp;: <a class="ext" href="https://www.visitmorocco.com/en/travel-info/getting-around-morocco" target="_blank" rel="noopener">se déplacer au Maroc<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span></a> (en anglais).
+
+<<< ONDA (Aérobus) and our own <a href="getting-around.html">getting around</a> guide, which lists its sources.
+>>> ONDA (Aérobus) et notre guide <a href="getting-around.html">Se déplacer</a>, qui cite ses sources.
+
+<<< UK Foreign Office <a class="ext" href="https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security" target="_blank" rel="noopener">travel advice<span class="visually-hidden"> (opens in a new tab)</span></a> (driving at night, mountain roads).
+>>> <a class="ext" href="https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security" target="_blank" rel="noopener">Conseils aux voyageurs<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span></a> du ministère britannique des Affaires étrangères (conduite de nuit, routes de montagne).
+
+<<< Find how to get between Moroccan cities: which train or station, when a coach or grand taxi takes over, and whether you need a car. Free route finder.
+>>> Comment aller d’une ville marocaine à l’autre&nbsp;: quel train, quelle gare, quand l’autocar ou le grand taxi prend le relais, et faut-il une voiture.
+
+<<< Morocco route finder: train, coach or car?
+>>> Trajets au Maroc&nbsp;: train, autocar ou voiture&nbsp;?
+
+<<< Which train, which station, when a coach takes over, and whether you need a car: city-to-city answers for Morocco.
+>>> Quel train, quelle gare, quand l’autocar prend le relais, et faut-il une voiture&nbsp;: les réponses ville par ville au Maroc.
+
+<<< Discover Morocco route finder
+>>> Calculateur d’itinéraire Discover Morocco
+
+<<< Swap from and to
+>>> Inverser départ et arrivée
+

@@ -135,3 +135,6 @@
 <<< Rabat has been Morocco's capital since independence in 1956. It is known for the Hassan Tower, the Kasbah of the Udayas and the Chellah, which form part of a UNESCO World Heritage Site.
 >>> Rabat est la capitale du Maroc depuis l'indépendance en 1956. Elle est connue pour la tour Hassan, la kasbah des Oudayas et le Chellah, qui font partie d'un site du patrimoine mondial de l'UNESCO.
 
+<<< Coming by train, coach or car? <a href="../routes.html?to=rabat">See how to get to Rabat</a>, with or without a car.
+>>> Vous venez en train, en autocar ou en voiture&nbsp;? <a href="../routes.html?to=rabat">Voyez comment rejoindre Rabat</a>, avec ou sans voiture.
+
