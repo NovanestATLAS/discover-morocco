@@ -63,6 +63,25 @@ export const DAY_PLANS = {
       { title: 'Salé, across the Bou Regreg by tram', ids: ['sight-sale'] },
     ],
   },
+  // Tangier: the Grand Socco, the medina and the Legation, then the Kasbah ("one night for the medina and the
+  // American Legation"); with a second day, Cap Spartel and the Caves of Hercules (or Asilah), and Villa Harris.
+  tangier: {
+    blocks: [
+      { title: 'Morning on foot: from the Grand Socco into the medina, to the Petit Socco and the American Legation', ids: ['sight-grand-socco', 'museum-38', 'sight-petit-socco', 'sight-legation'] },
+      { title: 'Afternoon on foot: up to the Kasbah and its two museums', ids: ['museum-28', 'museum-33'], from: 'sight-legation' },
+      { title: 'Cap Spartel and the Caves of Hercules, by taxi or car (or a day in Asilah instead)', ids: ['sight-spartel', 'sight-hercules'], walk: false },
+      { title: 'Villa Harris – Museum of Tangier, on the bay', ids: ['museum-32'] },
+    ],
+  },
+  // Meknes: the monuments around Bab Mansour one morning, Heri es-Souani one afternoon ("one full day"),
+  // then Volubilis and Moulay Idriss Zerhoun ("half a day").
+  meknes: {
+    blocks: [
+      { title: 'Morning on foot: around Place el-Hedim and Bab Mansour', ids: ['sight-bou-inania', 'museum-37', 'sight-hedim', 'sight-bab-mansour', 'sight-mausoleum'] },
+      { title: 'Afternoon: Heri es-Souani, the granaries of the imperial kasbah', ids: ['sight-heri'], from: 'sight-mausoleum' },
+      { title: 'Half a day: Volubilis and Moulay Idriss Zerhoun, by grand taxi, with a driver or on a tour', ids: ['sight-volubilis', 'sight-moulay-idriss'], walk: false },
+    ],
+  },
 };
 
 const MAX_STOPS = 10;
@@ -515,7 +534,7 @@ function initUI(rootEl) {
       if (s.query) queries.push(s.query);
     }
     wrap.append(list);
-    const walk = walkingUrl(queries);
+    const walk = block.walk === false ? null : walkingUrl(queries);
     if (walk) { const p = el('p', 'itin-walk'); p.append(extLink(walk, t('Walking route for this part of the day in Google Maps'))); wrap.append(p); }
     return wrap;
   };
