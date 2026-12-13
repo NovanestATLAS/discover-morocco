@@ -80,13 +80,6 @@ const STRINGS = {
     Home: 'Accueil',
   },
   es: {
-    // Analytics banner
-    'Cookie choice': 'Elección de cookies',
-    'May we use Google Analytics cookies to count visits and see which pages help travellers? Nothing is loaded unless you accept. ':
-      '¿Podemos usar las cookies de Google Analytics para contar las visitas y ver qué páginas ayudan a los viajeros? No se carga nada si no aceptas. ',
-    'Privacy notice': 'Aviso de privacidad',
-    'Accept analytics': 'Aceptar la analítica',
-    Decline: 'Rechazar',
     // Budget
     'Enter valid numbers to see an estimate.': 'Introduce números válidos para ver una estimación.',
     '{n} traveller': '{n} viajero',
