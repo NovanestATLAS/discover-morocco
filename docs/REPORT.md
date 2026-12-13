@@ -441,3 +441,13 @@ and a Google Maps link that merely searched for the city. That is not a plan.
     and the Chellah in the afternoon; then the city-centre museums and Salé by tram.
 - The planner now also reads places marked `data-plan-place` outside the sights grid: rows of the national museums
   tables (with their opening days and prices) and the places in the Fes souks section.
+
+## 22. Day plans for Tangier and Meknes (December 2026)
+
+- Tangier and Meknes guides gain a "How to group the sights" note; distances come from Wikipedia coordinates cited in
+  each Sources line (checked 13 December 2026). The Kasbah Palace article also confirms it houses both Kasbah museums.
+- **Tangier:** Grand Socco → Dar Niaba → Petit Socco → American Legation in the morning, the Kasbah and its two museums
+  in the afternoon; then Cap Spartel and the Caves of Hercules by road (or Asilah), and Villa Harris.
+- **Meknes:** the monuments within about 300 m of Bab Mansour in the morning, Heri es-Souani in the afternoon, then
+  Volubilis and Moulay Idriss Zerhoun as the guide's half day.
+- Blocks reached by road (Cap Spartel, Volubilis) get no walking route (`walk: false`).

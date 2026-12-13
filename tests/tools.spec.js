@@ -267,7 +267,7 @@ test.describe('trip planner', () => {
   });
 });
 
-test.describe('day plans for Fes and Rabat follow their guides', () => {
+test.describe('day plans for Fes, Rabat, Tangier and Meknes follow their guides', () => {
   test('a guide without a grouping says so instead of inventing an order', async ({ page }) => {
     await page.goto('planner.html?n=2&p=2&s=mid&r=essaouira.2');
     await expect(page.locator('#itin-days > li').nth(1)).toContainText('Explore Essaouira: choose from the sights listed below. Our guide does not split them by day.');
@@ -303,7 +303,33 @@ test.describe('day plans for Fes and Rabat follow their guides', () => {
     await expect(page.locator('#itin-days > li').nth(2)).toContainText('Salé, de l\'autre côté du Bouregreg, en tramway');
   });
 
-  for (const g of ['fes', 'rabat']) {
+  test('Tangier: medina and Kasbah on foot; Cap Spartel by road, without a walking route', async ({ page }) => {
+    await page.goto('planner.html?n=3&p=2&s=mid&r=tangier.3');
+    const days = page.locator('#itin-days > li');
+    await expect(days).toHaveCount(4);
+    await expect(days.nth(1)).toContainText('from the Grand Socco into the medina');
+    await expect(days.nth(1)).toContainText('Tangier American Legation');
+    await expect(days.nth(1)).toContainText('Kasbah Museum of Mediterranean Cultures');
+    await expect(days.nth(2)).toContainText('Cap Spartel and the Caves of Hercules, by taxi or car');
+    await expect(days.nth(2).locator('.itin-walk')).toHaveCount(0);
+    const walk = new URL(await days.nth(1).locator('.itin-walk a').first().getAttribute('href'));
+    expect(walk.searchParams.get('origin')).toBe('Grand Socco Tangier');
+    expect(walk.searchParams.get('destination')).toBe('Tangier American Legation');
+  });
+
+  test('Meknes: the imperial city in a day, Volubilis as the half day, in French too', async ({ page }) => {
+    await page.goto('planner.html?n=3&p=2&s=mid&r=meknes.3');
+    const days = page.locator('#itin-days > li');
+    await expect(days.nth(1)).toContainText('Morning on foot: around Place el-Hedim and Bab Mansour');
+    await expect(days.nth(1)).toContainText('Dar Jamaï – National Museum of Music');
+    await expect(days.nth(1)).toContainText('Heri es-Souani');
+    await expect(days.nth(2)).toContainText('Volubilis and Moulay Idriss Zerhoun');
+    await expect(days.nth(2).locator('.itin-walk')).toHaveCount(0);
+    await page.goto('fr/planner.html?n=3&p=2&s=mid&r=meknes.3');
+    await expect(page.locator('#itin-days > li').nth(1)).toContainText('Matinée à pied\u00a0: autour de la place El-Hedim et de Bab Mansour');
+  });
+
+  for (const g of ['fes', 'rabat', 'tangier', 'meknes']) {
     test(`${g} guide explains the grouping and cites the coordinates it used`, async ({ page }) => {
       await page.goto(`destinations/${g}.html`);
       await expect(page.locator('[data-plan-sights] + .note')).toContainText('How to group the sights.');
