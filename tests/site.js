@@ -8,6 +8,7 @@ export const SITE = CONFIG.baseUrl;
 export const PAGES = [
   '', 'destinations/', 'destinations/marrakech.html', 'destinations/fes.html', 'destinations/chefchaouen.html',
   'destinations/essaouira.html', 'destinations/merzouga.html', 'destinations/rabat.html', 'destinations/meknes.html', 'destinations/tangier.html', 'destinations/ouarzazate.html', 'destinations/high-atlas.html',
+  'destinations/agadir.html', 'destinations/al-hoceima.html', 'destinations/dakhla.html', 'destinations/ski.html',
   'itineraries.html', 'planner.html',
   'moroccan-food.html', 'travel-tips.html', 'about.html', 'privacy.html',
   'history.html', 'essentials.html', 'getting-around.html', 'routes.html', 'gallery.html', 'in-morocco.html',

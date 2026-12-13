@@ -123,3 +123,12 @@
 <<< Coming by train, coach or car? <a href="../routes.html?to=meknes">See how to get to Meknes</a>, with or without a car.
 >>> ¿Llegas en tren, autocar o coche? <a href="../routes.html?to=meknes">Mira cómo llegar a Mequinez</a>, con o sin coche.
 
+<<< Place el-Hedim and the medina
+>>> La plaza el-Hedim y la medina
+
+<<< A vast square at the southern end of the old city, facing Bab Mansour and often compared to Jemaa el-Fnaa in Marrakech. Meknes is known for its rich crafts, with skills handed down from generation to generation: browse the medina&#x27;s shops and bargain politely.
+>>> Una gran plaza en el extremo sur de la ciudad antigua, frente a Bab Mansour, que a menudo se compara con Jemaa el-Fna de Marrakech. Mequinez es conocida por su rica artesanía, cuyo saber se transmite de generación en generación: recorre las tiendas de la medina y regatea con amabilidad.
+
+<<< <strong>Sources:</strong> Wikipedia articles on Meknes, Bab Mansour, Heri es-Souani, the Mausoleum of Moulay Ismail, the Bou Inania Madrasa (Meknes), the Dar Jamai Museum, Meknès (French), Volubilis and Moulay Idriss Zerhoun (checked December 2026); UNESCO World Heritage List; UK government travel advice (guides). Last reviewed: December 2026. Opening hours, access and timetables change; confirm them locally.
+>>> <strong>Fuentes:</strong> artículos de Wikipedia sobre Mequinez, Bab Mansour, Heri es-Souani, el mausoleo de Mulay Ismail, la madrasa Bou Inania (Mequinez), el museo Dar Jamai, Meknès (en francés), Volubilis y Mulay Idrís Zerhun (consultados en diciembre de 2026); Lista del Patrimonio Mundial de la UNESCO; recomendaciones de viaje del gobierno británico (guías). Última revisión: diciembre de 2026. Los horarios, el acceso y los horarios de transporte cambian; confírmalos en el lugar.
+

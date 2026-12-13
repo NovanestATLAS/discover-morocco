@@ -252,6 +252,21 @@ test.describe('route finder', () => {
     expect(new Set(norm).size).toBe(norm.length);
   });
 
+  test('answers routes to the beach and ski guides and links back to them', async ({ page }) => {
+    await page.goto('destinations/ski.html');
+    await page.getByRole('link', { name: 'See how to get to Ifrane' }).click();
+    await expect(page.locator('#route-to')).toHaveValue('ifrane');
+    await page.selectOption('#route-from', 'meknes');
+    const result = page.locator('#route-result');
+    await expect(result.locator('h3')).toHaveText('Fes or Meknes ↔ Ifrane and Michlifen');
+    await expect(result).toContainText('Possible without a car');
+    await page.goto('routes.html?from=dakhla&to=casablanca');
+    await expect(result.locator('h3')).toHaveText('Casablanca or Marrakech ↔ Dakhla');
+    await page.goto('routes.html?from=al-hoceima&to=fes');
+    await expect(result.locator('.city-card h3')).toHaveText(['Al Hoceima', 'Fes']);
+    await expect(result.locator('.city-card').first().getByRole('link', { name: 'Read the Al Hoceima guide' })).toHaveAttribute('href', 'destinations/al-hoceima.html');
+  });
+
   test('works in French', async ({ page }) => {
     await page.goto('fr/routes.html?from=fes&to=chefchaouen');
     await expect(page.locator('#route-result h3')).toHaveText('Fès ↔ Chefchaouen');

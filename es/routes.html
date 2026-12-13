@@ -71,8 +71,8 @@
 <section class="panel route-finder no-print" aria-labelledby="finder-title" id="finder" data-rail="casablanca cmn fes marrakech meknes rabat tangier">
 <h2 id="finder-title">Encuentra tu ruta</h2>
 <form class="field-row" id="route-form" action="routes.html" method="get">
-<div class="field"><label for="route-from">Desde</label><select id="route-from" name="from"><option value="">Elige un lugar</option><option value="casablanca">Casablanca</option><option value="cmn">Aeropuerto de Casablanca (Mohammed V)</option><option value="rabat">Rabat</option><option value="tangier">Tánger</option><option value="fes">Fez</option><option value="meknes">Mequinez</option><option value="marrakech">Marrakech</option><option value="chefchaouen">Chefchaouen</option><option value="essaouira">Essaouira</option><option value="agadir">Agadir</option><option value="ouarzazate">Ouarzazate y Aït Benhaddou</option><option value="imlil">Imlil (Alto Atlas)</option><option value="merzouga">Merzouga (Sáhara)</option></select></div>
-<div class="field"><label for="route-to">Hasta</label><select id="route-to" name="to"><option value="">Elige un lugar</option><option value="casablanca">Casablanca</option><option value="cmn">Aeropuerto de Casablanca (Mohammed V)</option><option value="rabat">Rabat</option><option value="tangier">Tánger</option><option value="fes">Fez</option><option value="meknes">Mequinez</option><option value="marrakech">Marrakech</option><option value="chefchaouen">Chefchaouen</option><option value="essaouira">Essaouira</option><option value="agadir">Agadir</option><option value="ouarzazate">Ouarzazate y Aït Benhaddou</option><option value="imlil">Imlil (Alto Atlas)</option><option value="merzouga">Merzouga (Sáhara)</option></select></div>
+<div class="field"><label for="route-from">Desde</label><select id="route-from" name="from"><option value="">Elige un lugar</option><option value="casablanca">Casablanca</option><option value="cmn">Aeropuerto de Casablanca (Mohammed V)</option><option value="rabat">Rabat</option><option value="tangier">Tánger</option><option value="fes">Fez</option><option value="meknes">Mequinez</option><option value="marrakech">Marrakech</option><option value="chefchaouen">Chefchaouen</option><option value="essaouira">Essaouira</option><option value="agadir">Agadir y Taghazout</option><option value="ouarzazate">Ouarzazate y Aït Benhaddou</option><option value="imlil">Imlil (Alto Atlas)</option><option value="merzouga">Merzouga (Sáhara)</option><option value="al-hoceima">Alhucemas</option><option value="dakhla">Dajla</option><option value="ifrane">Ifrán y Michlifen (nieve)</option><option value="oukaimeden">Oukaïmeden (esquí)</option></select></div>
+<div class="field"><label for="route-to">Hasta</label><select id="route-to" name="to"><option value="">Elige un lugar</option><option value="casablanca">Casablanca</option><option value="cmn">Aeropuerto de Casablanca (Mohammed V)</option><option value="rabat">Rabat</option><option value="tangier">Tánger</option><option value="fes">Fez</option><option value="meknes">Mequinez</option><option value="marrakech">Marrakech</option><option value="chefchaouen">Chefchaouen</option><option value="essaouira">Essaouira</option><option value="agadir">Agadir y Taghazout</option><option value="ouarzazate">Ouarzazate y Aït Benhaddou</option><option value="imlil">Imlil (Alto Atlas)</option><option value="merzouga">Merzouga (Sáhara)</option><option value="al-hoceima">Alhucemas</option><option value="dakhla">Dajla</option><option value="ifrane">Ifrán y Michlifen (nieve)</option><option value="oukaimeden">Oukaïmeden (esquí)</option></select></div>
 <div class="field route-go"><button class="btn" type="submit">Ver la ruta</button><button class="icon-btn" type="button" id="route-swap" aria-label="Intercambiar origen y destino">⇄</button></div>
 </form>
 <div id="route-result" aria-live="polite"></div>
@@ -192,6 +192,34 @@
 <ul class="route-notes"><li>Conducir de noche es más peligroso por la mala iluminación: planifica etapas de día.</li></ul>
 <p class="route-map"><a class="ext" href="https://www.google.com/maps/dir/?api=1&amp;origin=Marrakech%2C+Morocco&amp;destination=Merzouga%2C+Morocco&amp;travelmode=driving" target="_blank" rel="noopener">Ruta por carretera y tiempo de viaje en Google Maps<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></p>
 </article>
+<article class="card route-card" id="casablanca-dakhla" data-pairs="casablanca|dakhla cmn|dakhla marrakech|dakhla">
+<h3>Casablanca o Marrakech ↔ Dajla</h3>
+<span class="car-badge car-no">No hace falta coche</span>
+<dl class="route-facts"><dt>Mejor opción</dt><dd>En avión: Royal Air Maroc vuela de Casablanca a Dajla. También hay autocares de Supratours desde Marrakech, un viaje muy largo.</dd><dt>Dónde subir</dt><dd>El aeropuerto Mohammed V de Casablanca; para el autocar, la estación de Supratours en Marrakech.</dd></dl>
+<ul class="route-notes"><li>Dajla está a unos 1690 km al sur de Rabat por carretera. Muchos hoteles y campamentos de kite organizan traslados desde el aeropuerto.</li></ul>
+<p class="route-map"><a class="ext" href="https://www.google.com/maps/dir/?api=1&amp;origin=Casablanca%2C+Morocco&amp;destination=Dakhla%2C+Morocco&amp;travelmode=driving" target="_blank" rel="noopener">Ruta por carretera y tiempo de viaje en Google Maps<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></p>
+</article>
+<article class="card route-card" id="tangier-al-hoceima" data-pairs="tangier|al-hoceima chefchaouen|al-hoceima">
+<h3>Tánger o Chefchaouen ↔ Alhucemas</h3>
+<span class="car-badge car-no">No hace falta coche</span>
+<dl class="route-facts"><dt>Mejor opción</dt><dd>Autocar o grand taxi. No hay tren a Alhucemas, que también tiene su propio aeropuerto, Cherif Al Idrissi.</dd><dt>Dónde subir</dt><dd>La estación de la compañía de autocares o la parada de grands taxis; comprueba desde dónde sale.</dd></dl>
+<ul class="route-notes"><li>Tánger está a unos 291 km por carretera. Las carreteras del Rif son sinuosas: date tiempo y viaja de día.</li></ul>
+<p class="route-map"><a class="ext" href="https://www.google.com/maps/dir/?api=1&amp;origin=Tangier%2C+Morocco&amp;destination=Al+Hoceima%2C+Morocco&amp;travelmode=driving" target="_blank" rel="noopener">Ruta por carretera y tiempo de viaje en Google Maps<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></p>
+</article>
+<article class="card route-card" id="fes-ifrane" data-pairs="fes|ifrane meknes|ifrane">
+<h3>Fez o Mequinez ↔ Ifrán y Michlifen</h3>
+<span class="car-badge car-possible">Posible sin coche</span>
+<dl class="route-facts"><dt>Mejor opción</dt><dd>Grand taxi, autocar, conductor privado o coche de alquiler. No hay tren a Ifrán: toma primero el tren hasta Fez o Mequinez.</dd><dt>Dónde subir</dt><dd>La parada de grands taxis o la estación de la compañía de autocares en Fez o Mequinez.</dd></dl>
+<ul class="route-notes"><li>Las carreteras de montaña pueden helarse o cerrarse tras fuertes nevadas: consulta el tiempo y conduce de día.</li></ul>
+<p class="route-map"><a class="ext" href="https://www.google.com/maps/dir/?api=1&amp;origin=Fes%2C+Morocco&amp;destination=Ifrane%2C+Morocco&amp;travelmode=driving" target="_blank" rel="noopener">Ruta por carretera y tiempo de viaje en Google Maps<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></p>
+</article>
+<article class="card route-card" id="marrakech-oukaimeden" data-pairs="marrakech|oukaimeden">
+<h3>Marrakech ↔ Oukaïmeden</h3>
+<span class="car-badge car-possible">Posible sin coche</span>
+<dl class="route-facts"><dt>Mejor opción</dt><dd>Grand taxi, conductor privado o excursión organizada de un día, por una carretera de montaña hacia el Alto Atlas. No hay tren ni autocar regular.</dd><dt>Dónde subir</dt><dd>Las excursiones y los conductores suelen recogerte en tu alojamiento de Marrakech.</dd></dl>
+<ul class="route-notes"><li>La nieve cambia de una semana a otra: consulta las condiciones antes de ir y cuenta con carreteras lentas en invierno.</li></ul>
+<p class="route-map"><a class="ext" href="https://www.google.com/maps/dir/?api=1&amp;origin=Marrakech%2C+Morocco&amp;destination=Oukaimeden%2C+Morocco&amp;travelmode=driving" target="_blank" rel="noopener">Ruta por carretera y tiempo de viaje en Google Maps<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></p>
+</article>
 </div>
 </section>
 
@@ -245,10 +273,10 @@
 <dl class="route-facts"><dt>Tren</dt><dd>No hay tren.</dd><dt>Cómo llegar</dt><dd>Autocar o traslado privado, casi siempre desde Marrakech.</dd></dl>
 <p><a href="destinations/essaouira.html">Leer la guía de Essaouira</a></p></article>
 <article class="card city-card" id="to-agadir" data-place="agadir" data-map="Agadir, Morocco">
-<h3>Agadir</h3>
+<h3>Agadir y Taghazout</h3>
 <span class="car-badge car-no">No hace falta coche</span>
-<dl class="route-facts"><dt>Tren</dt><dd>Aún no hay tren.</dd><dt>Cómo llegar</dt><dd>Autocar desde Marrakech; el aeropuerto de Al Massira está a 23 km de la ciudad.</dd></dl>
-</article>
+<dl class="route-facts"><dt>Tren</dt><dd>Aún no hay tren.</dd><dt>Cómo llegar</dt><dd>Autocar desde Marrakech; el aeropuerto Al Massira está a 23 km de la ciudad. Taghazout está a 19 km al norte por carretera.</dd></dl>
+<p><a href="destinations/agadir.html">Leer la guía de Agadir y Taghazout</a></p></article>
 <article class="card city-card" id="to-ouarzazate" data-place="ouarzazate" data-map="Ouarzazate, Morocco">
 <h3>Ouarzazate y Aït Benhaddou</h3>
 <span class="car-badge car-possible">Posible sin coche</span>
@@ -264,6 +292,26 @@
 <span class="car-badge car-tour">Más fácil con excursión o conductor</span>
 <dl class="route-facts"><dt>Tren</dt><dd>No hay tren.</dd><dt>Cómo llegar</dt><dd>Excursión organizada, conductor privado o coche de alquiler; un largo trayecto cruzando el Atlas.</dd></dl>
 <p><a href="destinations/merzouga.html">Leer la guía de Merzouga (Sáhara)</a></p></article>
+<article class="card city-card" id="to-al-hoceima" data-place="al-hoceima" data-map="Al Hoceima, Morocco">
+<h3>Alhucemas</h3>
+<span class="car-badge car-no">No hace falta coche</span>
+<dl class="route-facts"><dt>Tren</dt><dd>No hay tren.</dd><dt>Cómo llegar</dt><dd>Autocar o grand taxi desde Tánger, Tetuán, Chefchaouen o Nador; aeropuerto Cherif Al Idrissi.</dd></dl>
+<p><a href="destinations/al-hoceima.html">Leer la guía de Alhucemas</a></p></article>
+<article class="card city-card" id="to-dakhla" data-place="dakhla" data-map="Dakhla, Morocco">
+<h3>Dajla</h3>
+<span class="car-badge car-no">No hace falta coche</span>
+<dl class="route-facts"><dt>Tren</dt><dd>No hay tren.</dd><dt>Cómo llegar</dt><dd>Vuelos desde Casablanca con Royal Air Maroc; autocares de Supratours desde Marrakech, un viaje muy largo.</dd></dl>
+<p><a href="destinations/dakhla.html">Leer la guía de Dajla</a></p></article>
+<article class="card city-card" id="to-ifrane" data-place="ifrane" data-map="Ifrane, Morocco">
+<h3>Ifrán y Michlifen (nieve)</h3>
+<span class="car-badge car-possible">Posible sin coche</span>
+<dl class="route-facts"><dt>Tren</dt><dd>No hay tren: las estaciones más cercanas son Fez y Mequinez.</dd><dt>Cómo llegar</dt><dd>Grand taxi, autocar, conductor o coche de alquiler desde Fez o Mequinez, y luego por carretera hasta la estación de esquí de Michlifen.</dd></dl>
+<p><a href="destinations/ski.html">Leer la guía del esquí en Marruecos</a></p></article>
+<article class="card city-card" id="to-oukaimeden" data-place="oukaimeden" data-map="Oukaimeden, Morocco">
+<h3>Oukaïmeden (esquí)</h3>
+<span class="car-badge car-possible">Posible sin coche</span>
+<dl class="route-facts"><dt>Tren</dt><dd>No hay tren.</dd><dt>Cómo llegar</dt><dd>Grand taxi, conductor privado o excursión de un día desde Marrakech, por una carretera de montaña.</dd></dl>
+<p><a href="destinations/ski.html">Leer la guía del esquí en Marruecos</a></p></article>
 </div>
 </section>
 
@@ -306,6 +354,10 @@
         <li><a href="destinations/ouarzazate.html">Ouarzazate y Aït Benhaddou</a></li>
         <li><a href="destinations/high-atlas.html">Imlil, Toubkal y Ouzoud</a></li>
         <li><a href="destinations/merzouga.html">Merzouga y el Sáhara</a></li>
+        <li><a href="destinations/agadir.html">Agadir y Taghazout</a></li>
+        <li><a href="destinations/al-hoceima.html">Alhucemas</a></li>
+        <li><a href="destinations/dakhla.html">Dajla</a></li>
+        <li><a href="destinations/ski.html">Esquí en Marruecos</a></li>
         <li><a href="history.html">Historia y monumentos</a></li>
         <li><a href="../gallery.html">Marruecos en fotos (en inglés)</a></li>
       </ul>

@@ -96,3 +96,21 @@
 <<< Coming by train, coach or car? <a href="../routes.html?to=fes">See how to get to Fes</a>, with or without a car.
 >>> ¿Llegas en tren, autocar o coche? <a href="../routes.html?to=fes">Mira cómo llegar a Fez</a>, con o sin coche.
 
+<<< The souks of Fes
+>>> Los zocos de Fez
+
+<<< Fes el-Bali still keeps much of its historic network of market streets. As in many medieval cities, the main souk streets run from the city gates, such as the famous Bab Bou Jeloud, towards the Qarawiyyin Mosque, and the most important monuments, such as the Al-Attarin Madrasa, stand on or near them.
+>>> Fez el-Bali conserva todavía gran parte de su red histórica de calles comerciales. Como en muchas ciudades medievales, las principales calles de los zocos van desde las puertas de la ciudad, como la famosa Bab Bou Jeloud, hacia la mezquita Qarawiyyin, y los monumentos más importantes, como la madrasa Al-Attarin, están en ellas o muy cerca.
+
+<<< <strong>Place Seffarine:</strong> a small square on the south side of the Qarawiyyin, named after the coppersmiths who have had their workshops here for centuries and are still at work today. The Saffarin Madrasa stands on the square.
+>>> <strong>Plaza Seffarine:</strong> una pequeña plaza al sur de la Qarawiyyin, que debe su nombre a los caldereros que tienen aquí sus talleres desde hace siglos y que siguen trabajando hoy. La madrasa Saffarin da a la plaza.
+
+<<< <strong>Chouara Tannery:</strong> the largest and one of the oldest of the city&#x27;s three tanneries, near the Saffarin Madrasa, where hides are still dyed in round stone vats as in centuries past. It is one of the main sights of Fes, and the leather goods made here are sold around the world.
+>>> <strong>Curtiduría Chouara:</strong> la mayor y una de las más antiguas de las tres curtidurías de la ciudad, cerca de la madrasa Saffarin, donde las pieles se siguen tiñendo en tinas redondas de piedra como hace siglos. Es uno de los grandes atractivos de Fez, y el cuero que se trabaja aquí se vende en todo el mundo.
+
+<<< Bargaining is normal for crafts: ask the price, take your time, compare a few shops, and only start haggling for something you really want. A polite “no, thank you” is enough if you are just looking. Learn to ask <em>Bshhal?</em> (How much?) and other useful words in the <a href="../in-morocco.html#words">pocket guide</a>.
+>>> Regatear es normal en la artesanía: pregunta el precio, tómate tu tiempo, compara algunas tiendas y empieza a regatear solo por algo que de verdad quieras. Si solo estás mirando, basta con un amable «no, gracias». Aprende a preguntar <em>Bshhal?</em> (¿Cuánto cuesta?) y otras palabras útiles en la <a href="../in-morocco.html#words">guía de bolsillo</a>.
+
+<<< <strong>Sources:</strong> Wikipedia articles on Fes el-Bali, Place Seffarine and the Chouara Tannery (souks section, checked December 2026). Last reviewed: December 2026. Opening hours, access and prices change; confirm them locally.
+>>> <strong>Fuentes:</strong> artículos de Wikipedia sobre Fez el-Bali, la plaza Seffarine y la curtiduría Chouara (sección de los zocos, consultados en diciembre de 2026). Última revisión: diciembre de 2026. Los horarios, el acceso y los precios cambian; confírmalos en el lugar.
+

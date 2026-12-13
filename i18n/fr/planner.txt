@@ -108,3 +108,6 @@
 <<< Opens Google Maps with your stops in order. Check travel times and transport options there, or see which train or coach links two stops in the <a href="routes.html">route finder</a>.
 >>> Ouvre Google Maps avec vos étapes dans l’ordre. Vérifiez-y les temps de trajet et les transports, ou voyez quel train ou autocar relie deux étapes dans le <a href="routes.html">calculateur d’itinéraire</a>.
 
+<<< Ifrane &amp; Michlifen (snow)
+>>> Ifrane &amp; Michlifen (neige)
+

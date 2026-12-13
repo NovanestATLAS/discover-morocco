@@ -138,3 +138,18 @@
 <<< Coming by train, coach or car? <a href="../routes.html?to=marrakech">See how to get to Marrakech</a>, with or without a car.
 >>> Vous venez en train, en autocar ou en voiture&nbsp;? <a href="../routes.html?to=marrakech">Voyez comment rejoindre Marrakech</a>, avec ou sans voiture.
 
+<<< Shopping in the souks of Marrakech
+>>> Faire ses achats dans les souks de Marrakech
+
+<<< Marrakech has the largest traditional market in Morocco, and the city is famous for its souks. They grew up in the Middle Ages between Jemaa el-Fnaa and the city&#x27;s main mosque, and they are still there today: a maze of narrow lanes made up of smaller markets grouped by trade.
+>>> Marrakech possède le plus grand marché traditionnel du Maroc, et la ville est célèbre pour ses souks. Ils se sont développés au Moyen Âge entre Jemaa el-Fna et la grande mosquée de la ville, et ils y sont toujours&nbsp;: un dédale de ruelles étroites formé de petits marchés regroupés par métier.
+
+<<< There are 18 souks, employing more than 40,000 people in pottery, copperware, leather and other crafts. Look for carpets and rugs, leather bags, lanterns, traditional clothing, cedar and thuya woodwork, and spices.
+>>> On compte 18 souks, qui emploient plus de 40 000 personnes dans la poterie, la dinanderie, le cuir et d’autres artisanats. Vous y trouverez tapis, sacs en cuir, lanternes, vêtements traditionnels, objets en bois de cèdre et de thuya, et épices.
+
+<<< Near the Koutoubia Mosque, the <strong>Ensemble Artisanal</strong> is a government-run complex of craft shops selling leather goods, textiles and carpets, with workshops where young apprentices learn their trade: a good place to get an idea of quality before you go into the souks.
+>>> Près de la mosquée Koutoubia, l’<strong>Ensemble artisanal</strong> est un complexe public de boutiques d’artisans qui vend articles en cuir, textiles et tapis, avec des ateliers où de jeunes apprentis apprennent leur métier&nbsp;: un bon endroit pour se faire une idée de la qualité avant d’entrer dans les souks.
+
+<<< <strong>Sources:</strong> Wikipedia articles on Marrakesh and the medina of Marrakesh (souks section, checked December 2026). Last reviewed: December 2026. Opening hours, access and prices change; confirm them locally.
+>>> <strong>Sources&nbsp;:</strong> articles de Wikipédia sur Marrakech et la médina de Marrakech (section sur les souks, consultés en décembre 2026). Dernière vérification&nbsp;: décembre 2026. Les horaires, les accès et les prix changent&nbsp;; vérifiez-les sur place.
+

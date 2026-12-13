@@ -17,6 +17,10 @@ export const GUIDES = {
   ouarzazate: { name: 'Ouarzazate & Aït Benhaddou', url: 'destinations/ouarzazate.html', map: 'Ouarzazate, Morocco', min: 1, max: 2, hint: 'Guide suggests one or two nights on the way to the desert.' },
   'high-atlas': { name: 'Imlil, Toubkal & Ouzoud', url: 'destinations/high-atlas.html', map: 'Imlil, Morocco', min: 2, max: null, hint: 'Guide suggests at least two days for the Toubkal climb.' },
   merzouga: { name: 'Merzouga & the Sahara', url: 'destinations/merzouga.html', map: 'Merzouga, Morocco', min: 2, max: null, hint: 'Guide suggests at least two nights in the region.' },
+  agadir: { name: 'Agadir & Taghazout', url: 'destinations/agadir.html', map: 'Agadir, Morocco', min: 2, max: 5, hint: 'Guide suggests two nights for Agadir, more for surfing in Taghazout.' },
+  'al-hoceima': { name: 'Al Hoceima', url: 'destinations/al-hoceima.html', map: 'Al Hoceima, Morocco', min: 2, max: 4, hint: 'Guide suggests two or three nights, longer for a summer beach break.' },
+  dakhla: { name: 'Dakhla', url: 'destinations/dakhla.html', map: 'Dakhla, Morocco', min: 3, max: 7, hint: 'Guide suggests three or four nights, a week or more for kitesurfing.' },
+  ski: { name: 'Ifrane & Michlifen (snow)', url: 'destinations/ski.html', map: 'Ifrane, Morocco', min: 1, max: 2, hint: 'Guide suggests one or two nights, often combined with Fes or Meknes.' },
 };
 
 const MAX_STOPS = 10;

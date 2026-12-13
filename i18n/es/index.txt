@@ -723,3 +723,6 @@
 <<< Sources: UK Foreign Office travel advice (August 2026) and the Moroccan National Tourist Office. <a href="getting-around.html">Getting around: trains, taxis and airport transfers →</a> <a href="routes.html">Route finder: train, coach or car? →</a>
 >>> Fuentes: recomendaciones de viaje del Foreign Office británico (agosto de 2026) y Oficina Nacional Marroquí de Turismo. <a href="getting-around.html">Cómo moverse: trenes, taxis y traslados desde el aeropuerto →</a> <a href="routes.html">Buscador de rutas: ¿tren, autocar o coche? →</a>
 
+<<< godiscovermorocco.com
+>>> godiscovermorocco.com
+
