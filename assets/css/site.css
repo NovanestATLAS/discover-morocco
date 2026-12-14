@@ -282,7 +282,7 @@ footer.site-footer{background:var(--green-dark);color:#fff;padding:50px 5% 22px;
 .toc a{color:var(--green);font-weight:600;text-decoration-color:#c9bfae;text-underline-offset:3px}
 figure.ph,figure.era-photo,figure.g-item{margin:0}
 .card.dish{padding:0;overflow:hidden}.card.dish h3,.card.dish>p{padding:0 22px}.card.dish>p{padding-bottom:22px}
-.dish-photo{margin:0 0 14px}.dish-photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}.dish-photo figcaption{padding:0 22px}
+.dish-photo{margin:0 0 14px}.dish-photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}.dish-photo figcaption{padding:0 22px}.ai-illustration figcaption{font-weight:600}
 figure img{display:block;width:100%;height:auto;border-radius:10px;background:#e8e1d4}
 figcaption{font-size:12px;line-height:1.45;color:var(--muted);margin-top:6px}
 figcaption a{color:var(--muted)}
