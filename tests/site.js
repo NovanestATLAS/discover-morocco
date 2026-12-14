@@ -10,7 +10,7 @@ export const PAGES = [
   'destinations/essaouira.html', 'destinations/merzouga.html', 'destinations/rabat.html', 'destinations/meknes.html', 'destinations/tangier.html', 'destinations/ouarzazate.html', 'destinations/high-atlas.html',
   'destinations/agadir.html', 'destinations/al-hoceima.html', 'destinations/dakhla.html', 'destinations/ski.html',
   'itineraries.html', 'planner.html',
-  'moroccan-food.html', 'travel-tips.html', 'best-time-to-visit.html', 'about.html', 'privacy.html',
+  'moroccan-food.html', 'travel-tips.html', 'best-time-to-visit.html', 'where-to-stay.html', 'about.html', 'privacy.html',
   'history.html', 'sahara.html', 'football.html', 'economy.html', 'arabic-words.html', 'essentials.html', 'getting-around.html', 'routes.html', 'gallery.html', 'in-morocco.html',
 ];
 

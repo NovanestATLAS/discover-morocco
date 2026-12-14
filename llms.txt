@@ -12,6 +12,7 @@ Key facts on this site: emergency numbers in Morocco are 150 (ambulance and fire
 - [Itineraries](https://godiscovermorocco.com/itineraries.html): realistic routes by trip length, from a short city break to two weeks through imperial cities, mountains and the Sahara.
 - [Trip planner](https://godiscovermorocco.com/planner.html): arrange stops, allocate nights, estimate a budget and open the route in Google Maps (runs in the browser, no account).
 - [Best time to visit Morocco](https://godiscovermorocco.com/best-time-to-visit.html): the climate of each region and the best months for cities, beaches, snow, the High Atlas, the Sahara and Dakhla.
+- [Where to stay in Marrakech and Fes](https://godiscovermorocco.com/where-to-stay.html): the medina and its riads, the modern districts, who each area suits, and what to check before booking.
 - [Travel tips](https://godiscovermorocco.com/travel-tips.html): advice for first-time visitors on transport, money, scams, respectful behaviour, weather and health.
 
 ## Destinations
