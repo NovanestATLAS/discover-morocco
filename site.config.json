@@ -16,6 +16,11 @@
   },
   "i18nExclude": [
     "404.html",
-    "gallery.html"
+    "gallery.html",
+    "traveller-experiences/index.html",
+    "traveller-experiences/night-in-the-sahara.html",
+    "traveller-experiences/mint-tea-and-hospitality.html",
+    "traveller-experiences/medina-lanes-and-rooftops.html",
+    "traveller-experiences/skoura-todra-volubilis.html"
   ]
 }

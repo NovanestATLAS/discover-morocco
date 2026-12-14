@@ -148,6 +148,82 @@ test('the About page names who makes the site, in every language', async ({ page
   }
 });
 
+test.describe('traveller experiences', () => {
+  const ARTICLES = ['night-in-the-sahara', 'mint-tea-and-hospitality', 'medina-lanes-and-rooftops', 'skoura-todra-volubilis'];
+  const TESTIMONIES = 'https://www.visitmorocco.com/en/blog/testimonies';
+
+  test('the landing page filters articles by destination and theme', async ({ page }) => {
+    await page.goto('traveller-experiences/');
+    const cards = page.locator('[data-exp-card]');
+    const visible = page.locator('[data-exp-card]:visible');
+    await expect(cards).toHaveCount(ARTICLES.length);
+    await expect(page.locator('[data-exp-status]')).toHaveText('4 articles');
+    await page.locator('button[data-filter="destination"][data-value="sahara"]').click();
+    await expect(visible).toHaveCount(1);
+    await expect(visible.locator('a')).toHaveAttribute('href', 'night-in-the-sahara.html');
+    await expect(page.locator('button[data-value="sahara"]')).toHaveAttribute('aria-pressed', 'true');
+    await page.locator('button[data-filter="theme"][data-value="food"]').click();
+    await expect(visible).toHaveCount(0);
+    await expect(page.locator('[data-exp-empty]')).toBeVisible();
+    await page.locator('button[data-filter="destination"][data-value="all"]').click();
+    await expect(visible).toHaveCount(1);
+    await expect(page.locator('[data-exp-status]')).toHaveText('1 article');
+    await visible.locator('a').click();
+    await expect(page).toHaveURL(/traveller-experiences\/mint-tea-and-hospitality\.html$/);
+  });
+
+  test('without JavaScript every article is listed and the filters stay hidden', async ({ browser, baseURL }) => {
+    const context = await browser.newContext({ javaScriptEnabled: false });
+    const page = await context.newPage();
+    await page.goto(new URL('traveller-experiences/', baseURL).href);
+    await expect(page.locator('[data-exp-card]:visible')).toHaveCount(ARTICLES.length);
+    await expect(page.locator('[data-exp-filters]')).toBeHidden();
+    await context.close();
+  });
+
+  test('every article separates opinions from facts, credits its photos and sources, and offers a correction contact', async ({ page }) => {
+    // The authors are published on the source page; we do not name them.
+    const NAMES = /Marina|Shem|Hooda|Camilla|Nathalie|Irina|Carstea|Nanja|Silvia|Lawrence|Boni|Andino|Helene|Sula|Cristina|Galbato|Sandstr|Carley|\bAnh\b|\bRaya\b|Rabia|Diana|Marcin|Casa Aladdin/;
+    for (const slug of ARTICLES) {
+      await page.goto(`traveller-experiences/${slug}.html`);
+      await expect(page.locator('.page-hero .ey')).toHaveText('Editorial summary of publicly shared traveller experiences');
+      for (const id of ['shared', 'confirmed', 'our-take', 'advice', 'share']) await expect(page.locator(`h2#${id}`)).toHaveCount(1);
+      const opinions = page.locator('blockquote.opinion');
+      expect(await opinions.count()).toBeGreaterThan(0);
+      for (const o of await opinions.all()) {
+        await expect(o.locator('.label-opinion')).toHaveText('Individual opinion · not independently verified');
+        await expect(o.locator(`footer a[href="${TESTIMONIES}"]`)).toHaveCount(1);
+        // Quotations stay short: a few words at most.
+        for (const q of (await o.locator('p').innerText()).match(/“[^”]*”/g) || []) expect(q.split(/\s+/).length, q).toBeLessThanOrEqual(12);
+      }
+      await expect(page.locator('main')).not.toContainText(NAMES);
+      const html = await page.content();
+      expect(html).not.toMatch(/"@type":\s*"(Review|Rating|AggregateRating)"/);
+      const types = await page.locator('script[type="application/ld+json"]').evaluateAll((s) => s.map((x) => JSON.parse(x.textContent)['@type']));
+      expect(types).toEqual(['Article', 'BreadcrumbList']);
+      for (const a of await page.locator('main .photo-credit a, main figcaption a').all()) await expect(a).toHaveAttribute('href', /^\.\.\/gallery\.html#[a-z0-9-]+$/);
+      const canonical = await page.locator('link[rel="canonical"]').getAttribute('href');
+      for (const href of await page.locator('.share-links a').evaluateAll((as) => as.map((a) => a.href))) expect(decodeURIComponent(href)).toContain(canonical);
+      await expect(page.locator('.sources a[href^="mailto:support@godiscovermorocco.com"]')).toHaveCount(1);
+      await expect(page.locator('.sources')).toContainText('Last reviewed: 14 December 2026');
+      expect(await page.locator('main .grid [data-exp-card]').count()).toBe(ARTICLES.length - 1);
+    }
+  });
+
+  test('photo credits on the gallery match the photos used', async ({ page }) => {
+    const anchors = new Set();
+    for (const slug of ['', ...ARTICLES.map((s) => `${s}.html`)]) {
+      await page.goto(`traveller-experiences/${slug}`);
+      for (const h of await page.locator('main a[href^="../gallery.html#"]:not([href$="#credits"])').evaluateAll((as) => as.map((a) => a.getAttribute('href').split('#')[1]))) anchors.add(h);
+    }
+    await page.goto('gallery.html');
+    for (const id of anchors) {
+      await expect(page.locator(`figure#${id}`)).toHaveCount(1);
+      await expect(page.locator(`#credit-${id} a[rel~="license"]`)).toHaveCount(1);
+    }
+  });
+});
+
 test.describe('day trips from Marrakech', () => {
   test('every trip in the table has a card with live map links, official times and sources', async ({ page }) => {
     await page.goto('day-trips-from-marrakech.html');

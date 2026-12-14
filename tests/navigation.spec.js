@@ -38,7 +38,7 @@ test.describe('navigation and links', () => {
       expect(current, p).toEqual(want ? [want] : []);
       // The logo always leads back to this site's homepage (not the host root).
       const home = await page.locator('header .brand').evaluate((a) => a.href);
-      expect(new URL(home).pathname, p).toBe(new URL(page.url()).pathname.replace(/[^/]*$/, '').replace(/destinations\/$/, ''));
+      expect(new URL(home).pathname, p).toBe(new URL(page.url()).pathname.replace(/[^/]*$/, '').replace(/(destinations|traveller-experiences)\/$/, ''));
     }
   });
 

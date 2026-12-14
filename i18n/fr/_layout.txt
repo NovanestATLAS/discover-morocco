@@ -148,3 +148,5 @@
 >>> Le Sahara marocain
 <<< Day trips from Marrakech
 >>> Excursions d’une journée depuis Marrakech
+<<< Traveller experiences
+>>> Expériences de voyageurs (en anglais)
