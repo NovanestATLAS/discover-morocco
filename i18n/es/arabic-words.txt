@@ -402,3 +402,5 @@
 <<< Spanish words from Arabic (scrolls sideways on small screens)
 >>> Palabras españolas de origen árabe (se desplaza en horizontal en pantallas pequeñas)
 
+<<< Moroccans speak Darija, Moroccan Arabic, as well as Amazigh, and many also speak French and Spanish. For a few words that will make people smile, see our <a href="darija.html">Darija pocket phrasebook</a>.
+>>> Los marroquíes hablan darija, el árabe marroquí, además de amazigh, y muchos hablan también francés y español. Para unas palabras que harán sonreír, consulta nuestra <a href="darija.html">guía de bolsillo de darija</a>.

@@ -9,7 +9,7 @@ export const PAGES = [
   '', 'destinations/', 'destinations/marrakech.html', 'destinations/fes.html', 'destinations/chefchaouen.html',
   'destinations/essaouira.html', 'destinations/merzouga.html', 'destinations/rabat.html', 'destinations/meknes.html', 'destinations/tangier.html', 'destinations/ouarzazate.html', 'destinations/high-atlas.html',
   'destinations/agadir.html', 'destinations/al-hoceima.html', 'destinations/dakhla.html', 'destinations/ski.html',
-  'itineraries.html', 'planner.html',
+  'itineraries.html', 'planner.html', 'budget.html', 'darija.html',
   'moroccan-food.html', 'travel-tips.html', 'best-time-to-visit.html', 'where-to-stay.html', 'travel-with-confidence.html', 'day-trips-from-marrakech.html', 'about.html', 'privacy.html',
   'history.html', 'sahara.html', 'football.html', 'economy.html', 'arabic-words.html', 'essentials.html', 'getting-around.html', 'routes.html', 'gallery.html', 'in-morocco.html',
   'traveller-experiences/', 'traveller-experiences/night-in-the-sahara.html', 'traveller-experiences/mint-tea-and-hospitality.html', 'traveller-experiences/medina-lanes-and-rooftops.html', 'traveller-experiences/skoura-todra-volubilis.html',

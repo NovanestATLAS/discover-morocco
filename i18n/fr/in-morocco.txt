@@ -313,3 +313,5 @@
 <<< To see the fare for your date and book, use <a class="ext" href="https://www.oncf-voyages.ma/" target="_blank" rel="noopener">oncf-voyages.ma<span class="visually-hidden"> (opens in a new tab)</span></a>: prices vary with the day and the time.
 >>> Pour connaître le tarif à votre date et réserver, utilisez <a class="ext" href="https://www.oncf-voyages.ma/" target="_blank" rel="noopener">oncf-voyages.ma<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span></a>&nbsp;: les prix varient selon le jour et l'heure.
 
+<<< More phrases: <a href="darija.html">Darija pocket phrasebook</a>.
+>>> Plus d'expressions&nbsp;: <a href="darija.html">lexique de poche de darija</a>.

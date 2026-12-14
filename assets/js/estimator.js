@@ -1,5 +1,5 @@
 // Homepage "trip starter" budget estimator.
-import { estimate, describe, fmt } from './budget.js';
+import { STYLES, estimate, describe, fmt } from './budget.js';
 import { t } from './i18n.js';
 
 const form = document.getElementById('budget-form');
@@ -26,4 +26,19 @@ if (form) {
   form.addEventListener('submit', (e) => { e.preventDefault(); render(); });
   form.addEventListener('input', render);
   form.addEventListener('change', render);
+}
+
+// Budget calculator page: list the planning ranges from the single source in budget.js.
+const ranges = document.getElementById('style-ranges');
+if (ranges) {
+  for (const s of Object.values(STYLES)) {
+    const tr = document.createElement('tr');
+    const th = document.createElement('th');
+    th.scope = 'row';
+    th.textContent = t(s.label);
+    const td = document.createElement('td');
+    td.textContent = `${fmt(s.min)}–${fmt(s.max)} MAD`;
+    tr.append(th, td);
+    ranges.append(tr);
+  }
 }
