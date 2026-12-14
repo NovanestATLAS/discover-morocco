@@ -9,8 +9,8 @@
 <<< Marrakech travel guide
 >>> Guía de viaje de Marrakech
 
-<<< Marrakech · Photo: <a href="../gallery.html#koutoubia-sunset">Jakub Hałun, CC BY 4.0</a>
->>> Marrakech · Foto: <a href="../gallery.html#koutoubia-sunset">Jakub Hałun, CC BY 4.0</a>
+<<< Marrakech · Photo: <a href="../gallery.html#koutoubia-gardens">David6303, Pixabay</a>
+>>> Marrakech · Foto: <a href="../gallery.html#koutoubia-gardens">David6303, Pixabay</a>
 
 <<< Marrakech is one of Morocco’s best-known destinations: a lively imperial city where historic lanes, gardens, traditional workshops and contemporary cafés sit side by side. Give yourself time to explore slowly rather than trying to see everything in one day.
 >>> Marrakech es uno de los destinos más conocidos de Marruecos: una animada ciudad imperial donde conviven callejuelas históricas, jardines, talleres tradicionales y cafés contemporáneos. Date tiempo para explorarla sin prisas en lugar de intentar verlo todo en un día.
@@ -51,17 +51,17 @@
 <<< Saadian Tombs, Marrakech · Photo: <a href="../gallery.html#saadian-tombs-marrakech">Luc Viatour, CC BY-SA 3.0</a>
 >>> Tumbas Saadíes, Marrakech · Foto: <a href="../gallery.html#saadian-tombs-marrakech">Luc Viatour, CC BY-SA 3.0</a>
 
-<<< Marrakech medina · Photo: <a href="../gallery.html#marrakech-souk-lanterns">Petar Milošević, CC BY-SA 4.0</a>
->>> Medina de Marrakech · Foto: <a href="../gallery.html#marrakech-souk-lanterns">Petar Milošević, CC BY-SA 4.0</a>
+<<< Marrakech medina · Photo: <a href="../gallery.html#marrakech-souk-lanterns">DEZALB, Pixabay</a>
+>>> Medina de Marrakech · Foto: <a href="../gallery.html#marrakech-souk-lanterns">DEZALB, Pixabay</a>
 
-<<< Menara Gardens, Marrakech · Photo: <a href="../gallery.html#menara-gardens-marrakech">Marcin Sochacki, CC BY-SA 3.0</a>
->>> Jardines de la Menara, Marrakech · Foto: <a href="../gallery.html#menara-gardens-marrakech">Marcin Sochacki, CC BY-SA 3.0</a>
+<<< Menara Gardens, Marrakech · Photo: <a href="../gallery.html#menara-gardens-marrakech">marcofedermann, Pixabay</a>
+>>> Jardines de la Menara, Marrakech · Foto: <a href="../gallery.html#menara-gardens-marrakech">marcofedermann, Pixabay</a>
 
 <<< Ben Youssef Madrasa, Marrakech · Photo: <a href="../gallery.html#ben-youssef-madrasa-calligraphy">DimiTalen, CC0</a>
 >>> Madrasa de Ben Youssef, Marrakech · Foto: <a href="../gallery.html#ben-youssef-madrasa-calligraphy">DimiTalen, CC0</a>
 
-<<< Marrakech · Photo: <a href="../gallery.html#koutoubia-rooftops">Schorle, CC BY-SA 4.0</a>
->>> Marrakech · Foto: <a href="../gallery.html#koutoubia-rooftops">Schorle, CC BY-SA 4.0</a>
+<<< Marrakech · Photo: <a href="../gallery.html#koutoubia-minaret">franky1st, Pixabay</a>
+>>> Marrakech · Foto: <a href="../gallery.html#koutoubia-minaret">franky1st, Pixabay</a>
 
 <<< More photos in the <a href="../gallery.html">Morocco photo gallery</a>.
 >>> Más fotos en la <a href="../gallery.html">galería de fotos de Marruecos</a> (en inglés).
@@ -132,8 +132,8 @@
 <<< Sculpted Arabic calligraphy on the walls of the Ben Youssef Madrasa
 >>> Caligrafía árabe esculpida en las paredes de la madrasa de Ben Youssef
 
-<<< The Koutoubia minaret rising above the rooftops of Marrakech
->>> El minarete de la Kutubía elevándose sobre los tejados de Marrakech
+<<< The top of the Koutoubia minaret against a blue sky
+>>> La parte alta del minarete de la Kutubía sobre un cielo azul
 
 <<< Coming by train, coach or car? <a href="../routes.html?to=marrakech">See how to get to Marrakech</a>, with or without a car.
 >>> ¿Llegas en tren, autocar o coche? <a href="../routes.html?to=marrakech">Mira cómo llegar a Marrakech</a>, con o sin coche.

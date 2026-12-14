@@ -6,8 +6,8 @@
 <<< Tangier and Asilah travel guide
 >>> Guide de voyage de Tanger et d'Asilah
 
-<<< Tangier · Photo: <a href="../gallery.html#tangier-harbour">Dickelbers, CC BY-SA 3.0</a>
->>> Tanger · Photo&nbsp;: <a href="../gallery.html#tangier-harbour">Dickelbers, CC BY-SA 3.0</a>
+<<< Tangier · Photo: <a href="../gallery.html#tangier-harbour">Pimiberisch, Pixabay</a>
+>>> Tanger · Photo&nbsp;: <a href="../gallery.html#tangier-harbour">Pimiberisch, Pixabay</a>
 
 <<< Tangier began as a Phoenician trading town and has been shaped by many cultures since. In 1923 it became an international zone run by foreign powers and drew diplomats, spies, writers and businessmen, a status that ended in stages between 1956 and 1960, after Moroccan independence. Today it is a fast-changing city and the northern end of the Al Boraq high-speed line.
 >>> Tanger est née comme comptoir phénicien et a été façonnée depuis par de nombreuses cultures. En 1923, elle devint une zone internationale administrée par des puissances étrangères et attira diplomates, espions, écrivains et hommes d'affaires, un statut qui prit fin par étapes entre 1956 et 1960, après l'indépendance du Maroc. C'est aujourd'hui une ville en pleine mutation et le terminus nord de la ligne à grande vitesse Al Boraq.
