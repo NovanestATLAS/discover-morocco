@@ -210,3 +210,6 @@
 <<< Sights, practical details and transfers come from our destination guides and route finder. Where a guide says how to group its sights, the days follow it; elsewhere we list the sights and leave the order to you. Check opening hours and timetables before you go.
 >>> Los lugares, los datos prácticos y los trayectos proceden de nuestras guías de destinos y de nuestro buscador de rutas. Cuando una guía indica cómo agrupar sus lugares, los días siguen su consejo; en los demás casos, listamos los lugares y te dejamos elegir el orden. Comprueba los horarios de apertura y de transporte antes de ir.
 
+<<< The planner compares your nights with these suggestions from our destination guides. You can also use the table to plan by hand.
+>>> El planificador compara tus noches con estas sugerencias de nuestras guías de destinos. También puedes usar la tabla para planificar a mano.
+
