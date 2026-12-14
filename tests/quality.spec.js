@@ -108,6 +108,34 @@ test.describe('content consistency', () => {
   });
 });
 
+test.describe('food page photos', () => {
+  for (const p of ['moroccan-food.html', 'fr/moroccan-food.html', 'es/moroccan-food.html']) {
+    test(`${p}: dish photos load and credit their author in the gallery`, async ({ page }) => {
+      await page.goto(p);
+      const figs = page.locator('.card.dish figure.dish-photo');
+      expect(await figs.count()).toBeGreaterThanOrEqual(11);
+      for (const fig of await figs.all()) {
+        const img = fig.locator('img');
+        await img.scrollIntoViewIfNeeded();
+        await expect.poll(() => img.evaluate((i) => i.complete && i.naturalWidth)).toBeGreaterThan(0);
+        expect((await img.getAttribute('alt')).length).toBeGreaterThan(15);
+        const href = await fig.locator('figcaption a').getAttribute('href');
+        const slug = href.split('#')[1];
+        expect(await img.getAttribute('src')).toContain(`assets/photos/${slug}-`);
+      }
+    });
+  }
+  test('every dish photo has a gallery figure and a credit row', async ({ page }) => {
+    await page.goto('moroccan-food.html');
+    const slugs = await page.locator('.dish-photo figcaption a').evaluateAll((as) => as.map((a) => a.getAttribute('href').split('#')[1]));
+    await page.goto('gallery.html');
+    for (const s of slugs) {
+      await expect(page.locator(`figure.g-item[id="${s}"]`)).toHaveCount(1);
+      await expect(page.locator(`#credits [id="credit-${s}"]`)).toHaveCount(1);
+    }
+  });
+});
+
 test.describe('best time to visit', () => {
   test('covers every region with a guide link, and is reachable from the itineraries and travel tips', async ({ page }) => {
     await page.goto('best-time-to-visit.html');
