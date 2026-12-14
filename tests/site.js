@@ -12,6 +12,7 @@ export const PAGES = [
   'itineraries.html', 'planner.html',
   'moroccan-food.html', 'travel-tips.html', 'best-time-to-visit.html', 'where-to-stay.html', 'travel-with-confidence.html', 'day-trips-from-marrakech.html', 'about.html', 'privacy.html',
   'history.html', 'sahara.html', 'football.html', 'economy.html', 'arabic-words.html', 'essentials.html', 'getting-around.html', 'routes.html', 'gallery.html', 'in-morocco.html',
+  'traveller-experiences/', 'traveller-experiences/night-in-the-sahara.html', 'traveller-experiences/mint-tea-and-hospitality.html', 'traveller-experiences/medina-lanes-and-rooftops.html', 'traveller-experiences/skoura-todra-volubilis.html',
 ];
 
 // Language versions (site.config.json "languages"): the same paths under <lang>/, except pages
