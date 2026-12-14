@@ -24,8 +24,8 @@
 <<< Hassan Tower
 >>> Torre Hassan
 
-<<< The 44-metre minaret of a mosque that the Almohad caliph Abu Yusuf Yaqub al-Mansur began near the end of the 12th century. It was meant to be the largest minaret in the world; work stopped when he died in 1199, leaving the tower, the beginnings of walls and 348 columns.
->>> El minarete de 44 metros de una mezquita que el califa almohade Abu Yusuf Yaqub al-Mansur empezó a construir hacia finales del siglo XII. Debía ser el minarete más grande del mundo; las obras se detuvieron cuando él murió en 1199 y quedaron la torre, el arranque de los muros y 348 columnas.
+<<< The 44-metre minaret of a mosque that the Almohad caliph Abu Yusuf Yaqub al-Mansur began near the end of the 12th century. Work stopped when he died in 1199, leaving the tower, the beginnings of walls and 348 columns.
+>>> El minarete de 44 metros de una mezquita que el califa almohade Abu Yusuf Yaqub al-Mansur empezó a construir hacia finales del siglo XII. Las obras se detuvieron cuando él murió en 1199 y quedaron la torre, el arranque de los muros y 348 columnas.
 
 <<< Mausoleum of Mohammed V
 >>> Mausoleo de Mohamed V
