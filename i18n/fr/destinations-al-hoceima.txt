@@ -1,19 +1,19 @@
 # destinations/al-hoceima.html — English → fr
 
 <<< Al Hoceima: Mediterranean beaches | Discover Morocco
->>> Al Hoceïma&nbsp;: plages de la Méditerranée | Discover Morocco
+>>> Al Hoceima&nbsp;: plages de la Méditerranée | Discover Morocco
 
 <<< Al Hoceima: beaches of the Mediterranean Rif
->>> Al Hoceïma&nbsp;: les plages du Rif méditerranéen
+>>> Al Hoceima&nbsp;: les plages du Rif méditerranéen
 
 <<< A Mediterranean town on the edge of the Rif mountains, with sandy coves, clear turquoise water and one of Morocco&#x27;s wildest stretches of coast.
 >>> Une ville méditerranéenne au pied des montagnes du Rif, avec ses criques de sable, son eau turquoise et l’une des côtes les plus sauvages du Maroc.
 
 <<< Al Hoceima · Photo: <a href="../gallery.html#al-hoceima-quemado">Abdel Jalil Bouhaj, CC BY-SA 4.0</a>
->>> Al Hoceïma · Photo&nbsp;: <a href="../gallery.html#al-hoceima-quemado">Abdel Jalil Bouhaj, CC BY-SA 4.0</a>
+>>> Al Hoceima · Photo&nbsp;: <a href="../gallery.html#al-hoceima-quemado">Abdel Jalil Bouhaj, CC BY-SA 4.0</a>
 
 <<< Al Hoceima stands on the Mediterranean coast at the northern edge of the Rif mountains, surrounded by the highest peaks of the range. The cultural capital of the Rif, it lives from fishing and tourism, and is known for sandy beaches with turquoise water set below high cliffs. In summer many families from the Moroccan community abroad come home to spend the holidays here.
->>> Al Hoceïma se dresse sur la côte méditerranéenne, à la lisière nord du Rif, entourée des plus hauts sommets de la chaîne. Capitale culturelle du Rif, elle vit de la pêche et du tourisme, et elle est réputée pour ses plages de sable à l’eau turquoise, au pied de hautes falaises. L’été, de nombreuses familles marocaines résidant à l’étranger y reviennent pour les vacances.
+>>> Al Hoceima se dresse sur la côte méditerranéenne, à la lisière nord du Rif, entourée des plus hauts sommets de la chaîne. Capitale culturelle du Rif, elle vit de la pêche et du tourisme, et elle est réputée pour ses plages de sable à l’eau turquoise, au pied de hautes falaises. L’été, de nombreuses familles marocaines résidant à l’étranger y reviennent pour les vacances.
 
 <<< Quemado beach
 >>> La plage de Quemado
@@ -37,16 +37,16 @@
 >>> Cala Iris
 
 <<< A village 50 km west of Al Hoceima, inside the national park, known for its beautiful beach, its small islet and its fishing port.
->>> Un village à 50 km à l’ouest d’Al Hoceïma, dans le parc national, connu pour sa belle plage, son îlot et son port de pêche.
+>>> Un village à 50 km à l’ouest d’Al Hoceima, dans le parc national, connu pour sa belle plage, son îlot et son port de pêche.
 
 <<< Torres de Alcalá
 >>> Torres de Alcalá
 
 <<< Another beach usually counted among Al Hoceima&#x27;s, about 60 km from town.
->>> Une autre plage généralement comptée parmi celles d’Al Hoceïma, à environ 60 km de la ville.
+>>> Une autre plage généralement comptée parmi celles d’Al Hoceima, à environ 60 km de la ville.
 
 <<< Al Hoceima National Park
->>> Le parc national d’Al Hoceïma
+>>> Le parc national d’Al Hoceima
 
 <<< Created in 2004, 480 km² of land and sea (196 km² of it marine) along 50 km of coast: high limestone cliffs, a wild rocky shore, a large colony of ospreys and three species of dolphin offshore.
 >>> Créé en 2004, 480 km² de terre et de mer (dont 196 km² marins) le long de 50 km de côte&nbsp;: hautes falaises calcaires, littoral rocheux sauvage, une importante colonie de balbuzards pêcheurs et trois espèces de dauphins au large.
@@ -55,79 +55,79 @@
 >>> L’été va de fin juin à septembre, et juillet à septembre sont les mois les plus prisés. Août est le mois le plus chaud (environ 24 °C en moyenne) et la mer est alors la plus chaude, à environ 23 °C. Réservez à l’avance pour juillet et août.
 
 <<< Al Hoceima in pictures
->>> Al Hoceïma en images
+>>> Al Hoceima en images
 
 <<< Al Hoceima · Photo: <a href="../gallery.html#al-hoceima-tala-youssef">Ay.charki, CC BY-SA 4.0</a>
->>> Al Hoceïma · Photo&nbsp;: <a href="../gallery.html#al-hoceima-tala-youssef">Ay.charki, CC BY-SA 4.0</a>
+>>> Al Hoceima · Photo&nbsp;: <a href="../gallery.html#al-hoceima-tala-youssef">Ay.charki, CC BY-SA 4.0</a>
 
 <<< Cala Iris · Photo: <a href="../gallery.html#cala-iris">Othmane.elam, CC BY-SA 4.0</a>
 >>> Cala Iris · Photo&nbsp;: <a href="../gallery.html#cala-iris">Othmane.elam, CC BY-SA 4.0</a>
 
 <<< Al Hoceima · Photo: <a href="../gallery.html#al-hoceima-izdi">SAMI AZAROUK, CC BY-SA 4.0</a>
->>> Al Hoceïma · Photo&nbsp;: <a href="../gallery.html#al-hoceima-izdi">SAMI AZAROUK, CC BY-SA 4.0</a>
+>>> Al Hoceima · Photo&nbsp;: <a href="../gallery.html#al-hoceima-izdi">SAMI AZAROUK, CC BY-SA 4.0</a>
 
 <<< Two or three nights for the town beaches and a day trip to Cala Iris; longer for a relaxed beach holiday in summer.
 >>> Deux ou trois nuits pour les plages de la ville et une excursion à Cala Iris&nbsp;; davantage pour des vacances tranquilles à la plage en été.
 
 <<< There is no railway. Al Hoceima has an airport, Cherif Al Idrissi, and is reached by road from Tangier (about 291 km), Tetouan, Chefchaouen and Nador. Coaches and grand taxis link it with the other northern cities.
->>> Il n’y a pas de voie ferrée. Al Hoceïma a un aéroport, Chérif Al Idrissi, et se rejoint par la route depuis Tanger (environ 291 km), Tétouan, Chefchaouen et Nador. Autocars et grands taxis la relient aux autres villes du Nord.
+>>> Il n’y a pas de voie ferrée. Al Hoceima a un aéroport, Chérif Al Idrissi, et se rejoint par la route depuis Tanger (environ 291 km), Tétouan, Chefchaouen et Nador. Autocars et grands taxis la relient aux autres villes du Nord.
 
 <<< Coves such as Cala Iris are reached by winding mountain roads: allow time, drive in daylight, and bring water, shade and snacks, as facilities can be limited outside the town.
 >>> Les criques comme Cala Iris se rejoignent par des routes de montagne sinueuses&nbsp;: prévoyez du temps, roulez de jour et emportez eau, ombre et en-cas, car les services peuvent être limités hors de la ville.
 
 <<< What are the best beaches near Al Hoceima?
->>> Quelles sont les plus belles plages près d’Al Hoceïma&nbsp;?
+>>> Quelles sont les plus belles plages près d’Al Hoceima&nbsp;?
 
 <<< Quemado, the town beach; quieter Asfiha; Tala Youssef; and, further west in the national park, the cove of Cala Iris. Torres de Alcalá is about 60 km from town.
 >>> Quemado, la plage de la ville&nbsp;; Asfiha, plus calme&nbsp;; Tala Youssef&nbsp;; et, plus à l’ouest dans le parc national, la crique de Cala Iris. Torres de Alcalá est à environ 60 km de la ville.
 
 <<< When is the best time to visit Al Hoceima?
->>> Quelle est la meilleure période pour visiter Al Hoceïma&nbsp;?
+>>> Quelle est la meilleure période pour visiter Al Hoceima&nbsp;?
 
 <<< July to September, when the sea is warmest (about 23 °C in August). Book ahead for July and August.
 >>> De juillet à septembre, quand la mer est la plus chaude (environ 23 °C en août). Réservez à l’avance pour juillet et août.
 
 <<< How far is Cala Iris from Al Hoceima?
->>> À quelle distance Cala Iris est-elle d’Al Hoceïma&nbsp;?
+>>> À quelle distance Cala Iris est-elle d’Al Hoceima&nbsp;?
 
 <<< About 50 km west, along the coast in Al Hoceima National Park.
->>> À environ 50 km à l’ouest, le long de la côte, dans le parc national d’Al Hoceïma.
+>>> À environ 50 km à l’ouest, le long de la côte, dans le parc national d’Al Hoceima.
 
 <<< Open Al Hoceima in Google Maps<span class="visually-hidden"> (opens in a new tab)</span>
->>> Ouvrir Al Hoceïma dans Google Maps<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span>
+>>> Ouvrir Al Hoceima dans Google Maps<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span>
 
 <<< Beaches<span class="visually-hidden"> (opens in a new tab)</span>
 >>> Plages<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span>
 
 <<< <a href="../planner.html?add=al-hoceima">Add Al Hoceima to your trip planner</a> to allocate nights and estimate a budget, or compare <a href="../itineraries.html">suggested itineraries</a>.
->>> <a href="../planner.html?add=al-hoceima">Ajoutez Al Hoceïma à votre planificateur</a> pour répartir vos nuits et estimer un budget, ou comparez les <a href="../itineraries.html">itinéraires suggérés</a>.
+>>> <a href="../planner.html?add=al-hoceima">Ajoutez Al Hoceima à votre planificateur</a> pour répartir vos nuits et estimer un budget, ou comparez les <a href="../itineraries.html">itinéraires suggérés</a>.
 
 <<< Coming by train, coach or car? <a href="../routes.html?to=al-hoceima">See how to get to Al Hoceima</a>, with or without a car.
->>> Vous venez en train, en autocar ou en voiture&nbsp;? <a href="../routes.html?to=al-hoceima">Voyez comment rejoindre Al Hoceïma</a>, avec ou sans voiture.
+>>> Vous venez en train, en autocar ou en voiture&nbsp;? <a href="../routes.html?to=al-hoceima">Voyez comment rejoindre Al Hoceima</a>, avec ou sans voiture.
 
 <<< Grand taxis and petits taxis
 >>> Grands taxis et petits taxis
 
 <<< <strong>Sources:</strong> Wikipedia articles on Al Hoceima (English and French), Al Hoceima National Park and Cala Iris (checked December 2026); UK government travel advice (beaches, driving). Last reviewed: December 2026. Opening hours, access and timetables change; confirm them locally.
->>> <strong>Sources&nbsp;:</strong> articles de Wikipédia sur Al Hoceïma (en anglais et en français), le parc national d’Al Hoceïma et Cala Iris (consultés en décembre 2026)&nbsp;; conseils aux voyageurs du gouvernement britannique (plages, conduite). Dernière vérification&nbsp;: décembre 2026. Les horaires, les accès et les horaires de transport changent&nbsp;; vérifiez-les sur place.
+>>> <strong>Sources&nbsp;:</strong> articles de Wikipédia sur Al Hoceima (en anglais et en français), le parc national d’Al Hoceima et Cala Iris (consultés en décembre 2026)&nbsp;; conseils aux voyageurs du gouvernement britannique (plages, conduite). Dernière vérification&nbsp;: décembre 2026. Les horaires, les accès et les horaires de transport changent&nbsp;; vérifiez-les sur place.
 
 <<< Al Hoceima guide: turquoise Mediterranean beaches such as Quemado, Tala Youssef and Cala Iris, the cliffs of Al Hoceima National Park, and when to go.
->>> Guide d’Al Hoceïma&nbsp;: plages méditerranéennes turquoise comme Quemado, Tala Youssef et Cala Iris, falaises du parc national d’Al Hoceïma, et quand partir.
+>>> Guide d’Al Hoceima&nbsp;: plages méditerranéennes turquoise comme Quemado, Tala Youssef et Cala Iris, falaises du parc national d’Al Hoceima, et quand partir.
 
 <<< A Mediterranean town on the edge of the Rif mountains, with sandy coves, clear turquoise water and one of Morocco's wildest stretches of coast.
 >>> Une ville méditerranéenne au pied des montagnes du Rif, avec ses criques de sable, son eau turquoise et l’une des côtes les plus sauvages du Maroc.
 
 <<< Quemado beach and the bay of Al Hoceima
->>> La plage de Quemado et la baie d’Al Hoceïma
+>>> La plage de Quemado et la baie d’Al Hoceima
 
 <<< The bay and town of Al Hoceima seen from Tala Youssef
->>> La baie et la ville d’Al Hoceïma vues de Tala Youssef
+>>> La baie et la ville d’Al Hoceima vues de Tala Youssef
 
 <<< The small harbour of Cala Iris at dusk, below the mountains
 >>> Le petit port de Cala Iris au crépuscule, au pied des montagnes
 
 <<< A rock stack in the clear water at Izdi beach near Al Hoceima
->>> Un piton rocheux dans l’eau claire de la plage d’Izdi, près d’Al Hoceïma
+>>> Un piton rocheux dans l’eau claire de la plage d’Izdi, près d’Al Hoceima
 
 
 

@@ -327,8 +327,8 @@
 <<< <strong>Respect:</strong> dress modestly in religious and residential areas and ask before photographing people.
 >>> <strong>Respeto:</strong> viste con recato en las zonas religiosas y residenciales y pregunta antes de fotografiar a personas.
 
-<<< Planning a route through the imperial cities? <a href="itineraries.html#ten-days">See the 10-day imperial cities itinerary</a> or <a href="planner.html">build your own</a>.
->>> ¿Planeas una ruta por las ciudades imperiales? <a href="itineraries.html#ten-days">Consulta el itinerario de 10 días por las ciudades imperiales</a> o <a href="planner.html">crea el tuyo</a>.
+<<< Planning a route through the imperial cities? <a href="itineraries/10-days-morocco.html">See the 10-day imperial cities itinerary</a> or <a href="planner.html">build your own</a>.
+>>> ¿Planeas una ruta por las ciudades imperiales? <a href="itineraries/10-days-morocco.html">Consulta el itinerario de 10 días por las ciudades imperiales</a> o <a href="planner.html">crea el tuyo</a>.
 
 <<< UNESCO World Heritage Centre, <a class="ext" href="https://whc.unesco.org/en/statesparties/ma" target="_blank" rel="noopener">Morocco: properties inscribed on the World Heritage List<span class="visually-hidden"> (opens in a new tab)</span></a> (inscription years quoted on this page).
 >>> Centro del Patrimonio Mundial de la UNESCO, <a class="ext" href="https://whc.unesco.org/en/statesparties/ma" target="_blank" rel="noopener">Marruecos: bienes inscritos en la Lista del Patrimonio Mundial<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a> (años de inscripción citados en esta página).

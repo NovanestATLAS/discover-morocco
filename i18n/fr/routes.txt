@@ -436,10 +436,10 @@
 >>> Dakhla est à environ 1 690 km au sud de Rabat par la route. Beaucoup d’hôtels et de camps de kite organisent les transferts depuis l’aéroport.
 
 <<< Tangier or Chefchaouen ↔ Al Hoceima
->>> Tanger ou Chefchaouen ↔ Al Hoceïma
+>>> Tanger ou Chefchaouen ↔ Al Hoceima
 
 <<< Coach or grand taxi. There is no railway to Al Hoceima, which also has its own airport, Cherif Al Idrissi.
->>> Autocar ou grand taxi. Il n’y a pas de voie ferrée jusqu’à Al Hoceïma, qui a aussi son propre aéroport, Chérif Al Idrissi.
+>>> Autocar ou grand taxi. Il n’y a pas de voie ferrée jusqu’à Al Hoceima, qui a aussi son propre aéroport, Chérif Al Idrissi.
 
 <<< The coach company&#x27;s station or the grand taxi stand; check where it leaves from.
 >>> La gare de la compagnie d’autocars ou la station de grands taxis&nbsp;; vérifiez d’où part votre véhicule.
@@ -481,7 +481,7 @@
 >>> Autocar ou grand taxi depuis Tanger, Tétouan, Chefchaouen ou Nador&nbsp;; aéroport Chérif Al Idrissi.
 
 <<< Read the Al Hoceima guide
->>> Lire le guide d’Al Hoceïma
+>>> Lire le guide d’Al Hoceima
 
 <<< Flights from Casablanca with Royal Air Maroc; Supratours coaches from Marrakech, a very long journey.
 >>> Vols depuis Casablanca avec Royal Air Maroc&nbsp;; autocars Supratours depuis Marrakech, un très long trajet.

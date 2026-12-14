@@ -5,7 +5,7 @@
 >>> Callejuelas azules, contraventanas de colores, atardeceres en las azoteas y jardines que apetece volver a ver: las medinas aparecen en muchos de los testimonios publicados por la Oficina Nacional Marroquí de Turismo. Esto es lo que compartieron los viajeros, ciudad por ciudad.
 
 <<< <strong>Destinations:</strong> Chefchaouen, Essaouira, Fes, Marrakech
->>> <strong>Destinos:</strong> Chefchaouen, Esauira, Fez, Marrakech
+>>> <strong>Destinos:</strong> Chefchaouen, Essaouira, Fez, Marrakech
 
 <<< <strong>Themes:</strong> Cities &amp; architecture, History
 >>> <strong>Temas:</strong> Ciudades y arquitectura, Historia
@@ -23,7 +23,7 @@
 >>> <span class="label label-opinion">Opinión individual · no verificada de forma independiente</span> Compartido por un viajero en la <a class="ext" href="https://www.visitmorocco.com/en/blog/testimonies" target="_blank" rel="noopener">página de testimonios de la Oficina Nacional Marroquí de Turismo<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a> (testimonio 1106, en inglés).
 
 <<< A traveller wrote that they were “obsessed” with Essaouira’s colourful streets and its blue shutters.
->>> Un viajero escribió que estaba «obsesionado» con las calles de colores de Esauira y sus contraventanas azules (traducido del inglés).
+>>> Un viajero escribió que estaba «obsesionado» con las calles de colores de Essaouira y sus contraventanas azules (traducido del inglés).
 
 <<< <span class="label label-opinion">Individual opinion · not independently verified</span> Shared by a traveller on the <a class="ext" href="https://www.visitmorocco.com/en/blog/testimonies" target="_blank" rel="noopener">Moroccan National Tourist Office’s testimonies page<span class="visually-hidden"> (opens in a new tab)</span></a> (testimony 1111).
 >>> <span class="label label-opinion">Opinión individual · no verificada de forma independiente</span> Compartido por un viajero en la <a class="ext" href="https://www.visitmorocco.com/en/blog/testimonies" target="_blank" rel="noopener">página de testimonios de la Oficina Nacional Marroquí de Turismo<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a> (testimonio 1111, en inglés).
@@ -65,7 +65,7 @@
 >>> Para Marrakech, la oficina de turismo aconseja tres días: la medina, sus zocos y Yamaa el Fna, y después el Jardín Majorelle, el Palacio El Badi y la mezquita Kutubía.
 
 <<< In Essaouira, the tourist office’s three must-sees are the Mogador fortress (Castelo Real), the medina and the port; it suggests two days.
->>> En Esauira, los tres imprescindibles de la oficina de turismo son la fortaleza de Mogador (Castelo Real), la medina y el puerto; aconseja dos días.
+>>> En Essaouira, los tres imprescindibles de la oficina de turismo son la fortaleza de Mogador (Castelo Real), la medina y el puerto; aconseja dos días.
 
 <<< Sources: the <a class="ext" href="https://www.visitmorocco.com/en/travel/chefchaouen" target="_blank" rel="noopener">Chefchaouen<span class="visually-hidden"> (opens in a new tab)</span></a>, <a class="ext" href="https://www.visitmorocco.com/en/travel/fez" target="_blank" rel="noopener">Fez<span class="visually-hidden"> (opens in a new tab)</span></a>, <a class="ext" href="https://www.visitmorocco.com/en/travel/marrakesh" target="_blank" rel="noopener">Marrakesh<span class="visually-hidden"> (opens in a new tab)</span></a> and <a class="ext" href="https://www.visitmorocco.com/en/travel/essaouira-mogador" target="_blank" rel="noopener">Essaouira<span class="visually-hidden"> (opens in a new tab)</span></a> pages, Moroccan National Tourist Office, checked 14 December 2026.
 >>> Fuentes: páginas <a class="ext" href="https://www.visitmorocco.com/en/travel/chefchaouen" target="_blank" rel="noopener">Chefchaouen<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>, <a class="ext" href="https://www.visitmorocco.com/en/travel/fez" target="_blank" rel="noopener">Fez<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>, <a class="ext" href="https://www.visitmorocco.com/en/travel/marrakesh" target="_blank" rel="noopener">Marrakesh<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a> y <a class="ext" href="https://www.visitmorocco.com/en/travel/essaouira-mogador" target="_blank" rel="noopener">Essaouira<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a> de la Oficina Nacional Marroquí de Turismo (en inglés), consultadas el 14 de diciembre de 2026.

@@ -126,3 +126,20 @@
 <<< Morocco looks compact on a map, but journeys between regions can take longer than expected. Avoid packing too many distant destinations into a short holiday. These routes are starting points; check current transport schedules and seasonal conditions before booking, and see the <a href="best-time-to-visit.html">best time to visit each region</a>.
 >>> Marruecos parece compacto en el mapa, pero los trayectos entre regiones pueden durar más de lo esperado. Evita meter demasiados destinos lejanos en unas vacaciones cortas. Estas rutas son puntos de partida; consulta los horarios de transporte vigentes y las condiciones de cada temporada antes de reservar, y mira la <a href="best-time-to-visit.html">mejor época para cada región</a>.
 
+<<< See the full route
+>>> Ver la ruta completa
+
+<<< By starting point: <a href="itineraries/morocco-from-marrakech.html">itineraries from Marrakech</a> and <a href="itineraries/morocco-from-casablanca.html">itineraries from Casablanca</a>.
+>>> Por punto de partida: <a href="itineraries/morocco-from-marrakech.html">rutas desde Marrakech</a> y <a href="itineraries/morocco-from-casablanca.html">rutas desde Casablanca</a>.
+
+<<< Browse routes
+>>> Explorar las rutas
+
+<<< <strong>By length:</strong> <a href="itineraries/3-days-marrakech.html">3 days</a>, <a href="itineraries/5-days-morocco.html">5 days</a>, <a href="itineraries/7-days-morocco.html">7 days</a>, <a href="itineraries/10-days-morocco.html">10 days</a> and <a href="itineraries/14-days-morocco.html">14 days</a>.
+>>> <strong>Por duración:</strong> <a href="itineraries/3-days-marrakech.html">3 días</a>, <a href="itineraries/5-days-morocco.html">5 días</a>, <a href="itineraries/7-days-morocco.html">7 días</a>, <a href="itineraries/10-days-morocco.html">10 días</a> y <a href="itineraries/14-days-morocco.html">14 días</a>.
+
+<<< <strong>By starting point:</strong> <a href="itineraries/morocco-from-marrakech.html">Marrakech</a>, <a href="itineraries/morocco-from-casablanca.html">Casablanca</a>, <a href="itineraries/morocco-from-fes.html">Fes</a> and <a href="itineraries/morocco-from-tangier.html">Tangier</a>.
+>>> <strong>Por punto de partida:</strong> <a href="itineraries/morocco-from-marrakech.html">Marrakech</a>, <a href="itineraries/morocco-from-casablanca.html">Casablanca</a>, <a href="itineraries/morocco-from-fes.html">Fez</a> y <a href="itineraries/morocco-from-tangier.html">Tánger</a>.
+
+<<< <strong>By style:</strong> <a href="itineraries/sahara-desert-route.html">the Sahara</a>, <a href="itineraries/imperial-cities-tour.html">the imperial cities</a> and <a href="itineraries/atlantic-coast.html">the Atlantic coast</a>.
+>>> <strong>Por estilo:</strong> <a href="itineraries/sahara-desert-route.html">el Sáhara</a>, <a href="itineraries/imperial-cities-tour.html">las ciudades imperiales</a> y <a href="itineraries/atlantic-coast.html">la costa atlántica</a>.
