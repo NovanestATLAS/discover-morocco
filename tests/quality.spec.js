@@ -148,6 +148,34 @@ test('the About page names who makes the site, in every language', async ({ page
   }
 });
 
+test.describe('where to stay', () => {
+  test('covers the areas of both cities, links to live map searches and is linked from the city guides', async ({ page }) => {
+    await page.goto('where-to-stay.html');
+    for (const id of ['marrakech-medina', 'gueliz-hivernage', 'fes-el-bali', 'fes-el-jdid', 'ville-nouvelle']) {
+      const card = page.locator(`article.card#${id}`);
+      await expect(card.locator('dt')).toHaveText(['Where', 'What it is like', 'Who it suits']);
+      for (const href of await card.locator('.maps-links a').evaluateAll((as) => as.map((a) => a.href))) {
+        const u = new URL(href);
+        expect(u.origin + u.pathname).toBe('https://www.google.com/maps/search/');
+        expect(u.searchParams.get('query')).toMatch(/ (Marrakech|Fes) Morocco$/);
+      }
+    }
+    await expect(page.locator('.sources')).toContainText('visitmorocco.com');
+    await expect(page.locator('.sources')).toContainText('Last reviewed: 14 December 2026');
+    await expect(page.locator('main')).not.toContainText(/MAD|€|\$|dirham/i);
+    for (const [from, hash] of [['destinations/marrakech.html', 'marrakech'], ['destinations/fes.html', 'fes']]) {
+      await page.goto(from);
+      await page.locator(`main a[href="../where-to-stay.html#${hash}"]`).click();
+      await expect(page.locator(`h2#${hash}`)).toBeVisible();
+    }
+    await page.goto('fr/where-to-stay.html');
+    await expect(page.locator('h1')).toHaveText('Où dormir à Marrakech et à Fès, quartier par quartier');
+    await page.goto('es/destinations/fes.html');
+    await page.locator('main a[href="../where-to-stay.html#fes"]').click();
+    await expect(page).toHaveURL(/\/es\/where-to-stay\.html#fes$/);
+  });
+});
+
 test.describe('best time to visit', () => {
   test('covers every region with a guide link, and is reachable from the itineraries and travel tips', async ({ page }) => {
     await page.goto('best-time-to-visit.html');
