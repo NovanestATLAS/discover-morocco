@@ -209,6 +209,17 @@ test.describe('trip planner', () => {
     await expect(page.getByRole('button', { name: 'Set trip length to 8 nights' })).toBeVisible();
   });
 
+  test('on a phone, the stop controls are big enough to tap and nothing scrolls sideways', async ({ page }, info) => {
+    test.skip(info.project.name !== 'mobile');
+    await addStop(page, 'marrakech');
+    await addStop(page, 'fes');
+    for (const box of await page.locator('#stop-list .icon-btn, #stop-list input').evaluateAll((els) => els.map((e) => e.getBoundingClientRect()))) {
+      expect(box.height).toBeGreaterThanOrEqual(44);
+    }
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
+    await expect(page.getByText('The interactive planner needs JavaScript')).toBeHidden();
+  });
+
   test('prints the schedule, the Google Maps route and the plan link', async ({ page }) => {
     await addStop(page, 'marrakech');
     await addStop(page, 'essaouira');

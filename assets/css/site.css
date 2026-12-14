@@ -481,6 +481,7 @@ table.data tbody th{color:var(--green)}
 .route-finder .field-row{align-items:flex-end}
 .route-go{display:flex;gap:10px;align-items:center}
 .route-go .icon-btn{width:44px;height:44px;font-size:20px}
+@media (max-width: 760px), (pointer: coarse){.stop-actions{gap:8px}.stop-actions .icon-btn{width:44px;height:44px;font-size:18px}.stop-nights input{min-height:44px}}
 #route-result{margin-top:18px}
 #route-result:empty{display:none}
 #route-result .route-card,#route-result .city-card{border-color:var(--rust)}
