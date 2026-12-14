@@ -148,6 +148,41 @@ test('the About page names who makes the site, in every language', async ({ page
   }
 });
 
+test.describe('day trips from Marrakech', () => {
+  test('every trip in the table has a card with live map links, official times and sources', async ({ page }) => {
+    await page.goto('day-trips-from-marrakech.html');
+    const targets = await page.locator('table.data tbody th a').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
+    expect(targets).toEqual(['#agafay', '#ourika', '#lalla-takerkoust', '#imlil', '#oukaimeden', '#ouzoud', '#essaouira']);
+    for (const hash of targets) {
+      const card = page.locator(`article.card${hash}`);
+      await expect(card.locator('dt')).toHaveText(['From Marrakech', 'What it is', 'Good to know']);
+      const maps = card.locator('.maps-links a.ext');
+      await expect(maps.first()).toHaveAttribute('target', '_blank');
+      const u = new URL(await maps.first().getAttribute('href'));
+      expect(u.origin + u.pathname).toBe('https://www.google.com/maps/search/');
+      expect(u.searchParams.get('query')).toMatch(/, Morocco$/);
+    }
+    await expect(page.locator('#agafay dd').first()).toContainText('About 45 minutes');
+    await expect(page.locator('#essaouira dd').first()).toContainText('About 2 hours 30 minutes');
+    await expect(page.locator('.sources')).toContainText('visitmorocco.com');
+    await expect(page.locator('.sources')).toContainText('Last reviewed: 14 December 2026');
+    await expect(page.locator('main')).not.toContainText(/MAD|€|\$|dirham/i);
+    await page.locator('table.data a[href="#ouzoud"]').click();
+    await expect(page.locator('article#ouzoud h3')).toBeInViewport();
+  });
+
+  test('is linked from the Marrakech guide and the footer, in every language', async ({ page }) => {
+    for (const [prefix, h1] of [['', 'Day trips from Marrakech'], ['fr/', 'Excursions d’une journée depuis Marrakech'], ['es/', 'Excursiones de un día desde Marrakech']]) {
+      await page.goto(`${prefix}destinations/marrakech.html`);
+      await expect(page.locator('footer a[href="../day-trips-from-marrakech.html"]')).toHaveCount(1);
+      await page.locator('main a[href="../day-trips-from-marrakech.html"]').click();
+      await expect(page).toHaveURL(new RegExp(`/${prefix}day-trips-from-marrakech\\.html$`));
+      await expect(page.locator('h1')).toHaveText(h1);
+      await expect(page.locator('table.data tbody tr')).toHaveCount(7);
+    }
+  });
+});
+
 test.describe('where to stay', () => {
   test('covers the areas of both cities, links to live map searches and is linked from the city guides', async ({ page }) => {
     await page.goto('where-to-stay.html');

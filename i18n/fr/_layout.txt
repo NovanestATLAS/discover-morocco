@@ -146,4 +146,5 @@
 
 <<< The Moroccan Sahara
 >>> Le Sahara marocain
-
+<<< Day trips from Marrakech
+>>> Excursions d’une journée depuis Marrakech
