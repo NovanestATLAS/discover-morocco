@@ -72,8 +72,8 @@
 <<< Who makes Discover Morocco
 >>> Quién hace Discover Morocco
 
-<<< I'm Hicham, a Moroccan web developer from Marrakech. I built this site because I want to share my country with the people who come to visit it, in English, French and Spanish.
->>> Soy Hicham, desarrollador web marroquí de Marrakech. Creé este sitio para compartir mi país con quienes vienen a visitarlo, en inglés, francés y español.
+<<< I'm Hicham, a Moroccan engineer from Marrakech. I built this site because I want to share my country with the people who come to visit it, in English, French and Spanish.
+>>> Soy Hicham, ingeniero marroquí de Marrakech. Creé este sitio para compartir mi país con quienes vienen a visitarlo, en inglés, francés y español.
 
 <<< I check every timetable, opening hour and rule against the official source, and when I can't find one, I say so rather than guess. I sell no tours, rooms or tickets, and no business pays to appear here.
 >>> Compruebo cada horario y cada norma con la fuente oficial, y cuando no la encuentro, lo digo en lugar de adivinar. No vendo excursiones, habitaciones ni entradas, y ninguna empresa paga por aparecer aquí.
