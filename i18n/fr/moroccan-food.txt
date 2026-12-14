@@ -264,3 +264,9 @@
 <<< A plate of sfenj, Moroccan ring doughnuts, in Marrakech
 >>> Une assiette de sfenj, les beignets marocains en anneau, à Marrakech
 
+
+<<< AI-generated illustration, not a photo: <a href="gallery.html#tanjia-ai-illustration">supplied by the site owner</a>
+>>> Illustration générée par IA, pas une photo&nbsp;: <a href="gallery.html#tanjia-ai-illustration">fournie par le propriétaire du site</a>
+
+<<< AI-generated illustration of tanjia being poured from its clay urn onto a plate, with bread, mint tea and olives
+>>> Illustration générée par IA&nbsp;: une tanjia versée de sa jarre en terre dans une assiette, avec du pain, du thé à la menthe et des olives
