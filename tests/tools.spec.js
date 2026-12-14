@@ -533,7 +533,7 @@ test('guides link to Google Maps searches for places to stay, eat and visit', as
 
 test('every itinerary opens a full day-by-day plan in the planner', async ({ page }) => {
   await page.goto('itineraries.html');
-  const links = await page.locator('.itin-open a').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
+  const links = await page.locator('.itin-open a[href^="planner"]').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
   expect(links.length).toBe(11);
   for (const href of links) {
     const n = Number(new URL(href, 'https://x/').searchParams.get('n'));
@@ -545,7 +545,7 @@ test('every itinerary opens a full day-by-day plan in the planner', async ({ pag
   await page.goto('itineraries.html');
   const pairs = await page.locator('h2[id]').evaluateAll((hs) => hs.map((h) => {
     let el = h.nextElementSibling; while (el && !el.matches('.itin-open, h2')) el = el.nextElementSibling;
-    return el && el.matches('.itin-open') ? [h.textContent, el.querySelector('a').getAttribute('href')] : null;
+    return el && el.matches('.itin-open') ? [h.textContent, el.querySelector('a[href^="planner"]').getAttribute('href')] : null;
   }).filter(Boolean));
   expect(pairs.length).toBe(11);
   for (const [title, href] of pairs) {

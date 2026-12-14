@@ -100,8 +100,9 @@ test.describe('content consistency', () => {
     expect(cards).toHaveLength(4);
     const html = await (await request.get('itineraries.html')).text();
     for (const { days, href } of cards) {
+      // Cards link to a route's own page (its h1) or to its section on the itineraries page.
       const id = href.split('#')[1];
-      const m = html.match(new RegExp(`<h2 id="${id}">([^<]+)</h2>`));
+      const m = id ? html.match(new RegExp(`<h2 id="${id}">([^<]+)</h2>`)) : (await (await request.get(href)).text()).match(/<h1>([^<]+)<\/h1>/);
       expect(m, href).not.toBeNull();
       expect(m[1].toLowerCase().startsWith(days.toLowerCase()), `${days} -> ${m[1]}`).toBe(true);
     }

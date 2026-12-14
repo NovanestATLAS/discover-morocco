@@ -34,11 +34,11 @@ test.describe('navigation and links', () => {
       reference[lang] ??= labels;
       expect(labels, p).toEqual(reference[lang]);
       const current = await page.locator('#site-nav a[aria-current]').evaluateAll((as) => as.map((a) => a.dataset.nav));
-      const want = en.startsWith('destinations/') ? 'destinations' : expected[en];
+      const want = en.startsWith('destinations/') ? 'destinations' : en.startsWith('itineraries/') ? 'itineraries' : expected[en];
       expect(current, p).toEqual(want ? [want] : []);
       // The logo always leads back to this site's homepage (not the host root).
       const home = await page.locator('header .brand').evaluate((a) => a.href);
-      expect(new URL(home).pathname, p).toBe(new URL(page.url()).pathname.replace(/[^/]*$/, '').replace(/(destinations|traveller-experiences)\/$/, ''));
+      expect(new URL(home).pathname, p).toBe(new URL(page.url()).pathname.replace(/[^/]*$/, '').replace(/(destinations|traveller-experiences|itineraries)\/$/, ''));
     }
   });
 

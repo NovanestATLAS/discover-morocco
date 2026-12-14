@@ -307,7 +307,7 @@
 >>> <a href="agadir.html#taghazout-title">Lire le guide</a> · <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Imsouane" target="_blank" rel="noopener">Carte<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span></a>
 
 <<< Guides to Marrakech, Fes, Rabat, Tangier, Chefchaouen, Essaouira, Agadir, Dakhla, Al Hoceima, the Atlas, the ski resorts and the Sahara: what to see.
->>> Guides de Marrakech, Fès, Rabat, Tanger, Chefchaouen, Essaouira, Agadir, Dakhla, Al Hoceïma, l’Atlas, les stations de ski et le Sahara&nbsp;: que voir.
+>>> Guides de Marrakech, Fès, Rabat, Tanger, Chefchaouen, Essaouira, Agadir, Dakhla, Al Hoceima, l’Atlas, les stations de ski et le Sahara&nbsp;: que voir.
 
 <<< Skiing in Morocco: Oukaïmeden, Michlifen and Ifrane
 >>> Le ski au Maroc&nbsp;: Oukaïmeden, Michlifen et Ifrane
