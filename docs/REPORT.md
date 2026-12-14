@@ -176,7 +176,7 @@ Prices of SIM plans, taxis, transfers or entry tickets; opening hours; named res
 
 ### Still to verify or decide (owner)
 - **Essaouira photo:** done in section 10 with your own photos.
-- **Poison centre number:** confirm the current hotline on capm.ma and add it to `essentials.html`.
+- **Poison centre number:** capm.ma was removed in December 2026 (the site owner reported that the domain now serves advertising); the site points to 141 and hospital emergency departments instead.
 - **Prices** (taxi fares, tips, SIM plans, budget ranges) are still deliberately absent. Add them only from a source you can cite or from your own recent experience, with the month you checked them.
 - **Search Console and Bing Webmaster Tools:** add the site and submit the sitemap (needs your accounts).
 

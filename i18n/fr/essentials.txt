@@ -63,8 +63,8 @@
 <<< Poisoning
 >>> Intoxications
 
-<<< Morocco's poison control and pharmacovigilance centre (CAPM) runs a poison information service. Find its current hotline on <a class="ext" href="https://capm.ma/" target="_blank" rel="noopener">capm.ma<span class="visually-hidden"> (opens in a new tab)</span></a>; in a life-threatening situation call 150 or 141 first.
->>> Le Centre antipoison et de pharmacovigilance du Maroc (CAPM) gère un service d'information sur les intoxications. Son numéro actuel figure sur <a class="ext" href="https://capm.ma/" target="_blank" rel="noopener">capm.ma<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span></a>&nbsp;; en cas de danger vital, appelez d'abord le 150 ou le 141.
+<<< If you suspect poisoning, call the national medical emergency number 141 or the ambulance on 150 straight away, or go to the nearest hospital emergency department.
+>>> En cas de suspicion d'intoxication, appelez immédiatement le numéro national des urgences médicales, le 141, ou l'ambulance au 150, ou rendez-vous aux urgences de l'hôpital le plus proche.
 
 <<< Your embassy
 >>> Votre ambassade
