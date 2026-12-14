@@ -634,7 +634,7 @@
 >>> Voyez-le<br><em>avant de partir.</em>
 
 <<< Real places, identified and credited. <a href="gallery.html">Open the photo gallery →</a> <a href="traveller-experiences/">Read real traveller experiences →</a>
->>> De vrais lieux, identifiés et crédités. <a href="gallery.html">Ouvrir la galerie photo (en anglais) →</a> <a href="traveller-experiences/">Lire des expériences de voyageurs (en anglais) →</a>
+>>> De vrais lieux, identifiés et crédités. <a href="gallery.html">Ouvrir la galerie photo (en anglais) →</a> <a href="traveller-experiences/">Lire des expériences de voyageurs →</a>
 
 <<< A better way to get ready
 >>> Une meilleure façon de se préparer
