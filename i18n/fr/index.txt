@@ -732,3 +732,8 @@
 <<< Independent travel guide to Morocco in English, French and Spanish, with free trip-planning tools. We sell no tours.
 >>> Guide de voyage indépendant sur le Maroc, en français, en anglais et en espagnol, avec des outils gratuits pour préparer son voyage. Nous ne vendons aucun circuit.
 
+<<< Want more detail? <a href="budget.html">Open the full budget calculator</a>.
+>>> Besoin de plus de détails&nbsp;? <a href="budget.html">Ouvrez le calculateur de budget complet</a>.
+
+<<< Open the Darija pocket phrasebook
+>>> Ouvrir le lexique de poche de darija

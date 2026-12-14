@@ -402,3 +402,5 @@
 <<< Spanish words from Arabic (scrolls sideways on small screens)
 >>> Mots espagnols venus de l'arabe (défilement horizontal sur petit écran)
 
+<<< Moroccans speak Darija, Moroccan Arabic, as well as Amazigh, and many also speak French and Spanish. For a few words that will make people smile, see our <a href="darija.html">Darija pocket phrasebook</a>.
+>>> Les Marocains parlent la darija, l'arabe marocain, ainsi que l'amazighe, et beaucoup parlent aussi français et espagnol. Pour quelques mots qui feront sourire, voyez notre <a href="darija.html">lexique de poche de darija</a>.

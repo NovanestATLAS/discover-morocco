@@ -150,3 +150,6 @@
 >>> Excursions d’une journée depuis Marrakech
 <<< Traveller experiences
 >>> Expériences de voyageurs
+
+<<< Darija phrasebook
+>>> Lexique de darija

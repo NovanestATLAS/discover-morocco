@@ -213,3 +213,5 @@
 <<< The planner compares your nights with these suggestions from our destination guides. You can also use the table to plan by hand.
 >>> El planificador compara tus noches con estas sugerencias de nuestras guías de destinos. También puedes usar la tabla para planificar a mano.
 
+<<< Just want a quick total? Try the <a href="budget.html">budget calculator</a>.
+>>> ¿Solo quieres un total rápido? Prueba la <a href="budget.html">calculadora de presupuesto</a>.
