@@ -82,7 +82,7 @@ Images:
 | File | Creator | Licence | Licence URL | Source | Attribution | Checked |
 |---|---|---|---|---|---|---|
 | assets/photos/chefchaouen-blue-lane-*.webp | motamid2006 | Pixabay Content License | https://pixabay.com/service/license-summary/ | https://pixabay.com/photos/chefchaouen-north-morocco-chaouen-1921173/ | Free commercial use; credit given anyway (resized, WebP) | 14 Dec 2026 |
-| assets/photos/fes-riad-rooftop-*.webp | Reda Kerbouche | CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Roof_of_a_Riad_in_the_madina_of_Fes_in_Morocco.jpg | Credit creator and licence; same licence for adaptations (resized, WebP) | 14 Dec 2026 |
+| assets/photos/fes-riad-rooftop-*.webp | StockSnap | Pixabay Content License | https://pixabay.com/service/license-summary/ | https://pixabay.com/photos/buildings-architecture-aerial-view-2625767/ | Free commercial use; credit given anyway (resized, WebP) | 14 Dec 2026 |
 
 Quality control: source exists and supports each statement ✔ · no protected expression reproduced beyond a few quoted words ✔ · images have documented commercial-use licences ✔ · no personal information ✔ · no invented testimonials or claims ✔ · practical advice included ✔
 
