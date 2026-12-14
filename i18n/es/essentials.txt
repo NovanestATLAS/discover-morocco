@@ -433,3 +433,6 @@
 <<< It depends on your nationality. British citizens need no visa for tourist stays of up to 90 days. Other travellers should check their government's travel advice and the Moroccan consulate; where a visa or electronic travel authorisation is required, apply on the official Acces Maroc portal. Tourist stays are limited to 90 days for every nationality.
 >>> Depende de tu nacionalidad. Los ciudadanos británicos no necesitan visado para estancias turísticas de hasta 90 días. Los demás viajeros deben consultar las recomendaciones de su Gobierno y el consulado de Marruecos; si se exige un visado o una autorización electrónica de viaje, se solicita en el portal oficial Acces Maroc. Las estancias turísticas están limitadas a 90 días para todas las nacionalidades.
 
+<<< Taxis, guides, souks and customs in one place: <a href="travel-with-confidence.html">travel with confidence in Morocco</a>.
+>>> Taxis, guías, zocos y costumbres en un solo lugar: <a href="travel-with-confidence.html">viajar con confianza a Marruecos</a>.
+
