@@ -519,3 +519,26 @@ test('guides link to Google Maps searches for places to stay, eat and visit', as
   }
   await expect(links.first()).toHaveAttribute('rel', 'noopener');
 });
+
+test('every itinerary opens a full day-by-day plan in the planner', async ({ page }) => {
+  await page.goto('itineraries.html');
+  const links = await page.locator('.itin-open a').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
+  expect(links.length).toBe(11);
+  for (const href of links) {
+    const n = Number(new URL(href, 'https://x/').searchParams.get('n'));
+    await page.goto(href);
+    await expect(page.locator('#itin-days > li'), href).toHaveCount(n + 1);
+    await expect(page.locator('#itinerary'), href).not.toContainText('Choose a place');
+  }
+  // Each heading's day count matches the nights the planner link sets.
+  await page.goto('itineraries.html');
+  const pairs = await page.locator('h2[id]').evaluateAll((hs) => hs.map((h) => {
+    let el = h.nextElementSibling; while (el && !el.matches('.itin-open, h2')) el = el.nextElementSibling;
+    return el && el.matches('.itin-open') ? [h.textContent, el.querySelector('a').getAttribute('href')] : null;
+  }).filter(Boolean));
+  expect(pairs.length).toBe(11);
+  for (const [title, href] of pairs) {
+    const days = Number(title.match(/^(\d+) days/)[1]);
+    expect(Number(new URL(href, 'https://x/').searchParams.get('n')) + 1, title).toBe(days);
+  }
+});
