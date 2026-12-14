@@ -149,7 +149,8 @@ test('the About page names who makes the site, in every language', async ({ page
 });
 
 test.describe('traveller experiences', () => {
-  const ARTICLES = ['night-in-the-sahara', 'mint-tea-and-hospitality', 'medina-lanes-and-rooftops', 'skoura-todra-volubilis'];
+  const ARTICLES = ['night-in-the-sahara', 'mint-tea-and-hospitality', 'medina-lanes-and-rooftops', 'skoura-todra-volubilis', 'forum-trip-reports'];
+  const FORUM = 'https://community.ricksteves.com/travel-forum/trip-reports/';
   const TESTIMONIES = 'https://www.visitmorocco.com/en/blog/testimonies';
 
   test('the landing page filters articles by destination and theme', async ({ page }) => {
@@ -157,10 +158,10 @@ test.describe('traveller experiences', () => {
     const cards = page.locator('[data-exp-card]');
     const visible = page.locator('[data-exp-card]:visible');
     await expect(cards).toHaveCount(ARTICLES.length);
-    await expect(page.locator('[data-exp-status]')).toHaveText('4 articles');
+    await expect(page.locator('[data-exp-status]')).toHaveText('5 articles');
     await page.locator('button[data-filter="destination"][data-value="sahara"]').click();
-    await expect(visible).toHaveCount(1);
-    await expect(visible.locator('a')).toHaveAttribute('href', 'night-in-the-sahara.html');
+    await expect(visible).toHaveCount(2);
+    await expect(visible.locator('a').first()).toHaveAttribute('href', 'night-in-the-sahara.html');
     await expect(page.locator('button[data-value="sahara"]')).toHaveAttribute('aria-pressed', 'true');
     await page.locator('button[data-filter="theme"][data-value="food"]').click();
     await expect(visible).toHaveCount(0);
@@ -192,7 +193,8 @@ test.describe('traveller experiences', () => {
       expect(await opinions.count()).toBeGreaterThan(0);
       for (const o of await opinions.all()) {
         await expect(o.locator('.label-opinion')).toHaveText('Individual opinion · not independently verified');
-        await expect(o.locator(`footer a[href="${TESTIMONIES}"]`)).toHaveCount(1);
+        // Each opinion links to where it was published: the tourist office's testimonies or a public forum thread.
+        await expect(o.locator(`footer a[href="${TESTIMONIES}"], footer a[href^="${FORUM}"]`)).toHaveCount(1);
         // Quotations stay short: a few words at most.
         for (const q of (await o.locator('p').innerText()).match(/“[^”]*”/g) || []) expect(q.split(/\s+/).length, q).toBeLessThanOrEqual(12);
       }
