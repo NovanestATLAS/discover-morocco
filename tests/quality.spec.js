@@ -176,6 +176,35 @@ test.describe('where to stay', () => {
   });
 });
 
+test.describe('travel with confidence', () => {
+  test('gives the practical habits, callable emergency numbers and links to the details, in every language', async ({ page }) => {
+    await page.goto('travel-with-confidence.html');
+    for (const id of ['before-you-go', 'taxis', 'guides', 'souks', 'money', 'belongings', 'customs', 'outdoors']) {
+      await expect(page.locator(`h2#${id}`)).toHaveCount(1);
+    }
+    await expect(page.locator('main a[href^="tel:"]')).toHaveText(['190', '177', '150', '141']);
+    await expect(page.locator('main')).toContainText('Afak, dir l-compteur');
+    for (const href of await page.locator('main .content a:not(.ext):not([href^="tel:"])').evaluateAll((as) => as.map((a) => a.href))) {
+      const u = new URL(href);
+      const r = await page.request.get(u.origin + u.pathname);
+      expect(r.ok(), href).toBeTruthy();
+      if (u.hash) {
+        await page.goto(href);
+        await expect(page.locator(u.hash), href).toHaveCount(1);
+        await page.goto('travel-with-confidence.html');
+      }
+    }
+    for (const from of ['travel-tips.html', 'essentials.html']) {
+      await page.goto(from);
+      await expect(page.locator('main a[href="travel-with-confidence.html"]')).toHaveCount(1);
+    }
+    await page.goto('fr/travel-with-confidence.html');
+    await expect(page.locator('h1')).toHaveText('Voyager en confiance au Maroc');
+    await page.goto('es/travel-with-confidence.html');
+    await expect(page.locator('h1')).toHaveText('Viajar con confianza a Marruecos');
+  });
+});
+
 test.describe('best time to visit', () => {
   test('covers every region with a guide link, and is reachable from the itineraries and travel tips', async ({ page }) => {
     await page.goto('best-time-to-visit.html');
