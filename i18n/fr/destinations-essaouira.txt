@@ -48,8 +48,8 @@
 <<< Essaouira beach · Photo: <a href="../gallery.html#essaouira-beach-camels">Supplied by the site owner, free licence, commercial use allowed</a>
 >>> Plage d'Essaouira · Photo&nbsp;: <a href="../gallery.html#essaouira-beach-camels">fournie par le propriétaire du site, licence libre, usage commercial autorisé</a>
 
-<<< Essaouira · Photo: <a href="../gallery.html#essaouira-market-stall">Luc Viatour, CC BY-SA 3.0</a>
->>> Essaouira · Photo&nbsp;: <a href="../gallery.html#essaouira-market-stall">Luc Viatour, CC BY-SA 3.0</a>
+<<< Essaouira · Photo: <a href="../gallery.html#essaouira-market-stall">Pixabay user 2427999, Pixabay</a>
+>>> Essaouira · Photo&nbsp;: <a href="../gallery.html#essaouira-market-stall">Pixabay user 2427999, Pixabay</a>
 
 <<< Beaches south of Essaouira
 >>> Les plages au sud d'Essaouira
@@ -99,8 +99,8 @@
 <<< Camels resting on the beach at Essaouira as a surfer walks past, with islands offshore
 >>> Dromadaires au repos sur la plage d'Essaouira tandis qu'un surfeur passe, avec des îles au large
 
-<<< A market stall hung with colourful bead necklaces in Essaouira
->>> Un étal de marché garni de colliers de perles colorées à Essaouira
+<<< Olives and spices on a market stall in Essaouira
+>>> Olives et épices sur un étal du marché d’Essaouira
 
 <<< Coming by train, coach or car? <a href="../routes.html?to=essaouira">See how to get to Essaouira</a>, with or without a car.
 >>> Vous venez en train, en autocar ou en voiture&nbsp;? <a href="../routes.html?to=essaouira">Voyez comment rejoindre Essaouira</a>, avec ou sans voiture.

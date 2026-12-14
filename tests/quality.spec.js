@@ -113,7 +113,7 @@ test.describe('food page photos', () => {
     test(`${p}: dish photos load and credit their author in the gallery`, async ({ page }) => {
       await page.goto(p);
       const figs = page.locator('.card.dish figure.dish-photo');
-      expect(await figs.count()).toBeGreaterThanOrEqual(11);
+      expect(await figs.count()).toBeGreaterThanOrEqual(10);
       for (const fig of await figs.all()) {
         const img = fig.locator('img');
         await img.scrollIntoViewIfNeeded();

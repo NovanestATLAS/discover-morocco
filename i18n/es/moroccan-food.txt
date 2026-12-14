@@ -9,8 +9,8 @@
 <<< A practical introduction to Moroccan food, from tagine and couscous to harira, pastilla, msemen and mint tea, plus how to choose where to eat.
 >>> Una introducción práctica a la cocina marroquí, del tajín y el cuscús a la harira, la pastela, el msemen y el té de menta, además de cómo elegir dónde comer.
 
-<<< Morocco · Photo: <a href="gallery.html#tajine-pottery">Jafri Ali, CC BY-SA 4.0</a>
->>> Marruecos · Foto: <a href="gallery.html#tajine-pottery">Jafri Ali, CC BY-SA 4.0</a>
+<<< Morocco · Photo: <a href="gallery.html#tajine-pottery">DanielWanke, Pixabay</a>
+>>> Marruecos · Foto: <a href="gallery.html#tajine-pottery">DanielWanke, Pixabay</a>
 
 <<< Moroccan food varies by region, season and household. A meal can be a way to understand local hospitality, ingredients and traditions. Ask about ingredients and preparation if you have allergies or dietary requirements.
 >>> La cocina marroquí varía según la región, la temporada y el hogar. Una comida puede ser una forma de entender la hospitalidad, los ingredientes y las tradiciones locales. Pregunta por los ingredientes y la preparación si tienes alergias o necesidades dietéticas.
@@ -195,14 +195,14 @@
 <<< A practical introduction to Moroccan food, from tagine and couscous to harira, pastilla, msemen and mint tea.
 >>> Una introducción práctica a la cocina marroquí, del tajín y el cuscús a la harira, la pastela, el msemen y el té de menta.
 
-<<< Stacks of clay tajine pots in a Moroccan pottery shop
->>> Pilas de tajines de barro en una tienda de cerámica marroquí
+<<< Painted clay tajine pots for sale in Meknes
+>>> Tajines de barro pintado a la venta en Mequinez
 
-<<< Photo: <a href="gallery.html#tagine">Marco Almbauer, CC BY-SA 4.0</a>
->>> Foto: <a href="gallery.html#tagine">Marco Almbauer, CC BY-SA 4.0</a>
+<<< Photo: <a href="gallery.html#tagine">Bennobam, Pixabay</a>
+>>> Foto: <a href="gallery.html#tagine">Bennobam, Pixabay</a>
 
-<<< Photo: <a href="gallery.html#couscous">Laurhim, CC BY-SA 4.0</a>
->>> Foto: <a href="gallery.html#couscous">Laurhim, CC BY-SA 4.0</a>
+<<< Photo: <a href="gallery.html#couscous">chefmouhcine, Pixabay</a>
+>>> Foto: <a href="gallery.html#couscous">chefmouhcine, Pixabay</a>
 
 <<< Photo: <a href="gallery.html#harira">AxlsPacific, CC BY-SA 4.0</a>
 >>> Foto: <a href="gallery.html#harira">AxlsPacific, CC BY-SA 4.0</a>
@@ -210,8 +210,8 @@
 <<< Photo: <a href="gallery.html#msemen">Popo le Chien, CC0 1.0</a>
 >>> Foto: <a href="gallery.html#msemen">Popo le Chien, CC0 1.0</a>
 
-<<< Photo: <a href="gallery.html#mint-tea">مصطفى ملو, CC BY-SA 4.0</a>
->>> Foto: <a href="gallery.html#mint-tea">مصطفى ملو, CC BY-SA 4.0</a>
+<<< Photo: <a href="gallery.html#mint-tea">naimbic, Pixabay</a>
+>>> Foto: <a href="gallery.html#mint-tea">naimbic, Pixabay</a>
 
 <<< Photo: <a href="gallery.html#tanjia">Marokistorique, CC0 1.0</a>
 >>> Foto: <a href="gallery.html#tanjia">Marokistorique, CC0 1.0</a>
@@ -231,11 +231,11 @@
 <<< Photo: <a href="gallery.html#sfenj">Jc wik m001, CC BY-SA 4.0</a>
 >>> Foto: <a href="gallery.html#sfenj">Jc wik m001, CC BY-SA 4.0</a>
 
-<<< A Moroccan tagine of meat with prunes, almonds and sesame seeds
->>> Un tajín marroquí de carne con ciruelas pasas, almendras y semillas de sésamo
+<<< Tagines cooking on charcoal braziers outside a restaurant in Morocco
+>>> Tajines cocinándose en braseros de carbón delante de un restaurante en Marruecos
 
-<<< A Friday couscous with chicken, vegetables, chickpeas, raisins and caramelised onions, served in a restaurant in Tetouan
->>> Un cuscús de viernes con pollo, verduras, garbanzos, pasas y cebolla caramelizada, servido en un restaurante de Tetuán
+<<< Couscous topped with vegetables and chickpeas in a glazed earthenware dish
+>>> Cuscús cubierto de verduras y garbanzos en una fuente de barro vidriado
 
 <<< A bowl of harira soup on a tiled table, with bread and small side dishes
 >>> Un cuenco de harira sobre una mesa de azulejos, con pan y pequeños platos de acompañamiento
@@ -243,8 +243,8 @@
 <<< Square msemen flatbreads cooking on a griddle
 >>> Msemen cuadrados cocinándose en una plancha
 
-<<< Moroccan mint tea served on a tray with a teapot, fresh mint and sweets
->>> Té marroquí con menta servido en una bandeja con tetera, menta fresca y dulces
+<<< Moroccan mint tea in a glass, with a silver teapot, fresh mint and sweets
+>>> Té marroquí con menta en un vaso, con una tetera plateada, menta fresca y dulces
 
 <<< A tanjia, the tall clay urn used to slow-cook meat, sealed with foil
 >>> Una tanjia, la alta jarra de barro donde la carne se cocina a fuego lento, cerrada con papel de aluminio

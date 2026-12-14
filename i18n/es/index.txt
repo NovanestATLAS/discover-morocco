@@ -18,8 +18,8 @@
 <<< Find your itinerary
 >>> Encontrar mi itinerario
 
-<<< Erg Chebbi, Merzouga · Photo: <a href="gallery.html#erg-chebbi-sunset">Thomas Fuhrmann, CC BY-SA 4.0</a>
->>> Erg Chebbi, Merzouga · Foto: <a href="gallery.html#erg-chebbi-sunset">Thomas Fuhrmann, CC BY-SA 4.0</a>
+<<< Erg Chebbi, Merzouga · Photo: <a href="gallery.html#erg-chebbi-dunes">pixelRaw, Pixabay</a>
+>>> Erg Chebbi, Merzouga · Foto: <a href="gallery.html#erg-chebbi-dunes">pixelRaw, Pixabay</a>
 
 <<< Two ways to use this guide
 >>> Dos formas de usar esta guía
@@ -201,8 +201,8 @@
 <<< Explore routes →
 >>> Explorar las rutas →
 
-<<< Western High Atlas · Photo: <a href="gallery.html#atlas-mountains-aerial">kallerna, CC BY-SA 4.0</a>
->>> Alto Atlas occidental · Foto: <a href="gallery.html#atlas-mountains-aerial">kallerna, CC BY-SA 4.0</a>
+<<< Western High Atlas · Photo: <a href="gallery.html#atlas-mountains-snow">Jonny_Joka, Pixabay</a>
+>>> Alto Atlas occidental · Foto: <a href="gallery.html#atlas-mountains-snow">Jonny_Joka, Pixabay</a>
 
 <<< Make every day count
 >>> Aprovecha cada día
@@ -579,8 +579,8 @@
 <<< A beloved hospitality ritual.
 >>> Un querido ritual de hospitalidad.
 
-<<< Marrakech · Photo: <a href="gallery.html#koutoubia-sunset">Jakub Hałun, CC BY 4.0</a>
->>> Marrakech · Foto: <a href="gallery.html#koutoubia-sunset">Jakub Hałun, CC BY 4.0</a>
+<<< Marrakech · Photo: <a href="gallery.html#koutoubia-gardens">David6303, Pixabay</a>
+>>> Marrakech · Foto: <a href="gallery.html#koutoubia-gardens">David6303, Pixabay</a>
 
 <<< Twelve centuries of history
 >>> Doce siglos de historia
@@ -657,8 +657,8 @@
 <<< City guides, realistic itineraries, a route planner and practical advice for visiting Morocco.
 >>> Guías de ciudades, itinerarios realistas, un planificador de rutas y consejos prácticos para visitar Marruecos.
 
-<<< Sand dunes of Erg Chebbi glowing at sunset
->>> Las dunas del Erg Chebbi encendidas al atardecer
+<<< Sand dunes of Erg Chebbi near Merzouga
+>>> Dunas de arena del Erg Chebbi cerca de Merzouga
 
 <<< Independent English-language travel guide and trip-planning tools for visitors to Morocco.
 >>> Guía de viaje independiente y herramientas para planificar el viaje, para quienes visitan Marruecos.
@@ -669,8 +669,8 @@
 <<< A blue-washed street in the medina of Chefchaouen
 >>> Una calle encalada de azul en la medina de Chefchaouen
 
-<<< Camel shadows on the dunes of Erg Chebbi in the evening light
->>> Sombras de camellos sobre las dunas del Erg Chebbi con la luz de la tarde
+<<< A camel caravan crossing the dunes of Erg Chebbi
+>>> Una caravana de dromedarios cruza las dunas del Erg Chebbi
 
 <<< Panorama over the rooftops of the Fes medina
 >>> Panorámica sobre los tejados de la medina de Fez
@@ -690,8 +690,8 @@
 <<< Imsouane Bay and its beach on the Atlantic coast
 >>> La bahía de Imsouane y su playa en la costa atlántica
 
-<<< Aerial view of Jbel Aoulime (3,555 m) in the western High Atlas
->>> Vista aérea del Jbel Aoulime (3.555 m) en el Alto Atlas occidental
+<<< Snow-capped peaks of the Atlas Mountains
+>>> Cumbres nevadas de las montañas del Atlas
 
 <<< Couscous topped with vegetables and caramelised onions, with olives on the side
 >>> Cuscús cubierto de verduras y cebolla caramelizada, con aceitunas al lado
@@ -699,8 +699,8 @@
 <<< More destination quick facts
 >>> Más datos rápidos sobre los destinos
 
-<<< The Koutoubia Mosque minaret just before sunset
->>> El minarete de la mezquita Kutubía poco antes del atardecer
+<<< The Koutoubia Mosque minaret seen from its gardens
+>>> El minarete de la mezquita Kutubía visto desde sus jardines
 
 <<< The fortified earthen village of Ait Benhaddou on its hillside
 >>> El pueblo fortificado de tierra de Aït Benhaddou en su ladera
@@ -714,8 +714,8 @@
 <<< A small boat passing the harbour breakwater at Asilah
 >>> Una pequeña barca pasando junto al rompeolas del puerto de Asilah
 
-<<< Metal lanterns hanging in the Haddadine souk of Marrakech
->>> Faroles de metal colgados en el zoco Haddadine de Marrakech
+<<< Lanterns for sale in a souk of the Marrakech medina
+>>> Faroles a la venta en un zoco de la medina de Marrakech
 
 <<< The unfinished Hassan Tower minaret in Rabat
 >>> El minarete inacabado de la Torre Hassan en Rabat

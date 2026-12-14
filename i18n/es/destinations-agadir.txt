@@ -9,8 +9,8 @@
 <<< A major seaside resort, with a long sandy bay and mild winters, and the surf village of Taghazout just up the coast.
 >>> Un gran destino de playa, con una larga bahía de arena e inviernos suaves, y el pueblo surfero de Taghazout un poco más al norte.
 
-<<< Agadir · Photo: <a href="../gallery.html#agadir-bay">Camping Aourir, CC BY 2.0</a>
->>> Agadir · Foto: <a href="../gallery.html#agadir-bay">Camping Aourir, CC BY 2.0</a>
+<<< Agadir · Photo: <a href="../gallery.html#agadir-bay">Mhamediyoussef, Pixabay</a>
+>>> Agadir · Foto: <a href="../gallery.html#agadir-bay">Mhamediyoussef, Pixabay</a>
 
 <<< Agadir lies on the Atlantic coast near the foot of the Atlas Mountains, just north of the mouth of the Souss river and 509 km south of Casablanca. Rebuilt after the earthquake of 1960 to strict seismic standards, it is now a major seaside resort, with a beach of more than 10 km lined by seafront promenades. Its mild winters (an average midday temperature of about 20 °C in January) make it a favourite winter-sun destination. Agadir is also known as the capital of Amazigh culture in Morocco: the Amazigh New Year is celebrated across the city every 13 January.
 >>> Agadir está en la costa atlántica, al pie del Atlas, justo al norte de la desembocadura del río Sus y a 509 km al sur de Casablanca. Reconstruida tras el terremoto de 1960 con estrictas normas antisísmicas, hoy es un gran destino de playa, con una playa de más de 10 km bordeada de paseos marítimos. Sus inviernos suaves (unos 20 °C de media al mediodía en enero) la convierten en un destino favorito para buscar sol en invierno. Agadir también es conocida como la capital de la cultura amazigh en Marruecos: el Año Nuevo amazigh se celebra en toda la ciudad cada 13 de enero.
@@ -180,8 +180,8 @@
 <<< A major seaside resort, with a long sandy bay and mild winters, and the surf village of Taghazout just up the coast.
 >>> Un gran destino de playa, con una larga bahía de arena e inviernos suaves, y el pueblo surfero de Taghazout un poco más al norte.
 
-<<< The wide sandy beach of Agadir with the hill of Agadir Oufella behind it
->>> La amplia playa de arena de Agadir con la colina de Agadir Oufella al fondo
+<<< Aerial view of the bay, beach and port of Agadir
+>>> Vista aérea de la bahía, la playa y el puerto de Agadir
 
 <<< Imsouane's La Bay, on the coast between Agadir and Essaouira, is a long point break suited to beginners and longboarders, best from low to mid tide. Wherever you surf, take lessons with an established surf school if you are learning.
 >>> La Bay de Imsouane, en la costa entre Agadir y Essaouira, es una larga ola de punta apta para principiantes y longboard, mejor de marea baja a media. Surfees donde surfees, si estás aprendiendo, toma clases en una escuela de surf reconocida.

@@ -27,8 +27,8 @@ Images:
 
 | File | Creator | Licence | Licence URL | Source | Attribution | Checked |
 |---|---|---|---|---|---|---|
-| assets/photos/erg-chebbi-sunset-*.webp | Thomas Fuhrmann | CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Erg_Chebbi_sunset.jpg | Credit creator and licence; same licence for adaptations (resized, WebP) | 14 Dec 2026 |
-| assets/photos/erg-chebbi-camel-trek-*.webp | Johannes K Becker | CC BY-SA 3.0 | https://creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Camel_Tour_on_Erg_Chebbi_riding_across_the_dunes.jpg | Credit creator and licence; same licence for adaptations (resized, WebP) | 14 Dec 2026 |
+| assets/photos/erg-chebbi-dunes-*.webp | pixelRaw | Pixabay Content License | https://pixabay.com/service/license-summary/ | https://pixabay.com/photos/desert-the-sand-dunes-morocco-4988075/ | Free commercial use; credit given anyway (resized, WebP) | 14 Dec 2026 |
+| assets/photos/erg-chebbi-camel-trek-*.webp | pixelRaw | Pixabay Content License | https://pixabay.com/service/license-summary/ | https://pixabay.com/photos/desert-the-sand-dunes-caravan-camel-4944794/ | Free commercial use; credit given anyway (resized, WebP) | 14 Dec 2026 |
 
 Quality control: source exists and supports each statement ✔ · no protected expression reproduced beyond a few quoted words ✔ · images have documented commercial-use licences ✔ · no personal information ✔ · no invented testimonials or claims ✔ · practical advice included ✔
 
@@ -51,8 +51,8 @@ Images:
 
 | File | Creator | Licence | Licence URL | Source | Attribution | Checked |
 |---|---|---|---|---|---|---|
-| assets/photos/mint-tea-*.webp | مصطفى ملو | CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Moroccan_mint_tea_with_sweets.jpg | Credit creator and licence; same licence for adaptations (resized, WebP) | 14 Dec 2026 |
-| assets/photos/tagine-*.webp | Marco Almbauer | CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Moroccan_tajine_with_meat.jpg | Credit creator and licence; same licence for adaptations (resized, WebP) | 14 Dec 2026 |
+| assets/photos/mint-tea-*.webp | naimbic | Pixabay Content License | https://pixabay.com/service/license-summary/ | https://pixabay.com/photos/drink-cup-hot-tea-3261543/ | Free commercial use; credit given anyway (resized, WebP) | 14 Dec 2026 |
+| assets/photos/tagine-*.webp | Bennobam | Pixabay Content License | https://pixabay.com/service/license-summary/ | https://pixabay.com/photos/morocco-food-moroccan-restaurant-3881560/ | Free commercial use; credit given anyway (resized, WebP) | 14 Dec 2026 |
 
 Quality control: source exists and supports each statement ✔ · no protected expression reproduced beyond a few quoted words ✔ · images have documented commercial-use licences ✔ · no personal information ✔ · no invented testimonials or claims ✔ · practical advice included ✔
 
@@ -81,8 +81,8 @@ Images:
 
 | File | Creator | Licence | Licence URL | Source | Attribution | Checked |
 |---|---|---|---|---|---|---|
-| assets/photos/chefchaouen-blue-lane-*.webp | Fbrandao.1963 | CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:2018_01_(Blue)_-_Chaouen.jpg | Credit creator and licence; same licence for adaptations (resized, WebP) | 14 Dec 2026 |
-| assets/photos/fes-riad-rooftop-*.webp | Reda Kerbouche | CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Roof_of_a_Riad_in_the_madina_of_Fes_in_Morocco.jpg | Credit creator and licence; same licence for adaptations (resized, WebP) | 14 Dec 2026 |
+| assets/photos/chefchaouen-blue-lane-*.webp | motamid2006 | Pixabay Content License | https://pixabay.com/service/license-summary/ | https://pixabay.com/photos/chefchaouen-north-morocco-chaouen-1921173/ | Free commercial use; credit given anyway (resized, WebP) | 14 Dec 2026 |
+| assets/photos/fes-riad-rooftop-*.webp | StockSnap | Pixabay Content License | https://pixabay.com/service/license-summary/ | https://pixabay.com/photos/buildings-architecture-aerial-view-2625767/ | Free commercial use; credit given anyway (resized, WebP) | 14 Dec 2026 |
 
 Quality control: source exists and supports each statement ✔ · no protected expression reproduced beyond a few quoted words ✔ · images have documented commercial-use licences ✔ · no personal information ✔ · no invented testimonials or claims ✔ · practical advice included ✔
 
@@ -107,9 +107,9 @@ Images:
 
 | File | Creator | Licence | Licence URL | Source | Attribution | Checked |
 |---|---|---|---|---|---|---|
-| assets/photos/kasbah-amridil-skoura-*.webp | Petar Milošević | CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Kasbah_Amridil,_Marocco_(%D9%82%D8%B5%D8%A8%D8%A9_%D8%A7%D9%85%D8%B1%D9%8A%D8%AF%D9%8A%D9%84).jpg | Credit creator and licence; same licence for adaptations (resized, WebP) | 14 Dec 2026 |
-| assets/photos/todra-gorge-*.webp | Elena Tatiana Chis | CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Todgha_Gorge_walking_through_02.jpg | Credit creator and licence; same licence for adaptations (resized, WebP) | 14 Dec 2026 |
-| assets/photos/volubilis-roman-ruins-*.webp | High Contrast | CC BY 3.0 de | https://creativecommons.org/licenses/by/3.0/de/deed.en | https://commons.wikimedia.org/wiki/File:Volubilis,_Roman_remains.jpg | Credit creator and licence; same licence for adaptations (resized, WebP) | 14 Dec 2026 |
+| assets/photos/kasbah-amridil-skoura-*.webp | pasja1000 | Pixabay Content License | https://pixabay.com/service/license-summary/ | https://pixabay.com/photos/desert-sahara-morocco-2727440/ | Free commercial use; credit given anyway (resized, WebP) | 14 Dec 2026 |
+| assets/photos/todra-gorge-*.webp | wislamos | Pixabay Content License | https://pixabay.com/service/license-summary/ | https://pixabay.com/photos/throat-tinghir-mountain-2611197/ | Free commercial use; credit given anyway (resized, WebP) | 14 Dec 2026 |
+| assets/photos/volubilis-roman-ruins-*.webp | ceetje | Pixabay Content License | https://pixabay.com/service/license-summary/ | https://pixabay.com/photos/ruins-volubilis-architecture-1005539/ | Free commercial use; credit given anyway (resized, WebP) | 14 Dec 2026 |
 
 Quality control: source exists and supports each statement ✔ · no protected expression reproduced beyond a few quoted words ✔ · images have documented commercial-use licences ✔ · no personal information ✔ · no invented testimonials or claims ✔ · practical advice included ✔
 

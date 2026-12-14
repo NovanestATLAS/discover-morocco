@@ -270,11 +270,11 @@
 <<< Bab al-Soufara gate in Rabat's Almohad ramparts
 >>> La puerta Bab al-Soufara en las murallas almohades de Rabat
 
-<<< Roman columns standing among the ruins of Volubilis
->>> Columnas romanas en pie entre las ruinas de Volubilis
+<<< Arches and walls of the Roman ruins at Volubilis
+>>> Arcos y muros de las ruinas romanas de Volubilis
 
-<<< Tangier's harbour and white city rising behind it
->>> El puerto de Tánger y la ciudad blanca que se alza detrás
+<<< Fishing boats in the port of Tangier
+>>> Barcos de pesca en el puerto de Tánger
 
 <<< The Taourirt Kasbah in Ouarzazate
 >>> La Kasbah de Taourirt en Ouarzazate
@@ -285,8 +285,8 @@
 <<< A monumental gate of the Royal Palace in Meknes
 >>> Una puerta monumental del Palacio Real de Mequinez
 
-<<< The earthen towers of Kasbah Amridil in the Skoura oasis
->>> Las torres de tierra de la Kasbah Amridil en el oasis de Skoura
+<<< Inside the walls of Kasbah Amridil in the Skoura oasis
+>>> Dentro de los muros de la Kasbah Amridil, en el oasis de Skoura
 
 <<< Imlil village on a hillside in the High Atlas
 >>> El pueblo de Imlil en una ladera del Alto Atlas
