@@ -69,3 +69,15 @@
 <<< Discover Morocco is an independent travel guide in English, French and Spanish for planning practical trips around Morocco. We sell no tours.
 >>> Discover Morocco, guide de voyage indépendant en français, anglais et espagnol, pour préparer un voyage pratique au Maroc. Nous ne vendons aucun circuit.
 
+<<< Who makes Discover Morocco
+>>> Qui fait Discover Morocco
+
+<<< I'm Hicham, a Moroccan web developer from Marrakech. I built this site because I want to share my country with the people who come to visit it, in English, French and Spanish.
+>>> Je m'appelle Hicham, développeur web marocain, originaire de Marrakech. J'ai créé ce site pour partager mon pays avec celles et ceux qui viennent le visiter, en anglais, en français et en espagnol.
+
+<<< I check every timetable, opening hour and rule against the official source, and when I can't find one, I say so rather than guess. I sell no tours, rooms or tickets, and no business pays to appear here.
+>>> Je vérifie chaque horaire, chaque heure d'ouverture et chaque règle auprès de la source officielle, et quand je n'en trouve pas, je le dis au lieu de deviner. Je ne vends ni circuits, ni chambres, ni billets, et aucune entreprise ne paie pour apparaître ici.
+
+<<< If you remember only two tips from me: take your time in <a href="destinations/marrakech.html">the Marrakech medina</a>, and sit down to a <a href="moroccan-food.html">couscous</a>, ideally on a Friday, the day many Moroccan families share it.
+>>> Si vous ne retenez que deux conseils&nbsp;: prenez votre temps dans <a href="destinations/marrakech.html">la médina de Marrakech</a>, et attablez-vous devant un <a href="moroccan-food.html">couscous</a>, de préférence un vendredi, le jour où beaucoup de familles marocaines le partagent.
+
