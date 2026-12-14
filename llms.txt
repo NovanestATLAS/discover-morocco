@@ -11,6 +11,7 @@ Key facts on this site: emergency numbers in Morocco are 150 (ambulance and fire
 - [Morocco route finder: train, coach or car?](https://godiscovermorocco.com/routes.html): city-to-city answers (which train or station, when a coach or grand taxi takes over, whether you need a car) for 15 popular routes and 13 places, with Google Maps road directions.
 - [Itineraries](https://godiscovermorocco.com/itineraries.html): realistic routes by trip length, from a short city break to two weeks through imperial cities, mountains and the Sahara.
 - [Trip planner](https://godiscovermorocco.com/planner.html): arrange stops, allocate nights, estimate a budget and open the route in Google Maps (runs in the browser, no account).
+- [Best time to visit Morocco](https://godiscovermorocco.com/best-time-to-visit.html): the climate of each region and the best months for cities, beaches, snow, the High Atlas, the Sahara and Dakhla.
 - [Travel tips](https://godiscovermorocco.com/travel-tips.html): advice for first-time visitors on transport, money, scams, respectful behaviour, weather and health.
 
 ## Destinations
