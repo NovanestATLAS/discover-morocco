@@ -136,6 +136,18 @@ test.describe('food page photos', () => {
   });
 });
 
+test('the About page names who makes the site, in every language', async ({ page }) => {
+  for (const [p, h] of [['about.html', 'Who makes Discover Morocco'], ['fr/about.html', 'Qui fait Discover Morocco'], ['es/about.html', 'Quién hace Discover Morocco']]) {
+    await page.goto(p);
+    await expect(page.locator('h2#who')).toHaveText(h);
+    await expect(page.locator('h2#who + p')).toContainText('Hicham');
+    for (const a of await page.locator('h2#who + p + p + p a').all()) {
+      const r = await page.request.get(new URL(await a.getAttribute('href'), page.url()).href);
+      expect(r.ok()).toBeTruthy();
+    }
+  }
+});
+
 test.describe('best time to visit', () => {
   test('covers every region with a guide link, and is reachable from the itineraries and travel tips', async ({ page }) => {
     await page.goto('best-time-to-visit.html');
