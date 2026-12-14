@@ -107,3 +107,23 @@ test.describe('content consistency', () => {
     }
   });
 });
+
+test.describe('best time to visit', () => {
+  test('covers every region with a guide link, and is reachable from the itineraries and travel tips', async ({ page }) => {
+    await page.goto('best-time-to-visit.html');
+    const cards = page.locator('#regions ~ .grid .card');
+    await expect(cards).toHaveCount(9);
+    for (const card of await cards.all()) {
+      await expect(card.locator('dt')).toHaveText(['Climate', 'Good time to go']);
+      expect(await card.locator('a[href^="destinations/"]').count()).toBeGreaterThan(0);
+    }
+    await expect(page.locator('.sources')).toContainText('Climate of Morocco');
+    await expect(page.locator('.sources')).toContainText('Last reviewed: 14 December 2026');
+    for (const from of ['itineraries.html', 'travel-tips.html']) {
+      await page.goto(from);
+      await expect(page.locator('main a[href="best-time-to-visit.html"]')).toHaveCount(1);
+    }
+    await page.goto('fr/best-time-to-visit.html');
+    await expect(page.locator('h1')).toHaveText('Quand partir au Maroc, région par région');
+  });
+});
