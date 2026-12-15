@@ -60,6 +60,8 @@ function init() {
     const s = q.toString();
     history.replaceState(null, '', s ? `?${s}${location.hash}` : location.pathname + location.hash);
     render();
+    // Consent-aware GA4 event (sends nothing unless analytics is allowed); place ids only.
+    if (from.value && to.value) import('./track.js').then((m) => m.track('route_finder_search', { route_from: from.value, route_to: to.value })).catch(() => {});
   }
 
   form.addEventListener('submit', (e) => { e.preventDefault(); update(); out.firstElementChild?.scrollIntoView?.({ block: 'nearest', behavior: 'smooth' }); });

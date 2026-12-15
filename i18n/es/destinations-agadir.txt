@@ -216,3 +216,12 @@
 <<< Agadir’s big walled market, with small shops selling crafts, spices, clothing, fruit and vegetables. Bargaining is normal.
 >>> El gran mercado amurallado de Agadir, con pequeñas tiendas de artesanía, especias, ropa, frutas y verduras. Regatear es normal.
 
+
+<<< Plan your stay
+>>> Prepara tu estancia
+<<< <strong>Where to stay:</strong> compare riads and hotels in our <a href="../where-to-stay.html">where-to-stay guide</a>, then book with the property directly or with a platform you trust.
+>>> <strong>Dónde alojarse:</strong> compara riads y hoteles en nuestra <a href="../where-to-stay.html">guía de alojamiento</a> y reserva directamente con el establecimiento o en una plataforma de confianza.
+<<< <strong>Tours and activities:</strong> agree the price, what is included and the cancellation terms in writing before you pay. See <a href="../travel-with-confidence.html">travel with confidence</a>.
+>>> <strong>Visitas y actividades:</strong> acuerda por escrito el precio, lo que incluye y las condiciones de cancelación antes de pagar. Consulta <a href="../travel-with-confidence.html">viajar con confianza</a>.
+<<< <strong>Getting around:</strong> trains, buses, grands taxis and driving are explained in <a href="../getting-around.html">getting around</a>, and the <a href="../routes.html">route finder</a> shows the way between two places.
+>>> <strong>Desplazarse:</strong> trenes, autobuses, grands taxis y coche se explican en <a href="../getting-around.html">cómo moverse</a>, y el <a href="../routes.html">buscador de rutas</a> muestra el trayecto entre dos lugares.

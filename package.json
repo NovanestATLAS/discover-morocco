@@ -10,7 +10,7 @@
     "search": "node scripts/build-search.mjs",
     "check:search": "node scripts/build-search.mjs --check",
     "lint:html": "html-validate \"*.html\" \"destinations/*.html\" \"fr/*.html\" \"fr/destinations/*.html\" \"es/*.html\" \"es/destinations/*.html\"",
-    "test:unit": "node --test scripts/test/top-places.test.mjs",
+    "test:unit": "node --test scripts/test/top-places.test.mjs scripts/test/affiliates.test.mjs",
     "test:e2e": "playwright test",
     "test:live": "TEST_BASE_URL=https://godiscovermorocco.com/ playwright test",
     "test": "npm run check:layout && npm run check:search && npm run lint:html && npm run test:unit && npm run test:e2e",
