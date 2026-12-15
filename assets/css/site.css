@@ -541,3 +541,13 @@ table.data tbody th{color:var(--green)}
 .opinion p{margin:0 0 10px;font-size:17px}.opinion footer{font-size:13px;color:var(--muted)}
 .exp-photo{margin:26px 0}.exp-photo img{width:100%;height:auto;border-radius:10px;display:block}.exp-photo figcaption{font-size:13px;color:var(--muted);margin-top:6px}
 .exp-grid{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+
+/* Contextual recommendations (recommendations.js): planning tips, plus partner links only when switched on */
+.reco h2{margin-top:0;font-size:1.25rem}
+.reco ul{margin:0;padding-left:1.2em}
+.reco li{margin:6px 0}
+.reco-partners{margin-top:16px;padding-top:12px;border-top:1px solid var(--line)}
+.reco-partners h3{margin:0 0 6px;font-size:1.05rem}
+.reco-partners ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px 20px}
+.reco-partners small{color:var(--muted)}
+.reco-disclosure{margin:10px 0 0;font-size:.85rem}

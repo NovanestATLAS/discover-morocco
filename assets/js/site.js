@@ -34,6 +34,11 @@ if (ANALYTICS_ID) {
   import('./analytics.js').then((m) => m.init(ANALYTICS_ID, { privacyHref: privacy }));
 }
 
+// Consent-aware GA4 events (assets/js/track.js) and partner recommendations, loaded without
+// blocking the page; recommendations only where a page has a [data-reco] slot.
+import('./track.js').then((m) => m.initTracking()).catch(() => {});
+if (document.querySelector('[data-reco]')) import('./recommendations.js').then((m) => m.initRecommendations()).catch(() => {});
+
 // Language menu (<details class="langs">): close it on a click elsewhere or with Escape.
 document.addEventListener('click', (e) => {
   for (const d of document.querySelectorAll('details.langs[open]')) if (!d.contains(e.target)) d.open = false;

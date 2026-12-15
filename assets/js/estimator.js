@@ -1,12 +1,20 @@
 // Homepage "trip starter" budget estimator.
 import { STYLES, estimate, describe, fmt } from './budget.js';
 import { t } from './i18n.js';
+import { track } from './track.js';
 
 const form = document.getElementById('budget-form');
 if (form) {
   const $ = (id) => document.getElementById(id);
   const custom = $('custom-range');
   const result = $('result');
+
+  // One budget_estimate event per settled estimate (not one per keystroke); only sent if GA4 is allowed.
+  let timer;
+  const report = (style) => {
+    clearTimeout(timer);
+    timer = setTimeout(() => track('budget_estimate', { travel_style: style, trip_days: Number($('days').value), travellers: Number($('people').value) }), 1500);
+  };
 
   const render = () => {
     const style = $('style').value;
@@ -20,6 +28,7 @@ if (form) {
     const strong = document.createElement('strong');
     strong.textContent = describe(est) + '.';
     const per = est.perDay.min === est.perDay.max ? `${fmt(est.perDay.min)} MAD` : `${fmt(est.perDay.min)}–${fmt(est.perDay.max)} MAD`;
+    report(style);
     result.append(strong, document.createElement('br'), t('Based on {per} per person, per day. Excludes international flights; adjust for transport, season and activities.', { per }));
   };
 

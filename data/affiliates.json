@@ -1,0 +1,11 @@
+{
+  "_readme": "Affiliate partners for every page and language. Every provider is off. To turn one on: paste the approved link from the partner's dashboard into baseUrl, add your partner ID in trackingId (and {trackingId} in baseUrl, or the parameter name in trackingParam), then set enabled to true. A provider is only shown when its link is https and its host is one of its domains. See docs/AFFILIATES-AND-EVENTS.md.",
+  "providers": [
+    { "id": "booking", "name": "Booking.com", "category": "accommodation", "enabled": false, "baseUrl": "", "trackingId": "", "trackingParam": "", "disclosureLabel": "Affiliate link", "domains": ["booking.com"] },
+    { "id": "agoda", "name": "Agoda", "category": "accommodation", "enabled": false, "baseUrl": "", "trackingId": "", "trackingParam": "", "disclosureLabel": "Affiliate link", "domains": ["agoda.com"] },
+    { "id": "getyourguide", "name": "GetYourGuide", "category": "activity", "enabled": false, "baseUrl": "", "trackingId": "", "trackingParam": "", "disclosureLabel": "Affiliate link", "domains": ["getyourguide.com"] },
+    { "id": "viator", "name": "Viator", "category": "activity", "enabled": false, "baseUrl": "", "trackingId": "", "trackingParam": "", "disclosureLabel": "Affiliate link", "domains": ["viator.com"] },
+    { "id": "discovercars", "name": "DiscoverCars", "category": "transport", "enabled": false, "baseUrl": "", "trackingId": "", "trackingParam": "", "disclosureLabel": "Affiliate link", "domains": ["discovercars.com"] },
+    { "id": "airalo", "name": "Airalo (eSIM)", "category": "transport", "enabled": false, "baseUrl": "", "trackingId": "", "trackingParam": "", "disclosureLabel": "Affiliate link", "domains": ["airalo.com"] }
+  ]
+}

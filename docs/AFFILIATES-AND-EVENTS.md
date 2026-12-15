@@ -1,0 +1,102 @@
+# Affiliate partners and analytics events
+
+## 1. Partner configuration: `data/affiliates.json`
+
+There is one file for every page and every language (EN, FR and ES). As shipped, **every provider is
+switched off** and has no link or ID, so no commercial link appears anywhere on the site.
+
+| Field | Meaning |
+|---|---|
+| `id` | Short id, sent in analytics events as `provider` (`booking`, `agoda`, `getyourguide`, `viator`, `discovercars`, `airalo`). |
+| `name` | Brand name shown on the link. |
+| `category` | `accommodation`, `activity` or `transport`. Decides which slot the link appears in and the translated label beside it. |
+| `enabled` | `false` by default. Only `true` (the boolean, not a string) shows the link. |
+| `baseUrl` | Paste the approved link from the partner's dashboard here. It must be `https` and on one of `domains`. |
+| `trackingId` | Your partner or affiliate ID, exactly as the partner gives it. |
+| `trackingParam` | Use this only if the link from the dashboard does not already carry your ID: the name of the query parameter the partner's documentation gives for it. Leave it empty otherwise. |
+| `disclosureLabel` | Shown beside the link. It is translated for FR and ES (`Affiliate link` → `Lien affilié` / `Enlace de afiliado`). |
+| `domains` | The hosts the link may point to. A link anywhere else is ignored. |
+
+Ways to put your ID in the link:
+
+- Most partner dashboards give a complete link with your ID already in it. Paste it into `baseUrl` and
+  leave `trackingId` and `trackingParam` empty, or copy the ID into `trackingId` for your records.
+- Or write `{trackingId}` in `baseUrl` where the ID goes, for example `https://…/?<param>={trackingId}`,
+  and put the ID in `trackingId`. Take `<param>` from the partner's documentation; do not guess it.
+- Or set `trackingParam` to that parameter name, and the ID is added to `baseUrl` as `?<param>=<ID>`.
+
+### Enabling or disabling a provider
+
+1. Get approved by the partner programme and copy your own link and ID from its dashboard.
+2. Edit that provider's entry in `data/affiliates.json`: fill in `baseUrl` (and `trackingId` if
+   needed), then set `"enabled": true`.
+3. Run `npm run test:unit` (this checks the rules in `assets/js/affiliates.js`), then open a city page
+   and check the "Book with our partners" block.
+
+   The test `shipped config: six providers, all off` in `scripts/test/affiliates.test.mjs` exists to
+   stop partners being switched on by accident. Update it in the same pull request as the real link.
+4. To disable a provider, set `"enabled": false`. Its link disappears from every page in every language.
+
+## 2. Recommendation component
+
+**Files:** `assets/js/affiliates.js` (rules, no DOM) and `assets/js/recommendations.js` (rendering).
+
+**Slot.** The slot is `<aside class="note reco" data-reco="accommodation activity transport" data-reco-context="<page>">`.
+
+- **Where it appears:** the 14 destination guides (before "Plan your trip") and the 16 itinerary pages
+  (before "Plan the rest of your trip"), in EN, FR and ES.
+- **What it always shows:** three non-commercial planning tips: where to stay, agreeing terms for tours,
+  and getting around. These are written in the page itself, so they are translated by the catalogues,
+  indexed by search engines and readable without JavaScript.
+- **When a partner is switched on:** site.js loads recommendations.js only on pages that have a slot.
+  The script reads the config and adds a "Book with our partners" block for each provider that passes
+  every check:
+  - Links use `target="_blank"` and `rel="sponsored noopener"`, and include a screen-reader "(opens in a
+    new tab)".
+  - Each link shows its category and disclosure label.
+  - The block ends with a disclosure sentence.
+- **What it never adds:** popups, banners, prices, availability or invented offers.
+- **When a provider fails a check:** it is skipped silently. A provider fails if it is disabled, has an
+  empty, malformed or non-https link, points to the wrong domain, or uses `{trackingId}` with no ID.
+
+**Adding a slot to another page.** Copy the `<aside>` from a destination page, give it a new
+`data-reco-context`, and list only the categories that fit the page in `data-reco`.
+
+## 3. Analytics events (Google Analytics 4)
+
+**File:** `assets/js/track.js`. Events go through the existing GA4 tag (`assets/js/analytics.js`).
+There is no second script and no extra configuration.
+
+`window.gtag` only exists once analytics is allowed:
+
+- after "Accept" for visitors in European time zones;
+- on the first visit elsewhere;
+- never for automated browsers.
+
+Before that, `track()` sends nothing, and every tool works the same. No personal data is sent: only
+page paths, page ids, place ids and tool settings. Every event also carries `page_language` (`en`,
+`fr` or `es`).
+
+| Event | When | Parameters |
+|---|---|---|
+| `affiliate_click` | A partner link is clicked | `provider`, `affiliate_category`, `content_context` (the slot's page id) |
+| `cta_click` | An internal call-to-action link is clicked: route CTA, pill links, "Plan your trip" links, recommendation tips, buttons in the content | `link_path`, `content_context` |
+| `planner_interaction` | A planner button is used: add stop, fix nights, open in Maps (only once the plan is valid), share, copy link, print, clear | `action` (`add_stop`, `fix_nights`, `open_maps`, `share`, `copy_link`, `print`, `reset`), `content_context` |
+| `budget_estimate` | An estimate is shown and left unchanged for 1.5 s (not one event per keystroke) | `travel_style`, `trip_days`, `travellers` |
+| `route_finder_search` | Both places are chosen in the route finder | `route_from`, `route_to` (place ids) |
+
+**Tracking another button or link.** Add `data-track-event="event_name"` to it. Any
+`data-track-foo-bar="x"` attribute on the same element becomes the parameter `foo_bar: "x"`.
+
+To report on these parameters in GA4, register them as custom dimensions
+(Admin → Custom definitions).
+
+## 4. Before switching on any partner
+
+- **Approval:** be approved by each programme and use only the links and IDs from your own dashboard.
+- **Privacy notice:** update `privacy.html` (EN, FR and ES catalogues) to say the site contains
+  affiliate links and that partners may set their own cookies after a click.
+- **About page:** update the editorial policy in `about.html`. It currently says the guide sells no
+  tours. Explain that affiliate links may earn a commission and do not affect what is recommended.
+- **Partner rules:** check each programme's own rules on disclosure, link format and allowed
+  placements.

@@ -6,6 +6,13 @@ export const LOCALE = { en: 'en-US', fr: 'fr-FR', es: 'es-ES' }[LANG] || 'en-US'
 
 const STRINGS = {
   fr: {
+    // Partner recommendations (recommendations.js)
+    'Book with our partners': 'Réserver avec nos partenaires',
+    'Places to stay': 'Hébergement',
+    'Tours and activities': 'Visites et activités',
+    'Car hire and mobile data': 'Location de voiture et données mobiles',
+    'Affiliate link': 'Lien affilié',
+    'Affiliate links: if you book through them, Discover Morocco may earn a commission, at no extra cost to you.': 'Liens affiliés\u00a0: si vous réservez par leur intermédiaire, Discover Morocco peut percevoir une commission, sans frais supplémentaires pour vous.',
     // Analytics consent banner
     'Cookie choice': 'Choix des cookies',
     'May we use Google Analytics cookies to count visits and see which pages help travellers? Nothing is loaded unless you accept. ':
@@ -144,6 +151,13 @@ const STRINGS = {
     Home: 'Accueil',
   },
   es: {
+    // Partner recommendations (recommendations.js)
+    'Book with our partners': 'Reserva con nuestros socios',
+    'Places to stay': 'Alojamiento',
+    'Tours and activities': 'Visitas y actividades',
+    'Car hire and mobile data': 'Alquiler de coches y datos móviles',
+    'Affiliate link': 'Enlace de afiliado',
+    'Affiliate links: if you book through them, Discover Morocco may earn a commission, at no extra cost to you.': 'Enlaces de afiliado: si reservas a través de ellos, Discover Morocco puede recibir una comisión, sin coste adicional para ti.',
     // Analytics consent banner
     'Cookie choice': 'Elección de cookies',
     'May we use Google Analytics cookies to count visits and see which pages help travellers? Nothing is loaded unless you accept. ':
