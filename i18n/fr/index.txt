@@ -748,3 +748,9 @@
 
 <<< Snow dusting the red slopes of the Atlas Mountains
 >>> Neige sur les pentes rouges de l'Atlas
+
+<<< Start with a suggested route and adapt it to your pace, interests and budget — or <a class="text-link" href="planner.html">build your own in the trip planner</a>. Short on time? See the <a class="text-link" href="itineraries/5-days-morocco.html">5-day routes</a>, compare <a class="text-link" href="sahara-desert-guide.html">Merzouga and Zagora</a> for the desert, or head to <a class="text-link" href="destinations/agadir.html">Agadir and Taghazout</a> for winter sun.
+>>> Partez d'un itinéraire suggéré et adaptez-le à votre rythme, à vos envies et à votre budget — ou <a class="text-link" href="planner.html">construisez le vôtre dans le planificateur</a>. Peu de temps&nbsp;? Voyez les <a class="text-link" href="itineraries/5-days-morocco.html">itinéraires de 5 jours</a>, comparez <a class="text-link" href="sahara-desert-guide.html">Merzouga et Zagora</a> pour le désert, ou partez à <a class="text-link" href="destinations/agadir.html">Agadir et Taghazout</a> pour le soleil d’hiver.
+
+<<< Sources: UK Foreign Office travel advice (August 2026) and the Moroccan National Tourist Office. <a href="getting-around.html">Train vs bus: fares, taxis and airport transfers →</a> <a href="budget.html">Budget calculator and sample prices →</a> <a href="routes.html">Route finder: train, coach or car? →</a>
+>>> Sources&nbsp;: conseils aux voyageurs du Foreign Office britannique (août 2026) et Office national marocain du tourisme. <a href="getting-around.html">Train ou bus&nbsp;: prix, taxis et transferts depuis l'aéroport →</a> <a href="budget.html">Calculateur de budget et exemples de prix →</a> <a href="routes.html">Calculateur d’itinéraire&nbsp;: train, autocar ou voiture&nbsp;? →</a>

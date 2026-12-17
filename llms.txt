@@ -7,7 +7,9 @@ Key facts on this site: emergency numbers in Morocco are 150 (ambulance and fire
 ## Plan
 - [Travel essentials and emergency numbers](https://godiscovermorocco.com/essentials.html): emergency numbers, health and pharmacies, money, plugs and voltage, SIM and eSIM, entry rules, time zone, laws, safety and a packing list.
 - [Already in Morocco? Pocket guide](https://godiscovermorocco.com/in-morocco.html): one mobile page for travellers on the ground, with answer-first sections: emergency numbers, the taxi meter phrase, trains and coaches without a car, cash or card, SIM cards and Wi-Fi, common scams and Darija words.
-- [Getting around Morocco](https://godiscovermorocco.com/getting-around.html): airports and ferries, airport-to-hotel transfers, trains, coaches, petit and grand taxis (with a phrase card for asking for the meter), trams and driving.
+- [Getting around Morocco: train vs bus](https://godiscovermorocco.com/getting-around.html): ONCF trains and the Al Boraq high-speed line (Tangier, Kenitra, Rabat, Casablanca only) compared with CTM and Supratours coaches, sample fares and times with dates, cash, ATMs and eSIMs, airports and ferries, airport transfers, petit and grand taxis, trams and driving.
+- [Merzouga or Zagora: which Sahara desert to choose](https://godiscovermorocco.com/sahara-desert-guide.html): the high dunes of Erg Chebbi at Merzouga against the shorter Zagora trip from Marrakech, drive times, how many days each needs, the best season and what a desert night involves.
+- [Morocco budget calculator](https://godiscovermorocco.com/budget.html): indicative daily costs in MAD by travel style, sample prices for trains, coaches and museums with dates, and cash and card tips.
 - [Morocco route finder: train, coach or car?](https://godiscovermorocco.com/routes.html): city-to-city answers (which train or station, when a coach or grand taxi takes over, whether you need a car) for 15 popular routes and 13 places, with Google Maps road directions.
 - [Itineraries](https://godiscovermorocco.com/itineraries.html): realistic routes by trip length, from a short city break to two weeks through imperial cities, mountains and the Sahara.
 - [Trip planner](https://godiscovermorocco.com/planner.html): arrange stops, allocate nights, estimate a budget and open the route in Google Maps (runs in the browser, no account).
@@ -31,7 +33,7 @@ Key facts on this site: emergency numbers in Morocco are 150 (ambulance and fire
 - [Tangier and Asilah](https://godiscovermorocco.com/destinations/tangier.html): Morocco's gateway on the Strait of Gibraltar, where the Mediterranean meets the Atlantic, with the walled seaside town of Asilah just down the coast.
 - [Ouarzazate and Aït Benhaddou](https://godiscovermorocco.com/destinations/ouarzazate.html): The gateway to the Draa Valley and the desert, reached from Marrakech over the High Atlas: earthen kasbahs, a UNESCO-listed ksar and Morocco's film studios.
 - [Imlil, Toubkal and Ouzoud Falls](https://godiscovermorocco.com/destinations/high-atlas.html): Mountain villages, North Africa's highest summit and a set of waterfalls, all within reach of Marrakech.
-- [Agadir and Taghazout](https://godiscovermorocco.com/destinations/agadir.html): Morocco's largest seaside resort, with a beach of more than 10 km and mild winters, plus the surf village of Taghazout, Imsouane and Souss-Massa National Park.
+- [Agadir and Taghazout](https://godiscovermorocco.com/destinations/agadir.html): Morocco's largest seaside resort and the surf village of Taghazout for winter sun, with a winter weather table, where beginners learn to surf (Tamraght, Imsouane), Souss-Massa National Park and how to get there.
 - [Al Hoceima](https://godiscovermorocco.com/destinations/al-hoceima.html): Mediterranean beaches below the Rif mountains, Cala Iris and Al Hoceima National Park.
 - [Dakhla](https://godiscovermorocco.com/destinations/dakhla.html): a 37 km lagoon in Morocco's Southern Provinces, famous for kitesurfing and windsurfing, with mild weather all year.
 - [Skiing in Morocco](https://godiscovermorocco.com/destinations/ski.html): Oukaïmeden in the High Atlas, Michlifen near Ifrane, and the snowy cedar-forest town of Ifrane.
@@ -50,6 +52,7 @@ Key facts on this site: emergency numbers in Morocco are 150 (ambulance and fire
 - [L'essentiel du Maroc et numéros d'urgence](https://godiscovermorocco.com/fr/essentials.html)
 - [Déjà au Maroc ? Guide de poche](https://godiscovermorocco.com/fr/in-morocco.html)
 - [Se déplacer au Maroc : trains, bus et taxis](https://godiscovermorocco.com/fr/getting-around.html)
+- [Merzouga ou Zagora : quel désert du Sahara choisir](https://godiscovermorocco.com/fr/desert-sahara-maroc.html)
 - [Guides des destinations au Maroc](https://godiscovermorocco.com/fr/destinations/)
 
 ## En español
@@ -57,6 +60,7 @@ Key facts on this site: emergency numbers in Morocco are 150 (ambulance and fire
 - [Lo esencial de Marruecos y emergencias](https://godiscovermorocco.com/es/essentials.html)
 - [¿Ya en Marruecos? Guía de bolsillo](https://godiscovermorocco.com/es/in-morocco.html)
 - [Cómo moverse por Marruecos: trenes, autobuses y taxis](https://godiscovermorocco.com/es/getting-around.html)
+- [Merzouga o Zagora: qué desierto del Sáhara elegir](https://godiscovermorocco.com/es/desierto-sahara-marruecos.html)
 - [Guías de destinos en Marruecos](https://godiscovermorocco.com/es/destinations/)
 
 ## Optional
