@@ -210,3 +210,12 @@
 
 <<< Yes. Many three-day desert tours leave Fes for the dunes of Merzouga and end in Marrakech. Our guide Merzouga or Zagora compares the two desert areas.
 >>> Oui. Beaucoup d’excursions de trois jours partent de Fès vers les dunes de Merzouga et finissent à Marrakech. Notre guide Merzouga ou Zagora compare les deux régions désertiques.
+
+<<< Morocco itineraries from Fes
+>>> Itinéraires au Maroc au départ de Fès
+<<< 6 days: Rabat, Meknes and Fes by train
+>>> 6 jours&nbsp;: Rabat, Meknès et Fès en train
+<<< Imperial cities of Morocco: two routes
+>>> Villes impériales du Maroc : deux itinéraires
+<<< Morocco itineraries from Tangier
+>>> Itinéraires au Maroc au départ de Tanger

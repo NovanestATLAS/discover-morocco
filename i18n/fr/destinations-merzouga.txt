@@ -117,3 +117,6 @@
 
 <<< Merzouga or Zagora?
 >>> Merzouga ou Zagora&nbsp;?
+
+<<< Sahara desert routes in Morocco
+>>> Itinéraires vers le désert du Sahara

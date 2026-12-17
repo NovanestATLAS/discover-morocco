@@ -138,3 +138,8 @@
 
 <<< A sandy beach in Al Hoceima with the Rif mountains behind it
 >>> Une plage de sable à Al Hoceïma, avec les montagnes du Rif en arrière-plan
+
+<<< Morocco itineraries from Tangier
+>>> Itinéraires au Maroc au départ de Tanger
+<<< 7 days: Tangier, Chefchaouen and the Mediterranean at Al Hoceima
+>>> 7 jours&nbsp;: Tanger, Chefchaouen et la Méditerranée à Al Hoceima

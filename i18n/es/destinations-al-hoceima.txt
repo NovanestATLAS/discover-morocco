@@ -138,3 +138,8 @@
 
 <<< A sandy beach in Al Hoceima with the Rif mountains behind it
 >>> Una playa de arena en Alhucemas, con las montañas del Rif detrás
+
+<<< Morocco itineraries from Tangier
+>>> Rutas por Marruecos desde Tánger
+<<< 7 days: Tangier, Chefchaouen and the Mediterranean at Al Hoceima
+>>> 7 días: Tánger, Chefchaouen y el Mediterráneo en Alhucemas

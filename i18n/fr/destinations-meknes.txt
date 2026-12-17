@@ -168,3 +168,12 @@
 
 <<< The hillside town of Moulay Idriss Zerhoun around its green-roofed shrine
 >>> La ville de Moulay Idriss Zerhoun, accrochée à la colline autour de son sanctuaire au toit vert
+
+<<< 6 days: Rabat, Meknes and Fes by train
+>>> 6 jours&nbsp;: Rabat, Meknès et Fès en train
+<<< Imperial cities of Morocco: two routes
+>>> Villes impériales du Maroc : deux itinéraires
+<<< Morocco itineraries from Fes
+>>> Itinéraires au Maroc au départ de Fès
+<<< Morocco itineraries from Tangier
+>>> Itinéraires au Maroc au départ de Tanger

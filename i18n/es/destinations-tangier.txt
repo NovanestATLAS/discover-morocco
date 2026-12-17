@@ -233,3 +233,12 @@
 
 <<< Take Al Boraq from Tanger-Ville station: the high-speed service runs 323 km to Casablanca via Kenitra and Rabat in about 2 hours 10 minutes. It does not go to Marrakech: change at Casablanca for a regular ONCF train. See sample train fares.
 >>> Toma el Al Boraq en la estación de Tanger-Ville: el servicio de alta velocidad recorre 323 km hasta Casablanca pasando por Kenitra y Rabat en unas 2 horas y 10 minutos. No llega a Marrakech: hay que cambiar en Casablanca a un tren convencional de la ONCF. Consulta los ejemplos de precios del tren.
+
+<<< Morocco itineraries from Tangier
+>>> Rutas por Marruecos desde Tánger
+<<< Imperial cities of Morocco: two routes
+>>> Ciudades imperiales de Marruecos: dos rutas
+<<< Morocco itineraries from Fes
+>>> Rutas por Marruecos desde Fez
+<<< 7 days: Tangier, Chefchaouen and the Mediterranean at Al Hoceima
+>>> 7 días: Tánger, Chefchaouen y el Mediterráneo en Alhucemas
