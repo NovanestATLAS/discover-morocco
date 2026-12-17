@@ -263,3 +263,36 @@
 
 <<< Average temperatures (scrolls sideways on small screens)
 >>> Températures moyennes (défilement horizontal sur petit écran)
+
+<<< Jemaa el-Fnaa and the Koutoubia at sunset
+>>> Jemaa el-Fnaa et la Koutoubia au coucher du soleil
+
+<<< Jardin Majorelle
+>>> Jardin Majorelle
+
+<<< The souks of the medina
+>>> Les souks de la médina
+
+<<< Medina ramparts on a sunny winter day
+>>> Les remparts de la médina, un jour d’hiver ensoleillé
+
+<<< Snow on the High Atlas at Oukaïmeden
+>>> La neige sur le Haut Atlas à Oukaïmeden
+
+<<< A riad courtyard
+>>> Le patio d’un riad
+
+<<< Hot mint tea, the classic winter warmer
+>>> Un thé à la menthe bien chaud, le classique pour se réchauffer en hiver
+
+<<< The Agafay desert near Marrakech
+>>> Le désert d’Agafay, près de Marrakech
+
+<<< The pink earthen ramparts of the Marrakech medina under a clear winter sky
+>>> Les remparts en terre rose de la médina de Marrakech sous un ciel d’hiver dégagé
+
+<<< Snow on the High Atlas around Oukaïmeden
+>>> La neige sur le Haut Atlas autour d’Oukaïmeden
+
+<<< The stony plain of the Agafay desert near Marrakech under a clear blue sky
+>>> La plaine caillouteuse du désert d’Agafay, près de Marrakech, sous un ciel bleu dégagé
