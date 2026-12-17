@@ -9,8 +9,8 @@
 <<< Marrakech travel guide
 >>> Guide de voyage de Marrakech
 
-<<< Marrakech · Photo: <a href="../gallery.html#koutoubia-gardens">David6303, Pixabay</a>
->>> Marrakech · Photo&nbsp;: <a href="../gallery.html#koutoubia-gardens">David6303, Pixabay</a>
+<<< Marrakech
+>>> Marrakech
 
 <<< Marrakech is one of Morocco’s best-known destinations: a lively imperial city where historic lanes, gardens, traditional workshops and contemporary cafés sit side by side. Give yourself time to explore slowly rather than trying to see everything in one day.
 >>> Marrakech est l'une des destinations les plus connues du Maroc&nbsp;: une ville impériale animée où ruelles historiques, jardins, ateliers traditionnels et cafés contemporains se côtoient. Prenez le temps d'explorer sans vous presser plutôt que de vouloir tout voir en une journée.
@@ -51,17 +51,17 @@
 <<< Saadian Tombs, Marrakech · Photo: <a href="../gallery.html#saadian-tombs-marrakech">Luc Viatour, CC BY-SA 3.0</a>
 >>> Tombeaux saadiens, Marrakech · Photo&nbsp;: <a href="../gallery.html#saadian-tombs-marrakech">Luc Viatour, CC BY-SA 3.0</a>
 
-<<< Marrakech medina · Photo: <a href="../gallery.html#marrakech-souk-lanterns">DEZALB, Pixabay</a>
->>> Médina de Marrakech · Photo&nbsp;: <a href="../gallery.html#marrakech-souk-lanterns">DEZALB, Pixabay</a>
+<<< Marrakech medina
+>>> Médina de Marrakech
 
-<<< Menara Gardens, Marrakech · Photo: <a href="../gallery.html#menara-gardens-marrakech">marcofedermann, Pixabay</a>
->>> Jardins de la Ménara, Marrakech · Photo&nbsp;: <a href="../gallery.html#menara-gardens-marrakech">marcofedermann, Pixabay</a>
+<<< Menara Gardens, Marrakech
+>>> Jardins de la Ménara, Marrakech
 
-<<< Ben Youssef Madrasa, Marrakech · Photo: <a href="../gallery.html#ben-youssef-madrasa-calligraphy">DimiTalen, CC0</a>
->>> Médersa Ben Youssef, Marrakech · Photo&nbsp;: <a href="../gallery.html#ben-youssef-madrasa-calligraphy">DimiTalen, CC0</a>
+<<< Ben Youssef Madrasa, Marrakech
+>>> Médersa Ben Youssef, Marrakech
 
-<<< Marrakech · Photo: <a href="../gallery.html#koutoubia-minaret">franky1st, Pixabay</a>
->>> Marrakech · Photo&nbsp;: <a href="../gallery.html#koutoubia-minaret">franky1st, Pixabay</a>
+<<< Marrakech
+>>> Marrakech
 
 <<< More photos in the <a href="../gallery.html">Morocco photo gallery</a>.
 >>> Plus de photos dans la <a href="../gallery.html">galerie photo du Maroc</a> (en anglais).
@@ -365,32 +365,14 @@
 
 # Sight photos
 
-<<< Photo: <a href="../gallery.html#jemaa-el-fnaa-dusk">A_Different_Perspective, Pixabay</a>
->>> Photo&nbsp;: <a href="../gallery.html#jemaa-el-fnaa-dusk">A_Different_Perspective, Pixabay</a>
-
-<<< Photo: <a href="../gallery.html#koutoubia-minaret">franky1st, Pixabay</a>
->>> Photo&nbsp;: <a href="../gallery.html#koutoubia-minaret">franky1st, Pixabay</a>
-
-<<< Photo: <a href="../gallery.html#marrakech-souk-lanterns">DEZALB, Pixabay</a>
->>> Photo&nbsp;: <a href="../gallery.html#marrakech-souk-lanterns">DEZALB, Pixabay</a>
-
 <<< Photo: <a href="../gallery.html#bahia-palace-courtyard">Val Traveler, CC BY-SA 4.0</a>
 >>> Photo&nbsp;: <a href="../gallery.html#bahia-palace-courtyard">Val Traveler, CC BY-SA 4.0</a>
-
-<<< Photo: <a href="../gallery.html#el-badi-palace">DEZALB, Pixabay</a>
->>> Photo&nbsp;: <a href="../gallery.html#el-badi-palace">DEZALB, Pixabay</a>
 
 <<< The ruined walls and sunken orange garden of El Badi Palace, Marrakech
 >>> Les murs en ruine et le jardin d’orangers en contrebas du palais El Badi, à Marrakech
 
 <<< Photo: <a href="../gallery.html#saadian-tombs-marrakech">Luc Viatour, CC BY-SA 3.0</a>
 >>> Photo&nbsp;: <a href="../gallery.html#saadian-tombs-marrakech">Luc Viatour, CC BY-SA 3.0</a>
-
-<<< Photo: <a href="../gallery.html#ben-youssef-madrasa-courtyard">kkortmulder, Pixabay</a>
->>> Photo&nbsp;: <a href="../gallery.html#ben-youssef-madrasa-courtyard">kkortmulder, Pixabay</a>
-
-<<< Photo: <a href="../gallery.html#majorelle-garden-fountain">A_Different_Perspective, Pixabay</a>
->>> Photo&nbsp;: <a href="../gallery.html#majorelle-garden-fountain">A_Different_Perspective, Pixabay</a>
 
 <<< A cobalt-blue fountain among palms in the Majorelle Garden, Marrakech
 >>> Une fontaine bleu cobalt parmi les palmiers du jardin Majorelle, à Marrakech
@@ -401,8 +383,8 @@
 <<< The courtyard and pool of the Ben Youssef Madrasa
 >>> La cour et le bassin de la médersa Ben Youssef
 
-<<< Marrakech · Photo: <a href="../gallery.html#jemaa-el-fna-sunset">Serenity H, Adobe Stock</a>
->>> Marrakech · Photo&nbsp;: <a href="../gallery.html#jemaa-el-fna-sunset">Serenity H, Adobe Stock</a>
+<<< Marrakech
+>>> Marrakech
 
 <<< On screen and in history
 >>> Au cinéma et dans l’histoire

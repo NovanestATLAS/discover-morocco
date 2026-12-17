@@ -18,8 +18,8 @@
 <<< Find your itinerary
 >>> Trouver mon itinéraire
 
-<<< Erg Chebbi, Merzouga · Photo: <a href="gallery.html#erg-chebbi-dunes">pixelRaw, Pixabay</a>
->>> Erg Chebbi, Merzouga · Photo&nbsp;: <a href="gallery.html#erg-chebbi-dunes">pixelRaw, Pixabay</a>
+<<< Erg Chebbi, Merzouga
+>>> Erg Chebbi, Merzouga
 
 <<< Two ways to use this guide
 >>> Deux façons d'utiliser ce guide
@@ -201,8 +201,8 @@
 <<< Explore routes →
 >>> Découvrir les itinéraires →
 
-<<< Atlas Mountains · Photo: <a href="gallery.html#atlas-red-slopes">JerOme82, Pixabay</a>
->>> Montagnes de l'Atlas · Photo&nbsp;: <a href="gallery.html#atlas-red-slopes">JerOme82, Pixabay</a>
+<<< Atlas Mountains
+>>> Montagnes de l'Atlas
 
 <<< Make every day count
 >>> Profitez de chaque jour
@@ -579,8 +579,8 @@
 <<< A beloved hospitality ritual.
 >>> Un rituel d'hospitalité très apprécié.
 
-<<< Marrakech · Photo: <a href="gallery.html#koutoubia-gardens">David6303, Pixabay</a>
->>> Marrakech · Photo&nbsp;: <a href="gallery.html#koutoubia-gardens">David6303, Pixabay</a>
+<<< Marrakech
+>>> Marrakech
 
 <<< Twelve centuries of history
 >>> Douze siècles d'histoire

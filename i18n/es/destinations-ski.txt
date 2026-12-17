@@ -66,11 +66,11 @@
 <<< Ifrane · Photo: <a href="../gallery.html#ifrane-snow">jbdodane, CC BY 2.0</a>
 >>> Ifrán · Foto: <a href="../gallery.html#ifrane-snow">jbdodane, CC BY 2.0</a>
 
-<<< Ifrane · Photo: <a href="../gallery.html#ifrane-snowfall">Mounir Neddi, CC0</a>
->>> Ifrán · Foto: <a href="../gallery.html#ifrane-snowfall">Mounir Neddi, CC0</a>
+<<< Ifrane
+>>> Ifrán
 
-<<< Michlifen · Photo: <a href="../gallery.html#michlifen-ski">Mounir Neddi, CC0</a>
->>> Michlifen · Foto: <a href="../gallery.html#michlifen-ski">Mounir Neddi, CC0</a>
+<<< Michlifen
+>>> Michlifen
 
 <<< Oukaïmeden works as a day trip from Marrakech, or one night. For Ifrane and Michlifen, one or two nights, often combined with Fes or Meknes.
 >>> Oukaïmeden se puede visitar en una excursión de un día desde Marrakech, o con una noche. Para Ifrán y Michlifen, una o dos noches, a menudo junto con Fez o Mequinez.
@@ -156,12 +156,6 @@
 
 <<< Photo: <a href="../gallery.html#oukaimeden-ski">hibatallah Badreddine, CC BY-SA 3.0</a>
 >>> Foto: <a href="../gallery.html#oukaimeden-ski">hibatallah Badreddine, CC BY-SA 3.0</a>
-
-<<< Photo: <a href="../gallery.html#michlifen-ski">Mounir Neddi, CC0</a>
->>> Foto: <a href="../gallery.html#michlifen-ski">Mounir Neddi, CC0</a>
-
-<<< Photo: <a href="../gallery.html#ifrane-snowfall">Mounir Neddi, CC0</a>
->>> Foto: <a href="../gallery.html#ifrane-snowfall">Mounir Neddi, CC0</a>
 
 <<< Photo: <a href="../gallery.html#ifrane-snow">jbdodane, CC BY 2.0</a>
 >>> Foto: <a href="../gallery.html#ifrane-snow">jbdodane, CC BY 2.0</a>

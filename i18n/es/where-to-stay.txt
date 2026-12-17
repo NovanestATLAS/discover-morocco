@@ -157,8 +157,8 @@
 >>> El patio del palacio de la Bahía en Marrakech
 
 
-<<< A riad courtyard in Marrakech · Photo: <a href="gallery.html#riad-courtyard-marrakech">jon_chica, Adobe Stock</a>
->>> Patio de un riad en Marrakech · Foto: <a href="gallery.html#riad-courtyard-marrakech">jon_chica, Adobe Stock</a>
+<<< A riad courtyard in Marrakech
+>>> Patio de un riad en Marrakech
 
 <<< The courtyard of a traditional riad, with sofas and carved stucco
 >>> El patio de un riad tradicional, con sofás y yeserías talladas

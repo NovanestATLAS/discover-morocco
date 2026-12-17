@@ -157,8 +157,8 @@
 >>> La cour du palais de la Bahia à Marrakech
 
 
-<<< A riad courtyard in Marrakech · Photo: <a href="gallery.html#riad-courtyard-marrakech">jon_chica, Adobe Stock</a>
->>> Le patio d’un riad à Marrakech · Photo&nbsp;: <a href="gallery.html#riad-courtyard-marrakech">jon_chica, Adobe Stock</a>
+<<< A riad courtyard in Marrakech
+>>> Le patio d’un riad à Marrakech
 
 <<< The courtyard of a traditional riad, with sofas and carved stucco
 >>> Le patio d’un riad traditionnel, avec ses banquettes et ses stucs sculptés

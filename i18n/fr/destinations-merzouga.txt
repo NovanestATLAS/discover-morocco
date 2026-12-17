@@ -6,8 +6,8 @@
 <<< Merzouga and the Sahara travel guide
 >>> Guide de voyage de Merzouga et du Sahara
 
-<<< Erg Chebbi, Merzouga · Photo: <a href="../gallery.html#erg-chebbi-dunes">pixelRaw, Pixabay</a>
->>> Erg Chebbi, Merzouga · Photo&nbsp;: <a href="../gallery.html#erg-chebbi-dunes">pixelRaw, Pixabay</a>
+<<< Erg Chebbi, Merzouga
+>>> Erg Chebbi, Merzouga
 
 <<< Merzouga is a small settlement near the Erg Chebbi dunes in southeastern Morocco. It is a gateway for desert experiences, but the journey is long from major cities and needs realistic planning.
 >>> Merzouga est une petite localité proche des dunes de l'Erg Chebbi, dans le sud-est du Maroc. C'est une porte d'entrée vers le désert, mais le trajet depuis les grandes villes est long et demande une organisation réaliste.
@@ -42,14 +42,14 @@
 <<< On the road to the Sahara
 >>> Sur la route du Sahara
 
-<<< Erg Chebbi, Merzouga · Photo: <a href="../gallery.html#erg-chebbi-camel-trek">pixelRaw, Pixabay</a>
->>> Erg Chebbi, Merzouga · Photo&nbsp;: <a href="../gallery.html#erg-chebbi-camel-trek">pixelRaw, Pixabay</a>
+<<< Erg Chebbi, Merzouga
+>>> Erg Chebbi, Merzouga
 
-<<< Todra Gorge, near Tinghir · Photo: <a href="../gallery.html#todra-gorge">wislamos, Pixabay</a>
->>> Gorges du Todra, près de Tinghir · Photo&nbsp;: <a href="../gallery.html#todra-gorge">wislamos, Pixabay</a>
+<<< Todra Gorge, near Tinghir
+>>> Gorges du Todra, près de Tinghir
 
-<<< Skoura, near Ouarzazate · Photo: <a href="../gallery.html#kasbah-amridil-skoura">pasja1000, Pixabay</a>
->>> Skoura, près de Ouarzazate · Photo&nbsp;: <a href="../gallery.html#kasbah-amridil-skoura">pasja1000, Pixabay</a>
+<<< Skoura, near Ouarzazate
+>>> Skoura, près de Ouarzazate
 
 <<< How long to allow
 >>> Combien de temps prévoir
@@ -93,15 +93,6 @@
 
 
 # Sight photos
-
-<<< Photo: <a href="../gallery.html#erg-chebbi-dunes">pixelRaw, Pixabay</a>
->>> Photo&nbsp;: <a href="../gallery.html#erg-chebbi-dunes">pixelRaw, Pixabay</a>
-
-<<< Photo: <a href="../gallery.html#sahara-desert-camp">wbwolfgang, Pixabay</a>
->>> Photo&nbsp;: <a href="../gallery.html#sahara-desert-camp">wbwolfgang, Pixabay</a>
-
-<<< Photo: <a href="../gallery.html#sahara-milky-way">Wolfgang_Hasselmann, Pixabay</a>
->>> Photo&nbsp;: <a href="../gallery.html#sahara-milky-way">Wolfgang_Hasselmann, Pixabay</a>
 
 <<< Nomad-style tents of a desert camp among the dunes
 >>> Les tentes de style nomade d'un campement parmi les dunes

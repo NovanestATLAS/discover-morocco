@@ -111,7 +111,7 @@ test.describe('content consistency', () => {
 
 test.describe('food page photos', () => {
   for (const p of ['moroccan-food.html', 'fr/moroccan-food.html', 'es/moroccan-food.html']) {
-    test(`${p}: dish photos load and credit their author in the gallery`, async ({ page }) => {
+    test(`${p}: dish photos load with a description`, async ({ page }) => {
       await page.goto(p);
       const figs = page.locator('.card.dish figure.dish-photo');
       expect(await figs.count()).toBeGreaterThanOrEqual(10);
@@ -120,15 +120,15 @@ test.describe('food page photos', () => {
         await img.scrollIntoViewIfNeeded();
         await expect.poll(() => img.evaluate((i) => i.complete && i.naturalWidth)).toBeGreaterThan(0);
         expect((await img.getAttribute('alt')).length).toBeGreaterThan(15);
-        const href = await fig.locator('figcaption a').getAttribute('href');
-        const slug = href.split('#')[1];
-        expect(await img.getAttribute('src')).toContain(`assets/photos/${slug}-`);
+        expect(await img.getAttribute('src')).toMatch(/assets\/photos\/[a-z0-9-]+-\d+\.webp$/);
       }
     });
   }
   test('every dish photo has a gallery figure and a credit row', async ({ page }) => {
     await page.goto('moroccan-food.html');
-    const slugs = await page.locator('.dish-photo figcaption a').evaluateAll((as) => as.map((a) => a.getAttribute('href').split('#')[1]));
+    // Credits live on the gallery page; most dish photos carry no caption, so read the slug from the file name.
+    const slugs = await page.locator('.dish-photo img').evaluateAll((imgs) => imgs.map((i) => i.getAttribute('src').match(/photos\/([a-z0-9-]+)-\d+\.webp$/)[1]));
+    expect(slugs.length).toBeGreaterThanOrEqual(10);
     await page.goto('gallery.html');
     for (const s of slugs) {
       await expect(page.locator(`figure.g-item[id="${s}"]`)).toHaveCount(1);

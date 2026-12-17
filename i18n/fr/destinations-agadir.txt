@@ -9,8 +9,8 @@
 <<< A major seaside resort, with a long sandy bay and mild winters, and the surf village of Taghazout just up the coast.
 >>> Une grande station balnéaire, avec une longue baie de sable et des hivers doux, et le village de surf de Taghazout juste au nord.
 
-<<< Agadir · Photo: <a href="../gallery.html#agadir-bay">Mhamediyoussef, Pixabay</a>
->>> Agadir · Photo&nbsp;: <a href="../gallery.html#agadir-bay">Mhamediyoussef, Pixabay</a>
+<<< Agadir
+>>> Agadir
 
 <<< Agadir lies on the Atlantic coast near the foot of the Atlas Mountains, just north of the mouth of the Souss river and 509 km south of Casablanca. Rebuilt after the earthquake of 1960 to strict seismic standards, it is now a major seaside resort, with a beach of more than 10 km lined by seafront promenades. Its mild winters (an average midday temperature of about 20 °C in January) make it a favourite winter-sun destination. Agadir is also known as the capital of Amazigh culture in Morocco: the Amazigh New Year is celebrated across the city every 13 January.
 >>> Agadir se trouve sur la côte atlantique, au pied de l’Atlas, juste au nord de l’embouchure de l’oued Souss et à 509 km au sud de Casablanca. Reconstruite après le séisme de 1960 selon des normes parasismiques strictes, c’est aujourd’hui une grande station balnéaire, avec une plage de plus de 10 km bordée de promenades. Ses hivers doux (environ 20 °C en moyenne à midi en janvier) en font une destination prisée pour le soleil d’hiver. Agadir est aussi considérée comme la capitale de la culture amazighe au Maroc&nbsp;: le Nouvel An amazigh y est fêté dans toute la ville chaque 13 janvier.
@@ -108,8 +108,8 @@
 <<< Agadir and Taghazout in pictures
 >>> Agadir et Taghazout en images
 
-<<< Agadir · Photo: <a href="../gallery.html#agadir-oufella-sunset">Ideophagous, CC0</a>
->>> Agadir · Photo&nbsp;: <a href="../gallery.html#agadir-oufella-sunset">Ideophagous, CC0</a>
+<<< Agadir
+>>> Agadir
 
 <<< Taghazout · Photo: <a href="../gallery.html#taghazout-bay">Mouad aguenaou, CC BY-SA 4.0</a>
 >>> Taghazout · Photo&nbsp;: <a href="../gallery.html#taghazout-bay">Mouad aguenaou, CC BY-SA 4.0</a>
@@ -234,14 +234,8 @@
 
 # Sight photos
 
-<<< Photo: <a href="../gallery.html#agadir-bay">Mhamediyoussef, Pixabay</a>
->>> Photo&nbsp;: <a href="../gallery.html#agadir-bay">Mhamediyoussef, Pixabay</a>
-
-<<< Photo: <a href="../gallery.html#agadir-oufella-sunset">Ideophagous, CC0</a>
->>> Photo&nbsp;: <a href="../gallery.html#agadir-oufella-sunset">Ideophagous, CC0</a>
-
-<<< Agadir · Photo: <a href="../gallery.html#agadir-bay-sunset">Julia Lavrinenko, Adobe Stock</a>
->>> Agadir · Photo&nbsp;: <a href="../gallery.html#agadir-bay-sunset">Julia Lavrinenko, Adobe Stock</a>
+<<< Agadir
+>>> Agadir
 
 <<< Agadir bay, beach and marina at sunset, seen from the kasbah hill
 >>> La baie, la plage et la marina d’Agadir au coucher du soleil, vues depuis la colline de la kasbah

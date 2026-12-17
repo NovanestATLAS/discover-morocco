@@ -6,8 +6,8 @@
 <<< Ouarzazate and Aït Benhaddou travel guide
 >>> Guide de voyage de Ouarzazate et d'Aït Benhaddou
 
-<<< Ait Benhaddou · Photo: <a href="../gallery.html#ait-benhaddou">sosinda, Pixabay</a>
->>> Aït Benhaddou · Photo&nbsp;: <a href="../gallery.html#ait-benhaddou">sosinda, Pixabay</a>
+<<< Ait Benhaddou
+>>> Aït Benhaddou
 
 <<< Ouarzazate is the capital of its province in the Drâa-Tafilalet region and a starting point for trips into the Draa Valley and the desert. From Marrakech, the road crosses the High Atlas at the Tizi n&#x27;Tichka pass.
 >>> Ouarzazate est le chef-lieu de sa province, dans la région de Drâa-Tafilalet, et un point de départ pour la vallée du Drâa et le désert. Depuis Marrakech, la route franchit le Haut Atlas au col du Tizi n'Tichka.
@@ -124,23 +124,11 @@
 
 # Sight photos
 
-<<< Photo: <a href="../gallery.html#ait-benhaddou">sosinda, Pixabay</a>
->>> Photo&nbsp;: <a href="../gallery.html#ait-benhaddou">sosinda, Pixabay</a>
-
 <<< Photo: <a href="../gallery.html#taourirt-kasbah-ouarzazate">Petar Milošević, CC BY-SA 4.0</a>
 >>> Photo&nbsp;: <a href="../gallery.html#taourirt-kasbah-ouarzazate">Petar Milošević, CC BY-SA 4.0</a>
 
-<<< Photo: <a href="../gallery.html#kasbah-amridil-skoura">pasja1000, Pixabay</a>
->>> Photo&nbsp;: <a href="../gallery.html#kasbah-amridil-skoura">pasja1000, Pixabay</a>
-
 <<< Photo: <a href="../gallery.html#tizi-n-tichka-pass">Ingo Mehling, CC BY-SA 4.0</a>
 >>> Photo&nbsp;: <a href="../gallery.html#tizi-n-tichka-pass">Ingo Mehling, CC BY-SA 4.0</a>
-
-<<< Photo: <a href="../gallery.html#todra-gorge">wislamos, Pixabay</a>
->>> Photo&nbsp;: <a href="../gallery.html#todra-gorge">wislamos, Pixabay</a>
-
-<<< Photo: <a href="../gallery.html#atlas-studios-ouarzazate">Naeblys, Adobe Stock</a>
->>> Photo&nbsp;: <a href="../gallery.html#atlas-studios-ouarzazate">Naeblys, Adobe Stock</a>
 
 <<< An earthen film-set street at Atlas Studios, Ouarzazate
 >>> Une rue de décor de cinéma en terre aux Atlas Studios, à Ouarzazate

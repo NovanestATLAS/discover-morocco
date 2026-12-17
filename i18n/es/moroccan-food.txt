@@ -9,8 +9,8 @@
 <<< A practical introduction to Moroccan food, from tagine and couscous to harira, pastilla, msemen and mint tea, plus how to choose where to eat.
 >>> Una introducción práctica a la cocina marroquí, del tajín y el cuscús a la harira, la pastela, el msemen y el té de menta, además de cómo elegir dónde comer.
 
-<<< Morocco · Photo: <a href="gallery.html#tajine-pottery">DanielWanke, Pixabay</a>
->>> Marruecos · Foto: <a href="gallery.html#tajine-pottery">DanielWanke, Pixabay</a>
+<<< Morocco
+>>> Marruecos
 
 <<< Moroccan food varies by region, season and household. A meal can be a way to understand local hospitality, ingredients and traditions. Ask about ingredients and preparation if you have allergies or dietary requirements.
 >>> La cocina marroquí varía según la región, la temporada y el hogar. Una comida puede ser una forma de entender la hospitalidad, los ingredientes y las tradiciones locales. Pregunta por los ingredientes y la preparación si tienes alergias o necesidades dietéticas.
@@ -198,29 +198,14 @@
 <<< Painted clay tajine pots for sale in Meknes
 >>> Tajines de barro pintado a la venta en Mequinez
 
-<<< Photo: <a href="gallery.html#tagine">Bennobam, Pixabay</a>
->>> Foto: <a href="gallery.html#tagine">Bennobam, Pixabay</a>
-
-<<< Photo: <a href="gallery.html#couscous">chefmouhcine, Pixabay</a>
->>> Foto: <a href="gallery.html#couscous">chefmouhcine, Pixabay</a>
-
 <<< Photo: <a href="gallery.html#harira">AxlsPacific, CC BY-SA 4.0</a>
 >>> Foto: <a href="gallery.html#harira">AxlsPacific, CC BY-SA 4.0</a>
-
-<<< Photo: <a href="gallery.html#msemen">Popo le Chien, CC0 1.0</a>
->>> Foto: <a href="gallery.html#msemen">Popo le Chien, CC0 1.0</a>
-
-<<< Photo: <a href="gallery.html#mint-tea">naimbic, Pixabay</a>
->>> Foto: <a href="gallery.html#mint-tea">naimbic, Pixabay</a>
 
 <<< Photo: <a href="gallery.html#tanjia">Marokistorique, CC0 1.0</a>
 >>> Foto: <a href="gallery.html#tanjia">Marokistorique, CC0 1.0</a>
 
 <<< Photo: <a href="gallery.html#zaalouk">Tamorlan, CC BY-SA 3.0</a>
 >>> Foto: <a href="gallery.html#zaalouk">Tamorlan, CC BY-SA 3.0</a>
-
-<<< Photo: <a href="gallery.html#bissara">Miansari66, CC0 1.0</a>
->>> Foto: <a href="gallery.html#bissara">Miansari66, CC0 1.0</a>
 
 <<< Photo: <a href="gallery.html#rfissa">Solima arizo, CC BY-SA 4.0</a>
 >>> Foto: <a href="gallery.html#rfissa">Solima arizo, CC BY-SA 4.0</a>
@@ -270,12 +255,6 @@
 
 <<< AI-generated illustration of tanjia being poured from its clay urn onto a plate, with bread, mint tea and olives
 >>> Ilustración generada con IA: tanjia vertida desde su jarra de barro en un plato, con pan, té de menta y aceitunas
-
-<<< Photo: <a href="gallery.html#vegetable-tagine">Marco, Adobe Stock</a>
->>> Foto: <a href="gallery.html#vegetable-tagine">Marco, Adobe Stock</a>
-
-<<< Photo: <a href="gallery.html#pastilla">fazeful, Adobe Stock</a>
->>> Foto: <a href="gallery.html#pastilla">fazeful, Adobe Stock</a>
 
 <<< A vegetable tagine in its earthenware dish, topped with a green chilli
 >>> Un tajín de verduras en su fuente de barro, coronado con un chile verde

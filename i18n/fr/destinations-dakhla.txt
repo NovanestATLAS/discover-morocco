@@ -57,8 +57,8 @@
 <<< Dakhla · Photo: <a href="../gallery.html#dakhla-sunrise">YoTuT, CC BY 2.0</a>
 >>> Dakhla · Photo&nbsp;: <a href="../gallery.html#dakhla-sunrise">YoTuT, CC BY 2.0</a>
 
-<<< Dakhla · Photo: <a href="../gallery.html#dakhla-beach">Tbo47, CC0</a>
->>> Dakhla · Photo&nbsp;: <a href="../gallery.html#dakhla-beach">Tbo47, CC0</a>
+<<< Dakhla
+>>> Dakhla
 
 <<< Three or four nights for a first visit: a day for the lagoon and town, a day at the Asmaa hot spring, and time on the water. Kitesurfers often stay a week or more.
 >>> Trois ou quatre nuits pour une première visite&nbsp;: une journée pour la lagune et la ville, une journée à la source chaude d’Asmaa, et du temps sur l’eau. Les kitesurfeurs restent souvent une semaine ou plus.
@@ -120,9 +120,6 @@
 
 
 # Sight photos
-
-<<< Photo: <a href="../gallery.html#dakhla-beach">Tbo47, CC0</a>
->>> Photo&nbsp;: <a href="../gallery.html#dakhla-beach">Tbo47, CC0</a>
 
 <<< Photo: <a href="../gallery.html#dakhla-kitesurf">Lärchenholz, CC BY-SA 4.0</a>
 >>> Photo&nbsp;: <a href="../gallery.html#dakhla-kitesurf">Lärchenholz, CC BY-SA 4.0</a>

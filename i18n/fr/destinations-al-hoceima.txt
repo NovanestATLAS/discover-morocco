@@ -142,8 +142,8 @@
 <<< Photo: <a href="../gallery.html#cala-iris">Othmane.elam, CC BY-SA 4.0</a>
 >>> Photo&nbsp;: <a href="../gallery.html#cala-iris">Othmane.elam, CC BY-SA 4.0</a>
 
-<<< Al Hoceima · Photo: <a href="../gallery.html#al-hoceima-beach-rif">Oualid, Adobe Stock</a>
->>> Al Hoceïma · Photo&nbsp;: <a href="../gallery.html#al-hoceima-beach-rif">Oualid, Adobe Stock</a>
+<<< Al Hoceima
+>>> Al Hoceïma
 
 <<< A sandy beach in Al Hoceima with the Rif mountains behind it
 >>> Une plage de sable à Al Hoceïma, avec les montagnes du Rif en arrière-plan
