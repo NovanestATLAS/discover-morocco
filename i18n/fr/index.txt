@@ -201,8 +201,8 @@
 <<< Explore routes →
 >>> Découvrir les itinéraires →
 
-<<< Western High Atlas · Photo: <a href="gallery.html#atlas-mountains-snow">Jonny_Joka, Pixabay</a>
->>> Haut Atlas occidental · Photo&nbsp;: <a href="gallery.html#atlas-mountains-snow">Jonny_Joka, Pixabay</a>
+<<< Atlas Mountains · Photo: <a href="gallery.html#atlas-red-slopes">JerOme82, Pixabay</a>
+>>> Montagnes de l'Atlas · Photo&nbsp;: <a href="gallery.html#atlas-red-slopes">JerOme82, Pixabay</a>
 
 <<< Make every day count
 >>> Profitez de chaque jour
@@ -737,3 +737,14 @@
 
 <<< Open the Darija pocket phrasebook
 >>> Ouvrir le lexique de poche de darija
+
+# Home page refresh (Dec 2026): hero quick links and the Atlas band photo
+
+<<< Popular destinations
+>>> Destinations populaires
+
+<<< Sahara
+>>> Sahara
+
+<<< Snow dusting the red slopes of the Atlas Mountains
+>>> Neige sur les pentes rouges de l'Atlas
