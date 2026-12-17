@@ -12,8 +12,8 @@
 <<< How to get from the airport to your hotel, use the high-speed train, take a petit taxi on the meter and choose between coaches, grand taxis and a rental car.
 >>> Cómo llegar del aeropuerto al hotel, usar el tren de alta velocidad, tomar un petit taxi con taxímetro y elegir entre autocares, taxis grandes y coche de alquiler.
 
-<<< Tizi n&#x27;Tichka, High Atlas · Photo: <a href="gallery.html#tizi-n-tichka-pass">Ingo Mehling, CC BY-SA 4.0</a>
->>> Tizi n'Tichka, Alto Atlas · Foto: <a href="gallery.html#tizi-n-tichka-pass">Ingo Mehling, CC BY-SA 4.0</a>
+<<< Tizi n&#x27;Tichka, High Atlas
+>>> Tizi n'Tichka, Alto Atlas
 
 <<< Arriving
 >>> Llegada
@@ -375,3 +375,6 @@
 <<< Buy tickets at stations or on <a class="ext" href="https://www.oncf-voyages.ma/" target="_blank" rel="noopener">oncf-voyages.ma<span class="visually-hidden"> (opens in a new tab)</span></a>, ONCF's booking site, which shows the fare for your date and train. Fares vary with the day, the time and how early you book, so book ahead for weekends and holidays.
 >>> Compre los billetes en la estación o en <a class="ext" href="https://www.oncf-voyages.ma/" target="_blank" rel="noopener">oncf-voyages.ma<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>, la web de reservas de la ONCF, que muestra la tarifa para su fecha y su tren. Los precios varían según el día, la hora y la antelación con la que reserve, así que reserve con tiempo para fines de semana y festivos.
 
+
+<<< The winding road up through the Dades Gorges
+>>> La carretera de curvas que sube por las gargantas del Dadès

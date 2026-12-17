@@ -9,8 +9,8 @@
 <<< Where the Sahara meets the Atlantic: a long, sheltered lagoon that draws kitesurfers and windsurfers from around the world.
 >>> Donde el Sáhara se encuentra con el Atlántico: una larga laguna resguardada que atrae a kitesurfistas y windsurfistas de todo el mundo.
 
-<<< Dakhla · Photo: <a href="../gallery.html#dakhla-kitesurf">Lärchenholz, CC BY-SA 4.0</a>
->>> Dajla · Foto: <a href="../gallery.html#dakhla-kitesurf">Lärchenholz, CC BY-SA 4.0</a>
+<<< Dakhla
+>>> Dajla
 
 <<< Dakhla, capital of the Dakhla-Oued Ed-Dahab region in Morocco&#x27;s Southern Provinces, stands on the narrow Río de Oro peninsula, which runs for about 40 km parallel to the Atlantic coast, some 30 km north of the Tropic of Cancer. The town lives from fishing and tourism. Its climate is mild all year (about 18 °C on average in January and 23 °C in September, cooled by the Canary Current).
 >>> Dajla, capital de la región de Dajla-Oued Ed-Dahab en las Provincias del Sur de Marruecos, se asienta en la estrecha península de Río de Oro, de unos 40 km de largo y paralela a la costa atlántica, a unos 30 km al norte del trópico de Cáncer. La ciudad vive de la pesca y del turismo. Su clima es suave todo el año (unos 18 °C de media en enero y 23 °C en septiembre, refrescado por la corriente de Canarias).
@@ -54,8 +54,8 @@
 <<< Dakhla in pictures
 >>> Dajla en imágenes
 
-<<< Dakhla · Photo: <a href="../gallery.html#dakhla-sunrise">YoTuT, CC BY 2.0</a>
->>> Dajla · Foto: <a href="../gallery.html#dakhla-sunrise">YoTuT, CC BY 2.0</a>
+<<< Dakhla
+>>> Dajla
 
 <<< Dakhla
 >>> Dajla
@@ -120,6 +120,3 @@
 
 
 # Sight photos
-
-<<< Photo: <a href="../gallery.html#dakhla-kitesurf">Lärchenholz, CC BY-SA 4.0</a>
->>> Foto: <a href="../gallery.html#dakhla-kitesurf">Lärchenholz, CC BY-SA 4.0</a>

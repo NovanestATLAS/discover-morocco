@@ -183,8 +183,8 @@
 <<< Rabat
 >>> Rabat
 
-<<< Rabat · Photo: <a href="gallery.html#bab-al-soufara-rabat">Petar Milošević, CC BY-SA 4.0</a>
->>> Rabat · Photo&nbsp;: <a href="gallery.html#bab-al-soufara-rabat">Petar Milošević, CC BY-SA 4.0</a>
+<<< Rabat
+>>> Rabat
 
 <<< <strong>Koutoubia Mosque</strong>, Marrakech — admire the minaret and gardens from outside — <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Koutoubia+Mosque+Marrakech" target="_blank" rel="noopener">map<span class="visually-hidden"> (opens in a new tab)</span></a>
 >>> <strong>Mosquée de la Koutoubia</strong>, Marrakech — admirez le minaret et les jardins de l'extérieur — <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Koutoubia+Mosque+Marrakech" target="_blank" rel="noopener">carte<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span></a>
@@ -228,8 +228,8 @@
 <<< <strong>Saadian Tombs</strong>, <strong>El Badi Palace</strong> and <strong>Ben Youssef Madrasa</strong>, Marrakech — <a href="destinations/marrakech.html">Marrakech guide</a> · <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Saadian+Tombs+Marrakech" target="_blank" rel="noopener">map<span class="visually-hidden"> (opens in a new tab)</span></a>
 >>> <strong>Tombeaux saadiens</strong>, <strong>palais El Badi</strong> et <strong>médersa Ben Youssef</strong>, Marrakech — <a href="destinations/marrakech.html">guide de Marrakech</a> · <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Saadian+Tombs+Marrakech" target="_blank" rel="noopener">carte<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span></a>
 
-<<< Meknes · Photo: <a href="gallery.html#royal-palace-meknes">Bernard Gagnon, CC BY-SA 3.0</a>
->>> Meknès · Photo&nbsp;: <a href="gallery.html#royal-palace-meknes">Bernard Gagnon, CC BY-SA 3.0</a>
+<<< Meknes
+>>> Meknès
 
 <<< The Alaouites: Meknes, Essaouira and modern Morocco
 >>> Les Alaouites&nbsp;: Meknès, Essaouira et le Maroc moderne
@@ -264,8 +264,8 @@
 <<< Beyond the imperial cities, the valleys south of the High Atlas are lined with fortified villages (<em>ksour</em>) and family fortresses (<em>kasbahs</em>) built of rammed earth and mud brick. The most famous, <strong>Ait Benhaddou</strong>, stood on the caravan route between the Sahara and Marrakech.
 >>> Au-delà des villes impériales, les vallées au sud du Haut Atlas sont jalonnées de villages fortifiés (<em>ksour</em>) et de forteresses familiales (<em>kasbahs</em>) bâtis en pisé et en briques de terre crue. Le plus célèbre, <strong>Aït Benhaddou</strong>, se dressait sur la route caravanière entre le Sahara et Marrakech.
 
-<<< Ouarzazate · Photo: <a href="gallery.html#taourirt-kasbah-ouarzazate">Petar Milošević, CC BY-SA 4.0</a>
->>> Ouarzazate · Photo&nbsp;: <a href="gallery.html#taourirt-kasbah-ouarzazate">Petar Milošević, CC BY-SA 4.0</a>
+<<< Ouarzazate
+>>> Ouarzazate
 
 <<< Skoura, near Ouarzazate
 >>> Skoura, près de Ouarzazate

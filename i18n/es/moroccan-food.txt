@@ -207,12 +207,6 @@
 <<< Photo: <a href="gallery.html#zaalouk">Tamorlan, CC BY-SA 3.0</a>
 >>> Foto: <a href="gallery.html#zaalouk">Tamorlan, CC BY-SA 3.0</a>
 
-<<< Photo: <a href="gallery.html#rfissa">Solima arizo, CC BY-SA 4.0</a>
->>> Foto: <a href="gallery.html#rfissa">Solima arizo, CC BY-SA 4.0</a>
-
-<<< Photo: <a href="gallery.html#grilled-sardines">wonker, CC BY 2.0</a>
->>> Foto: <a href="gallery.html#grilled-sardines">wonker, CC BY 2.0</a>
-
 <<< Photo: <a href="gallery.html#sfenj">Jc wik m001, CC BY-SA 4.0</a>
 >>> Foto: <a href="gallery.html#sfenj">Jc wik m001, CC BY-SA 4.0</a>
 
@@ -261,3 +255,6 @@
 
 <<< A pastilla on a copper tray, cut open and decorated with almonds
 >>> Una pastela sobre una bandeja de cobre, cortada y decorada con almendras
+
+<<< Freshly caught sardines for sale at the harbour of Essaouira
+>>> Sardinas recién pescadas a la venta en el puerto de Essaouira

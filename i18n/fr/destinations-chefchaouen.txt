@@ -45,8 +45,8 @@
 <<< Chefchaouen
 >>> Chefchaouen
 
-<<< Chefchaouen · Photo: <a href="../gallery.html#spanish-mosque-chefchaouen">Badr Rachadi, CC BY-SA 4.0</a>
->>> Chefchaouen · Photo&nbsp;: <a href="../gallery.html#spanish-mosque-chefchaouen">Badr Rachadi, CC BY-SA 4.0</a>
+<<< Chefchaouen
+>>> Chefchaouen
 
 <<< One or two nights is enough for the town itself; add another night if you want a slower visit or a guided walk in the surrounding mountains.
 >>> Une ou deux nuits suffisent pour la ville&nbsp;; ajoutez une nuit si vous souhaitez une visite plus tranquille ou une randonnée guidée dans les montagnes alentour.
@@ -118,9 +118,6 @@
 <<< The octagonal minaret of the Grand Mosque on Plaza Uta el-Hammam, Chefchaouen
 >>> Le minaret octogonal de la Grande Mosquée sur la place Outa el-Hammam, à Chefchaouen
 
-<<< Photo: <a href="../gallery.html#spanish-mosque-chefchaouen">Badr Rachadi, CC BY-SA 4.0</a>
->>> Photo&nbsp;: <a href="../gallery.html#spanish-mosque-chefchaouen">Badr Rachadi, CC BY-SA 4.0</a>
-
 <<< A narrow blue-washed street with rugs hanging outside a shop in Chefchaouen
 >>> Une ruelle étroite peinte en bleu, avec des tapis suspendus devant une boutique de Chefchaouen
 
@@ -135,3 +132,6 @@
 
 <<< A blue-painted lane in the Chefchaouen medina, lined with potted plants
 >>> Une ruelle peinte en bleu dans la médina de Chefchaouen, bordée de plantes en pot
+
+<<< The blue houses of Chefchaouen spread across the hillside at sunset
+>>> Les maisons bleues de Chefchaouen étagées sur la colline au coucher du soleil

@@ -51,14 +51,14 @@
 <<< Tangier, Cap Spartel and Asilah in pictures
 >>> Tanger, le cap Spartel et Asilah en images
 
-<<< Cap Spartel, Tangier · Photo: <a href="../gallery.html#cap-spartel">Diego Delso, CC BY-SA 4.0</a>
->>> Cap Spartel, Tanger · Photo&nbsp;: <a href="../gallery.html#cap-spartel">Diego Delso, CC BY-SA 4.0</a>
+<<< Cap Spartel, Tangier
+>>> Cap Spartel, Tanger
 
 <<< Asilah · Photo: <a href="../gallery.html#asilah-port">Maxim Massalitin, CC BY-SA 2.0</a>
 >>> Asilah · Photo&nbsp;: <a href="../gallery.html#asilah-port">Maxim Massalitin, CC BY-SA 2.0</a>
 
-<<< Asilah · Photo: <a href="../gallery.html#asilah-beach">Maxim Massalitin, CC BY-SA 2.0</a>
->>> Asilah · Photo&nbsp;: <a href="../gallery.html#asilah-beach">Maxim Massalitin, CC BY-SA 2.0</a>
+<<< Asilah
+>>> Asilah
 
 <<< One night is enough for the medina and the American Legation. Two nights add Cap Spartel and the Caves of Hercules, or a day in Asilah.
 >>> Une nuit suffit pour la médina et la Légation américaine. Deux nuits permettent d'ajouter le cap Spartel et les grottes d'Hercule, ou une journée à Asilah.
@@ -138,8 +138,8 @@
 <<< <strong>Sources:</strong> Wikipedia articles on Tangier (English and French), the Grand Socco, the Petit Socco, the Tangier American Legation, Cape Spartel, the Caves of Hercules, Asilah, Al Boraq and Tanger-Ville station (checked December 2026); UK government travel advice (guides, beaches). Last reviewed: December 2026. Opening hours, access and timetables change; confirm them locally.
 >>> <strong>Sources&nbsp;:</strong> articles de Wikipédia sur Tanger (en anglais et en français), le Grand Socco, le Petit Socco, la Légation américaine de Tanger, le cap Spartel, les grottes d’Hercule, Asilah, Al Boraq et la gare de Tanger-Ville (consultés en décembre 2026)&nbsp;; conseils aux voyageurs du gouvernement britannique (guides, plages). Dernière vérification&nbsp;: décembre 2026. Les horaires, les accès et les horaires de transport changent&nbsp;; vérifiez-les sur place.
 
-<<< Sidi Kacem, Tangier · Photo: <a href="../gallery.html#tangier-sidi-kacem">Ideophagous, CC BY-SA 4.0</a>
->>> Sidi Kacem, Tanger · Photo&nbsp;: <a href="../gallery.html#tangier-sidi-kacem">Ideophagous, CC BY-SA 4.0</a>
+<<< Sidi Kacem, Tangier
+>>> Sidi Kacem, Tanger
 
 <<< The wide sandy beach of Sidi Kacem on the Atlantic near Tangier
 >>> La grande plage de sable de Sidi Kacem, sur l’Atlantique près de Tanger
@@ -189,9 +189,6 @@
 >>> <strong>Sources&nbsp;:</strong> articles de Wikipédia sur Tanger, le Grand Socco, le Petit Socco, la Légation américaine de Tanger, le cap Spartel, les grottes d'Hercule, Asilah, Al Boraq et la gare de Tanger-Ville (consultés en décembre 2026)&nbsp;; conseils aux voyageurs du gouvernement britannique (guides, plages)&nbsp;; Fondation nationale des musées (horaires et tarifs des musées, vérifiés le 13&nbsp;décembre 2026). Les distances de «&nbsp;Comment regrouper les visites&nbsp;» sont calculées à partir des coordonnées des articles de Wikipédia sur le Petit Socco, la Légation américaine, le palais de la Kasbah (qui indique aussi qu'il abrite les deux musées de la Kasbah), le cap Spartel et les grottes d'Hercule (consultés le 13&nbsp;décembre 2026). Dernière vérification&nbsp;: décembre 2026. Les horaires, l'accès et les grilles horaires changent&nbsp;; confirmez-les sur place.
 
 # Sight photos
-
-<<< Photo: <a href="../gallery.html#cap-spartel">Diego Delso, CC BY-SA 4.0</a>
->>> Photo&nbsp;: <a href="../gallery.html#cap-spartel">Diego Delso, CC BY-SA 4.0</a>
 
 <<< The sea seen through the Africa-shaped opening of the Caves of Hercules near Tangier
 >>> La mer vue par l’ouverture en forme d’Afrique des grottes d’Hercule, près de Tanger

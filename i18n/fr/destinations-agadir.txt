@@ -111,8 +111,8 @@
 <<< Agadir
 >>> Agadir
 
-<<< Taghazout · Photo: <a href="../gallery.html#taghazout-bay">Mouad aguenaou, CC BY-SA 4.0</a>
->>> Taghazout · Photo&nbsp;: <a href="../gallery.html#taghazout-bay">Mouad aguenaou, CC BY-SA 4.0</a>
+<<< Taghazout
+>>> Taghazout
 
 <<< Taghazout · Photo: <a href="../gallery.html#taghazout-boats">Heather Cowper, CC BY 2.0</a>
 >>> Taghazout · Photo&nbsp;: <a href="../gallery.html#taghazout-boats">Heather Cowper, CC BY 2.0</a>

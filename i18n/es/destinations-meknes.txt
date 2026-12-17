@@ -6,8 +6,8 @@
 <<< Meknes and Volubilis travel guide
 >>> Guía de viaje de Mequinez y Volubilis
 
-<<< Meknes · Photo: <a href="../gallery.html#royal-palace-meknes">Bernard Gagnon, CC BY-SA 3.0</a>
->>> Mequinez · Foto: <a href="../gallery.html#royal-palace-meknes">Bernard Gagnon, CC BY-SA 3.0</a>
+<<< Meknes
+>>> Mequinez
 
 <<< Founded in the 11th century by the Almoravids as a military settlement, Meknes became Morocco&#x27;s capital under Sultan Moulay Ismail (1672–1727), the second ruler of the Alaouite dynasty, who built a vast palace complex, walls and monumental gates. The historic city is a UNESCO World Heritage Site (1996).
 >>> Fundada en el siglo XI por los almorávides como asentamiento militar, Mequinez se convirtió en la capital de Marruecos bajo el sultán Mulay Ismail (1672–1727), el segundo gobernante de la dinastía alauí, que levantó un inmenso complejo palaciego, murallas y puertas monumentales. La ciudad histórica es Patrimonio de la Humanidad de la UNESCO (1996).

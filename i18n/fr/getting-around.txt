@@ -12,8 +12,8 @@
 <<< How to get from the airport to your hotel, use the high-speed train, take a petit taxi on the meter and choose between coaches, grand taxis and a rental car.
 >>> Comment aller de l'aéroport à votre hôtel, prendre le train à grande vitesse, monter dans un petit taxi au compteur et choisir entre autocars, grands taxis et voiture de location.
 
-<<< Tizi n&#x27;Tichka, High Atlas · Photo: <a href="gallery.html#tizi-n-tichka-pass">Ingo Mehling, CC BY-SA 4.0</a>
->>> Tizi n'Tichka, Haut Atlas · Photo&nbsp;: <a href="gallery.html#tizi-n-tichka-pass">Ingo Mehling, CC BY-SA 4.0</a>
+<<< Tizi n&#x27;Tichka, High Atlas
+>>> Tizi n'Tichka, Haut Atlas
 
 <<< Arriving
 >>> Arriver
@@ -324,3 +324,6 @@
 <<< Buy tickets at stations or on <a class="ext" href="https://www.oncf-voyages.ma/" target="_blank" rel="noopener">oncf-voyages.ma<span class="visually-hidden"> (opens in a new tab)</span></a>, ONCF's booking site, which shows the fare for your date and train. Fares vary with the day, the time and how early you book, so book ahead for weekends and holidays.
 >>> Achetez vos billets en gare ou sur <a class="ext" href="https://www.oncf-voyages.ma/" target="_blank" rel="noopener">oncf-voyages.ma<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span></a>, le site de réservation de l'ONCF, qui affiche le tarif pour votre date et votre train. Les prix varient selon le jour, l'heure et l'avance avec laquelle vous réservez&nbsp;: réservez tôt pour les week-ends et les jours fériés.
 
+
+<<< The winding road up through the Dades Gorges
+>>> La route en lacets qui monte dans les gorges du Dadès

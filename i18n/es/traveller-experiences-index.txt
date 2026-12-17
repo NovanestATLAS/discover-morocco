@@ -103,8 +103,8 @@
 <<< <strong>Practical advice:</strong> what to know before you go, drawn from our sourced guides.
 >>> <strong>Consejos prácticos:</strong> lo que conviene saber antes de ir, extraído de nuestras guías con fuentes.
 
-<<< We do not copy whole reviews or posts: we quote a few words at most. We do not name the travellers or publish their photos or personal details, and we leave out the names of businesses they mention. Photos come from Pixabay and Wikimedia Commons under licences that allow commercial use, credited in the <a href="../gallery.html#credits">photo credits</a>. The section starts small on purpose: we only publish an article when its sources can be checked.
->>> No copiamos reseñas ni publicaciones completas: citamos como mucho unas pocas palabras, traducidas del inglés. No nombramos a los viajeros ni publicamos sus fotos o datos personales, y omitimos los nombres de los negocios que mencionan. Las fotos proceden de Pixabay y Wikimedia Commons, con licencias que permiten el uso comercial, y se acreditan en los <a href="../gallery.html#credits">créditos fotográficos</a>. La sección empieza pequeña a propósito: solo publicamos un artículo cuando sus fuentes pueden comprobarse.
+<<< We do not copy whole reviews or posts: we quote a few words at most. We do not name the travellers or publish their photos or personal details, and we leave out the names of businesses they mention. Every photo is credited in the <a href="../gallery.html#credits">photo credits</a>. The section starts small on purpose: we only publish an article when its sources can be checked.
+>>> No copiamos reseñas ni publicaciones completas: citamos como mucho unas pocas palabras, traducidas del inglés. No nombramos a los viajeros ni publicamos sus fotos o datos personales, y omitimos los nombres de los negocios que mencionan. Todas las fotos se acreditan en los <a href="../gallery.html#credits">créditos fotográficos</a>. La sección empieza pequeña a propósito: solo publicamos un artículo cuando sus fuentes pueden comprobarse.
 
 <<< Corrections and removal
 >>> Correcciones y retirada

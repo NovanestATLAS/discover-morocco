@@ -51,11 +51,11 @@
 <<< Kasbahs and the road south
 >>> Les kasbahs et la route du Sud
 
-<<< Ouarzazate · Photo: <a href="../gallery.html#taourirt-kasbah-ouarzazate">Petar Milošević, CC BY-SA 4.0</a>
->>> Ouarzazate · Photo&nbsp;: <a href="../gallery.html#taourirt-kasbah-ouarzazate">Petar Milošević, CC BY-SA 4.0</a>
+<<< Ouarzazate
+>>> Ouarzazate
 
-<<< Tizi n&#x27;Tichka, High Atlas · Photo: <a href="../gallery.html#tizi-n-tichka-pass">Ingo Mehling, CC BY-SA 4.0</a>
->>> Tizi n'Tichka, Haut Atlas · Photo&nbsp;: <a href="../gallery.html#tizi-n-tichka-pass">Ingo Mehling, CC BY-SA 4.0</a>
+<<< Tizi n&#x27;Tichka, High Atlas
+>>> Tizi n'Tichka, Haut Atlas
 
 <<< One night lets you see Aït Benhaddou and Ouarzazate on the way to the desert. Two nights leave time for Skoura or Atlas Studios.
 >>> Une nuit permet de voir Aït Benhaddou et Ouarzazate sur la route du désert. Deux nuits laissent le temps pour Skoura ou les Atlas Studios.
@@ -123,12 +123,6 @@
 
 
 # Sight photos
-
-<<< Photo: <a href="../gallery.html#taourirt-kasbah-ouarzazate">Petar Milošević, CC BY-SA 4.0</a>
->>> Photo&nbsp;: <a href="../gallery.html#taourirt-kasbah-ouarzazate">Petar Milošević, CC BY-SA 4.0</a>
-
-<<< Photo: <a href="../gallery.html#tizi-n-tichka-pass">Ingo Mehling, CC BY-SA 4.0</a>
->>> Photo&nbsp;: <a href="../gallery.html#tizi-n-tichka-pass">Ingo Mehling, CC BY-SA 4.0</a>
 
 <<< An earthen film-set street at Atlas Studios, Ouarzazate
 >>> Une rue de décor de cinéma en terre aux Atlas Studios, à Ouarzazate

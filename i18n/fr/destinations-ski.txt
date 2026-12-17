@@ -12,8 +12,8 @@
 <<< Yes, you can ski in Morocco: two ski resorts in the Atlas mountains and the snowy cedar-forest town of Ifrane.
 >>> Oui, on peut skier au Maroc&nbsp;: deux stations de ski dans l’Atlas et Ifrane, la ville enneigée au milieu des cèdres.
 
-<<< Michlifen · Photo: <a href="../gallery.html#michlifen-panorama">Mfadev, CC BY-SA 4.0</a>
->>> Michlifen · Photo&nbsp;: <a href="../gallery.html#michlifen-panorama">Mfadev, CC BY-SA 4.0</a>
+<<< Michlifen
+>>> Michlifen
 
 <<< Morocco&#x27;s mountains get real winters. Oukaïmeden, in the High Atlas south of Marrakech, and Michlifen, in the Middle Atlas near Ifrane, are the country&#x27;s two main winter sports resorts. Snow depends on the season, so check conditions before you go.
 >>> Les montagnes du Maroc connaissent de vrais hivers. Oukaïmeden, dans le Haut Atlas au sud de Marrakech, et Michlifen, dans le Moyen Atlas près d’Ifrane, sont les deux principales stations de sports d’hiver du pays. L’enneigement dépend de la saison&nbsp;: vérifiez les conditions avant de partir.
@@ -60,11 +60,11 @@
 <<< Snow in Morocco in pictures
 >>> La neige au Maroc en images
 
-<<< Oukaïmeden · Photo: <a href="../gallery.html#oukaimeden-ski">hibatallah Badreddine, CC BY-SA 3.0</a>
->>> Oukaïmeden · Photo&nbsp;: <a href="../gallery.html#oukaimeden-ski">hibatallah Badreddine, CC BY-SA 3.0</a>
+<<< Oukaïmeden
+>>> Oukaïmeden
 
-<<< Ifrane · Photo: <a href="../gallery.html#ifrane-snow">jbdodane, CC BY 2.0</a>
->>> Ifrane · Photo&nbsp;: <a href="../gallery.html#ifrane-snow">jbdodane, CC BY 2.0</a>
+<<< Ifrane
+>>> Ifrane
 
 <<< Ifrane
 >>> Ifrane
@@ -153,9 +153,3 @@
 
 
 # Sight photos
-
-<<< Photo: <a href="../gallery.html#oukaimeden-ski">hibatallah Badreddine, CC BY-SA 3.0</a>
->>> Photo&nbsp;: <a href="../gallery.html#oukaimeden-ski">hibatallah Badreddine, CC BY-SA 3.0</a>
-
-<<< Photo: <a href="../gallery.html#ifrane-snow">jbdodane, CC BY 2.0</a>
->>> Photo&nbsp;: <a href="../gallery.html#ifrane-snow">jbdodane, CC BY 2.0</a>

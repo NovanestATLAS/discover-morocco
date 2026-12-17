@@ -3,8 +3,8 @@
 <<< Imlil, Toubkal and Ouzoud Falls guide | Discover Morocco
 >>> Imlil, Toubkal y las cascadas de Ouzoud | Discover Morocco
 
-<<< Imlil, High Atlas · Photo: <a href="../gallery.html#imlil-high-atlas">Mounir Neddi, CC BY-SA 4.0</a>
->>> Imlil, Alto Atlas · Foto: <a href="../gallery.html#imlil-high-atlas">Mounir Neddi, CC BY-SA 4.0</a>
+<<< Imlil, High Atlas
+>>> Imlil, Alto Atlas
 
 <<< Toubkal National Park, established in 1942, covers 380 km² of the High Atlas about 70 km from Marrakech. Its highest peak, Jbel Toubkal (4,167 m), is the highest in Morocco, the Atlas, North Africa and the Arab world, and stands 63 km south of Marrakech, visible from the city.
 >>> El Parque Nacional del Toubkal, creado en 1942, abarca 380 km² del Alto Atlas, a unos 70 km de Marrakech. Su cima más alta, el Jbel Toubkal (4167 m), es la más alta de Marruecos, del Atlas, del norte de África y del mundo árabe, y se alza 63 km al sur de Marrakech, visible desde la ciudad.
@@ -45,14 +45,14 @@
 <<< Ouzoud, Azilal province · Photo: <a href="../gallery.html#ouzoud-falls">Jakub Hałun, CC BY 4.0</a>
 >>> Ouzoud, provincia de Azilal · Foto: <a href="../gallery.html#ouzoud-falls">Jakub Hałun, CC BY 4.0</a>
 
-<<< Ouzoud, Azilal province · Photo: <a href="../gallery.html#ouzoud-valley">Jakub Hałun, CC BY 4.0</a>
->>> Ouzoud, provincia de Azilal · Foto: <a href="../gallery.html#ouzoud-valley">Jakub Hałun, CC BY 4.0</a>
+<<< Ouzoud, Azilal province
+>>> Ouzoud, provincia de Azilal
 
 <<< The High Atlas in pictures
 >>> El Alto Atlas en imágenes
 
-<<< Toubkal National Park · Photo: <a href="../gallery.html#toubkal-spring-blossom">Toni Wöhrl, CC BY-SA 4.0</a>
->>> Parque Nacional del Toubkal · Foto: <a href="../gallery.html#toubkal-spring-blossom">Toni Wöhrl, CC BY-SA 4.0</a>
+<<< Toubkal National Park
+>>> Parque Nacional del Toubkal
 
 <<< Western High Atlas
 >>> Alto Atlas occidental
@@ -120,12 +120,6 @@
 
 
 # Sight photos
-
-<<< Photo: <a href="../gallery.html#imlil-high-atlas">Mounir Neddi, CC BY-SA 4.0</a>
->>> Foto: <a href="../gallery.html#imlil-high-atlas">Mounir Neddi, CC BY-SA 4.0</a>
-
-<<< Photo: <a href="../gallery.html#toubkal-spring-blossom">Toni Wöhrl, CC BY-SA 4.0</a>
->>> Foto: <a href="../gallery.html#toubkal-spring-blossom">Toni Wöhrl, CC BY-SA 4.0</a>
 
 <<< Photo: <a href="../gallery.html#ouzoud-falls">Jakub Hałun, CC BY 4.0</a>
 >>> Foto: <a href="../gallery.html#ouzoud-falls">Jakub Hałun, CC BY 4.0</a>
