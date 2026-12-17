@@ -45,11 +45,11 @@
 <<< Marrakech in pictures
 >>> Marrakech en images
 
-<<< Bahia Palace, Marrakech · Photo: <a href="../gallery.html#bahia-palace-courtyard">Val Traveler, CC BY-SA 4.0</a>
->>> Palais de la Bahia, Marrakech · Photo&nbsp;: <a href="../gallery.html#bahia-palace-courtyard">Val Traveler, CC BY-SA 4.0</a>
+<<< Bahia Palace, Marrakech
+>>> Palais de la Bahia, Marrakech
 
-<<< Saadian Tombs, Marrakech · Photo: <a href="../gallery.html#saadian-tombs-marrakech">Luc Viatour, CC BY-SA 3.0</a>
->>> Tombeaux saadiens, Marrakech · Photo&nbsp;: <a href="../gallery.html#saadian-tombs-marrakech">Luc Viatour, CC BY-SA 3.0</a>
+<<< Saadian Tombs, Marrakech
+>>> Tombeaux saadiens, Marrakech
 
 <<< Marrakech medina
 >>> Médina de Marrakech
@@ -365,14 +365,8 @@
 
 # Sight photos
 
-<<< Photo: <a href="../gallery.html#bahia-palace-courtyard">Val Traveler, CC BY-SA 4.0</a>
->>> Photo&nbsp;: <a href="../gallery.html#bahia-palace-courtyard">Val Traveler, CC BY-SA 4.0</a>
-
 <<< The ruined walls and sunken orange garden of El Badi Palace, Marrakech
 >>> Les murs en ruine et le jardin d’orangers en contrebas du palais El Badi, à Marrakech
-
-<<< Photo: <a href="../gallery.html#saadian-tombs-marrakech">Luc Viatour, CC BY-SA 3.0</a>
->>> Photo&nbsp;: <a href="../gallery.html#saadian-tombs-marrakech">Luc Viatour, CC BY-SA 3.0</a>
 
 <<< A cobalt-blue fountain among palms in the Majorelle Garden, Marrakech
 >>> Une fontaine bleu cobalt parmi les palmiers du jardin Majorelle, à Marrakech

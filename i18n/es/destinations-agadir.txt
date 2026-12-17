@@ -114,8 +114,8 @@
 <<< Taghazout
 >>> Taghazout
 
-<<< Taghazout · Photo: <a href="../gallery.html#taghazout-boats">Heather Cowper, CC BY 2.0</a>
->>> Taghazout · Foto: <a href="../gallery.html#taghazout-boats">Heather Cowper, CC BY 2.0</a>
+<<< Taghazout
+>>> Taghazout
 
 <<< Two nights for Agadir&#x27;s beach, the kasbah and the souk. Add two or three nights in Taghazout or Imsouane for surfing, and a day for Paradise Valley or Souss-Massa.
 >>> Dos noches para la playa de Agadir, la alcazaba y el zoco. Añade dos o tres noches en Taghazout o Imsouane para surfear, y un día para el Valle del Paraíso o Sus-Masa.
@@ -192,8 +192,8 @@
 <<< The rocky coast and bay at Taghazout
 >>> La costa rocosa y la bahía de Taghazout
 
-<<< Blue fishing boats pulled up on the beach at Taghazout
->>> Barcas de pesca azules varadas en la playa de Taghazout
+<<< Blue fishing boats on the beach at Taghazout
+>>> Barcas de pesca azules en la playa de Taghazout
 
 <<< Open in Google Maps<span class="visually-hidden"> (opens in a new tab)</span>
 >>> Abrir en Google Maps<span class="visually-hidden"> (se abre en una pestaña nueva)</span>

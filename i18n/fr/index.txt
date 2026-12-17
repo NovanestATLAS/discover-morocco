@@ -672,8 +672,8 @@
 <<< A camel caravan crossing the dunes of Erg Chebbi
 >>> Une caravane de dromadaires traverse les dunes de l’Erg Chebbi
 
-<<< Panorama over the rooftops of the Fes medina
->>> Panorama sur les toits de la médina de Fès
+<<< The rooftops of Fes spreading out towards the hills
+>>> Les toits de Fès qui s’étendent jusqu’aux collines
 
 <<< Blue fishing boats moored below the stone sea bastion of Essaouira's port
 >>> Barques de pêche bleues amarrées au pied du bastion de pierre du port d'Essaouira
@@ -681,14 +681,14 @@
 <<< A narrow street in the medina of Fes
 >>> Une ruelle étroite de la médina de Fès
 
-<<< The large marble courtyard and fountain of the Bahia Palace
->>> La grande cour de marbre et la fontaine du palais de la Bahia
+<<< The arcaded courtyard and fountain of the Bahia Palace in Marrakech
+>>> La cour à arcades et la fontaine du palais de la Bahia à Marrakech
 
 <<< The towering rock walls of the Todra (Todgha) Gorge
 >>> Les immenses parois rocheuses des gorges du Todra (Todgha)
 
-<<< Imsouane Bay and its beach on the Atlantic coast
->>> La baie d'Imsouane et sa plage sur la côte atlantique
+<<< Surfers on the long wave in Imsouane Bay
+>>> Des surfeurs sur la longue vague de la baie d’Imsouane
 
 <<< Snow-capped peaks of the Atlas Mountains
 >>> Sommets enneigés des montagnes de l’Atlas
@@ -705,14 +705,14 @@
 <<< The fortified earthen village of Ait Benhaddou on its hillside
 >>> Le village fortifié en terre d'Aït Benhaddou à flanc de colline
 
-<<< Carved stucco and marble columns in the Saadian Tombs, Marrakech
->>> Stucs sculptés et colonnes de marbre des tombeaux saadiens, Marrakech
+<<< Marble tombs under a carved cedar ceiling in the Saadian Tombs, Marrakech
+>>> Tombes de marbre sous un plafond de cèdre sculpté, aux tombeaux saadiens de Marrakech
 
-<<< Ouzoud Falls cascading over red rock ledges
->>> Les cascades d'Ouzoud dévalant des corniches de roche rouge
+<<< The Ouzoud waterfalls pouring down red cliffs
+>>> Les cascades d’Ouzoud qui dévalent des falaises rouges
 
-<<< A small boat passing the harbour breakwater at Asilah
->>> Un petit bateau longeant la digue du port d'Asilah
+<<< A whitewashed lane beside the ramparts of the Asilah medina
+>>> Une ruelle blanchie à la chaux le long des remparts de la médina d’Asilah
 
 <<< Lanterns for sale in a souk of the Marrakech medina
 >>> Des lanternes à vendre dans un souk de la médina de Marrakech

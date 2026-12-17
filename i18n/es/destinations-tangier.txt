@@ -54,8 +54,8 @@
 <<< Cap Spartel, Tangier
 >>> Cabo Espartel, Tánger
 
-<<< Asilah · Photo: <a href="../gallery.html#asilah-port">Maxim Massalitin, CC BY-SA 2.0</a>
->>> Asilah · Foto: <a href="../gallery.html#asilah-port">Maxim Massalitin, CC BY-SA 2.0</a>
+<<< Asilah
+>>> Asilah
 
 <<< Asilah
 >>> Asilah

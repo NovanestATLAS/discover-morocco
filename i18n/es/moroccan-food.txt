@@ -198,17 +198,8 @@
 <<< Painted clay tajine pots for sale in Meknes
 >>> Tajines de barro pintado a la venta en Mequinez
 
-<<< Photo: <a href="gallery.html#harira">AxlsPacific, CC BY-SA 4.0</a>
->>> Foto: <a href="gallery.html#harira">AxlsPacific, CC BY-SA 4.0</a>
-
 <<< Photo: <a href="gallery.html#tanjia">Marokistorique, CC0 1.0</a>
 >>> Foto: <a href="gallery.html#tanjia">Marokistorique, CC0 1.0</a>
-
-<<< Photo: <a href="gallery.html#zaalouk">Tamorlan, CC BY-SA 3.0</a>
->>> Foto: <a href="gallery.html#zaalouk">Tamorlan, CC BY-SA 3.0</a>
-
-<<< Photo: <a href="gallery.html#sfenj">Jc wik m001, CC BY-SA 4.0</a>
->>> Foto: <a href="gallery.html#sfenj">Jc wik m001, CC BY-SA 4.0</a>
 
 <<< Tagines cooking on charcoal braziers outside a restaurant in Morocco
 >>> Tajines cocinándose en braseros de carbón delante de un restaurante en Marruecos
@@ -216,8 +207,8 @@
 <<< Couscous topped with vegetables and chickpeas in a glazed earthenware dish
 >>> Cuscús cubierto de verduras y garbanzos en una fuente de barro vidriado
 
-<<< A bowl of harira soup on a tiled table, with bread and small side dishes
->>> Un cuenco de harira sobre una mesa de azulejos, con pan y pequeños platos de acompañamiento
+<<< A bowl of harira with a wooden spoon
+>>> Un cuenco de harira con una cuchara de madera
 
 <<< Square msemen flatbreads cooking on a griddle
 >>> Msemen cuadrados cocinándose en una plancha
@@ -228,8 +219,8 @@
 <<< A tanjia, the tall clay urn used to slow-cook meat, sealed with foil
 >>> Una tanjia, la alta jarra de barro donde la carne se cocina a fuego lento, cerrada con papel de aluminio
 
-<<< A plate of zaalouk, cooked aubergine and tomato, topped with fresh herbs
->>> Un plato de zaalouk, berenjena y tomate cocinados, con hierbas frescas por encima
+<<< A bowl of zaalouk, cooked aubergine and tomato, with fresh aubergines
+>>> Un cuenco de zaalouk, berenjena y tomate cocinados, con berenjenas frescas
 
 <<< A plate of bissara, a fava bean purée, with olive oil, chilli and herbs
 >>> Un plato de bissara, un puré de habas, con aceite de oliva, guindilla y hierbas
@@ -240,8 +231,8 @@
 <<< Sardines cooking on a charcoal grill, next to a teapot and a glass of tea
 >>> Sardinas asándose en una parrilla de carbón, junto a una tetera y un vaso de té
 
-<<< A plate of sfenj, Moroccan ring doughnuts, in Marrakech
->>> Un plato de sfenj, los buñuelos marroquíes en forma de anillo, en Marrakech
+<<< A bowl of sfenj, Moroccan doughnuts dusted with sugar
+>>> Un cuenco de sfenj, rosquillas marroquíes espolvoreadas con azúcar
 
 
 <<< AI-generated illustration, not a photo: <a href="gallery.html#tanjia-ai-illustration">supplied by the site owner</a>

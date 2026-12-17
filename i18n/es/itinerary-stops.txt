@@ -289,18 +289,3 @@
 >>> <a href="../destinations/al-hoceima.html#sight-park">El parque nacional de Alhucemas</a>: un día, de camino a Cala Iris.
 
 # Photo credits for the sights at each stop
-
-<<< Photo: <a href="../gallery.html#fes-medina-panorama">Petar Milošević, CC BY-SA 4.0</a>
->>> Foto: <a href="../gallery.html#fes-medina-panorama">Petar Milošević, CC BY-SA 4.0</a>
-
-<<< Photos: <a href="../gallery.html#bahia-palace-courtyard">Val Traveler, CC BY-SA 4.0</a> · <a href="../gallery.html#saadian-tombs-marrakech">Luc Viatour, CC BY-SA 3.0</a>
->>> Fotos: <a href="../gallery.html#bahia-palace-courtyard">Val Traveler, CC BY-SA 4.0</a> · <a href="../gallery.html#saadian-tombs-marrakech">Luc Viatour, CC BY-SA 3.0</a>
-
-<<< Photo: <a href="../gallery.html#ouzoud-falls">Jakub Hałun, CC BY 4.0</a>
->>> Foto: <a href="../gallery.html#ouzoud-falls">Jakub Hałun, CC BY 4.0</a>
-
-<<< Photo: <a href="../gallery.html#al-hoceima-quemado">Abdel Jalil Bouhaj, CC BY-SA 4.0</a>
->>> Foto: <a href="../gallery.html#al-hoceima-quemado">Abdel Jalil Bouhaj, CC BY-SA 4.0</a>
-
-<<< Photo: <a href="../gallery.html#fes-medina-panorama">Petar Milošević, CC BY-SA 4.0</a>
->>> Foto: <a href="../gallery.html#fes-medina-panorama">Petar Milošević, CC BY-SA 4.0</a>

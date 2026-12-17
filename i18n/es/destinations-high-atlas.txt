@@ -42,8 +42,8 @@
 <<< Swimming in rivers and other open water can be dangerous: deep mud and steep underwater slopes can trap people. Admire the falls from the paths.
 >>> Bañarse en ríos y otras aguas abiertas puede ser peligroso: el barro profundo y las pendientes pronunciadas bajo el agua pueden atrapar a las personas. Admira las cascadas desde los senderos.
 
-<<< Ouzoud, Azilal province · Photo: <a href="../gallery.html#ouzoud-falls">Jakub Hałun, CC BY 4.0</a>
->>> Ouzoud, provincia de Azilal · Foto: <a href="../gallery.html#ouzoud-falls">Jakub Hałun, CC BY 4.0</a>
+<<< Ouzoud, Azilal province
+>>> Ouzoud, provincia de Azilal
 
 <<< Ouzoud, Azilal province
 >>> Ouzoud, provincia de Azilal
@@ -120,9 +120,6 @@
 
 
 # Sight photos
-
-<<< Photo: <a href="../gallery.html#ouzoud-falls">Jakub Hałun, CC BY 4.0</a>
->>> Foto: <a href="../gallery.html#ouzoud-falls">Jakub Hałun, CC BY 4.0</a>
 
 <<< High Atlas
 >>> Alto Atlas

@@ -12,8 +12,8 @@
 <<< From the Idrisids who founded Fes to the Alaouite dynasty that reigns today, every era left monuments you can still visit. Here is the story in brief, with the places that bring it to life.
 >>> Desde los idrisíes, que fundaron Fez, hasta la dinastía alauí que reina hoy, cada época dejó monumentos que aún se pueden visitar. Esta es la historia en breve, con los lugares que la hacen cobrar vida.
 
-<<< Bahia Palace, Marrakech · Photo: <a href="gallery.html#bahia-palace-courtyard">Val Traveler, CC BY-SA 4.0</a>
->>> Palacio de la Bahía, Marrakech · Foto: <a href="gallery.html#bahia-palace-courtyard">Val Traveler, CC BY-SA 4.0</a>
+<<< Bahia Palace, Marrakech
+>>> Palacio de la Bahía, Marrakech
 
 <<< Before Islam
 >>> Antes del islam
@@ -138,8 +138,8 @@
 <<< <strong>Volubilis</strong>, a UNESCO World Heritage Site (1997), near Meknes — <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Volubilis+Morocco" target="_blank" rel="noopener">map<span class="visually-hidden"> (opens in a new tab)</span></a> · <a class="ext" href="https://whc.unesco.org/en/list/836" target="_blank" rel="noopener">UNESCO entry<span class="visually-hidden"> (opens in a new tab)</span></a>
 >>> <strong>Volubilis</strong>, Patrimonio de la Humanidad de la UNESCO (1997), cerca de Mequinez — <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Volubilis+Morocco" target="_blank" rel="noopener">mapa<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a> · <a class="ext" href="https://whc.unesco.org/en/list/836" target="_blank" rel="noopener">ficha de la UNESCO<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
 
-<<< Fes · Photo: <a href="gallery.html#fes-medina-panorama">Petar Milošević, CC BY-SA 4.0</a>
->>> Fez · Foto: <a href="gallery.html#fes-medina-panorama">Petar Milošević, CC BY-SA 4.0</a>
+<<< Fes
+>>> Fez
 
 <<< Late 8th–10th century
 >>> Finales del siglo VIII–siglo X
@@ -213,8 +213,8 @@
 <<< <strong>Portuguese-era coastal towns</strong> such as El Jadida (Mazagan, UNESCO 2004) and Asilah — <a class="ext" href="https://whc.unesco.org/en/list/1058" target="_blank" rel="noopener">UNESCO entry<span class="visually-hidden"> (opens in a new tab)</span></a>
 >>> <strong>Ciudades costeras de la época portuguesa</strong>, como El Jadida (Mazagán, UNESCO 2004) y Asilah — <a class="ext" href="https://whc.unesco.org/en/list/1058" target="_blank" rel="noopener">ficha de la UNESCO<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
 
-<<< Saadian Tombs, Marrakech · Photo: <a href="gallery.html#saadian-tombs-marrakech">Luc Viatour, CC BY-SA 3.0</a>
->>> Tumbas Saadíes, Marrakech · Foto: <a href="gallery.html#saadian-tombs-marrakech">Luc Viatour, CC BY-SA 3.0</a>
+<<< Saadian Tombs, Marrakech
+>>> Tumbas Saadíes, Marrakech
 
 <<< The Saadians: gold, marble and Marrakech reborn
 >>> Los saadíes: oro, mármol y el renacer de Marrakech
@@ -240,8 +240,8 @@
 <<< The Alaouite dynasty, whose ancestors settled in the Tafilalt oasis region, has reigned since the 17th century. <strong>Moulay Ismail</strong> turned <strong>Meknes</strong> into an imperial capital of walls and monumental gates such as Bab Mansour (Historic City of Meknes, UNESCO 1996). In the 18th century Sultan Mohammed ben Abdallah founded the planned port of <strong>Essaouira</strong> (UNESCO, 2001). Grand residences such as the <strong>Bahia Palace</strong> followed in the 19th century. After the French and Spanish protectorates, Morocco regained independence in 1956; the <strong>Hassan II Mosque</strong> in Casablanca was completed in 1993.
 >>> La dinastía alauí, cuyos antepasados se asentaron en la región del oasis de Tafilalet, reina desde el siglo XVII. <strong>Mulay Ismail</strong> convirtió <strong>Mequinez</strong> en una capital imperial de murallas y puertas monumentales como Bab Mansour (Ciudad Histórica de Mequinez, UNESCO 1996). En el siglo XVIII el sultán Mohamed ben Abdallah fundó el puerto planificado de <strong>Essaouira</strong> (UNESCO, 2001). En el siglo XIX siguieron grandes residencias como el <strong>Palacio de la Bahía</strong>. Tras los protectorados francés y español, Marruecos recuperó la independencia en 1956; la <strong>Mezquita Hassan II</strong> de Casablanca se terminó en 1993.
 
-<<< Bahia Palace, Marrakech · Photo: <a href="gallery.html#bahia-palace-ceiling">C messier, CC BY-SA 4.0</a>
->>> Palacio de la Bahía, Marrakech · Foto: <a href="gallery.html#bahia-palace-ceiling">C messier, CC BY-SA 4.0</a>
+<<< Bahia Palace, Marrakech
+>>> Palacio de la Bahía, Marrakech
 
 <<< <strong>Meknes</strong>: Bab Mansour gate and the imperial city — <a class="ext" href="https://whc.unesco.org/en/list/793" target="_blank" rel="noopener">UNESCO entry<span class="visually-hidden"> (opens in a new tab)</span></a> · <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Bab+Mansour+Meknes" target="_blank" rel="noopener">map<span class="visually-hidden"> (opens in a new tab)</span></a>
 >>> <strong>Mequinez</strong>: la puerta de Bab Mansour y la ciudad imperial — <a class="ext" href="https://whc.unesco.org/en/list/793" target="_blank" rel="noopener">ficha de la UNESCO<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a> · <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Bab+Mansour+Meknes" target="_blank" rel="noopener">mapa<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
@@ -348,6 +348,6 @@
 <<< Dynasties table (scrolls sideways on small screens)
 >>> Tabla de dinastías (se desplaza hacia los lados en pantallas pequeñas)
 
-<<< Painted cedar ceiling in the Bahia Palace, Marrakech
->>> Techo de cedro pintado del Palacio de la Bahía, Marrakech
+<<< Stained-glass windows and zellige tiles in the Bahia Palace, Marrakech
+>>> Vidrieras y azulejos de zellige en el palacio de la Bahía, en Marrakech
 

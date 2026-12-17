@@ -9,8 +9,8 @@
 <<< A Mediterranean town on the edge of the Rif mountains, with sandy coves, clear turquoise water and one of Morocco&#x27;s wildest stretches of coast.
 >>> Una ciudad mediterránea al pie de las montañas del Rif, con calas de arena, agua turquesa y uno de los tramos de costa más salvajes de Marruecos.
 
-<<< Al Hoceima · Photo: <a href="../gallery.html#al-hoceima-quemado">Abdel Jalil Bouhaj, CC BY-SA 4.0</a>
->>> Alhucemas · Foto: <a href="../gallery.html#al-hoceima-quemado">Abdel Jalil Bouhaj, CC BY-SA 4.0</a>
+<<< Al Hoceima
+>>> Alhucemas
 
 <<< Al Hoceima stands on the Mediterranean coast at the northern edge of the Rif mountains, surrounded by the highest peaks of the range. The cultural capital of the Rif, it lives from fishing and tourism, and is known for sandy beaches with turquoise water set below high cliffs. In summer many families from the Moroccan community abroad come home to spend the holidays here.
 >>> Alhucemas se alza en la costa mediterránea, en el borde norte del Rif, rodeada por las cumbres más altas de la cordillera. Capital cultural del Rif, vive de la pesca y del turismo, y es conocida por sus playas de arena y agua turquesa al pie de altos acantilados. En verano, muchas familias marroquíes que viven en el extranjero vuelven aquí de vacaciones.
@@ -117,8 +117,8 @@
 <<< A Mediterranean town on the edge of the Rif mountains, with sandy coves, clear turquoise water and one of Morocco's wildest stretches of coast.
 >>> Una ciudad mediterránea al pie de las montañas del Rif, con calas de arena, agua turquesa y uno de los tramos de costa más salvajes de Marruecos.
 
-<<< Quemado beach and the bay of Al Hoceima
->>> La playa de Quemado y la bahía de Alhucemas
+<<< A beach below the cliffs at Al Hoceima
+>>> Una playa al pie de los acantilados, en Alhucemas
 
 <<< The bay and town of Al Hoceima seen from Tala Youssef
 >>> La bahía y la ciudad de Alhucemas vistas desde Tala Youssef
@@ -132,9 +132,6 @@
 
 
 # Sight photos
-
-<<< Photo: <a href="../gallery.html#al-hoceima-quemado">Abdel Jalil Bouhaj, CC BY-SA 4.0</a>
->>> Foto: <a href="../gallery.html#al-hoceima-quemado">Abdel Jalil Bouhaj, CC BY-SA 4.0</a>
 
 <<< Al Hoceima
 >>> Alhucemas

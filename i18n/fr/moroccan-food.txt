@@ -198,17 +198,8 @@
 <<< Painted clay tajine pots for sale in Meknes
 >>> Des tajines en terre peinte à vendre à Meknès
 
-<<< Photo: <a href="gallery.html#harira">AxlsPacific, CC BY-SA 4.0</a>
->>> Photo&nbsp;: <a href="gallery.html#harira">AxlsPacific, CC BY-SA 4.0</a>
-
 <<< Photo: <a href="gallery.html#tanjia">Marokistorique, CC0 1.0</a>
 >>> Photo&nbsp;: <a href="gallery.html#tanjia">Marokistorique, CC0 1.0</a>
-
-<<< Photo: <a href="gallery.html#zaalouk">Tamorlan, CC BY-SA 3.0</a>
->>> Photo&nbsp;: <a href="gallery.html#zaalouk">Tamorlan, CC BY-SA 3.0</a>
-
-<<< Photo: <a href="gallery.html#sfenj">Jc wik m001, CC BY-SA 4.0</a>
->>> Photo&nbsp;: <a href="gallery.html#sfenj">Jc wik m001, CC BY-SA 4.0</a>
 
 <<< Tagines cooking on charcoal braziers outside a restaurant in Morocco
 >>> Des tajines qui mijotent sur des braseros devant un restaurant au Maroc
@@ -216,8 +207,8 @@
 <<< Couscous topped with vegetables and chickpeas in a glazed earthenware dish
 >>> Couscous garni de légumes et de pois chiches dans un plat en terre vernissée
 
-<<< A bowl of harira soup on a tiled table, with bread and small side dishes
->>> Un bol de harira sur une table en zellige, avec du pain et de petits plats d'accompagnement
+<<< A bowl of harira with a wooden spoon
+>>> Un bol de harira et sa cuillère en bois
 
 <<< Square msemen flatbreads cooking on a griddle
 >>> Des msemen carrés en train de cuire sur une plaque
@@ -228,8 +219,8 @@
 <<< A tanjia, the tall clay urn used to slow-cook meat, sealed with foil
 >>> Une tanjia, la haute jarre en terre cuite où la viande cuit lentement, fermée par du papier aluminium
 
-<<< A plate of zaalouk, cooked aubergine and tomato, topped with fresh herbs
->>> Une assiette de zaalouk, aubergine et tomate cuites, garnie d'herbes fraîches
+<<< A bowl of zaalouk, cooked aubergine and tomato, with fresh aubergines
+>>> Un bol de zaalouk, aubergines et tomates cuites, avec des aubergines fraîches
 
 <<< A plate of bissara, a fava bean purée, with olive oil, chilli and herbs
 >>> Une assiette de bissara, une purée de fèves, avec de l'huile d'olive, du piment et des herbes
@@ -240,8 +231,8 @@
 <<< Sardines cooking on a charcoal grill, next to a teapot and a glass of tea
 >>> Des sardines qui grillent sur un barbecue au charbon, à côté d'une théière et d'un verre de thé
 
-<<< A plate of sfenj, Moroccan ring doughnuts, in Marrakech
->>> Une assiette de sfenj, les beignets marocains en anneau, à Marrakech
+<<< A bowl of sfenj, Moroccan doughnuts dusted with sugar
+>>> Un bol de sfenj, des beignets marocains saupoudrés de sucre
 
 
 <<< AI-generated illustration, not a photo: <a href="gallery.html#tanjia-ai-illustration">supplied by the site owner</a>

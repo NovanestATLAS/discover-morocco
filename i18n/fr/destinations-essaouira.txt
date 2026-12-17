@@ -57,8 +57,8 @@
 <<< Tafedna, Essaouira province
 >>> Tafedna, province d'Essaouira
 
-<<< Imsouane · Photo: <a href="../gallery.html#imsouane-beach">Mounir Neddi, CC BY-SA 4.0</a>
->>> Imsouane · Photo&nbsp;: <a href="../gallery.html#imsouane-beach">Mounir Neddi, CC BY-SA 4.0</a>
+<<< Imsouane
+>>> Imsouane
 
 <<< Two nights make a good short break. Three nights suit travellers who want time for the beach, food, galleries and a slower pace.
 >>> Deux nuits font une belle escapade. Trois nuits conviennent à ceux qui veulent du temps pour la plage, la cuisine, les galeries et un rythme plus lent.
