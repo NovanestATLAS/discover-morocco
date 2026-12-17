@@ -32,7 +32,7 @@ test.describe('SEO metadata', () => {
         for (const url of JSON.stringify(data).match(/https:\/\/[^"]+/g) || []) {
           if (url.startsWith('https://schema.org')) continue;
           // Photo licences and their source pages, and the official tourism source or public forum threads an article is based on, are the only external links allowed.
-          if (/^https:\/\/(creativecommons\.org|commons\.wikimedia\.org|pixabay\.com|www\.visitmorocco\.com|community\.ricksteves\.com)\//.test(url)) continue;
+          if (/^https:\/\/(creativecommons\.org|commons\.wikimedia\.org|pixabay\.com|stock\.adobe\.com|www\.visitmorocco\.com|community\.ricksteves\.com)\//.test(url)) continue;
           expect(url.startsWith(SITE), `${p} JSON-LD URL ${url}`).toBe(true);
         }
       }
