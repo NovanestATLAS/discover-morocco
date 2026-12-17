@@ -639,8 +639,7 @@ footer.site-footer{background:linear-gradient(180deg,var(--green),var(--green-da
 
 /* ---------- Photo credits ----------
    Every photo is credited on gallery.html#credits, linked from the footer.
-   Only photos whose licence asks for a credit beside them (CC BY, CC BY-SA) keep one on the page, kept small. */
-.photo-credit{font-size:10px;padding:2px 8px;background:#1a120c99;border-top-left-radius:6px}
+   Only photos whose licence asks for a credit beside them (CC BY, CC BY-SA) keep one on the page, at the site's smallest text size (12px). */
+.photo-credit{font-size:12px;padding:2px 8px;background:#1a120c99;border-top-left-radius:6px}
 .photo-credit a{color:inherit}
-.sight-photo figcaption,.dish-photo figcaption,.stop-credits{font-size:11px}
-.exp-photo figcaption{font-size:12px}
+.sight-photo figcaption,.dish-photo figcaption,.stop-credits,.exp-photo figcaption{font-size:12px}
