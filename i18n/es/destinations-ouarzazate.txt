@@ -150,3 +150,26 @@
 >>> Rutas por el desierto del Sáhara
 <<< 14 days: Cities and the Sahara
 >>> 14 días: ciudades y el Sáhara
+
+# Our take (editorial view on each sight)
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> The highlight of the region. Go early or late, for softer light and less heat.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Imprescindible.</strong> Lo más destacado de la región. Ve temprano o tarde, con luz más suave y menos calor.
+
+<<< <span class="our-take-label">Our take:</span> <strong>If you have time.</strong> Only a small part is open, and earthquake damage may limit access: check locally.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Si tienes tiempo.</strong> Solo se visita una pequeña parte y los daños del terremoto pueden limitar el acceso: infórmate allí.
+
+<<< <span class="our-take-label">Our take:</span> <strong>If you have time.</strong> For film fans: a guided tour of old sets, on the road to Aït Benhaddou.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Si tienes tiempo.</strong> Para los cinéfilos: una visita guiada a antiguos decorados, en la carretera a Aït Benhaddou.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> An easy stop on the way east, for the palm grove and Kasbah Amridil.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Una parada fácil en la ruta hacia el este, por el palmeral y la kasba Amridil.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> You cross it anyway between Marrakech and Ouarzazate: stop for the view, and allow extra time in bad weather.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Lo cruzas de todos modos entre Marrakech y Uarzazat: para a ver las vistas y calcula más tiempo con mal tiempo.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> Best with a night on the way to Merzouga, so you can see both gorges without rushing.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Mejor con una noche de camino a Merzouga, para ver las dos gargantas sin prisas.
+
+<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Nuestra opinión » es el punto de vista editorial de Discover Morocco, basado solo en la información de esta página. No es una valoración de visitantes y ninguna empresa paga por ella.

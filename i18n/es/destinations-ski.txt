@@ -158,3 +158,23 @@
 >>> Rutas por Marruecos desde Fez
 <<< 5 days in Morocco: four routes
 >>> 5 días en Marruecos: cuatro rutas
+
+# Our take (editorial view on each sight)
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> A full day from Marrakech, for skiing in season or bouldering the rest of the year.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Un día completo desde Marrakech, para esquiar en temporada o hacer búlder el resto del año.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> A day on the slopes near Ifrane, when the snow lies from mid-November to the end of March.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Un día en las pistas cerca de Ifrán, cuando hay nieve, de mediados de noviembre a finales de marzo.
+
+<<< <span class="our-take-label">Our take:</span> <strong>If you have time.</strong> A half-day in a mountain town known for its alpine climate, easy to combine with Michlifen.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Si tienes tiempo.</strong> Media jornada en una ciudad de montaña conocida por su clima alpino, fácil de combinar con Michlifen.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> A good outing with children, as long as everyone watches the macaques from a distance and nobody feeds them.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Una buena salida con niños, siempre que se observe a los macacos de lejos y nadie les dé de comer.
+
+<<< <span class="our-take-label">Our take:</span> <strong>If you have time.</strong> A half-day for a lake and a spring close to Ifrane.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Si tienes tiempo.</strong> Media jornada para un lago y un manantial cerca de Ifrán.
+
+<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Nuestra opinión » es el punto de vista editorial de Discover Morocco, basado solo en la información de esta página. No es una valoración de visitantes y ninguna empresa paga por ella.

@@ -131,3 +131,17 @@
 >>> Itinéraires au Maroc au départ de Marrakech
 <<< 5 days in Morocco: four routes
 >>> 5 jours au Maroc : quatre itinéraires
+
+# Our take (editorial view on each sight)
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> A good first taste of the High Atlas: a day of valley walks with a guide.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> Une bonne première approche du Haut Atlas : une journée de balades dans les vallées avec un guide.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> For fit walkers with two days. The route is not technical, but the altitude is a real risk.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> Pour les marcheurs en forme qui ont deux jours. L’itinéraire n’est pas technique, mais l’altitude est un vrai risque.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> Impressive 110 m falls, but a long day from Marrakech, in another part of the Atlas.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> Des chutes impressionnantes de 110 m, mais une longue journée depuis Marrakech, dans une autre partie de l’Atlas.
+
+<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Notre avis » est le point de vue éditorial de Discover Morocco, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.

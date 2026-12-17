@@ -131,3 +131,17 @@
 >>> Rutas por Marruecos desde Marrakech
 <<< 5 days in Morocco: four routes
 >>> 5 días en Marruecos: cuatro rutas
+
+# Our take (editorial view on each sight)
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> A good first taste of the High Atlas: a day of valley walks with a guide.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Un buen primer contacto con el Alto Atlas: un día de paseos por los valles con un guía.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> For fit walkers with two days. The route is not technical, but the altitude is a real risk.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Para senderistas en forma con dos días. La ruta no es técnica, pero la altitud es un riesgo real.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> Impressive 110 m falls, but a long day from Marrakech, in another part of the Atlas.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Unas cascadas impresionantes de 110 m, pero un día largo desde Marrakech, en otra parte del Atlas.
+
+<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Nuestra opinión » es el punto de vista editorial de Discover Morocco, basado solo en la información de esta página. No es una valoración de visitantes y ninguna empresa paga por ella.

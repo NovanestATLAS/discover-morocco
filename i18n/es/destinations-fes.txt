@@ -198,3 +198,20 @@
 >>> Ciudades imperiales de Marruecos: dos rutas
 <<< Morocco itineraries from Tangier
 >>> Rutas por Marruecos desde Tánger
+
+# Our take (editorial view on each sight)
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> The essential Fes experience. Give it a full day and save your accommodation’s location offline.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Imprescindible.</strong> La experiencia esencial de Fez. Dedícale un día entero y guarda la ubicación de tu alojamiento sin conexión.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> Most interiors are for worshippers, so expect a short look from the doorways as you pass.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> La mayoría de los interiores son para los fieles, así que cuenta con un breve vistazo desde las puertas al pasar.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> A celebrated showcase of carved plaster, cedar and zellij. Confirm access before you go.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Imprescindible.</strong> Un célebre escaparate de yesería tallada, cedro y zellige. Confirma el acceso antes de ir.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> An afternoon to watch traditional crafts at work. Ask before photographing workers.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Una tarde para ver la artesanía tradicional en acción. Pide permiso antes de fotografiar a los artesanos.
+
+<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Nuestra opinión » es el punto de vista editorial de Discover Morocco, basado solo en la información de esta página. No es una valoración de visitantes y ninguna empresa paga por ella.

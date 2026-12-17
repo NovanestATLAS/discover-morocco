@@ -129,3 +129,23 @@
 >>> Itinéraires au Maroc au départ de Casablanca
 <<< 5 days in Morocco: four routes
 >>> 5 jours au Maroc : quatre itinéraires
+
+# Our take (editorial view on each sight)
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> The heart of any stay, with flamingos in winter, seen from the water or the shore.
+>>> <span class="our-take-label">Notre avis :</span> <strong>À ne pas manquer.</strong> Le cœur de tout séjour, avec les flamants roses en hiver, depuis l’eau ou le rivage.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> The main draw for riders. Newcomers can start with a lesson of a few hours.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> Le grand attrait pour les riders. Les débutants peuvent commencer par un cours de quelques heures.
+
+<<< <span class="our-take-label">Our take:</span> <strong>If you have time.</strong> A relaxing half-day out of town, in water at 38 °C.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Si vous avez le temps.</strong> Une demi-journée de détente hors de la ville, dans une eau à 38 °C.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> Easy to fit in: order them at a meal in town, where they are the local speciality.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> Facile à caser : commandez-les au restaurant en ville, c’est la spécialité locale.
+
+<<< <span class="our-take-label">Our take:</span> <strong>If you have time.</strong> Best in winter, with binoculars, when flamingos and waders gather.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Si vous avez le temps.</strong> Surtout en hiver, avec des jumelles, quand les flamants et les limicoles se rassemblent.
+
+<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Notre avis » est le point de vue éditorial de Discover Morocco, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.

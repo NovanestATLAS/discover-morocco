@@ -165,3 +165,23 @@
 >>> Itinéraires au Maroc au départ de Fès
 <<< 7 days: Tangier, Chefchaouen and the Mediterranean at Al Hoceima
 >>> 7 jours&nbsp;: Tanger, Chefchaouen et la Méditerranée à Al Hoceima
+
+# Our take (editorial view on each sight)
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> The reason most people come. Go early, and ask before photographing people or homes.
+>>> <span class="our-take-label">Notre avis :</span> <strong>À ne pas manquer.</strong> La raison de la plupart des visites. Venez tôt, et demandez avant de photographier les gens ou les maisons.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> The natural place to rest between walks, with the small kasbah museum on the same square.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> L’endroit idéal pour une pause entre deux balades, avec le petit musée de la kasbah sur la même place.
+
+<<< <span class="our-take-label">Our take:</span> <strong>If you have time.</strong> A short, free stop that fits naturally on the walk up to the Spanish Mosque.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Si vous avez le temps.</strong> Une halte courte et gratuite, sur le chemin de la mosquée espagnole.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> The best view of the blue town, above all at sunset. Wear good shoes for the climb.
+>>> <span class="our-take-label">Notre avis :</span> <strong>À ne pas manquer.</strong> La plus belle vue sur la ville bleue, surtout au coucher du soleil. Prévoyez de bonnes chaussures pour la montée.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> For walkers with a spare day, with a responsible local guide.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> Pour les marcheurs qui ont une journée de plus, avec un guide local responsable.
+
+<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Notre avis » est le point de vue éditorial de Discover Morocco, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.

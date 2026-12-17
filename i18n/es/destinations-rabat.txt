@@ -228,3 +228,32 @@
 >>> Rutas por Marruecos desde Fez
 <<< Morocco itineraries from Tangier
 >>> Rutas por Marruecos desde Tánger
+
+# Our take (editorial view on each sight)
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> Free, on a hill above the river mouth, and part of the UNESCO site.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Imprescindible.</strong> Gratuita, en una colina sobre la desembocadura y parte del sitio de la UNESCO.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> See it with the Mohammed V Mausoleum next door: together they take about 30 minutes.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Imprescindible.</strong> Visítala junto al Mausoleo de Mohammed V: los dos llevan unos 30 minutos.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> Right next to the Hassan Tower. Dress respectfully and follow the instructions at the entrance.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Justo al lado de la Torre Hassan. Vístete con respeto y sigue las indicaciones de la entrada.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> Layers of history, from Roman Sala Colonia to the Marinid tombs, in about an hour.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Imprescindible.</strong> Siglos de historia, de la romana Sala Colonia a las tumbas meriníes, en una hora aproximadamente.
+
+<<< <span class="our-take-label">Our take:</span> <strong>If you have time.</strong> A quick look at Bab er-Rouah if you are passing.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Si tienes tiempo.</strong> Un vistazo a Bab er-Rouah si pasas por allí.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> For art lovers: modern and contemporary art, including Hassan Hajjaj and Ahmed Yacoubi.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Para los amantes del arte: arte moderno y contemporáneo, con obras de Hassan Hajjaj y Ahmed Yacoubi.
+
+<<< <span class="our-take-label">Our take:</span> <strong>If you have time.</strong> A half-day across the river, for a historic medina with many Marinid monuments.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Si tienes tiempo.</strong> Media jornada al otro lado del río, por una medina histórica con muchos monumentos meriníes.
+
+<<< <span class="our-take-label">Our take:</span> <strong>If you have time.</strong> A look from outside for Zaha Hadid’s design, or an evening at a show.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Si tienes tiempo.</strong> Un vistazo desde fuera al diseño de Zaha Hadid, o una noche de espectáculo.
+
+<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Nuestra opinión » es el punto de vista editorial de Discover Morocco, basado solo en la información de esta página. No es una valoración de visitantes y ninguna empresa paga por ella.

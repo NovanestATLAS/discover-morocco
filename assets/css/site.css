@@ -650,3 +650,8 @@ footer.site-footer{background:linear-gradient(180deg,var(--green),var(--green-da
 .feedback-actions{display:flex;gap:10px}
 .feedback-actions .btn{padding:10px 20px;min-width:72px}
 @media print{.feedback{display:none}}
+/* "Our take": the site's editorial view on each sight (city guides) */
+.card p.our-take{margin-top:14px;padding:10px 14px;border-left:3px solid var(--saffron);border-radius:0 10px 10px 0;background:var(--sand);font-size:15px;line-height:1.5}
+.our-take-label{display:block;font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:2px}
+.our-take strong{color:var(--rust)}
+.our-take-note{margin:14px 0 0;font-size:14px;color:var(--muted)}

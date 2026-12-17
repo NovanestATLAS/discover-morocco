@@ -177,3 +177,32 @@
 >>> Itinéraires au Maroc au départ de Fès
 <<< Morocco itineraries from Tangier
 >>> Itinéraires au Maroc au départ de Tanger
+
+# Our take (editorial view on each sight)
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> The city’s most famous landmark, and a quick stop from Place el-Hedim.
+>>> <span class="our-take-label">Notre avis :</span> <strong>À ne pas manquer.</strong> Le monument le plus célèbre de la ville, et une halte rapide depuis la place el-Hedim.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> Free and central: start here, then browse the craft shops of the medina.
+>>> <span class="our-take-label">Notre avis :</span> <strong>À ne pas manquer.</strong> Gratuite et centrale : commencez ici, puis flânez dans les boutiques d’artisanat de la médina.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> The huge granaries and water works give a sense of the scale of Moulay Ismail’s city.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> Les immenses greniers et l’installation hydraulique donnent la mesure de la ville de Moulay Ismaïl.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> A short visit to a major religious site. Dress respectfully and ask before you go in.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> Une courte visite d’un grand lieu religieux. Habillez-vous avec respect et demandez avant d’entrer.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> A well-preserved Marinid madrasa, rich in decoration, that takes under an hour.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> Une médersa mérinide bien conservée et richement décorée, qui se visite en moins d’une heure.
+
+<<< <span class="our-take-label">Our take:</span> <strong>If you have time.</strong> For music lovers: a 19th-century palace now devoted to Moroccan musical traditions.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Si vous avez le temps.</strong> Pour les amateurs de musique : un palais du XIXe siècle consacré aux traditions musicales marocaines.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> Allow two to three hours for the mosaics and the triumphal arch, and add Moulay Idriss, 3 km away.
+>>> <span class="our-take-label">Notre avis :</span> <strong>À ne pas manquer.</strong> Comptez deux à trois heures pour les mosaïques et l’arc de triomphe, et ajoutez Moulay Idriss, à 3 km.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> A place of pilgrimage on two hills, best seen respectfully on the same trip as Volubilis.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> Un lieu de pèlerinage sur deux collines, à découvrir avec respect lors de la même sortie que Volubilis.
+
+<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Notre avis » est le point de vue éditorial de Discover Morocco, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.

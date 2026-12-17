@@ -242,3 +242,23 @@
 >>> Rutas por Marruecos desde Fez
 <<< 7 days: Tangier, Chefchaouen and the Mediterranean at Al Hoceima
 >>> 7 días: Tánger, Chefchaouen y el Mediterráneo en Alhucemas
+
+# Our take (editorial view on each sight)
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> Free, central and the natural start of a walk into the medina.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Gratuito, céntrico y el punto de partida natural de un paseo por la medina.
+
+<<< <span class="our-take-label">Our take:</span> <strong>If you have time.</strong> Stop for a mint tea in the heart of the medina.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Si tienes tiempo.</strong> Para a tomar un té con hierbabuena en el corazón de la medina.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> The only US National Historic Landmark abroad, and a reminder that Morocco recognised US independence first.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Imprescindible.</strong> El único National Historic Landmark estadounidense en el extranjero, que recuerda que Marruecos fue el primero en reconocer la independencia de Estados Unidos.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> Where the Atlantic meets the Mediterranean. Combine it with the Caves of Hercules.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Donde el Atlántico se encuentra con el Mediterráneo. Combínalo con las Cuevas de Hércules.
+
+<<< <span class="our-take-label">Our take:</span> <strong>If you have time.</strong> A short visit below Cap Spartel, best on the same trip.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Si tienes tiempo.</strong> Una visita breve bajo el cabo Espartel, mejor en la misma salida.
+
+<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Nuestra opinión » es el punto de vista editorial de Discover Morocco, basado solo en la información de esta página. No es una valoración de visitantes y ninguna empresa paga por ella.

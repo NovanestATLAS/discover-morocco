@@ -143,3 +143,26 @@
 >>> Itinéraires au Maroc au départ de Tanger
 <<< 7 days: Tangier, Chefchaouen and the Mediterranean at Al Hoceima
 >>> 7 jours&nbsp;: Tanger, Chefchaouen et la Méditerranée à Al Hoceima
+
+# Our take (editorial view on each sight)
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> The easiest beach to reach, right in town and free, with fishing boats coming in.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> La plage la plus simple d’accès, en ville et gratuite, avec le retour des barques de pêche.
+
+<<< <span class="our-take-label">Our take:</span> <strong>If you have time.</strong> Choose it when you want a quieter beach than the one in town.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Si vous avez le temps.</strong> Choisissez-la si vous voulez une plage plus calme que celle de la ville.
+
+<<< <span class="our-take-label">Our take:</span> <strong>If you have time.</strong> Go mainly for the view back over the bay and the town.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Si vous avez le temps.</strong> Allez-y surtout pour la vue sur la baie et la ville.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> Our pick for a day out: a beach, an islet and a fishing port inside the national park.
+>>> <span class="our-take-label">Notre avis :</span> <strong>À ne pas manquer.</strong> Notre choix pour une journée d’excursion : une plage, un îlot et un port de pêche dans le parc national.
+
+<<< <span class="our-take-label">Our take:</span> <strong>If you have time.</strong> About 60 km from town, so see it on the same day as Cala Iris.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Si vous avez le temps.</strong> À environ 60 km de la ville : voyez-la le même jour que Cala Iris.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> Cliffs, a wild coast and ospreys: pair it with Cala Iris for a full day.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> Falaises, côte sauvage et balbuzards : associez-le à Cala Iris pour une journée complète.
+
+<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Notre avis » est le point de vue éditorial de Discover Morocco, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.

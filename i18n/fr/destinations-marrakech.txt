@@ -409,3 +409,29 @@
 >>> 7 jours&nbsp;: Marrakech, Agadir et Taghazout
 <<< Morocco's Atlantic coast: three routes
 >>> La côte atlantique du Maroc : trois itinéraires
+
+# Our take (editorial view on each sight)
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> Come twice, by day and for dinner at the evening stalls. Agree prices before photos or services.
+>>> <span class="our-take-label">Notre avis :</span> <strong>À ne pas manquer.</strong> Venez deux fois, le jour et pour dîner aux stands du soir. Convenez du prix avant toute photo ou tout service.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> You cannot go inside unless you are Muslim, but the minaret is a quick stop between the square and the kasbah.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> Seuls les musulmans peuvent entrer, mais le minaret est une halte rapide entre la place et la kasbah.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> One of the most visited sites in Morocco: go as early as you can.
+>>> <span class="our-take-label">Notre avis :</span> <strong>À ne pas manquer.</strong> L’un des sites les plus visités du Maroc : allez-y le plus tôt possible.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> See it with the Saadian Tombs in one morning, and bring a hat in summer.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> Visitez-le avec les tombeaux saadiens en une matinée, et prenez un chapeau en été.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> A short visit with fine stucco and zellij. You look into the main chamber from the doorway.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> Une visite courte, avec de beaux stucs et zelliges. On regarde la salle principale depuis la porte.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> A restored 16th-century courtyard of zellij, stucco and cedar, easy to reach through the souks.
+>>> <span class="our-take-label">Notre avis :</span> <strong>À ne pas manquer.</strong> Une cour du XVIe siècle restaurée, en zellige, stuc et cèdre, facile à rejoindre par les souks.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> Book an early slot online well ahead. It is outside the medina and wheelchair accessible.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> Réservez tôt en ligne un créneau matinal. Le jardin est hors de la médina et accessible en fauteuil roulant.
+
+<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Notre avis » est le point de vue éditorial de Discover Morocco, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.

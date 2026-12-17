@@ -143,3 +143,26 @@
 >>> Rutas por Marruecos desde Tánger
 <<< 7 days: Tangier, Chefchaouen and the Mediterranean at Al Hoceima
 >>> 7 días: Tánger, Chefchaouen y el Mediterráneo en Alhucemas
+
+# Our take (editorial view on each sight)
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> The easiest beach to reach, right in town and free, with fishing boats coming in.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> La playa más fácil de alcanzar, en la misma ciudad y gratuita, con la llegada de las barcas de pesca.
+
+<<< <span class="our-take-label">Our take:</span> <strong>If you have time.</strong> Choose it when you want a quieter beach than the one in town.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Si tienes tiempo.</strong> Elígela si buscas una playa más tranquila que la de la ciudad.
+
+<<< <span class="our-take-label">Our take:</span> <strong>If you have time.</strong> Go mainly for the view back over the bay and the town.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Si tienes tiempo.</strong> Ve sobre todo por las vistas de la bahía y la ciudad.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> Our pick for a day out: a beach, an islet and a fishing port inside the national park.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Imprescindible.</strong> Nuestra elección para una excursión de un día: una playa, un islote y un puerto pesquero dentro del parque nacional.
+
+<<< <span class="our-take-label">Our take:</span> <strong>If you have time.</strong> About 60 km from town, so see it on the same day as Cala Iris.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Si tienes tiempo.</strong> Está a unos 60 km de la ciudad, así que visítala el mismo día que Cala Iris.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> Cliffs, a wild coast and ospreys: pair it with Cala Iris for a full day.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Acantilados, costa salvaje y águilas pescadoras: combínalo con Cala Iris para un día completo.
+
+<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Nuestra opinión » es el punto de vista editorial de Discover Morocco, basado solo en la información de esta página. No es una valoración de visitantes y ninguna empresa paga por ella.

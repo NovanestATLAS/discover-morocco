@@ -153,3 +153,20 @@
 
 <<< There is no train to Essaouira. Coaches take about 3 hours from Marrakech; see sample coach fares. You can also drive or book a private transfer.
 >>> Le train ne va pas à Essaouira. L’autocar met environ 3 heures depuis Marrakech ; voir les exemples de prix en autocar. Vous pouvez aussi y aller en voiture ou réserver un transfert privé.
+
+# Our take (editorial view on each sight)
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> Short, free and best at sunset, with the cannons facing the ocean.
+>>> <span class="our-take-label">Notre avis :</span> <strong>À ne pas manquer.</strong> Court, gratuit et plus beau au coucher du soleil, avec les canons face à l’océan.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> Free, lively and a few minutes from the main square. Check prices before ordering fish.
+>>> <span class="our-take-label">Notre avis :</span> <strong>À ne pas manquer.</strong> Gratuit, animé et à quelques minutes de la grande place. Vérifiez les prix avant de commander du poisson.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> A relaxed place to browse galleries and crafts, and easier to find your way in than bigger medinas.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> Un lieu paisible pour flâner entre galeries et artisanat, où l’on s’oriente plus facilement que dans les grandes médinas.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> Good for long walks and wind sports. Bring a layer, as the wind can be strong.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> Idéale pour de longues marches et les sports de vent. Prenez une veste, le vent peut être fort.
+
+<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Notre avis » est le point de vue éditorial de Discover Morocco, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.

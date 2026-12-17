@@ -153,3 +153,20 @@
 
 <<< There is no train to Essaouira. Coaches take about 3 hours from Marrakech; see sample coach fares. You can also drive or book a private transfer.
 >>> El tren no llega a Essaouira. El autocar tarda unas 3 horas desde Marrakech; consulta los ejemplos de precios en autocar. También puedes ir en coche o reservar un traslado privado.
+
+# Our take (editorial view on each sight)
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> Short, free and best at sunset, with the cannons facing the ocean.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Imprescindible.</strong> Corto, gratuito y mejor al atardecer, con los cañones frente al océano.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> Free, lively and a few minutes from the main square. Check prices before ordering fish.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Imprescindible.</strong> Gratuito, animado y a pocos minutos de la plaza principal. Consulta los precios antes de pedir pescado.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> A relaxed place to browse galleries and crafts, and easier to find your way in than bigger medinas.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Un lugar tranquilo para recorrer galerías y artesanía, y más fácil de recorrer que las grandes medinas.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> Good for long walks and wind sports. Bring a layer, as the wind can be strong.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Buena para largos paseos y deportes de viento. Lleva una capa de abrigo, porque el viento puede ser fuerte.
+
+<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Nuestra opinión » es el punto de vista editorial de Discover Morocco, basado solo en la información de esta página. No es una valoración de visitantes y ninguna empresa paga por ella.

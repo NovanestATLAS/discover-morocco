@@ -219,3 +219,20 @@
 >>> Villes impériales du Maroc : deux itinéraires
 <<< Morocco itineraries from Tangier
 >>> Itinéraires au Maroc au départ de Tanger
+
+# Our take (editorial view on each sight)
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> The essential Fes experience. Give it a full day and save your accommodation’s location offline.
+>>> <span class="our-take-label">Notre avis :</span> <strong>À ne pas manquer.</strong> L’expérience essentielle de Fès. Prévoyez une journée entière et enregistrez l’adresse de votre hébergement hors ligne.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> Most interiors are for worshippers, so expect a short look from the doorways as you pass.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> La plupart des intérieurs sont réservés aux fidèles : comptez un bref coup d’œil depuis les portes, en passant.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> A celebrated showcase of carved plaster, cedar and zellij. Confirm access before you go.
+>>> <span class="our-take-label">Notre avis :</span> <strong>À ne pas manquer.</strong> Une vitrine célèbre du plâtre sculpté, du cèdre et du zellige. Vérifiez l’accès avant d’y aller.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> An afternoon to watch traditional crafts at work. Ask before photographing workers.
+>>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> Un après-midi pour voir l’artisanat traditionnel à l’œuvre. Demandez avant de photographier les artisans.
+
+<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Notre avis » est le point de vue éditorial de Discover Morocco, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.

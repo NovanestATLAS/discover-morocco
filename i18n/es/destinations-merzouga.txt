@@ -120,3 +120,14 @@
 
 <<< Sahara desert routes in Morocco
 >>> Rutas por el desierto del Sáhara
+
+# Our take (editorial view on each sight)
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> Stay a night in camp to see the dunes at sunset and sunrise, with a licensed operator.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Imprescindible.</strong> Pasa una noche en el campamento para ver las dunas al atardecer y al amanecer, con un operador autorizado.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> A short visit close to the dunes, often with a Gnawa music session.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Una visita breve cerca de las dunas, a menudo con una sesión de música gnawa.
+
+<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Nuestra opinión » es el punto de vista editorial de Discover Morocco, basado solo en la información de esta página. No es una valoración de visitantes y ninguna empresa paga por ella.

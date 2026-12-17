@@ -438,3 +438,29 @@
 >>> 7 días: Marrakech, Agadir y Taghazout
 <<< Morocco's Atlantic coast: three routes
 >>> La costa atlántica de Marruecos: tres rutas
+
+# Our take (editorial view on each sight)
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> Come twice, by day and for dinner at the evening stalls. Agree prices before photos or services.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Imprescindible.</strong> Ven dos veces, de día y para cenar en los puestos de la noche. Acuerda el precio antes de fotos o servicios.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> You cannot go inside unless you are Muslim, but the minaret is a quick stop between the square and the kasbah.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Solo pueden entrar los musulmanes, pero el alminar es una parada rápida entre la plaza y la alcazaba.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> One of the most visited sites in Morocco: go as early as you can.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Imprescindible.</strong> Uno de los lugares más visitados de Marruecos: ve lo más temprano que puedas.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> See it with the Saadian Tombs in one morning, and bring a hat in summer.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Visítalo con las Tumbas Saadíes en una mañana y lleva sombrero en verano.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> A short visit with fine stucco and zellij. You look into the main chamber from the doorway.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Una visita breve, con bellos estucos y zellige. La sala principal se ve desde la puerta.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Don’t miss.</strong> A restored 16th-century courtyard of zellij, stucco and cedar, easy to reach through the souks.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Imprescindible.</strong> Un patio restaurado del siglo XVI, de zellige, estuco y cedro, fácil de alcanzar a través de los zocos.
+
+<<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> Book an early slot online well ahead. It is outside the medina and wheelchair accessible.
+>>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Reserva en línea con tiempo una franja temprana. Está fuera de la medina y es accesible en silla de ruedas.
+
+<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Nuestra opinión » es el punto de vista editorial de Discover Morocco, basado solo en la información de esta página. No es una valoración de visitantes y ninguna empresa paga por ella.

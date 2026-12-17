@@ -536,7 +536,7 @@ function initUI(rootEl) {
       const href = c.querySelector('a[href^="https://www.google.com/maps/"]')?.getAttribute('href') || null;
       return {
         id: c.id, name: c.querySelector('h3')?.textContent.trim() || '',
-        text: c.querySelector(':scope > p:not(.card-map)')?.textContent.replace(/\s+/g, ' ').trim() || '',
+        text: c.querySelector(':scope > p:not(.card-map):not(.our-take)')?.textContent.replace(/\s+/g, ' ').trim() || '',
         time: fact(c, 'time'), tickets: fact(c, 'tickets'), map: href, query: mapsQuery(href),
       };
     });
