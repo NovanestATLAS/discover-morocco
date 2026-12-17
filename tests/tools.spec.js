@@ -279,10 +279,28 @@ test.describe('trip planner', () => {
 });
 
 test.describe('day plans for Fes, Rabat, Tangier and Meknes follow their guides', () => {
-  test('a guide without a grouping says so instead of inventing an order', async ({ page }) => {
+  test('every guide now has a grouping, so no day falls back to a plain list', async ({ page }) => {
     await page.goto('planner.html?n=2&p=2&s=mid&r=essaouira.2');
-    await expect(page.locator('#itin-days > li').nth(1)).toContainText('Explore Essaouira: choose from the sights listed below. Our guide does not split them by day.');
+    const day = page.locator('#itin-days > li').nth(1);
+    await expect(day).toContainText('Morning on foot: the fishing port and the medina');
+    await expect(day).toContainText('Afternoon: the beach, south of the port');
+    await expect(day).not.toContainText('Our guide does not split them by day.');
   });
+
+  for (const [id, title] of [
+    ['chefchaouen', 'Morning on foot: the blue medina and Plaza Uta el-Hammam'],
+    ['ouarzazate', 'A day by car, taxi or tour: Aït Benhaddou'],
+    ['merzouga', 'Into the Erg Chebbi dunes for the sunset'],
+    ['agadir', 'Morning in the centre: Souk El Had and the museums'],
+    ['dakhla', 'The lagoon: a kitesurfing or windsurfing session'],
+  ]) {
+    test(`${id}: the planner shows the guide's detailed sights`, async ({ page }) => {
+      await page.goto(`planner.html?n=3&p=2&s=mid&r=${id}.3`);
+      const day = page.locator('#itin-days > li').nth(1);
+      await expect(day).toContainText(title);
+      await expect(day.locator('.itin-detail').first()).toBeVisible();
+    });
+  }
 
   test('Fes: the medina day on foot, then the museums, with their hours', async ({ page }) => {
     await page.goto('planner.html?n=3&p=2&s=mid&r=fes.3');

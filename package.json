@@ -9,7 +9,7 @@
     "check:layout": "node scripts/sync-layout.mjs --check && node scripts/translate-pages.mjs --check",
     "search": "node scripts/build-search.mjs",
     "check:search": "node scripts/build-search.mjs --check",
-    "lint:html": "html-validate \"*.html\" \"destinations/*.html\" \"fr/*.html\" \"fr/destinations/*.html\" \"es/*.html\" \"es/destinations/*.html\"",
+    "lint:html": "html-validate \"*.html\" \"destinations/*.html\" \"itineraries/*.html\" \"fr/itineraries/*.html\" \"es/itineraries/*.html\" \"fr/*.html\" \"fr/destinations/*.html\" \"es/*.html\" \"es/destinations/*.html\"",
     "test:unit": "node --test scripts/test/top-places.test.mjs scripts/test/affiliates.test.mjs",
     "test:e2e": "playwright test",
     "test:live": "TEST_BASE_URL=https://godiscovermorocco.com/ playwright test",

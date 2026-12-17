@@ -82,6 +82,76 @@ export const DAY_PLANS = {
       { title: 'Half a day: Volubilis and Moulay Idriss Zerhoun, by grand taxi, with a driver or on a tour', ids: ['sight-volubilis', 'sight-moulay-idriss'], walk: false },
     ],
   },
+  // essaouira: follows the "How to group the sights" note in destinations/essaouira.html.
+  essaouira: {
+    blocks: [
+      { title: 'Morning on foot: the fishing port and the medina', ids: ['sight-port', 'sight-medina'] },
+      { title: 'Afternoon: the beach, south of the port', ids: ['sight-beach'], walk: false },
+      { title: 'Sunset on the Skala de la Ville', ids: ['sight-skala'], walk: false },
+    ],
+  },
+  // chefchaouen: follows the "How to group the sights" note in destinations/chefchaouen.html.
+  chefchaouen: {
+    blocks: [
+      { title: 'Morning on foot: the blue medina and Plaza Uta el-Hammam', ids: ['sight-medina', 'sight-uta'] },
+      { title: 'Late afternoon on foot: Ras el Ma and the walk up to the Spanish Mosque', ids: ['sight-ras-el-ma', 'sight-spanish-mosque'], from: 'sight-uta' },
+      { title: 'A day in the Rif mountains with a local guide', ids: ['sight-rif'], walk: false },
+    ],
+  },
+  // ouarzazate: follows the "How to group the sights" note in destinations/ouarzazate.html.
+  ouarzazate: {
+    blocks: [
+      { title: 'A day by car, taxi or tour: Aït Benhaddou', ids: ['sight-ait-benhaddou'], walk: false },
+      { title: 'Back towards town: Atlas Studios and the Taourirt Kasbah', ids: ['sight-atlas-studios', 'sight-taourirt'], walk: false },
+      { title: 'East of town: the palm grove of Skoura', ids: ['sight-skoura'], walk: false },
+    ],
+  },
+  // high-atlas: follows the "How to group the sights" note in destinations/high-atlas.html.
+  'high-atlas': {
+    blocks: [
+      { title: 'A walk in the valleys around Imlil with a professional guide', ids: ['sight-imlil'], walk: false },
+      { title: 'The Toubkal ascent: two days, with a night in the refuge', ids: ['sight-toubkal'], walk: false },
+    ],
+  },
+  // merzouga: follows the "How to group the sights" note in destinations/merzouga.html.
+  merzouga: {
+    blocks: [
+      { title: 'Into the Erg Chebbi dunes for the sunset, then a night in camp', ids: ['sight-erg-chebbi', 'sight-camp', 'sight-stars'], walk: false },
+      { title: 'Khamlia and its Gnawa music', ids: ['sight-khamlia', 'sight-culture'], walk: false },
+    ],
+  },
+  // agadir: follows the "How to group the sights" note in destinations/agadir.html.
+  agadir: {
+    blocks: [
+      { title: 'Morning in the centre: Souk El Had and the museums', ids: ['sight-souk', 'sight-memory', 'sight-amazigh'], walk: false },
+      { title: 'Afternoon: the beach and the promenade', ids: ['sight-beach', 'sight-birds'], walk: false },
+      { title: 'Late afternoon: the cable car up to the Kasbah of Agadir Oufella', ids: ['sight-oufella'], walk: false },
+    ],
+  },
+  // al-hoceima: follows the "How to group the sights" note in destinations/al-hoceima.html.
+  'al-hoceima': {
+    blocks: [
+      { title: 'Quemado beach and the town', ids: ['sight-quemado'], walk: false },
+      { title: 'Along the bay: Sfiha and Tala Youssef', ids: ['sight-asfiha', 'sight-tala-youssef'], walk: false },
+      { title: 'A day by car to the west: the national park, Cala Iris and Torres de Alcalá', ids: ['sight-park', 'sight-cala-iris', 'sight-torres'], walk: false },
+    ],
+  },
+  // dakhla: follows the "How to group the sights" note in destinations/dakhla.html.
+  dakhla: {
+    blocks: [
+      { title: 'The lagoon: a kitesurfing or windsurfing session', ids: ['sight-lagoon', 'sight-kite'], walk: false },
+      { title: 'Asmaa hot spring, 36 km from town', ids: ['sight-asmaa'], walk: false },
+      { title: 'Birdwatching around the bay, then oysters for dinner', ids: ['sight-birds', 'sight-oysters'], walk: false },
+    ],
+  },
+  // ski: follows the "How to group the sights" note in destinations/ski.html.
+  ski: {
+    blocks: [
+      { title: 'A day on the slopes at Michlifen', ids: ['sight-michlifen'], walk: false },
+      { title: 'Ifrane and the cedar forest, where the macaques live', ids: ['sight-ifrane', 'sight-cedars'], walk: false },
+      { title: 'Dayet Iffer lake and the Ain Vital spring', ids: ['sight-dayet'], walk: false },
+    ],
+  },
 };
 
 const MAX_STOPS = 10;
@@ -515,7 +585,7 @@ function initUI(rootEl) {
     if (s.time) li.append(el('span', 'itin-detail', s.time));
     if (withDetails) {
       if (s.tickets) li.append(el('span', 'itin-detail', s.tickets));
-      else if (s.text) li.append(el('span', 'itin-detail', s.text));
+      if (s.text) li.append(el('span', 'itin-detail', s.text));
     }
     return li;
   };

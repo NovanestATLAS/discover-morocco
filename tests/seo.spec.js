@@ -131,3 +131,22 @@ test.describe('national museums: official hours and prices', () => {
     await expect(page.locator('h2#museums ~ .table-scroll').first()).toContainText('has not published prices yet');
   });
 });
+
+test.describe('itineraries list the sights at each stop', () => {
+  for (const file of fs.readdirSync(new URL('../itineraries/', import.meta.url)).filter((f) => f.endsWith('.html'))) {
+    test(`${file} links each stop to its guide's sights`, () => {
+      for (const prefix of ['', 'fr/', 'es/']) {
+        const html = fs.readFileSync(new URL(`../${prefix}itineraries/${file}`, import.meta.url), 'utf8');
+        const section = html.split('id="at-each-stop"')[1]?.split('<aside')[0] || '';
+        expect(section, `${prefix}${file}`).toMatch(/href="\.\.\/destinations\/[a-z-]+\.html#sight-[a-z-]+"/);
+        expect((html.match(/<\/main>/g) || []).length, `${prefix}${file}`).toBe(1);
+      }
+    });
+  }
+
+  test('the French Tangier itinerary shows the American Legation with its time to allow', async ({ page }) => {
+    await page.goto('fr/itineraries/morocco-from-tangier.html');
+    await expect(page.locator('#at-each-stop')).toHaveText('À voir à chaque étape');
+    await expect(page.locator('a[href="../destinations/tangier.html#sight-legation"]').first()).toBeVisible();
+  });
+});
