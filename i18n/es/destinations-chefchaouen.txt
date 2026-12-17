@@ -135,3 +135,24 @@
 
 <<< The blue houses of Chefchaouen spread across the hillside at sunset
 >>> Las casas azules de Chefchaouen escalonadas en la ladera al atardecer
+
+<<< Chefchaouen: quick answers
+>>> Chefchaouen: respuestas rápidas
+
+<<< How many days do you need in Chefchaouen?
+>>> ¿Cuántos días hacen falta en Chefchaouen?
+
+<<< One or two nights is enough for the town itself. Add a night if you want a guided walk in the Rif mountains around it.
+>>> Una o dos noches bastan para la ciudad. Añade una noche si quieres una caminata guiada por las montañas del Rif que la rodean.
+
+<<< Can you visit Chefchaouen on a day trip?
+>>> ¿Se puede visitar Chefchaouen en una excursión de un día?
+
+<<< You can from Fes or Tangier, but it makes a long day by road, since there is no railway. Staying one night lets you walk the blue medina early in the morning, before the day visitors arrive.
+>>> Se puede desde Fez o Tánger, pero es un día largo de carretera, porque el tren no llega. Si te quedas una noche, recorres la medina azul a primera hora, antes de que lleguen los visitantes de un día.
+
+<<< When is the best time of day in Chefchaouen?
+>>> ¿Cuál es el mejor momento del día en Chefchaouen?
+
+<<< Early morning for quiet lanes in the medina, and late afternoon for the sunset from the Spanish Mosque viewpoint, about an hour to an hour and a half there and back on foot.
+>>> A primera hora para recorrer callejuelas tranquilas en la medina, y al final de la tarde para la puesta de sol desde el mirador de la Mezquita Española, a una hora u hora y media ida y vuelta a pie.

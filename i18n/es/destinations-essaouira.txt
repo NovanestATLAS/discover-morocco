@@ -116,7 +116,7 @@
 >>> Rodado aquí
 
 <<< The ramparts and beach of Essaouira have stood in for faraway places on screen.
->>> En el cine, las murallas y la playa de Esauira han hecho de lugares lejanos.
+>>> En el cine, las murallas y la playa de Essaouira han hecho de lugares lejanos.
 
 <<< <strong>Orson Welles:</strong> he stayed at the Hôtel des Îles while filming his <em>Othello</em> in the town.
 >>> <strong>Orson Welles:</strong> se alojó en el Hôtel des Îles mientras rodaba su <em>Otelo</em> en la ciudad.
@@ -128,4 +128,28 @@
 >>> <strong>La odisea</strong> (2026): Christopher Nolan rodó en la playa la escena en la que se encuentra el caballo de Troya.
 
 <<< <strong>Sources:</strong> Wikipedia article on Essaouira (checked December 2026).
->>> <strong>Fuentes:</strong> artículo de Wikipedia sobre Esauira (consultado en diciembre de 2026).
+>>> <strong>Fuentes:</strong> artículo de Wikipedia sobre Essaouira (consultado en diciembre de 2026).
+
+<<< Essaouira: quick answers
+>>> Essaouira: respuestas rápidas
+
+<<< How many days do you need in Essaouira?
+>>> ¿Cuántos días hacen falta en Essaouira?
+
+<<< Two nights make a good short break. Three nights leave time for the beach, the galleries and a slower pace.
+>>> Dos noches son una buena escapada. Tres noches dejan tiempo para la playa, las galerías y un ritmo más tranquilo.
+
+<<< How do you get from Marrakech to Essaouira?
+>>> ¿Cómo se va de Marrakech a Essaouira?
+
+<<< There is no train to Essaouira. Coaches take about 3 hours from Marrakech; see <a href="../getting-around.html#fares">sample coach fares</a>. You can also drive or book a private transfer.
+>>> El tren no llega a Essaouira. El autocar tarda unas 3 horas desde Marrakech; consulta los <a href="../getting-around.html#fares">ejemplos de precios en autocar</a>. También puedes ir en coche o reservar un traslado privado.
+
+<<< Is Essaouira windy?
+>>> ¿Hace viento en Essaouira?
+
+<<< Often, yes. Strong trade winds blow along this coast, which makes the beach popular for wind sports such as kitesurfing, so bring a light layer even on sunny days.
+>>> Sí, a menudo. Fuertes vientos alisios soplan en esta costa, lo que hace la playa popular para deportes de viento como el kitesurf, así que lleva una capa ligera incluso en días de sol.
+
+<<< There is no train to Essaouira. Coaches take about 3 hours from Marrakech; see sample coach fares. You can also drive or book a private transfer.
+>>> El tren no llega a Essaouira. El autocar tarda unas 3 horas desde Marrakech; consulta los ejemplos de precios en autocar. También puedes ir en coche o reservar un traslado privado.

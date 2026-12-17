@@ -218,3 +218,18 @@
 
 <<< <strong>Sources:</strong> Wikipedia articles on The Bourne Ultimatum, Only Lovers Left Alive, Spectre, Henri Matisse and Paul Bowles (checked December 2026).
 >>> <strong>Fuentes:</strong> artículos de Wikipedia sobre El ultimátum de Bourne, Solo los amantes sobreviven, Spectre, Henri Matisse y Paul Bowles (consultados en diciembre de 2026).
+
+<<< Take Al Boraq from Tanger-Ville station: the high-speed service runs 323 km to Casablanca via Kenitra and Rabat in about 2 hours 10 minutes. It does not go to Marrakech: change at Casablanca for a regular ONCF train. See <a href="../getting-around.html#fares">sample train fares</a>.
+>>> Toma el Al Boraq en la estación de Tanger-Ville: el servicio de alta velocidad recorre 323 km hasta Casablanca pasando por Kenitra y Rabat en unas 2 horas y 10 minutos. No llega a Marrakech: hay que cambiar en Casablanca a un tren convencional de la ONCF. Consulta los <a href="../getting-around.html#fares">ejemplos de precios del tren</a>.
+
+<<< How many days do you need in Tangier?
+>>> ¿Cuántos días hacen falta en Tánger?
+
+<<< How do you get from Tangier to Chefchaouen?
+>>> ¿Cómo se va de Tánger a Chefchaouen?
+
+<<< By coach or private transfer: there is no railway to Chefchaouen. Road times vary with traffic and weather, so check the schedule with the operator before you travel.
+>>> En autocar o en traslado privado: el tren no llega a Chefchaouen. La duración del trayecto varía según el tráfico y el tiempo, así que consulta el horario con la compañía antes de viajar.
+
+<<< Take Al Boraq from Tanger-Ville station: the high-speed service runs 323 km to Casablanca via Kenitra and Rabat in about 2 hours 10 minutes. It does not go to Marrakech: change at Casablanca for a regular ONCF train. See sample train fares.
+>>> Toma el Al Boraq en la estación de Tanger-Ville: el servicio de alta velocidad recorre 323 km hasta Casablanca pasando por Kenitra y Rabat en unas 2 horas y 10 minutos. No llega a Marrakech: hay que cambiar en Casablanca a un tren convencional de la ONCF. Consulta los ejemplos de precios del tren.

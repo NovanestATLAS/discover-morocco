@@ -156,3 +156,36 @@
 
 <<< The dye pits of the Chouara tannery among the rooftops of the Fes medina
 >>> Las tinas de tinte de la curtiduría Chouara entre los tejados de la medina de Fez
+
+<<< Fes: quick answers
+>>> Fez: respuestas rápidas
+
+<<< How many days do you need in Fes?
+>>> ¿Cuántos días hacen falta en Fez?
+
+<<< Plan at least two nights, with one full day for the medina. Three days give you time for the museums, the viewpoints and a food walk at a more comfortable pace.
+>>> Calcula al menos dos noches, con un día entero para la medina. Tres días dan tiempo para los museos, los miradores y un paseo gastronómico, a un ritmo más cómodo.
+
+<<< Are the Fes museums open every day?
+>>> ¿Los museos de Fez abren todos los días?
+
+<<< No. The Al Batha Museum and the Museum of Moroccan Jewish Culture both close on Tuesdays. Al Batha cost 60 MAD for foreign adults when we checked the National Museums Foundation on 13 December 2026.
+>>> No. El Museo Al Batha y el Museo de la Cultura Judía Marroquí cierran los martes. Al Batha costaba 60 MAD para los adultos extranjeros cuando consultamos la Fundación Nacional de Museos el 13 de diciembre de 2026.
+
+<<< How do you get from Fes to Chefchaouen?
+>>> ¿Cómo se va de Fez a Chefchaouen?
+
+<<< There is no railway to Chefchaouen, so go by coach or private transfer. Road times vary with traffic and weather; compare the options in the <a href="../routes.html?from=fes&amp;to=chefchaouen">route finder</a>.
+>>> El tren no llega a Chefchaouen, así que hay que ir en autocar o en traslado privado. La duración del trayecto varía según el tráfico y el tiempo; compara las opciones en el <a href="../routes.html?from=fes&amp;to=chefchaouen">buscador de rutas</a>.
+
+<<< Can you go to the Sahara from Fes?
+>>> ¿Se puede ir al Sáhara desde Fez?
+
+<<< Yes. Many three-day desert tours leave Fes for the dunes of Merzouga and end in Marrakech. Our guide <a href="../sahara-desert-guide.html">Merzouga or Zagora</a> compares the two desert areas.
+>>> Sí. Muchos tours de tres días salen de Fez hacia las dunas de Merzouga y terminan en Marrakech. Nuestra guía <a href="../sahara-desert-guide.html">Merzouga o Zagora</a> compara las dos zonas de desierto.
+
+<<< There is no railway to Chefchaouen, so go by coach or private transfer. Road times vary with traffic and weather; compare the options in the route finder.
+>>> El tren no llega a Chefchaouen, así que hay que ir en autocar o en traslado privado. La duración del trayecto varía según el tráfico y el tiempo; compara las opciones en el buscador de rutas.
+
+<<< Yes. Many three-day desert tours leave Fes for the dunes of Merzouga and end in Marrakech. Our guide Merzouga or Zagora compares the two desert areas.
+>>> Sí. Muchos tours de tres días salen de Fez hacia las dunas de Merzouga y terminan en Marrakech. Nuestra guía Merzouga o Zagora compara las dos zonas de desierto.
