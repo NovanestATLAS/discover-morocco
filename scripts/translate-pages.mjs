@@ -10,7 +10,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { ROOT, LANGS, langOf, isTranslatable, translateHtml } from './i18n.mjs';
+import { ROOT, LANGS, langOf, isTranslatable, translateHtml, pathIn } from './i18n.mjs';
 import { listPages, stamp, layoutMissing } from './sync-layout.mjs';
 
 export const englishPages = () => listPages().filter((p) => langOf(p) === 'en' && isTranslatable(p));
@@ -20,7 +20,7 @@ export function build(lang, { write = true } = {}) {
   let stale = 0;
   const expected = new Set();
   for (const en of englishPages()) {
-    const out = `${lang}/${en}`;
+    const out = pathIn(lang, en);
     expected.add(out);
     const m = new Set();
     const { html } = translateHtml(fs.readFileSync(path.join(ROOT, en), 'utf8'), { lang, enPage: en, missing: m });

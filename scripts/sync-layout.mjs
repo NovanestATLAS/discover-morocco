@@ -10,7 +10,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { LANGS, BASE, langOf, englishOf, isTranslatable, translateHtml, urlPath, catalogue } from './i18n.mjs';
+import { LANGS, BASE, langOf, englishOf, isTranslatable, translateHtml, urlPath, catalogue, pathIn } from './i18n.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CHECK = process.argv.includes('--check');
@@ -30,7 +30,7 @@ function currentNav(page) {
   if (page === 'destinations/index.html') return ['destinations', 'page'];
   if (page.startsWith('destinations/')) return ['destinations', 'true'];
   if (page.startsWith('itineraries/')) return ['itineraries', 'true'];
-  const map = { 'history.html': 'history', 'sahara.html': 'history', 'itineraries.html': 'itineraries', 'planner.html': 'planner', 'essentials.html': 'essentials', 'getting-around.html': 'essentials', 'routes.html': 'essentials', 'in-morocco.html': 'essentials', 'travel-tips.html': 'essentials', 'best-time-to-visit.html': 'essentials', 'where-to-stay.html': 'essentials', 'travel-with-confidence.html': 'essentials', 'day-trips-from-marrakech.html': 'itineraries', 'moroccan-food.html': 'food', 'gallery.html': 'gallery' };
+  const map = { 'history.html': 'history', 'sahara.html': 'history', 'itineraries.html': 'itineraries', 'planner.html': 'planner', 'essentials.html': 'essentials', 'getting-around.html': 'essentials', 'routes.html': 'essentials', 'in-morocco.html': 'essentials', 'travel-tips.html': 'essentials', 'best-time-to-visit.html': 'essentials', 'marrakech-in-december-christmas.html': 'essentials', 'where-to-stay.html': 'essentials', 'travel-with-confidence.html': 'essentials', 'day-trips-from-marrakech.html': 'itineraries', 'moroccan-food.html': 'food', 'gallery.html': 'gallery' };
   return map[page] ? [map[page], 'page'] : [null, null];
 }
 
@@ -40,7 +40,7 @@ export function versionsOf(page) {
   if (en === '404.html') return [];
   return ['en', ...Object.keys(LANGS).filter(() => isTranslatable(en))];
 }
-const hrefFor = (lang, en) => (lang === 'en' ? en : `${lang}/${en}`);
+const hrefFor = pathIn;
 
 function alternates(page) {
   const versions = versionsOf(page);

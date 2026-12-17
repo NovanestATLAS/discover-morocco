@@ -17,5 +17,11 @@
   "i18nExclude": [
     "404.html",
     "gallery.html"
-  ]
+  ],
+  "localizedPaths": {
+    "marrakech-in-december-christmas.html": {
+      "fr": "noel-a-marrakech.html",
+      "es": "navidad-en-marrakech.html"
+    }
+  }
 }

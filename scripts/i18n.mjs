@@ -24,6 +24,10 @@ export const CONFIG = JSON.parse(fs.readFileSync(path.join(ROOT, 'site.config.js
 export const BASE = CONFIG.baseUrl;
 export const LANGS = CONFIG.languages || {};
 const EXCLUDE = new Set(CONFIG.i18nExclude || []);
+// Pages whose language versions have their own file name (site.config.json "localizedPaths"):
+// { "page.html": { "fr": "nom-de-page.html" } } makes the French version fr/nom-de-page.html.
+// The localized name must sit in the same folder as the English page.
+export const LOCALIZED = CONFIG.localizedPaths || {};
 
 // Blocks: their inline content is one segment. Buttons, labels and options are segments of their own
 // so that form markup is never part of a sentence.
@@ -50,7 +54,14 @@ export function langOf(page) {
   const first = page.split('/')[0];
   return LANGS[first] ? first : 'en';
 }
-export const englishOf = (page) => (langOf(page) === 'en' ? page : page.slice(page.indexOf('/') + 1));
+// The file of an English page's version in a language: fr/page.html, or its localized name.
+export const pathIn = (lang, en) => (lang === 'en' ? en : `${lang}/${LOCALIZED[en]?.[lang] ?? en}`);
+export function englishOf(page) {
+  const lang = langOf(page);
+  if (lang === 'en') return page;
+  const rest = page.slice(page.indexOf('/') + 1);
+  return Object.keys(LOCALIZED).find((en) => LOCALIZED[en][lang] === rest) ?? rest;
+}
 export const isTranslatable = (enPage) => !EXCLUDE.has(enPage);
 // URL path for a page: index.html → '' and destinations/index.html → 'destinations/'.
 export const urlPath = (page) => page.replace(/(^|\/)index\.html$/, '$1');
@@ -165,7 +176,7 @@ function makeUrlRewriter(enPage, lang) {
   const fromDir = path.posix.dirname(`/${lang}/${enPage}`);
   const toLang = (p) => { // p: site path without leading slash, may end in /
     const file = p === '' || p.endsWith('/') ? `${p}index.html` : p;
-    return fs.existsSync(path.join(ROOT, file)) && file.endsWith('.html') && isTranslatable(file) ? `${lang}/${p}` : p;
+    return fs.existsSync(path.join(ROOT, file)) && file.endsWith('.html') && isTranslatable(file) ? pathIn(lang, p) : p;
   };
   return (value) => {
     if (!value || /^(#|mailto:|tel:|data:|javascript:|\/\/)/i.test(value)) return value;

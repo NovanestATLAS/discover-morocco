@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import fs from 'node:fs';
-import { CONFIG, SITE, LANGS, TRANSLATED, LANG_PAGES } from './site.js';
+import { CONFIG, SITE, LANGS, TRANSLATED, LANG_PAGES, langPath } from './site.js';
 
 // Language versions: hreflang links, the language menu, and the scripts' text and number formats
 // in French (search, budget estimator, trip planner, analytics banner).
@@ -14,8 +14,8 @@ test.describe('hreflang', () => {
   test('every translated page lists all its language versions, and each version lists the same set', ({ isMobile }) => {
     test.skip(isMobile, 'static check, run once');
     for (const p of TRANSLATED) {
-      const expected = { en: SITE + p, ...Object.fromEntries(LANGS.map((l) => [l, `${SITE}${l}/${p}`])), 'x-default': SITE + p };
-      for (const version of [p, ...LANGS.map((l) => `${l}/${p}`)]) {
+      const expected = { en: SITE + p, ...Object.fromEntries(LANGS.map((l) => [l, SITE + langPath(l, p)])), 'x-default': SITE + p };
+      for (const version of [p, ...LANGS.map((l) => langPath(l, p))]) {
         const html = fs.readFileSync(fileOf(version), 'utf8');
         expect(alternates(html), version).toEqual(expected);
       }
