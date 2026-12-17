@@ -270,3 +270,15 @@
 
 <<< AI-generated illustration of tanjia being poured from its clay urn onto a plate, with bread, mint tea and olives
 >>> Ilustración generada con IA: tanjia vertida desde su jarra de barro en un plato, con pan, té de menta y aceitunas
+
+<<< Photo: <a href="gallery.html#vegetable-tagine">Marco, Adobe Stock</a>
+>>> Foto: <a href="gallery.html#vegetable-tagine">Marco, Adobe Stock</a>
+
+<<< Photo: <a href="gallery.html#pastilla">fazeful, Adobe Stock</a>
+>>> Foto: <a href="gallery.html#pastilla">fazeful, Adobe Stock</a>
+
+<<< A vegetable tagine in its earthenware dish, topped with a green chilli
+>>> Un tajín de verduras en su fuente de barro, coronado con un chile verde
+
+<<< A pastilla on a copper tray, cut open and decorated with almonds
+>>> Una pastela sobre una bandeja de cobre, cortada y decorada con almendras

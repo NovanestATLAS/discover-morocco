@@ -429,3 +429,6 @@
 
 <<< The courtyard and pool of the Ben Youssef Madrasa
 >>> El patio y el estanque de la madrasa Ben Youssef
+
+<<< Marrakech · Photo: <a href="../gallery.html#jemaa-el-fna-sunset">Serenity H, Adobe Stock</a>
+>>> Marrakech · Foto: <a href="../gallery.html#jemaa-el-fna-sunset">Serenity H, Adobe Stock</a>

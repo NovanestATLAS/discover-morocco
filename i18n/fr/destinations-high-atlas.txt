@@ -129,3 +129,9 @@
 
 <<< Photo: <a href="../gallery.html#ouzoud-falls">Jakub Hałun, CC BY 4.0</a>
 >>> Photo&nbsp;: <a href="../gallery.html#ouzoud-falls">Jakub Hałun, CC BY 4.0</a>
+
+<<< High Atlas · Photo: <a href="../gallery.html#high-atlas-village-toubkal">Cheryl Ramalho, Adobe Stock</a>
+>>> Haut Atlas · Photo&nbsp;: <a href="../gallery.html#high-atlas-village-toubkal">Cheryl Ramalho, Adobe Stock</a>
+
+<<< A Berber village on a High Atlas hillside below snow-capped Jbel Toubkal
+>>> Un village berbère à flanc de colline dans le Haut Atlas, sous le Jbel Toubkal enneigé

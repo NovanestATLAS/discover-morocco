@@ -336,3 +336,12 @@
 <<< Suggested stay: a day trip to one or two nights.
 >>> Durée conseillée&nbsp;: une excursion à la journée à une ou deux nuits.
 
+
+<<< Jemaa el-Fna square at sunset, with the Koutoubia minaret behind it
+>>> La place Jemaa el-Fna au coucher du soleil, avec le minaret de la Koutoubia en arrière-plan
+
+<<< The walls and Bab Oudaia gate of the Kasbah of the Udayas in Rabat, lined with palm trees
+>>> Les remparts et la porte Bab Oudaïa de la kasbah des Oudayas à Rabat, bordés de palmiers
+
+<<< White houses of the old city of Tangier above the sea and the port
+>>> Les maisons blanches de la vieille ville de Tanger au-dessus de la mer et du port

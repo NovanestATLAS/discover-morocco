@@ -239,3 +239,9 @@
 
 <<< Photo: <a href="../gallery.html#agadir-oufella-sunset">Ideophagous, CC0</a>
 >>> Photo&nbsp;: <a href="../gallery.html#agadir-oufella-sunset">Ideophagous, CC0</a>
+
+<<< Agadir · Photo: <a href="../gallery.html#agadir-bay-sunset">Julia Lavrinenko, Adobe Stock</a>
+>>> Agadir · Photo&nbsp;: <a href="../gallery.html#agadir-bay-sunset">Julia Lavrinenko, Adobe Stock</a>
+
+<<< Agadir bay, beach and marina at sunset, seen from the kasbah hill
+>>> La baie, la plage et la marina d’Agadir au coucher du soleil, vues depuis la colline de la kasbah

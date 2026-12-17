@@ -400,3 +400,6 @@
 
 <<< The courtyard and pool of the Ben Youssef Madrasa
 >>> La cour et le bassin de la médersa Ben Youssef
+
+<<< Marrakech · Photo: <a href="../gallery.html#jemaa-el-fna-sunset">Serenity H, Adobe Stock</a>
+>>> Marrakech · Photo&nbsp;: <a href="../gallery.html#jemaa-el-fna-sunset">Serenity H, Adobe Stock</a>

@@ -270,3 +270,15 @@
 
 <<< AI-generated illustration of tanjia being poured from its clay urn onto a plate, with bread, mint tea and olives
 >>> Illustration générée par IA&nbsp;: une tanjia versée de sa jarre en terre dans une assiette, avec du pain, du thé à la menthe et des olives
+
+<<< Photo: <a href="gallery.html#vegetable-tagine">Marco, Adobe Stock</a>
+>>> Photo&nbsp;: <a href="gallery.html#vegetable-tagine">Marco, Adobe Stock</a>
+
+<<< Photo: <a href="gallery.html#pastilla">fazeful, Adobe Stock</a>
+>>> Photo&nbsp;: <a href="gallery.html#pastilla">fazeful, Adobe Stock</a>
+
+<<< A vegetable tagine in its earthenware dish, topped with a green chilli
+>>> Un tajine de légumes dans son plat en terre cuite, coiffé d’un piment vert
+
+<<< A pastilla on a copper tray, cut open and decorated with almonds
+>>> Une pastilla sur un plateau en cuivre, entamée et décorée d’amandes

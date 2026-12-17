@@ -162,3 +162,9 @@
 
 <<< The courtyard and minaret of the Bou Inania Madrasa in Fes
 >>> El patio y el alminar de la madrasa Bou Inania en Fez
+
+<<< Fes · Photo: <a href="../gallery.html#chouara-tannery-fes">Hanane, Adobe Stock</a>
+>>> Fez · Foto: <a href="../gallery.html#chouara-tannery-fes">Hanane, Adobe Stock</a>
+
+<<< The dye pits of the Chouara tannery among the rooftops of the Fes medina
+>>> Las tinas de tinte de la curtiduría Chouara entre los tejados de la medina de Fez

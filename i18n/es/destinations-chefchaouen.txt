@@ -141,3 +141,9 @@
 
 <<< The Ras el Ma stream rushing past a stone building with blue windows
 >>> El arroyo de Ras el Ma corre junto a un edificio de piedra con ventanas azules
+
+<<< Chefchaouen · Photo: <a href="../gallery.html#chefchaouen-blue-street">dsaprin, Adobe Stock</a>
+>>> Chauen · Foto: <a href="../gallery.html#chefchaouen-blue-street">dsaprin, Adobe Stock</a>
+
+<<< A blue-painted lane in the Chefchaouen medina, lined with potted plants
+>>> Un callejón pintado de azul en la medina de Chauen, con plantas en macetas

@@ -213,3 +213,6 @@
 
 <<< The white Mausoleum of Mohammed V with its green-tiled roof, Rabat
 >>> Le mausolée blanc de Mohammed V et son toit de tuiles vertes, à Rabat
+
+<<< Rabat · Photo: <a href="../gallery.html#kasbah-udayas-rabat">mitzo_bs, Adobe Stock</a>
+>>> Rabat · Photo&nbsp;: <a href="../gallery.html#kasbah-udayas-rabat">mitzo_bs, Adobe Stock</a>

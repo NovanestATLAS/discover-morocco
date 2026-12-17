@@ -206,3 +206,6 @@
 
 <<< The Grand Socco square in Tangier at night, with palm trees and street lamps
 >>> La plaza del Gran Zoco de Tánger de noche, con palmeras y farolas
+
+<<< Tangier · Photo: <a href="../gallery.html#tangier-old-city-sea">Morocco lens, Adobe Stock</a>
+>>> Tánger · Foto: <a href="../gallery.html#tangier-old-city-sea">Morocco lens, Adobe Stock</a>
