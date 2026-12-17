@@ -26,7 +26,7 @@ Independent travel discovery and trip-planning website for visitors to Morocco, 
 | `i18n/fr/*.txt`, `i18n/es/*.txt` | French and Spanish translations, one catalogue per page (`_layout.txt` for the header and footer) |
 | `404.html` | Not-found page (uses `<base href>` so links work at any depth) |
 | `assets/css/site.css` | The single shared stylesheet |
-| `assets/js/` | `site.js` (menu, language menu, analytics loader), `analytics.js` (Google Analytics 4), `budget.js` (shared budget ranges), `estimator.js`, `planner.js`, `routes.js`, `search.js`, `i18n.js` (the scripts' interface text in each language) |
+| `assets/js/` | `site.js` (menu, language menu, analytics loader), `analytics.js` (Google Analytics 4), `feedback.js` ("Was this page helpful?" at the end of guides, sent as the GA4 event `page_feedback`), `budget.js` (shared budget ranges), `estimator.js`, `planner.js`, `routes.js`, `search.js`, `i18n.js` (the scripts' interface text in each language) |
 | `assets/photos/` | Self-hosted photos (WebP, 480/960/1600/1920 px wide) and `og/` social-sharing images (1200×630 JPEG) |
 | `assets/fonts/` | Self-hosted DM Sans and Playfair Display (SIL OFL 1.1 licences included) |
 | `partials/` | Shared `<head>` tags, header and footer — **edit these, not the copies in pages** |

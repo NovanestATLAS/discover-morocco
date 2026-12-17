@@ -9,8 +9,8 @@
 <<< Discover Morocco is a static information website. It has no accounts, no contact forms and no advertising trackers. It uses Google Analytics to count visits.
 >>> Discover Morocco est un site d'information statique. Il n'a ni comptes, ni formulaires de contact, ni traceurs publicitaires. Il utilise Google Analytics pour compter les visites.
 
-<<< <strong>Last updated:</strong> 12 December 2026
->>> <strong>Dernière mise à jour&nbsp;:</strong> 12 décembre 2026
+<<< <strong>Last updated:</strong> 17 December 2026
+>>> <strong>Dernière mise à jour&nbsp;:</strong> 17 décembre 2026
 
 <<< What we collect
 >>> Ce que nous collectons
@@ -105,3 +105,5 @@
 <<< How Discover Morocco handles data: Google Analytics visit counts, a cookie choice for visitors in Europe, no ad trackers, and what your browser stores.
 >>> Comment Discover Morocco traite les données : mesure d'audience Google Analytics, choix des cookies en Europe, aucun traceur publicitaire.
 
+<<< <strong>Page feedback:</strong> if you answer <em>Was this page helpful?</em> at the end of a guide, your yes or no is sent to Google Analytics with the page address, only if Google Analytics is allowed to load, and the answer is saved in your browser&#x27;s local storage under the name <code>dm-feedback</code> so the question is not shown again on that page. It contains no personal data.
+>>> <strong>Avis sur la page&nbsp;:</strong> si vous répondez à <em>Cette page vous a-t-elle été utile&nbsp;?</em> à la fin d'un guide, votre oui ou non est envoyé à Google Analytics avec l'adresse de la page, uniquement si Google Analytics est autorisé à se charger, et la réponse est enregistrée dans le stockage local de votre navigateur sous le nom <code>dm-feedback</code> pour que la question ne s'affiche plus sur cette page. Elle ne contient aucune donnée personnelle.

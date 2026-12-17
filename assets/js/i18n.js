@@ -13,6 +13,13 @@ const STRINGS = {
     'Car hire and mobile data': 'Location de voiture et données mobiles',
     'Affiliate link': 'Lien affilié',
     'Affiliate links: if you book through them, Discover Morocco may earn a commission, at no extra cost to you.': 'Liens affiliés\u00a0: si vous réservez par leur intermédiaire, Discover Morocco peut percevoir une commission, sans frais supplémentaires pour vous.',
+    // Page feedback (feedback.js)
+    'Page feedback': 'Votre avis sur cette page',
+    'Was this page helpful?': 'Cette page vous a-t-elle été utile\u00a0?',
+    Yes: 'Oui',
+    No: 'Non',
+    'Thank you, that helps us.': 'Merci, cela nous aide.',
+    'Thank you. To tell us what was missing or out of date, write to ': 'Merci. Pour nous signaler ce qui manquait ou n\'est plus à jour, écrivez à ',
     // Analytics consent banner
     'Cookie choice': 'Choix des cookies',
     'May we use Google Analytics cookies to count visits and see which pages help travellers? Nothing is loaded unless you accept. ':
@@ -183,6 +190,13 @@ const STRINGS = {
     'Car hire and mobile data': 'Alquiler de coches y datos móviles',
     'Affiliate link': 'Enlace de afiliado',
     'Affiliate links: if you book through them, Discover Morocco may earn a commission, at no extra cost to you.': 'Enlaces de afiliado: si reservas a través de ellos, Discover Morocco puede recibir una comisión, sin coste adicional para ti.',
+    // Page feedback (feedback.js)
+    'Page feedback': 'Tu opinión sobre esta página',
+    'Was this page helpful?': '¿Te ha resultado útil esta página?',
+    Yes: 'Sí',
+    No: 'No',
+    'Thank you, that helps us.': 'Gracias, nos ayuda mucho.',
+    'Thank you. To tell us what was missing or out of date, write to ': 'Gracias. Para contarnos qué faltaba o qué está desactualizado, escribe a ',
     // Analytics consent banner
     'Cookie choice': 'Elección de cookies',
     'May we use Google Analytics cookies to count visits and see which pages help travellers? Nothing is loaded unless you accept. ':

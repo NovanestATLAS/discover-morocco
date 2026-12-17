@@ -37,6 +37,7 @@ if (ANALYTICS_ID) {
 // Consent-aware GA4 events (assets/js/track.js) and partner recommendations, loaded without
 // blocking the page; recommendations only where a page has a [data-reco] slot.
 import('./track.js').then((m) => m.initTracking()).catch(() => {});
+import('./feedback.js').then((m) => m.initFeedback()).catch(() => {});
 if (document.querySelector('[data-reco]')) import('./recommendations.js').then((m) => m.initRecommendations()).catch(() => {});
 
 // Language menu (<details class="langs">): close it on a click elsewhere or with Escape.

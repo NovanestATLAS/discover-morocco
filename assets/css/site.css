@@ -643,3 +643,10 @@ footer.site-footer{background:linear-gradient(180deg,var(--green),var(--green-da
 .photo-credit{font-size:12px;padding:2px 8px;background:#1a120c99;border-top-left-radius:6px}
 .photo-credit a{color:inherit}
 .sight-photo figcaption,.dish-photo figcaption,.stop-credits,.exp-photo figcaption{font-size:12px}
+
+/* Page feedback (assets/js/feedback.js) */
+.feedback{margin:40px 0 0;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--paper);display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+.feedback .feedback-q{margin:0;font-weight:600}
+.feedback-actions{display:flex;gap:10px}
+.feedback-actions .btn{padding:10px 20px;min-width:72px}
+@media print{.feedback{display:none}}
