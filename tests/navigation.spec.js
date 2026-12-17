@@ -3,6 +3,8 @@ import { ALL_PAGES, langOf } from './site.js';
 
 test.describe('navigation and links', () => {
   test('every internal link and anchor on every page resolves', async ({ page, request, baseURL }) => {
+    // Loops over every page in all three languages, so it needs more than the default 30 s on CI.
+    test.slow();
     const checked = new Map();
     const problems = [];
     for (const p of ALL_PAGES) {
@@ -23,6 +25,8 @@ test.describe('navigation and links', () => {
   });
 
   test('main navigation is identical on every page and marks the current section', async ({ page }) => {
+    // Loops over every page in all three languages, so it needs more than the default 30 s on CI.
+    test.slow();
     // Travel tips and Getting around sit under Essentials; About is linked from the footer only.
     const expected = { 'destinations/': 'destinations', 'history.html': 'history', 'sahara.html': 'history', 'itineraries.html': 'itineraries', 'planner.html': 'planner', 'essentials.html': 'essentials', 'getting-around.html': 'essentials', 'routes.html': 'essentials', 'in-morocco.html': 'essentials', 'travel-tips.html': 'essentials', 'best-time-to-visit.html': 'essentials', 'marrakech-in-december-christmas.html': 'essentials', 'noel-a-marrakech.html': 'essentials', 'navidad-en-marrakech.html': 'essentials', 'where-to-stay.html': 'essentials', 'travel-with-confidence.html': 'essentials', 'day-trips-from-marrakech.html': 'itineraries', 'moroccan-food.html': 'food', 'gallery.html': 'gallery' };
     const reference = {};

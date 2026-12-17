@@ -6,6 +6,8 @@ test.describe('SEO metadata', () => {
   test.beforeEach(({ isMobile }) => test.skip(isMobile, 'markup checks run once'));
 
   test('each page has unique title/description, a correct canonical and social tags', async ({ page }) => {
+    // Loops over every page in all three languages, so it needs more than the default 30 s on CI.
+    test.slow();
     const titles = new Set(), descriptions = new Set();
     for (const p of ALL_PAGES) {
       await page.goto(p);
