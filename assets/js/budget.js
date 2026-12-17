@@ -4,6 +4,7 @@ import { t, LOCALE } from './i18n.js';
 // IMPORTANT: these per-person, per-day ranges (MAD) were set by the original site and have
 // no documented source. They are illustrative planning assumptions, not quotes or averages.
 // Update them here only with figures you have verified; every tool on the site reads this file.
+// budget.html also lists them as static rows: update those (and the FR/ES catalogues) too.
 export const STYLES = {
   budget: { label: 'Budget', min: 250, max: 400 },
   mid: { label: 'Mid-range', min: 500, max: 850 },

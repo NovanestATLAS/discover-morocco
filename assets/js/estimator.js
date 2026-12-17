@@ -37,9 +37,10 @@ if (form) {
   form.addEventListener('change', render);
 }
 
-// Budget calculator page: list the planning ranges from the single source in budget.js.
+// Budget calculator page: budget.html lists the ranges as static rows (kept in step with budget.js by
+// scripts/test/budget-ranges.test.mjs); fill them from budget.js only if the rows are missing.
 const ranges = document.getElementById('style-ranges');
-if (ranges) {
+if (ranges && !ranges.children.length) {
   for (const s of Object.values(STYLES)) {
     const tr = document.createElement('tr');
     const th = document.createElement('th');
