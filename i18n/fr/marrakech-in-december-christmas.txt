@@ -296,3 +296,9 @@
 
 <<< The stony plain of the Agafay desert near Marrakech under a clear blue sky
 >>> La plaine caillouteuse du désert d’Agafay, près de Marrakech, sous un ciel bleu dégagé
+
+<<< Camels and a nomad tent on the Agafay desert, with the snowy High Atlas behind
+>>> Des dromadaires et une tente nomade dans le désert d’Agafay, avec le Haut Atlas enneigé en arrière-plan
+
+<<< A desert camp in Agafay, with the Atlas behind
+>>> Un campement dans le désert d’Agafay, avec l’Atlas en arrière-plan
