@@ -144,3 +144,18 @@
 
 <<< An earthen film-set street at Atlas Studios, Ouarzazate
 >>> Una calle de decorado de cine de tierra en los Atlas Studios, Uarzazat
+
+<<< Filmed here
+>>> Rodado aquí
+
+<<< Ouarzazate has been a film town for decades, and the desert, kasbahs and studios around it appear in many international productions.
+>>> Uarzazat es una ciudad de cine desde hace décadas: el desierto, las kasbas y los estudios de los alrededores aparecen en muchas producciones internacionales.
+
+<<< <strong>Aït Benhaddou:</strong> the ksar is a location in <em>Lawrence of Arabia</em> (1962), <em>The Man Who Would Be King</em> (1975), <em>The Living Daylights</em> (1987), <em>The Mummy</em> (1999), <em>Gladiator</em> (2000) and <em>Kingdom of Heaven</em> (2005), and in parts of <em>Game of Thrones</em>.
+>>> <strong>Aït Ben Haddou:</strong> el ksar es escenario de <em>Lawrence de Arabia</em> (1962), <em>El hombre que pudo reinar</em> (1975), <em>Alta tensión</em> (1987), <em>La momia</em> (1999), <em>Gladiator</em> (2000) y <em>El reino de los cielos</em> (2005), y de parte de <em>Juego de tronos</em>.
+
+<<< <strong>Atlas Studios:</strong> founded in 1983, 5&nbsp;km west of the city, it is among the largest film studios in the world by land area. A second studio, CLA Studios, opened in 2004.
+>>> <strong>Atlas Studios:</strong> fundados en 1983 a 5&nbsp;km al oeste de la ciudad, están entre los mayores estudios de cine del mundo por superficie. Un segundo estudio, CLA Studios, abrió en 2004.
+
+<<< <strong>Sources:</strong> Wikipedia articles on Aït Benhaddou, Ouarzazate and Atlas Studios (checked December 2026).
+>>> <strong>Fuentes:</strong> artículos de Wikipedia sobre Aït Ben Haddou, Uarzazat y Atlas Studios (consultados en diciembre de 2026).

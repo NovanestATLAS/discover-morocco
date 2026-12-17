@@ -108,3 +108,18 @@
 
 <<< The Milky Way over a lit tent at a desert camp
 >>> La Voie lactée au-dessus d'une tente éclairée dans un campement du désert
+
+<<< Filmed here
+>>> Ils ont tourné ici
+
+<<< The desert of the Tafilalt, on the road to Merzouga, is a favourite with film crews.
+>>> Le désert du Tafilalet, sur la route de Merzouga, est très apprécié des équipes de tournage.
+
+<<< <strong>Gara Medouar:</strong> this horseshoe-shaped rock, 12&nbsp;km west of the ruins of Sijilmasa, was the secret base of SPECTRE in the James Bond film <em>Spectre</em> (2015). It also appears in <em>The Mummy</em> (1999) and <em>Prince of Persia: The Sands of Time</em> (2010).
+>>> <strong>Gara Medouar&nbsp;:</strong> ce rocher en fer à cheval, à 12&nbsp;km à l’ouest des ruines de Sijilmassa, était la base secrète du SPECTRE dans le James Bond <em>007 Spectre</em> (2015). On le voit aussi dans <em>La Momie</em> (1999) et <em>Prince of Persia&nbsp;: Les Sables du temps</em> (2010).
+
+<<< <strong>Erfoud:</strong> <em>Spectre</em> was also filmed in the town.
+>>> <strong>Erfoud&nbsp;:</strong> <em>007 Spectre</em> a aussi été tourné dans la ville.
+
+<<< <strong>Sources:</strong> Wikipedia articles on Gara Medouar and Spectre (checked December 2026).
+>>> <strong>Sources&nbsp;:</strong> articles de Wikipédia sur Gara Medouar et 007 Spectre (consultés en décembre 2026).

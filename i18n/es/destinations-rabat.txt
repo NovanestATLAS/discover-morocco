@@ -216,3 +216,18 @@
 
 <<< Rabat · Photo: <a href="../gallery.html#kasbah-udayas-rabat">mitzo_bs, Adobe Stock</a>
 >>> Rabat · Foto: <a href="../gallery.html#kasbah-udayas-rabat">mitzo_bs, Adobe Stock</a>
+
+<<< Filmed here
+>>> Rodado aquí
+
+<<< The capital and its twin city of Salé have doubled for other cities on screen.
+>>> En el cine, la capital y su ciudad gemela, Salé, han hecho de otras ciudades.
+
+<<< <strong>Black Hawk Down</strong> (2001): most of the film was shot in Rabat and Salé.
+>>> <strong>Black Hawk derribado</strong> (2001): la mayor parte de la película se rodó en Rabat y Salé.
+
+<<< <strong>Mission: Impossible – Rogue Nation</strong> (2015): Tom Cruise filmed scenes in Rabat in 2014.
+>>> <strong>Misión: Imposible – Nación Secreta</strong> (2015): Tom Cruise rodó escenas en Rabat en 2014.
+
+<<< <strong>Sources:</strong> Wikipedia articles on Black Hawk Down and Mission: Impossible – Rogue Nation (checked December 2026).
+>>> <strong>Fuentes:</strong> artículos de Wikipedia sobre Black Hawk derribado y Misión: Imposible – Nación Secreta (consultados en diciembre de 2026).

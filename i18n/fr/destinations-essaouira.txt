@@ -123,3 +123,21 @@
 
 <<< A quiet arched alley with blue shutters in the medina of Essaouira
 >>> Une ruelle calme sous des arcades, aux volets bleus, dans la médina d'Essaouira
+
+<<< Filmed here
+>>> Ils ont tourné ici
+
+<<< The ramparts and beach of Essaouira have stood in for faraway places on screen.
+>>> Au cinéma, les remparts et la plage d’Essaouira ont incarné des lieux lointains.
+
+<<< <strong>Orson Welles:</strong> he stayed at the Hôtel des Îles while filming his <em>Othello</em> in the town.
+>>> <strong>Orson Welles&nbsp;:</strong> il a séjourné à l’Hôtel des Îles pendant le tournage de son <em>Othello</em> dans la ville.
+
+<<< <strong>Game of Thrones:</strong> the Skala, the fortified harbour, became the city of Astapor in season three.
+>>> <strong>Game of Thrones&nbsp;:</strong> la Skala, le port fortifié, est devenue la cité d’Astapor dans la saison trois.
+
+<<< <strong>The Odyssey</strong> (2026): Christopher Nolan used the beach for the scene where the Trojan Horse is found.
+>>> <strong>L’Odyssée</strong> (2026)&nbsp;: Christopher Nolan a tourné sur la plage la scène de la découverte du cheval de Troie.
+
+<<< <strong>Sources:</strong> Wikipedia article on Essaouira (checked December 2026).
+>>> <strong>Sources&nbsp;:</strong> article de Wikipédia sur Essaouira (consulté en décembre 2026).
