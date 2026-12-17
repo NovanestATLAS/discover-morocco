@@ -171,3 +171,9 @@
 
 <<< Sample prices in Morocco (scrolls sideways on small screens)
 >>> Exemples de prix au Maroc (défilement horizontal sur petit écran)
+
+<<< Morocco budget calculator: daily costs | Discover Morocco
+>>> Budget Maroc&nbsp;: calculateur et prix | Discover Morocco
+
+<<< How much does a trip to Morocco cost? Daily ranges per person in dirhams, sample train, coach and museum prices, cash tips and a free budget calculator.
+>>> Combien coûte un voyage au Maroc&nbsp;? Fourchettes par jour en dirhams, exemples de prix (train, autocar, musées), conseils espèces et calculateur gratuit.

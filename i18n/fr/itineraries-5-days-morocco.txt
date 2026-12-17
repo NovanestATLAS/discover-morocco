@@ -38,7 +38,7 @@
 >>> Oui, si le désert est l’objectif. Zagora demande deux jours depuis Marrakech, et Merzouga, avec les hautes dunes de l’erg Chebbi, au moins trois. Notre guide <a href="../sahara-desert-guide.html">Merzouga ou Zagora</a> compare les deux.
 
 <<< Four 5-day Morocco itineraries with routes and costs: the High Atlas villages, Ouarzazate and Aït Benhaddou, Dakhla, or Fes and the winter snow at Ifrane.
->>> Quatre itinéraires de 5 jours au Maroc, avec trajets et budget&nbsp;: les villages du Haut Atlas, Ouarzazate et Aït Benhaddou, Dakhla, ou Fès et la neige d’hiver à Ifrane.
+>>> Quatre itinéraires de 5 jours au Maroc avec budget&nbsp;: villages du Haut Atlas, Ouarzazate et Aït Benhaddou, Dakhla, ou Fès et la neige d’Ifrane.
 
 <<< 5 days in Morocco itinerary: four routes and costs
 >>> Maroc en 5 jours&nbsp;: quatre itinéraires et budget
@@ -48,3 +48,6 @@
 
 <<< Yes, if the desert is the focus. A trip to Zagora takes two days from Marrakech, and Merzouga, with the high dunes of Erg Chebbi, needs at least three. Our guide Merzouga or Zagora compares the two.
 >>> Oui, si le désert est l’objectif. Zagora demande deux jours depuis Marrakech, et Merzouga, avec les hautes dunes de l’erg Chebbi, au moins trois. Notre guide Merzouga ou Zagora compare les deux.
+
+<<< 5 days in Morocco: 4 routes and costs | Discover Morocco
+>>> Maroc en 5 jours&nbsp;: itinéraires et budget | Discover Morocco

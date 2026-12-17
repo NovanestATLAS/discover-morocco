@@ -83,7 +83,7 @@
 >>> Sí. Desde Fez, muchos tours de tres días van a Merzouga y terminan en Marrakech, así que puedes acabar el viaje en el sur en lugar del norte. Nuestra guía <a href="../sahara-desert-guide.html">Merzouga o Zagora</a> muestra la ruta día a día.
 
 <<< A 10-day Morocco itinerary by train through Rabat, Meknes, Fes, Chefchaouen and Tangier, night by night, with costs, train fares and how to add the Sahara.
->>> Un itinerario de 10 días por Marruecos en tren por Rabat, Mequinez, Fez, Chefchaouen y Tánger, noche a noche, con presupuesto, precios del tren y cómo añadir el Sáhara.
+>>> Un itinerario de 10 días por Marruecos en tren por Rabat, Mequinez, Fez, Chefchaouen y Tánger, con presupuesto, precios del tren y cómo añadir el Sáhara.
 
 <<< 10 days in Morocco itinerary: imperial cities
 >>> 10 días en Marruecos: ruta por las ciudades imperiales
@@ -93,3 +93,6 @@
 
 <<< Yes. From Fes, many three-day desert tours go to Merzouga and end in Marrakech, so you can finish the trip in the south instead of the north. Our guide Merzouga or Zagora shows the route day by day.
 >>> Sí. Desde Fez, muchos tours de tres días van a Merzouga y terminan en Marrakech, así que puedes acabar el viaje en el sur en lugar del norte. Nuestra guía Merzouga o Zagora muestra la ruta día a día.
+
+<<< 10 days in Morocco: imperial cities route | Discover Morocco
+>>> 10 días en Marruecos: ciudades imperiales | Discover Morocco

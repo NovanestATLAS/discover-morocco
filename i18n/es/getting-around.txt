@@ -600,3 +600,9 @@
 
 <<< Sample train and coach fares and journey times (scrolls sideways on small screens)
 >>> Ejemplos de precios y tiempos en tren y autocar (se desplaza en horizontal en pantallas pequeñas)
+
+<<< Morocco train vs bus: ONCF and CTM | Discover Morocco
+>>> Tren o autobús en Marruecos: ONCF y CTM | Discover Morocco
+
+<<< Morocco train vs bus: when to take ONCF and Al Boraq trains or CTM and Supratours coaches, sample fares and times, metered taxis, driving, eSIM and cash.
+>>> Tren o autobús en Marruecos: trenes ONCF y Al Boraq o autocares CTM y Supratours, precios y tiempos de ejemplo, taxis con taxímetro, coche, eSIM, efectivo.

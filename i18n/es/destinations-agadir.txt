@@ -377,3 +377,9 @@
 
 <<< Agadir winter weather (scrolls sideways on small screens)
 >>> El tiempo en invierno en Agadir (se desplaza en horizontal en pantallas pequeñas)
+
+<<< Agadir and Taghazout: winter sun and surf | Discover Morocco
+>>> Agadir y Taghazout: invierno, sol y surf | Discover Morocco
+
+<<< Agadir or Taghazout for winter sun? December to February weather, the best beaches, beginner surf spots, the Kasbah of Agadir Oufella and how to get there.
+>>> ¿Agadir o Taghazout para el sol de invierno? El tiempo de diciembre a febrero, las mejores playas, surf para principiantes y la alcazaba de Agadir Oufella.
