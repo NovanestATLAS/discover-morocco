@@ -152,3 +152,16 @@
 
 
 
+# Sight photos
+
+<<< Photo: <a href="../gallery.html#oukaimeden-ski">hibatallah Badreddine, CC BY-SA 3.0</a>
+>>> Photo&nbsp;: <a href="../gallery.html#oukaimeden-ski">hibatallah Badreddine, CC BY-SA 3.0</a>
+
+<<< Photo: <a href="../gallery.html#michlifen-ski">Mounir Neddi, CC0</a>
+>>> Photo&nbsp;: <a href="../gallery.html#michlifen-ski">Mounir Neddi, CC0</a>
+
+<<< Photo: <a href="../gallery.html#ifrane-snowfall">Mounir Neddi, CC0</a>
+>>> Photo&nbsp;: <a href="../gallery.html#ifrane-snowfall">Mounir Neddi, CC0</a>
+
+<<< Photo: <a href="../gallery.html#ifrane-snow">jbdodane, CC BY 2.0</a>
+>>> Photo&nbsp;: <a href="../gallery.html#ifrane-snow">jbdodane, CC BY 2.0</a>

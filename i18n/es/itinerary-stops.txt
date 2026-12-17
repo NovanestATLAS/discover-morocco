@@ -287,3 +287,47 @@
 
 <<< <a href="../destinations/al-hoceima.html#sight-park">Al Hoceima National Park</a>: A day, on the way to Cala Iris.
 >>> <a href="../destinations/al-hoceima.html#sight-park">El parque nacional de Alhucemas</a>: un día, de camino a Cala Iris.
+
+# Photo credits for the sights at each stop
+
+<<< Photos: <a href="../gallery.html#rabat-kasbah-oudayas">kabaretka, Pixabay</a> · <a href="../gallery.html#hassan-tower-rabat">Larsonb, Pixabay</a> · <a href="../gallery.html#chellah-rabat">DianneKet78, Pixabay</a>
+>>> Fotos: <a href="../gallery.html#rabat-kasbah-oudayas">kabaretka, Pixabay</a> · <a href="../gallery.html#hassan-tower-rabat">Larsonb, Pixabay</a> · <a href="../gallery.html#chellah-rabat">DianneKet78, Pixabay</a>
+
+<<< Photos: <a href="../gallery.html#fes-medina-panorama">Petar Milošević, CC BY-SA 4.0</a> · <a href="../gallery.html#fes-tannery">Monlaw, Pixabay</a>
+>>> Fotos: <a href="../gallery.html#fes-medina-panorama">Petar Milošević, CC BY-SA 4.0</a> · <a href="../gallery.html#fes-tannery">Monlaw, Pixabay</a>
+
+<<< Photo: <a href="../gallery.html#volubilis-roman-ruins">ceetje, Pixabay</a>
+>>> Foto: <a href="../gallery.html#volubilis-roman-ruins">ceetje, Pixabay</a>
+
+<<< Photos: <a href="../gallery.html#chefchaouen-blue-alley">YakupIpek, Pixabay</a> · <a href="../gallery.html#chefchaouen-great-mosque-minaret">YakupIpek, Pixabay</a> · <a href="../gallery.html#spanish-mosque-chefchaouen">Badr Rachadi, CC BY-SA 4.0</a> · <a href="../gallery.html#chefchaouen-dusk">YakupIpek, Pixabay</a>
+>>> Fotos: <a href="../gallery.html#chefchaouen-blue-alley">YakupIpek, Pixabay</a> · <a href="../gallery.html#chefchaouen-great-mosque-minaret">YakupIpek, Pixabay</a> · <a href="../gallery.html#spanish-mosque-chefchaouen">Badr Rachadi, CC BY-SA 4.0</a> · <a href="../gallery.html#chefchaouen-dusk">YakupIpek, Pixabay</a>
+
+<<< Photos: <a href="../gallery.html#cap-spartel">Diego Delso, CC BY-SA 4.0</a> · <a href="../gallery.html#hercules-caves-tangier">chrisbeez, Pixabay</a>
+>>> Fotos: <a href="../gallery.html#cap-spartel">Diego Delso, CC BY-SA 4.0</a> · <a href="../gallery.html#hercules-caves-tangier">chrisbeez, Pixabay</a>
+
+<<< Photos: <a href="../gallery.html#jemaa-el-fnaa-dusk">A_Different_Perspective, Pixabay</a> · <a href="../gallery.html#koutoubia-minaret">franky1st, Pixabay</a> · <a href="../gallery.html#marrakech-souk-lanterns">DEZALB, Pixabay</a> · <a href="../gallery.html#bahia-palace-courtyard">Val Traveler, CC BY-SA 4.0</a> · <a href="../gallery.html#el-badi-palace">DEZALB, Pixabay</a> · <a href="../gallery.html#saadian-tombs-marrakech">Luc Viatour, CC BY-SA 3.0</a> · <a href="../gallery.html#ben-youssef-madrasa-courtyard">kkortmulder, Pixabay</a> · <a href="../gallery.html#majorelle-garden-fountain">A_Different_Perspective, Pixabay</a>
+>>> Fotos: <a href="../gallery.html#jemaa-el-fnaa-dusk">A_Different_Perspective, Pixabay</a> · <a href="../gallery.html#koutoubia-minaret">franky1st, Pixabay</a> · <a href="../gallery.html#marrakech-souk-lanterns">DEZALB, Pixabay</a> · <a href="../gallery.html#bahia-palace-courtyard">Val Traveler, CC BY-SA 4.0</a> · <a href="../gallery.html#el-badi-palace">DEZALB, Pixabay</a> · <a href="../gallery.html#saadian-tombs-marrakech">Luc Viatour, CC BY-SA 3.0</a> · <a href="../gallery.html#ben-youssef-madrasa-courtyard">kkortmulder, Pixabay</a> · <a href="../gallery.html#majorelle-garden-fountain">A_Different_Perspective, Pixabay</a>
+
+<<< Photos: <a href="../gallery.html#ait-benhaddou">sosinda, Pixabay</a> · <a href="../gallery.html#taourirt-kasbah-ouarzazate">Petar Milošević, CC BY-SA 4.0</a> · <a href="../gallery.html#kasbah-amridil-skoura">pasja1000, Pixabay</a> · <a href="../gallery.html#tizi-n-tichka-pass">Ingo Mehling, CC BY-SA 4.0</a> · <a href="../gallery.html#todra-gorge">wislamos, Pixabay</a>
+>>> Fotos: <a href="../gallery.html#ait-benhaddou">sosinda, Pixabay</a> · <a href="../gallery.html#taourirt-kasbah-ouarzazate">Petar Milošević, CC BY-SA 4.0</a> · <a href="../gallery.html#kasbah-amridil-skoura">pasja1000, Pixabay</a> · <a href="../gallery.html#tizi-n-tichka-pass">Ingo Mehling, CC BY-SA 4.0</a> · <a href="../gallery.html#todra-gorge">wislamos, Pixabay</a>
+
+<<< Photos: <a href="../gallery.html#erg-chebbi-dunes">pixelRaw, Pixabay</a> · <a href="../gallery.html#sahara-desert-camp">wbwolfgang, Pixabay</a> · <a href="../gallery.html#sahara-milky-way">Wolfgang_Hasselmann, Pixabay</a>
+>>> Fotos: <a href="../gallery.html#erg-chebbi-dunes">pixelRaw, Pixabay</a> · <a href="../gallery.html#sahara-desert-camp">wbwolfgang, Pixabay</a> · <a href="../gallery.html#sahara-milky-way">Wolfgang_Hasselmann, Pixabay</a>
+
+<<< Photos: <a href="../gallery.html#imlil-high-atlas">Mounir Neddi, CC BY-SA 4.0</a> · <a href="../gallery.html#toubkal-spring-blossom">Toni Wöhrl, CC BY-SA 4.0</a> · <a href="../gallery.html#ouzoud-falls">Jakub Hałun, CC BY 4.0</a>
+>>> Fotos: <a href="../gallery.html#imlil-high-atlas">Mounir Neddi, CC BY-SA 4.0</a> · <a href="../gallery.html#toubkal-spring-blossom">Toni Wöhrl, CC BY-SA 4.0</a> · <a href="../gallery.html#ouzoud-falls">Jakub Hałun, CC BY 4.0</a>
+
+<<< Photos: <a href="../gallery.html#dakhla-beach">Tbo47, CC0</a> · <a href="../gallery.html#dakhla-kitesurf">Lärchenholz, CC BY-SA 4.0</a>
+>>> Fotos: <a href="../gallery.html#dakhla-beach">Tbo47, CC0</a> · <a href="../gallery.html#dakhla-kitesurf">Lärchenholz, CC BY-SA 4.0</a>
+
+<<< Photos: <a href="../gallery.html#oukaimeden-ski">hibatallah Badreddine, CC BY-SA 3.0</a> · <a href="../gallery.html#michlifen-ski">Mounir Neddi, CC0</a> · <a href="../gallery.html#ifrane-snowfall">Mounir Neddi, CC0</a> · <a href="../gallery.html#ifrane-snow">jbdodane, CC BY 2.0</a>
+>>> Fotos: <a href="../gallery.html#oukaimeden-ski">hibatallah Badreddine, CC BY-SA 3.0</a> · <a href="../gallery.html#michlifen-ski">Mounir Neddi, CC0</a> · <a href="../gallery.html#ifrane-snowfall">Mounir Neddi, CC0</a> · <a href="../gallery.html#ifrane-snow">jbdodane, CC BY 2.0</a>
+
+<<< Photos: <a href="../gallery.html#agadir-bay">Mhamediyoussef, Pixabay</a> · <a href="../gallery.html#agadir-oufella-sunset">Ideophagous, CC0</a>
+>>> Fotos: <a href="../gallery.html#agadir-bay">Mhamediyoussef, Pixabay</a> · <a href="../gallery.html#agadir-oufella-sunset">Ideophagous, CC0</a>
+
+<<< Photo: <a href="../gallery.html#essaouira-medina-alley">MiSebastian, Pixabay</a>
+>>> Foto: <a href="../gallery.html#essaouira-medina-alley">MiSebastian, Pixabay</a>
+
+<<< Photos: <a href="../gallery.html#al-hoceima-quemado">Abdel Jalil Bouhaj, CC BY-SA 4.0</a> · <a href="../gallery.html#al-hoceima-tala-youssef">Ay.charki, CC BY-SA 4.0</a> · <a href="../gallery.html#cala-iris">Othmane.elam, CC BY-SA 4.0</a>
+>>> Fotos: <a href="../gallery.html#al-hoceima-quemado">Abdel Jalil Bouhaj, CC BY-SA 4.0</a> · <a href="../gallery.html#al-hoceima-tala-youssef">Ay.charki, CC BY-SA 4.0</a> · <a href="../gallery.html#cala-iris">Othmane.elam, CC BY-SA 4.0</a>

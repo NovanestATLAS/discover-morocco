@@ -164,3 +164,10 @@
 <<< Medina riad or modern district? See <a href="../where-to-stay.html#fes">where to stay in Fes</a>.
 >>> Riad dans la médina ou quartier moderne&nbsp;? Voir <a href="../where-to-stay.html#fes">où dormir à Fès</a>.
 
+# Sight photos
+
+<<< Photo: <a href="../gallery.html#fes-medina-panorama">Petar Milošević, CC BY-SA 4.0</a>
+>>> Photo&nbsp;: <a href="../gallery.html#fes-medina-panorama">Petar Milošević, CC BY-SA 4.0</a>
+
+<<< Photo: <a href="../gallery.html#fes-tannery">Monlaw, Pixabay</a>
+>>> Photo&nbsp;: <a href="../gallery.html#fes-tannery">Monlaw, Pixabay</a>

@@ -231,3 +231,11 @@
 >>> <strong>Visites et activités&nbsp;:</strong> convenez par écrit du prix, de ce qui est inclus et des conditions d'annulation avant de payer. Voir <a href="../travel-with-confidence.html">voyager en confiance</a>.
 <<< <strong>Getting around:</strong> trains, buses, grands taxis and driving are explained in <a href="../getting-around.html">getting around</a>, and the <a href="../routes.html">route finder</a> shows the way between two places.
 >>> <strong>Se déplacer&nbsp;:</strong> trains, cars, grands taxis et voiture sont expliqués dans <a href="../getting-around.html">se déplacer</a>, et le <a href="../routes.html">calculateur d'itinéraire</a> indique le trajet entre deux lieux.
+
+# Sight photos
+
+<<< Photo: <a href="../gallery.html#agadir-bay">Mhamediyoussef, Pixabay</a>
+>>> Photo&nbsp;: <a href="../gallery.html#agadir-bay">Mhamediyoussef, Pixabay</a>
+
+<<< Photo: <a href="../gallery.html#agadir-oufella-sunset">Ideophagous, CC0</a>
+>>> Photo&nbsp;: <a href="../gallery.html#agadir-oufella-sunset">Ideophagous, CC0</a>

@@ -190,3 +190,13 @@
 <<< <strong>Sources:</strong> Wikipedia articles on Tangier (English and French), the Grand Socco, the Petit Socco, the Tangier American Legation, Cape Spartel, the Caves of Hercules, Asilah, Al Boraq and Tanger-Ville station (checked December 2026); UK government travel advice (guides, beaches); National Museums Foundation (museum hours and prices, checked 13 December 2026). Distances in “How to group the sights” are calculated from the coordinates in the Wikipedia articles on the Petit Socco, the American Legation, the Kasbah Palace (which also says it houses the two Kasbah museums), Cape Spartel and the Caves of Hercules (checked 13 December 2026). Last reviewed: December 2026. Opening hours, access and timetables change; confirm them locally.
 >>> <strong>Fuentes:</strong> artículos de Wikipedia sobre Tánger, el Gran Zoco, el Zoco Chico, la Legación Americana de Tánger, el cabo Espartel, las Cuevas de Hércules, Asilah, Al Boraq y la estación de Tanger-Ville (consultados en diciembre de 2026); recomendaciones de viaje del Gobierno británico (guías, playas); Fundación Nacional de Museos (horarios y precios de los museos, comprobados el 13 de diciembre de 2026). Las distancias de «Cómo agrupar las visitas» se calculan a partir de las coordenadas de los artículos de Wikipedia sobre el Zoco Chico, la Legación Americana, el palacio de la Alcazaba (que indica además que alberga los dos museos de la Alcazaba), el cabo Espartel y las cuevas de Hércules (consultados el 13 de diciembre de 2026). Última revisión: diciembre de 2026. Los horarios, los accesos y los calendarios cambian; confírmalos in situ.
 
+# Sight photos
+
+<<< Photo: <a href="../gallery.html#cap-spartel">Diego Delso, CC BY-SA 4.0</a>
+>>> Foto: <a href="../gallery.html#cap-spartel">Diego Delso, CC BY-SA 4.0</a>
+
+<<< Photo: <a href="../gallery.html#hercules-caves-tangier">chrisbeez, Pixabay</a>
+>>> Foto: <a href="../gallery.html#hercules-caves-tangier">chrisbeez, Pixabay</a>
+
+<<< The sea seen through the Africa-shaped opening of the Caves of Hercules near Tangier
+>>> El mar visto a través de la abertura con forma de África de las Cuevas de Hércules, cerca de Tánger

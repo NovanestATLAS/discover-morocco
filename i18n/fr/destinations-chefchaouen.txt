@@ -113,3 +113,25 @@
 
 
 
+# Sight photos
+
+<<< Photo: <a href="../gallery.html#chefchaouen-blue-alley">YakupIpek, Pixabay</a>
+>>> Photo&nbsp;: <a href="../gallery.html#chefchaouen-blue-alley">YakupIpek, Pixabay</a>
+
+<<< Photo: <a href="../gallery.html#chefchaouen-great-mosque-minaret">YakupIpek, Pixabay</a>
+>>> Photo&nbsp;: <a href="../gallery.html#chefchaouen-great-mosque-minaret">YakupIpek, Pixabay</a>
+
+<<< The octagonal minaret of the Grand Mosque on Plaza Uta el-Hammam, Chefchaouen
+>>> Le minaret octogonal de la Grande Mosquée sur la place Outa el-Hammam, à Chefchaouen
+
+<<< Photo: <a href="../gallery.html#spanish-mosque-chefchaouen">Badr Rachadi, CC BY-SA 4.0</a>
+>>> Photo&nbsp;: <a href="../gallery.html#spanish-mosque-chefchaouen">Badr Rachadi, CC BY-SA 4.0</a>
+
+<<< Photo: <a href="../gallery.html#chefchaouen-dusk">YakupIpek, Pixabay</a>
+>>> Photo&nbsp;: <a href="../gallery.html#chefchaouen-dusk">YakupIpek, Pixabay</a>
+
+<<< A narrow blue-washed street with rugs hanging outside a shop in Chefchaouen
+>>> Une ruelle étroite peinte en bleu, avec des tapis suspendus devant une boutique de Chefchaouen
+
+<<< Chefchaouen at dusk, at the foot of the Rif mountains
+>>> Chefchaouen au crépuscule, au pied des montagnes du Rif

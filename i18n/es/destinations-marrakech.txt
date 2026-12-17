@@ -392,3 +392,40 @@
 <<< <strong>Sources:</strong> the Moroccan National Tourist Office’s Marrakesh page (the souks), checked 14 December 2026; official websites of the Jardin Majorelle (prices, hours, tickets, access) and the Musée Yves Saint Laurent Marrakech (hours), checked 13 December 2026; Wikipedia articles on Marrakesh, the medina and souks, Jemaa el-Fnaa, the Koutoubia Mosque, Bahia Palace, El Badi Palace, the Saadian Tombs and the Ben Youssef Madrasa (history, location, reopening dates, visitor figures), checked December 2026. Distances are calculated from the coordinates in those articles. Last reviewed: 13 December 2026. Prices and hours change; check before you go.
 >>> <strong>Fuentes:</strong> la página de Marrakech de la Oficina Nacional Marroquí de Turismo (los zocos), consultada el 14 de diciembre de 2026; webs oficiales del jardín Majorelle (precios, horarios, entradas, accesibilidad) y del Museo Yves Saint Laurent Marrakech (horario), consultadas el 13 de diciembre de 2026; artículos de Wikipedia sobre Marrakech, la medina y los zocos, Jemaa el-Fna, la mezquita Kutubía, el palacio de la Bahía, el palacio El Badi, las tumbas saadíes y la madrasa Ben Youssef (historia, ubicación, fechas de reapertura, cifras de visitantes), consultados en diciembre de 2026. Las distancias se calculan a partir de las coordenadas de esos artículos. Última revisión: 13 de diciembre de 2026. Los precios y horarios cambian: compruébalos antes de ir.
 
+# Sight photos
+
+<<< Photo: <a href="../gallery.html#jemaa-el-fnaa-dusk">A_Different_Perspective, Pixabay</a>
+>>> Foto: <a href="../gallery.html#jemaa-el-fnaa-dusk">A_Different_Perspective, Pixabay</a>
+
+<<< Photo: <a href="../gallery.html#koutoubia-minaret">franky1st, Pixabay</a>
+>>> Foto: <a href="../gallery.html#koutoubia-minaret">franky1st, Pixabay</a>
+
+<<< Photo: <a href="../gallery.html#marrakech-souk-lanterns">DEZALB, Pixabay</a>
+>>> Foto: <a href="../gallery.html#marrakech-souk-lanterns">DEZALB, Pixabay</a>
+
+<<< Photo: <a href="../gallery.html#bahia-palace-courtyard">Val Traveler, CC BY-SA 4.0</a>
+>>> Foto: <a href="../gallery.html#bahia-palace-courtyard">Val Traveler, CC BY-SA 4.0</a>
+
+<<< Photo: <a href="../gallery.html#el-badi-palace">DEZALB, Pixabay</a>
+>>> Foto: <a href="../gallery.html#el-badi-palace">DEZALB, Pixabay</a>
+
+<<< The ruined walls and sunken orange garden of El Badi Palace, Marrakech
+>>> Los muros en ruinas y el jardín de naranjos hundido del Palacio El Badi, Marrakech
+
+<<< Photo: <a href="../gallery.html#saadian-tombs-marrakech">Luc Viatour, CC BY-SA 3.0</a>
+>>> Foto: <a href="../gallery.html#saadian-tombs-marrakech">Luc Viatour, CC BY-SA 3.0</a>
+
+<<< Photo: <a href="../gallery.html#ben-youssef-madrasa-courtyard">kkortmulder, Pixabay</a>
+>>> Foto: <a href="../gallery.html#ben-youssef-madrasa-courtyard">kkortmulder, Pixabay</a>
+
+<<< Photo: <a href="../gallery.html#majorelle-garden-fountain">A_Different_Perspective, Pixabay</a>
+>>> Foto: <a href="../gallery.html#majorelle-garden-fountain">A_Different_Perspective, Pixabay</a>
+
+<<< A cobalt-blue fountain among palms in the Majorelle Garden, Marrakech
+>>> Una fuente azul cobalto entre palmeras en el jardín Majorelle, Marrakech
+
+<<< Jemaa el-Fnaa square at dusk, with the Koutoubia minaret on the horizon
+>>> La plaza Jemaa el-Fna al atardecer, con el minarete de la Kutubía en el horizonte
+
+<<< The courtyard and pool of the Ben Youssef Madrasa
+>>> El patio y el estanque de la madrasa Ben Youssef

@@ -122,3 +122,19 @@
 
 
 
+# Sight photos
+
+<<< Photo: <a href="../gallery.html#ait-benhaddou">sosinda, Pixabay</a>
+>>> Photo&nbsp;: <a href="../gallery.html#ait-benhaddou">sosinda, Pixabay</a>
+
+<<< Photo: <a href="../gallery.html#taourirt-kasbah-ouarzazate">Petar Milošević, CC BY-SA 4.0</a>
+>>> Photo&nbsp;: <a href="../gallery.html#taourirt-kasbah-ouarzazate">Petar Milošević, CC BY-SA 4.0</a>
+
+<<< Photo: <a href="../gallery.html#kasbah-amridil-skoura">pasja1000, Pixabay</a>
+>>> Photo&nbsp;: <a href="../gallery.html#kasbah-amridil-skoura">pasja1000, Pixabay</a>
+
+<<< Photo: <a href="../gallery.html#tizi-n-tichka-pass">Ingo Mehling, CC BY-SA 4.0</a>
+>>> Photo&nbsp;: <a href="../gallery.html#tizi-n-tichka-pass">Ingo Mehling, CC BY-SA 4.0</a>
+
+<<< Photo: <a href="../gallery.html#todra-gorge">wislamos, Pixabay</a>
+>>> Photo&nbsp;: <a href="../gallery.html#todra-gorge">wislamos, Pixabay</a>

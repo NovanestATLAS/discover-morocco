@@ -92,3 +92,19 @@
 
 
 
+# Sight photos
+
+<<< Photo: <a href="../gallery.html#erg-chebbi-dunes">pixelRaw, Pixabay</a>
+>>> Foto: <a href="../gallery.html#erg-chebbi-dunes">pixelRaw, Pixabay</a>
+
+<<< Photo: <a href="../gallery.html#sahara-desert-camp">wbwolfgang, Pixabay</a>
+>>> Foto: <a href="../gallery.html#sahara-desert-camp">wbwolfgang, Pixabay</a>
+
+<<< Photo: <a href="../gallery.html#sahara-milky-way">Wolfgang_Hasselmann, Pixabay</a>
+>>> Foto: <a href="../gallery.html#sahara-milky-way">Wolfgang_Hasselmann, Pixabay</a>
+
+<<< Nomad-style tents of a desert camp among the dunes
+>>> Las jaimas de estilo nómada de un campamento entre las dunas
+
+<<< The Milky Way over a lit tent at a desert camp
+>>> La Vía Láctea sobre una jaima iluminada en un campamento del desierto

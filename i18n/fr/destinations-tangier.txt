@@ -188,3 +188,13 @@
 <<< <strong>Sources:</strong> Wikipedia articles on Tangier (English and French), the Grand Socco, the Petit Socco, the Tangier American Legation, Cape Spartel, the Caves of Hercules, Asilah, Al Boraq and Tanger-Ville station (checked December 2026); UK government travel advice (guides, beaches); National Museums Foundation (museum hours and prices, checked 13 December 2026). Distances in “How to group the sights” are calculated from the coordinates in the Wikipedia articles on the Petit Socco, the American Legation, the Kasbah Palace (which also says it houses the two Kasbah museums), Cape Spartel and the Caves of Hercules (checked 13 December 2026). Last reviewed: December 2026. Opening hours, access and timetables change; confirm them locally.
 >>> <strong>Sources&nbsp;:</strong> articles de Wikipédia sur Tanger, le Grand Socco, le Petit Socco, la Légation américaine de Tanger, le cap Spartel, les grottes d'Hercule, Asilah, Al Boraq et la gare de Tanger-Ville (consultés en décembre 2026)&nbsp;; conseils aux voyageurs du gouvernement britannique (guides, plages)&nbsp;; Fondation nationale des musées (horaires et tarifs des musées, vérifiés le 13&nbsp;décembre 2026). Les distances de «&nbsp;Comment regrouper les visites&nbsp;» sont calculées à partir des coordonnées des articles de Wikipédia sur le Petit Socco, la Légation américaine, le palais de la Kasbah (qui indique aussi qu'il abrite les deux musées de la Kasbah), le cap Spartel et les grottes d'Hercule (consultés le 13&nbsp;décembre 2026). Dernière vérification&nbsp;: décembre 2026. Les horaires, l'accès et les grilles horaires changent&nbsp;; confirmez-les sur place.
 
+# Sight photos
+
+<<< Photo: <a href="../gallery.html#cap-spartel">Diego Delso, CC BY-SA 4.0</a>
+>>> Photo&nbsp;: <a href="../gallery.html#cap-spartel">Diego Delso, CC BY-SA 4.0</a>
+
+<<< Photo: <a href="../gallery.html#hercules-caves-tangier">chrisbeez, Pixabay</a>
+>>> Photo&nbsp;: <a href="../gallery.html#hercules-caves-tangier">chrisbeez, Pixabay</a>
+
+<<< The sea seen through the Africa-shaped opening of the Caves of Hercules near Tangier
+>>> La mer vue par l’ouverture en forme d’Afrique des grottes d’Hercule, près de Tanger
