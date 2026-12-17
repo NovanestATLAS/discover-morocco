@@ -135,3 +135,9 @@
 
 <<< Chefchaouen at dusk, at the foot of the Rif mountains
 >>> Chefchaouen au crépuscule, au pied des montagnes du Rif
+
+<<< Photo: <a href="../gallery.html#ras-el-ma-chefchaouen">SGPICS, Adobe Stock</a>
+>>> Photo&nbsp;: <a href="../gallery.html#ras-el-ma-chefchaouen">SGPICS, Adobe Stock</a>
+
+<<< The Ras el Ma stream rushing past a stone building with blue windows
+>>> Le torrent de Ras el Ma dévale le long d’un bâtiment de pierre aux fenêtres bleues

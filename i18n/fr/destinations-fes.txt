@@ -171,3 +171,15 @@
 
 <<< Photo: <a href="../gallery.html#fes-tannery">Monlaw, Pixabay</a>
 >>> Photo&nbsp;: <a href="../gallery.html#fes-tannery">Monlaw, Pixabay</a>
+
+<<< Photo: <a href="../gallery.html#qarawiyyin-courtyard-fes">imagoDens, Adobe Stock</a>
+>>> Photo&nbsp;: <a href="../gallery.html#qarawiyyin-courtyard-fes">imagoDens, Adobe Stock</a>
+
+<<< Photo: <a href="../gallery.html#bou-inania-madrasa-fes">jmag.foto, Adobe Stock</a>
+>>> Photo&nbsp;: <a href="../gallery.html#bou-inania-madrasa-fes">jmag.foto, Adobe Stock</a>
+
+<<< The courtyard and fountain of the Al Quaraouiyine Mosque in Fes
+>>> La cour et la fontaine de la mosquée Al Quaraouiyine à Fès
+
+<<< The courtyard and minaret of the Bou Inania Madrasa in Fes
+>>> La cour et le minaret de la médersa Bou Inania à Fès

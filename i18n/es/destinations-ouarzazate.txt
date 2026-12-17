@@ -138,3 +138,9 @@
 
 <<< Photo: <a href="../gallery.html#todra-gorge">wislamos, Pixabay</a>
 >>> Foto: <a href="../gallery.html#todra-gorge">wislamos, Pixabay</a>
+
+<<< Photo: <a href="../gallery.html#atlas-studios-ouarzazate">Naeblys, Adobe Stock</a>
+>>> Foto: <a href="../gallery.html#atlas-studios-ouarzazate">Naeblys, Adobe Stock</a>
+
+<<< An earthen film-set street at Atlas Studios, Ouarzazate
+>>> Una calle de decorado de cine de tierra en los Atlas Studios, Uarzazat

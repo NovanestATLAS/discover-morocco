@@ -200,3 +200,9 @@
 
 <<< The sea seen through the Africa-shaped opening of the Caves of Hercules near Tangier
 >>> El mar visto a través de la abertura con forma de África de las Cuevas de Hércules, cerca de Tánger
+
+<<< Photo: <a href="../gallery.html#grand-socco-tangier-night">africa, Adobe Stock</a>
+>>> Foto: <a href="../gallery.html#grand-socco-tangier-night">africa, Adobe Stock</a>
+
+<<< The Grand Socco square in Tangier at night, with palm trees and street lamps
+>>> La plaza del Gran Zoco de Tánger de noche, con palmeras y farolas

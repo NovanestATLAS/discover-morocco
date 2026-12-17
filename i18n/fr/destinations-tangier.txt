@@ -198,3 +198,9 @@
 
 <<< The sea seen through the Africa-shaped opening of the Caves of Hercules near Tangier
 >>> La mer vue par l’ouverture en forme d’Afrique des grottes d’Hercule, près de Tanger
+
+<<< Photo: <a href="../gallery.html#grand-socco-tangier-night">africa, Adobe Stock</a>
+>>> Photo&nbsp;: <a href="../gallery.html#grand-socco-tangier-night">africa, Adobe Stock</a>
+
+<<< The Grand Socco square in Tangier at night, with palm trees and street lamps
+>>> La place du Grand Socco à Tanger la nuit, avec ses palmiers et ses réverbères
