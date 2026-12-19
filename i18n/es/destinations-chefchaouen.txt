@@ -185,3 +185,6 @@
 
 <<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
 >>> « Nuestra opinión » es el punto de vista editorial de Discover Morocco, basado solo en la información de esta página. No es una valoración de visitantes y ninguna empresa paga por ella.
+
+<<< The tall Akchour waterfall in Talassemtane National Park, in the Rif near Chefchaouen
+>>> La alta cascada de Akchour, en el parque nacional de Talassemtane, en el Rif cerca de Chefchaouen

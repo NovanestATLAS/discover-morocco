@@ -236,3 +236,6 @@
 
 <<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
 >>> « Notre avis » est le point de vue éditorial de Discover Morocco, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.
+
+<<< Bab Bou Jeloud, the blue-tiled gate into the medina of Fes
+>>> Bab Bou Jeloud, la porte aux zelliges bleus qui ouvre sur la médina de Fès

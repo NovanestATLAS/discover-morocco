@@ -260,3 +260,6 @@
 
 <<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
 >>> « Notre avis » est le point de vue éditorial de Discover Morocco, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.
+
+<<< The Cap Spartel lighthouse among palm trees above the sea, west of Tangier
+>>> Le phare du cap Spartel entre les palmiers, au-dessus de la mer, à l’ouest de Tanger
