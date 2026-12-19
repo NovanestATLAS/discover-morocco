@@ -186,3 +186,48 @@
 
 <<< The planning ranges above as one image to save or share.
 >>> Les fourchettes ci-dessus en une seule image à enregistrer ou partager (en anglais).
+
+<<< Morocco trip cost per day, in dirhams | Discover Morocco
+>>> Coût d’un voyage au Maroc par jour | Discover Morocco
+
+<<< Morocco trip cost per day, in dirhams
+>>> Coût d’un voyage au Maroc par jour, en dirhams
+
+<<< How much does Morocco cost per day? Daily costs per person in dirhams by category, sample train, coach and museum prices, and a free trip budget calculator.
+>>> Combien coûte un voyage au Maroc par jour&nbsp;? Coûts quotidiens par personne en dirhams par poste, prix de trains, cars et musées, et un calculateur gratuit.
+
+<<< How a day’s budget splits up
+>>> Comment se répartit le budget d’une journée
+
+<<< Per person, per day, in dirhams (MAD), for two people sharing a double room. Each column adds up to the daily range of its travel style.
+>>> Par personne et par jour, en dirhams (MAD), pour deux personnes partageant une chambre double. Chaque colonne correspond à la fourchette quotidienne de son style de voyage.
+
+<<< Per person, per day
+>>> Par personne et par jour
+
+<<< Accommodation (sharing a double room)
+>>> Hébergement (chambre double partagée)
+
+<<< 600–1,000
+>>> 600–1&nbsp;000
+
+<<< Food and drinks
+>>> Repas et boissons
+
+<<< Local transport (petits taxis, city buses, trams)
+>>> Transports locaux (petits taxis, bus urbains, tramways)
+
+<<< Activities and entry tickets
+>>> Activités et billets d’entrée
+
+<<< Other (tips, bottled water, mobile data)
+>>> Divers (pourboires, eau en bouteille, données mobiles)
+
+<<< Total per day
+>>> Total par jour
+
+<<< This split is our planning assumption, set on 19 December 2026, not researched averages. Costs change with the season, the city and your travel style. Long-distance trains and coaches, desert trips and guided tours are not included: see the sample prices below.
+>>> Cette répartition est notre hypothèse de planification, fixée le 19 décembre 2026, et non une moyenne issue d’études. Les coûts varient selon la saison, la ville et votre style de voyage. Les trains et cars longue distance, les excursions dans le désert et les visites guidées ne sont pas compris&nbsp;: voyez les exemples de prix ci-dessous.
+
+<<< Daily budget by category (scrolls sideways on small screens)
+>>> Budget quotidien par poste (défile horizontalement sur petit écran)

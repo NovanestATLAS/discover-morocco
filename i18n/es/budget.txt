@@ -186,3 +186,48 @@
 
 <<< The planning ranges above as one image to save or share.
 >>> Los rangos anteriores en una sola imagen para guardar o compartir (en inglés).
+
+<<< Morocco trip cost per day, in dirhams | Discover Morocco
+>>> Coste de un viaje a Marruecos por día | Discover Morocco
+
+<<< Morocco trip cost per day, in dirhams
+>>> Coste de un viaje a Marruecos por día, en dírhams
+
+<<< How much does Morocco cost per day? Daily costs per person in dirhams by category, sample train, coach and museum prices, and a free trip budget calculator.
+>>> ¿Cuánto cuesta Marruecos al día? Gastos diarios por persona en dírhams por partida, precios de trenes, autocares y museos, y una calculadora gratuita.
+
+<<< How a day’s budget splits up
+>>> Cómo se reparte el presupuesto de un día
+
+<<< Per person, per day, in dirhams (MAD), for two people sharing a double room. Each column adds up to the daily range of its travel style.
+>>> Por persona y día, en dírhams (MAD), para dos personas que comparten habitación doble. Cada columna suma la horquilla diaria de su estilo de viaje.
+
+<<< Per person, per day
+>>> Por persona y día
+
+<<< Accommodation (sharing a double room)
+>>> Alojamiento (habitación doble compartida)
+
+<<< 600–1,000
+>>> 600–1000
+
+<<< Food and drinks
+>>> Comida y bebida
+
+<<< Local transport (petits taxis, city buses, trams)
+>>> Transporte local (petits taxis, autobuses urbanos, tranvías)
+
+<<< Activities and entry tickets
+>>> Actividades y entradas
+
+<<< Other (tips, bottled water, mobile data)
+>>> Otros (propinas, agua embotellada, datos móviles)
+
+<<< Total per day
+>>> Total por día
+
+<<< This split is our planning assumption, set on 19 December 2026, not researched averages. Costs change with the season, the city and your travel style. Long-distance trains and coaches, desert trips and guided tours are not included: see the sample prices below.
+>>> Este reparto es nuestra hipótesis de planificación, fijada el 19 de diciembre de 2026, no una media obtenida de estudios. Los costes cambian según la temporada, la ciudad y tu estilo de viaje. No incluye trenes y autocares de larga distancia, excursiones al desierto ni visitas guiadas: consulta los precios de ejemplo más abajo.
+
+<<< Daily budget by category (scrolls sideways on small screens)
+>>> Presupuesto diario por partida (se desplaza en horizontal en pantallas pequeñas)
