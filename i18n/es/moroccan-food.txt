@@ -225,9 +225,6 @@
 <<< A plate of bissara, a fava bean purée, with olive oil, chilli and herbs
 >>> Un plato de bissara, un puré de habas, con aceite de oliva, guindilla y hierbas
 
-<<< A large dish of rfissa: shredded flatbread with chicken, lentils, dates and boiled eggs
->>> Una gran fuente de rfissa: pan plano desmenuzado con pollo, lentejas, dátiles y huevos duros
-
 <<< Sardines cooking on a charcoal grill, next to a teapot and a glass of tea
 >>> Sardinas asándose en una parrilla de carbón, junto a una tetera y un vaso de té
 
