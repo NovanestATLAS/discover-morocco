@@ -143,3 +143,6 @@
 
 <<< <strong>By style:</strong> <a href="itineraries/sahara-desert-route.html">the Sahara</a>, <a href="itineraries/imperial-cities-tour.html">the imperial cities</a> and <a href="itineraries/atlantic-coast.html">the Atlantic coast</a>.
 >>> <strong>Por estilo:</strong> <a href="itineraries/sahara-desert-route.html">el Sáhara</a>, <a href="itineraries/imperial-cities-tour.html">las ciudades imperiales</a> y <a href="itineraries/atlantic-coast.html">la costa atlántica</a>.
+
+<<< The hairpin bends of the road climbing through the Dades Gorges
+>>> Las curvas cerradas de la carretera que sube por las gargantas del Dadès

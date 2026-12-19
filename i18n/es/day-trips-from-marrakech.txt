@@ -225,3 +225,6 @@
 <<< Day trips at a glance (scrolls sideways on small screens)
 >>> Las excursiones de un vistazo (se desplaza en horizontal en pantallas pequeñas)
 
+
+<<< A small waterfall on the river in the green Ourika Valley near Marrakech
+>>> Una pequeña cascada en el río del verde valle de Ourika, cerca de Marrakech

@@ -177,3 +177,6 @@
 
 <<< How much does a trip to Morocco cost? Daily ranges per person in dirhams, sample train, coach and museum prices, cash tips and a free budget calculator.
 >>> Combien coûte un voyage au Maroc&nbsp;? Fourchettes par jour en dirhams, exemples de prix (train, autocar, musées), conseils espèces et calculateur gratuit.
+
+<<< Cones of ground spices and baskets of dried spices on a market stall in Marrakech
+>>> Cônes d’épices moulues et paniers d’épices séchées sur un étal du marché de Marrakech

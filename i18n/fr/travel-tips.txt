@@ -75,3 +75,6 @@
 <<< All these habits on one page: <a href="travel-with-confidence.html">travel with confidence in Morocco</a>.
 >>> Toutes ces habitudes sur une seule page&nbsp;: <a href="travel-with-confidence.html">voyager en confiance au Maroc</a>.
 
+
+<<< A hand pouring tea from a silver Moroccan teapot, with the Atlas Mountains behind
+>>> Une main verse le thé d’une théière marocaine en argent, avec les montagnes de l’Atlas en arrière-plan

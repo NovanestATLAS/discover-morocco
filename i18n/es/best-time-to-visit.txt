@@ -192,3 +192,6 @@
 <<< Sunset over the Erg Chebbi dunes near Merzouga
 >>> Atardecer sobre las dunas del Erg Chebbi cerca de Merzouga
 
+
+<<< Snow on the High Atlas peaks above the Ourika Valley
+>>> Nieve en las cumbres del Alto Atlas sobre el valle de Ourika
