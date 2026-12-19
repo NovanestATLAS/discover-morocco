@@ -195,3 +195,27 @@
 
 <<< Snow on the High Atlas peaks above the Ourika Valley
 >>> Nieve en las cumbres del Alto Atlas sobre el valle de Ourika
+
+<<< Winter in the High Atlas and the desert
+>>> El invierno en el Alto Atlas y el desierto
+
+<<< <strong>Weather alerts:</strong> Morocco’s weather service, the Direction Générale de la Météorologie (DGM), publishes a vigilance map on <a class="ext" href="https://www.marocmeteo.ma/fr/vigilance/guide" target="_blank" rel="noopener">marocmeteo.ma<span class="visually-hidden"> (opens in a new tab)</span></a> with four levels, from green to red, for heavy snow, cold waves, strong winds and heavy rain over the next 24 and 48 hours.
+>>> <strong>Alertas meteorológicas:</strong> el servicio meteorológico marroquí, la Direction Générale de la Météorologie (DGM), publica en <a class="ext" href="https://www.marocmeteo.ma/fr/vigilance/guide" target="_blank" rel="noopener">marocmeteo.ma<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a> un mapa de vigilancia con cuatro niveles, del verde al rojo, para nevadas fuertes, olas de frío, vientos fuertes y lluvias intensas en las próximas 24 y 48 horas.
+
+<<< <strong>Where the snow falls:</strong> in its alert of 2 February 2026, for example, the DGM forecast snow from 1,500&nbsp;m in provinces that many Atlas and desert routes cross, including Al Haouz, Azilal, Ouarzazate, Ifrane, Midelt and Tinghir.
+>>> <strong>Dónde nieva:</strong> en su boletín de alerta del 2 de febrero de 2026, por ejemplo, la DGM preveía nieve a partir de 1500&nbsp;m en provincias que cruzan muchas rutas por el Atlas y el desierto, entre ellas Al Haouz, Azilal, Uarzazat, Ifrán, Midelt y Tinghir.
+
+<<< <strong>Mountain roads can close:</strong> in January 2021 the Ministry of Equipment reported snow cutting traffic on more than 1,800&nbsp;km of roads, mainly in the Middle and High Atlas. Before you cross a pass such as Tizi n’Tichka, check the road that morning with your driver or hotel, drive in daylight and keep a spare day in your plan.
+>>> <strong>Las carreteras de montaña pueden cerrarse:</strong> en enero de 2021, el Ministerio de Equipamiento informó de más de 1800&nbsp;km de carreteras cortadas por la nieve, sobre todo en el Medio y el Alto Atlas. Antes de cruzar un puerto como el Tizi n’Tichka, pregunta esa misma mañana a tu conductor o a tu alojamiento, conduce de día y guarda un día de margen.
+
+<<< <strong>Cold desert nights:</strong> from November to March, day and night temperatures in the Sahara can differ by up to 20&nbsp;°C. Bring a warm layer, and see <a href="sahara-desert-guide.html">Merzouga or Zagora</a> for the desert season.
+>>> <strong>Noches frías en el desierto:</strong> de noviembre a marzo, la diferencia entre el día y la noche en el Sáhara puede llegar a 20&nbsp;°C. Lleva ropa de abrigo y consulta <a href="sahara-desert-guide.html">Merzouga o Zagora</a> para la temporada del desierto.
+
+<<< <strong>Heating:</strong> before you book a riad, a mountain guesthouse or a desert camp, ask whether rooms are heated and whether extra blankets are provided. Our <a href="marrakech-in-december-christmas.html#riad-heating">Marrakech in December guide</a> explains why riads can feel cold.
+>>> <strong>Calefacción:</strong> antes de reservar un riad, un albergue de montaña o un campamento en el desierto, pregunta si las habitaciones tienen calefacción y si dan mantas extra. Nuestra <a href="marrakech-in-december-christmas.html#riad-heating">guía de Marrakech en diciembre</a> explica por qué un riad puede ser frío.
+
+<<< Direction Générale de la Météorologie (marocmeteo.ma), “C’est quoi la vigilance&nbsp;?” (the four vigilance levels and the hazards covered), checked 19 December 2026; its alert bulletin of 2 February 2026 (snow from 1,500&nbsp;m and the provinces named), as published on the Kingdom’s portal maroc.ma.
+>>> Direction Générale de la Météorologie (marocmeteo.ma), «C’est quoi la vigilance ?» (en francés; los cuatro niveles de vigilancia y los fenómenos que cubre), consultado el 19 de diciembre de 2026; su boletín de alerta del 2 de febrero de 2026 (nieve a partir de 1500&nbsp;m y provincias citadas), publicado en el portal nacional maroc.ma.
+
+<<< MAP Express, 15 January 2021: the Ministry of Equipment’s report on roads cut by snow (more than 1,857&nbsp;km, mainly in the Middle and High Atlas), checked 19 December 2026.
+>>> MAP Express, 15 de enero de 2021: el balance del Ministerio de Equipamiento sobre las carreteras cortadas por la nieve (más de 1857&nbsp;km, sobre todo en el Medio y el Alto Atlas), consultado el 19 de diciembre de 2026.
