@@ -132,8 +132,8 @@
 <<< Prices change with the season and the dates, so we do not list them: compare on the day you book.
 >>> Los precios cambian según la temporada y las fechas, así que no los publicamos: compara el día que reserves.
 
-<<< <strong>Independent:</strong> we sell no rooms and no place pays to appear here. The map links open a live Google Maps search: we do not choose or rank the places it shows.
->>> <strong>Independiente:</strong> no vendemos habitaciones y ningún establecimiento paga por aparecer aquí. Los enlaces de mapa abren una búsqueda en directo en Google Maps: no elegimos ni clasificamos los lugares que muestra.
+<<< <strong>Independent:</strong> no place pays to appear here. The map links open a live Google Maps search: we do not choose or rank the places it shows.
+>>> <strong>Independiente:</strong> ningún establecimiento paga por aparecer aquí. Los enlaces de mapa abren una búsqueda en directo en Google Maps: no elegimos ni clasificamos los lugares que muestra.
 
 <<< <strong>Plan it:</strong> find how to get there on the <a href="routes.html">routes</a> page, then build your days in the <a href="planner.html">trip planner</a>.
 >>> <strong>Organízalo:</strong> consulta cómo llegar con el <a href="routes.html">buscador de rutas</a> y luego organiza tus días en el <a href="planner.html">planificador</a>.
@@ -141,8 +141,8 @@
 <<< Moroccan National Tourist Office (visitmorocco.com), pages on Marrakesh and Fez (riads, Gueliz and Hivernage, Fes el-Bali and Bab Boujloud), checked 14 December 2026.
 >>> Oficina Nacional Marroquí de Turismo (visitmorocco.com), páginas sobre Marrakech y Fez (riads, Gueliz y Hivernage, Fez el-Bali y Bab Boujloud), consultadas el 14 de diciembre de 2026.
 
-<<< Wikipedia, “Fes Jdid” (its founding, the Royal Palace, the Mellah, the UNESCO listing and the Ville Nouvelle to the west), checked 14 December 2026.
->>> Wikipedia, «Fes Jdid» (su fundación, el Palacio Real, el mellah, la inscripción de la UNESCO y la Ville Nouvelle al oeste), consultado el 14 de diciembre de 2026.
+<<< UNESCO World Heritage Centre, “Medina of Fez” (Fes Jdid founded in 1276 under the Marinids, west of Fes el-Bali; the royal palace; the 1981 listing), checked 19 December 2026.
+>>> Centro del Patrimonio Mundial de la UNESCO, «Medina de Fez» (Fez Jdid, fundada en 1276 bajo los meriníes al oeste de Fez el-Bali; el palacio real; la inscripción de 1981), consultado el 19 de diciembre de 2026.
 
 <<< Our Marrakech and Fes guides, which cite their own sources (distances, pedestrian lanes, licensed guides).
 >>> Nuestras guías de Marrakech y Fez, que citan sus propias fuentes (distancias, callejuelas peatonales, guías acreditados).

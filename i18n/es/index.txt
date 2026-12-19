@@ -634,7 +634,7 @@
 >>> Míralo<br><em>antes de ir.</em>
 
 <<< Real places, identified and credited. <a href="gallery.html">Open the photo gallery →</a> <a href="traveller-experiences/">Read real traveller experiences →</a>
->>> Lugares reales, identificados y con sus créditos. <a href="gallery.html">Abrir la galería de fotos (en inglés) →</a> <a href="traveller-experiences/">Leer experiencias de viajeros →</a>
+>>> Lugares reales, identificados y con sus créditos. <a href="gallery.html">Abrir la galería de fotos →</a> <a href="traveller-experiences/">Leer experiencias de viajeros →</a>
 
 <<< A better way to get ready
 >>> Una forma mejor de prepararte
@@ -729,8 +729,8 @@
 <<< Discover Morocco – independent travel guide
 >>> Discover Morocco – guía de viaje independiente
 
-<<< Independent travel guide to Morocco in English, French and Spanish, with free trip-planning tools. We sell no tours.
->>> Guía de viaje independiente sobre Marruecos, en español, inglés y francés, con herramientas gratuitas para preparar el viaje. No vendemos circuitos.
+<<< Independent travel guide to Morocco in English, French and Spanish, with free trip-planning tools.
+>>> Guía de viaje independiente sobre Marruecos, en español, inglés y francés, con herramientas gratuitas para preparar el viaje.
 
 <<< Want more detail? <a href="budget.html">Open the full budget calculator</a>.
 >>> ¿Quieres más detalle? <a href="budget.html">Abre la calculadora de presupuesto completa</a>.
@@ -754,3 +754,12 @@
 
 <<< Sources: UK Foreign Office travel advice (August 2026) and the Moroccan National Tourist Office. <a href="getting-around.html">Train vs bus: fares, taxis and airport transfers →</a> <a href="budget.html">Budget calculator and sample prices →</a> <a href="routes.html">Route finder: train, coach or car? →</a>
 >>> Fuentes: recomendaciones de viaje del Foreign Office británico (agosto de 2026) y Oficina Nacional Marroquí de Turismo. <a href="getting-around.html">Tren o autobús: precios, taxis y traslados desde el aeropuerto →</a> <a href="budget.html">Calculadora de presupuesto y ejemplos de precios →</a> <a href="routes.html">Buscador de rutas: ¿tren, autocar o coche? →</a>
+
+<<< Flights not included. <a href="budget.html#ranges-title">How these estimates work</a>
+>>> Vuelos no incluidos. <a href="budget.html#ranges-title">Cómo se calculan estas estimaciones</a>
+
+<<< Flights not included. <a href="../budget.html#ranges-title">How these estimates work</a>
+>>> Vuelos no incluidos. <a href="../budget.html#ranges-title">Cómo se calculan estas estimaciones</a>
+
+<<< More routes and planning guides
+>>> Más rutas y guías prácticas

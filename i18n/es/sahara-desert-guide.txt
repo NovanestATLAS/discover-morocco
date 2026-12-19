@@ -183,8 +183,8 @@
 <<< Choosing a desert tour or camp
 >>> Elegir un tour o un campamento en el desierto
 
-<<< We do not sell tours and have no partner camps. Prices vary widely with the season, the size of the group and the comfort of the camp, so we do not print them: compare written quotes.
->>> No vendemos tours ni tenemos campamentos asociados. Los precios cambian mucho según la temporada, el tamaño del grupo y la comodidad del campamento, así que no los publicamos: compara presupuestos por escrito.
+<<< Prices vary widely with the season, the size of the group and the comfort of the camp, so we do not print them: compare written quotes.
+>>> Los precios cambian mucho según la temporada, el tamaño del grupo y la comodidad del campamento, así que no los publicamos: compara presupuestos por escrito.
 
 <<< <strong>Ask what is included:</strong> transport, the driver’s and guide’s fees, meals, the camel ride or 4x4 transfer to the camp, bedding, a private or shared bathroom, and cancellation terms. Get it in writing.
 >>> <strong>Pregunta qué incluye:</strong> el transporte, los honorarios del conductor y del guía, las comidas, el paseo en dromedario o el traslado en 4x4 al campamento, la ropa de cama, baño privado o compartido, y las condiciones de cancelación. Pídelo por escrito.

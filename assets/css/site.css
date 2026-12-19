@@ -656,3 +656,6 @@ footer.site-footer{background:linear-gradient(180deg,var(--green),var(--green-da
 .our-take strong{color:var(--rust)}
 .our-take-note{margin:14px 0 0;font-size:14px;color:var(--muted)}
 figure.infographic{max-width:420px;margin:24px auto}figure.infographic img{border-radius:12px;box-shadow:var(--shadow)}figure.infographic figcaption{text-align:center}
+
+/* Homepage: more route ideas under the route cards */
+#routes .more-routes{margin:28px 0 12px;font-size:18px}

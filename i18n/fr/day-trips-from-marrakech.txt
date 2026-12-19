@@ -201,8 +201,8 @@
 <<< <strong>By hired car:</strong> possible everywhere; read <a href="getting-around.html">driving in Morocco</a> first, and drive mountain roads in daylight.
 >>> <strong>En voiture de location&nbsp;:</strong> possible partout&nbsp;; lisez d’abord <a href="getting-around.html">conduire au Maroc</a>, et roulez de jour sur les routes de montagne.
 
-<<< <strong>Independent:</strong> we sell no tours and no operator pays to appear here. The map links open a live Google Maps search: we do not choose or rank the places it shows.
->>> <strong>Indépendant&nbsp;:</strong> nous ne vendons aucune excursion et aucun prestataire ne paie pour figurer ici. Les liens de carte ouvrent une recherche Google Maps en direct&nbsp;: nous ne choisissons ni ne classons les lieux affichés.
+<<< <strong>Independent:</strong> no operator pays to appear here. The map links open a live Google Maps search: we do not choose or rank the places it shows.
+>>> <strong>Indépendant&nbsp;:</strong> aucun prestataire ne paie pour figurer ici. Les liens de carte ouvrent une recherche Google Maps en direct&nbsp;: nous ne choisissons ni ne classons les lieux affichés.
 
 <<< <strong>Plan it:</strong> add a night in the mountains or on the coast in the <a href="planner.html">trip planner</a>, or compare our <a href="itineraries.html">suggested itineraries</a>.
 >>> <strong>Planifiez&nbsp;:</strong> ajoutez une nuit à la montagne ou sur la côte dans le <a href="planner.html">planificateur</a>, ou comparez nos <a href="itineraries.html">itinéraires suggérés</a>.

@@ -107,15 +107,6 @@ test.describe('language menu', () => {
     await expect(page.locator('html')).toHaveAttribute('lang', 'en');
   });
 
-  test('a page that exists only in English offers the French home page', async ({ page }) => {
-    await page.goto('gallery.html');
-    const menu = page.locator('details.langs');
-    await menu.locator('summary').click();
-    await menu.getByRole('link', { name: 'Français (accueil)' }).click();
-    await expect(page).toHaveURL(/\/fr\/$/);
-    await expect(page.locator('html')).toHaveAttribute('lang', 'fr');
-  });
-
   test('a click elsewhere closes it', async ({ page }) => {
     await page.goto('fr/');
     const menu = page.locator('details.langs');
@@ -217,15 +208,6 @@ test.describe('Spanish version', () => {
     await expect(menu.getByRole('link', { name: 'Español' })).toHaveAttribute('aria-current', 'true');
     await menu.getByRole('link', { name: 'Français' }).click();
     await expect(page).toHaveURL(/\/fr\/destinations\/fes\.html$/);
-  });
-
-  test('a page that exists only in English offers the Spanish home page', async ({ page }) => {
-    await page.goto('gallery.html');
-    const menu = page.locator('details.langs');
-    await menu.locator('summary').click();
-    await menu.getByRole('link', { name: 'Español (inicio)' }).click();
-    await expect(page).toHaveURL(/\/es\/$/);
-    await expect(page.locator('html')).toHaveAttribute('lang', 'es');
   });
 
   test('search uses the Spanish index and Spanish messages', async ({ page }) => {

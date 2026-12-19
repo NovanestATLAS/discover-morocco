@@ -63,10 +63,10 @@ test.describe('SEO metadata', () => {
 });
 
 test.describe('brand and trust', () => {
-  test('one identity: Discover Morocco, an independent guide that sells no tours', async ({ page }) => {
+  test('one identity: Discover Morocco, an independent guide', async ({ page }) => {
     await page.goto('index.html');
     await expect(page.locator('header.top .brand small')).toHaveText('INDEPENDENT TRAVEL GUIDE');
-    await expect(page.locator('footer .copy')).toContainText('We sell no tours');
+    await expect(page.locator('footer .copy')).toContainText('not an official tourism authority');
     const site = await page.$$eval('script[type="application/ld+json"]', (els) => els.map((e) => JSON.parse(e.textContent)).find((d) => d['@type'] === 'WebSite'));
     expect(site.name).toBe('Discover Morocco');
     // "Go Discover Morocco" is a tour operator's name: the site never claims it.

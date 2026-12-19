@@ -64,7 +64,7 @@
 >>> Marrakech
 
 <<< More photos in the <a href="../gallery.html">Morocco photo gallery</a>.
->>> Más fotos en la <a href="../gallery.html">galería de fotos de Marruecos</a> (en inglés).
+>>> Más fotos en la <a href="../gallery.html">galería de fotos de Marruecos</a>.
 
 <<< How long to stay
 >>> Cuánto tiempo quedarse

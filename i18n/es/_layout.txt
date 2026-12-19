@@ -79,7 +79,7 @@
 >>> Historia y monumentos
 
 <<< Morocco in photos
->>> Marruecos en fotos (en inglés)
+>>> Marruecos en fotos
 
 <<< Plan
 >>> Planificar
@@ -115,13 +115,13 @@
 >>> Contacto: support@<wbr>godiscovermorocco.com
 
 <<< Photo credits
->>> Créditos de las fotos (en inglés)
+>>> Créditos de las fotos
 
 <<< © <span data-year>2026</span> Discover Morocco
 >>> © <span data-year>2026</span> Discover Morocco
 
-<<< Independent travel guide · We sell no tours and are not an official tourism authority. Always verify current transport, opening hours, prices and local guidance before travelling.
->>> Guía de viaje independiente · No vendemos circuitos ni somos una oficina de turismo oficial. Comprueba siempre el transporte, los horarios, los precios y las indicaciones locales vigentes antes de viajar.
+<<< Independent travel guide · We are not an official tourism authority. Always verify current transport, opening hours, prices and local guidance before travelling.
+>>> Guía de viaje independiente · No somos una oficina de turismo oficial. Comprueba siempre el transporte, los horarios, los precios y las indicaciones locales vigentes antes de viajar.
 
 <<< Destination guides
 >>> Guías de destinos
