@@ -215,3 +215,6 @@
 
 <<< Just want a quick total? Try the <a href="budget.html">budget calculator</a>.
 >>> Juste un total rapide&nbsp;? Essayez le <a href="budget.html">calculateur de budget</a>.
+
+<<< A camper van on an empty road through the desert hills of Morocco
+>>> Un camping-car sur une route déserte à travers les collines arides du Maroc

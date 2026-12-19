@@ -162,3 +162,6 @@
 
 <<< The courtyard of a traditional riad, with sofas and carved stucco
 >>> Le patio d’un riad traditionnel, avec ses banquettes et ses stucs sculptés
+
+<<< A riad courtyard with a star-shaped tiled fountain, carved white arches and a lemon tree
+>>> Le patio d’un riad avec une fontaine en zellige en forme d’étoile, des arcs blancs sculptés et un citronnier

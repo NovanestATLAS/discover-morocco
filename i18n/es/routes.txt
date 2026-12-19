@@ -543,3 +543,6 @@
 <<< Train with one change: take the airport train to Casa-Voyageurs, then Al Boraq to Rabat-Agdal, Kenitra and Tanger-Ville.
 >>> Tren con un transbordo: tren del aeropuerto hasta Casa-Voyageurs y luego Al Boraq hasta Rabat-Agdal, Kenitra y Tanger-Ville.
 
+
+<<< An orange Moroccan train on electrified tracks through dry countryside
+>>> Un tren marroquí naranja sobre una vía electrificada en pleno campo árido
