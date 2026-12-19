@@ -655,3 +655,4 @@ footer.site-footer{background:linear-gradient(180deg,var(--green),var(--green-da
 .our-take-label{display:block;font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:2px}
 .our-take strong{color:var(--rust)}
 .our-take-note{margin:14px 0 0;font-size:14px;color:var(--muted)}
+figure.infographic{max-width:420px;margin:24px auto}figure.infographic img{border-radius:12px;box-shadow:var(--shadow)}figure.infographic figcaption{text-align:center}

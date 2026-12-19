@@ -146,3 +146,9 @@
 
 <<< The hairpin bends of the road climbing through the Dades Gorges
 >>> Las curvas cerradas de la carretera que sube por las gargantas del Dadès
+
+<<< Infographic of the 7-day route: Marrakech on days 1 to 3, the Atlas foothills on days 4 and 5, Essaouira on days 6 and 7
+>>> Infografía de la ruta de 7 días: Marrakech los días 1 a 3, las estribaciones del Atlas los días 4 y 5, Essaouira los días 6 y 7
+
+<<< This 7-day route at a glance, to save or share.
+>>> Esta ruta de 7 días de un vistazo, para guardar o compartir (en inglés).
