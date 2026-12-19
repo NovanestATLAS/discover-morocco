@@ -1489,3 +1489,14 @@
 <<< 123RF image 207452027<span class="visually-hidden"> (opens in a new tab)</span>
 >>> 123RF image 207452027<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>
 
+<<< <strong>Hassan II Mosque, Casablanca</strong> — A seagull flying past the minaret of the Hassan II Mosque in Casablanca.
+>>> <strong>Mosquée Hassan II, Casablanca</strong> — Une mouette passe devant le minaret de la mosquée Hassan II, à Casablanca.
+
+<<< Hassan II Mosque, Casablanca
+>>> Mosquée Hassan II, Casablanca
+
+<<< A seagull flying past the minaret of the Hassan II Mosque in Casablanca
+>>> Une mouette passe devant le minaret de la mosquée Hassan II, à Casablanca
+
+<<< Pexels photo 36542831<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 36542831<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>

@@ -1489,3 +1489,14 @@
 <<< 123RF image 207452027<span class="visually-hidden"> (opens in a new tab)</span>
 >>> 123RF image 207452027<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
 
+<<< <strong>Hassan II Mosque, Casablanca</strong> — A seagull flying past the minaret of the Hassan II Mosque in Casablanca.
+>>> <strong>Mezquita Hassan II, Casablanca</strong> — Una gaviota vuela junto al alminar de la mezquita Hassan II, en Casablanca.
+
+<<< Hassan II Mosque, Casablanca
+>>> Mezquita Hassan II, Casablanca
+
+<<< A seagull flying past the minaret of the Hassan II Mosque in Casablanca
+>>> Una gaviota vuela junto al alminar de la mezquita Hassan II, en Casablanca
+
+<<< Pexels photo 36542831<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 36542831<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
