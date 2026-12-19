@@ -129,3 +129,5 @@
 <<< Key figures (scrolls sideways on small screens)
 >>> Chiffres clés (défilement horizontal sur petit écran)
 
+<<< The Twin Center towers rising above central Casablanca
+>>> Les tours du Twin Center dominant le centre de Casablanca

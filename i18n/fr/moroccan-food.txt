@@ -249,3 +249,6 @@
 
 <<< Freshly caught sardines for sale at the harbour of Essaouira
 >>> Des sardines fraîchement pêchées vendues sur le port d’Essaouira
+
+<<< Bowls of harira with lemon wedges and flatbread
+>>> Des bols de harira avec des quartiers de citron et du pain

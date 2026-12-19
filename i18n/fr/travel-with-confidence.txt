@@ -135,3 +135,5 @@
 <<< Lanterns for sale in a souk in Marrakech
 >>> Lanternes à vendre dans un souk de Marrakech
 
+<<< Families walking along the avenue towards the Koutoubia minaret in Marrakech
+>>> Des familles se promènent sur l’avenue qui mène au minaret de la Koutoubia, à Marrakech

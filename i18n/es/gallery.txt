@@ -1323,3 +1323,66 @@
 
 <<< Sfenj, Marrakech
 >>> Sfenj, Marrakech
+
+<<< <strong>Harira</strong> — Bowls of harira with lemon wedges and flatbread.
+>>> <strong>Harira</strong> — Cuencos de harira con gajos de limón y pan.
+
+<<< Harira
+>>> Harira
+
+<<< Bowls of harira with lemon wedges and flatbread
+>>> Cuencos de harira con gajos de limón y pan
+
+<<< Pexels photo 33434038<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 33434038<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< <strong>Souk, Marrakech</strong> — Baskets, bags and hats piled high at a souk stall in Marrakech.
+>>> <strong>Zoco, Marrakech</strong> — Cestas, bolsos y sombreros apilados en un puesto del zoco de Marrakech.
+
+<<< Souk, Marrakech
+>>> Zoco, Marrakech
+
+<<< Baskets, bags and hats piled high at a souk stall in Marrakech
+>>> Cestas, bolsos y sombreros apilados en un puesto del zoco de Marrakech
+
+<<< Pexels photo 30124130<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 30124130<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< <strong>Koutoubia, Marrakech</strong> — Families walking along the avenue towards the Koutoubia minaret in Marrakech.
+>>> <strong>Kutubía, Marrakech</strong> — Familias paseando por la avenida que lleva al minarete de la Kutubía, en Marrakech.
+
+<<< Koutoubia, Marrakech
+>>> Kutubía, Marrakech
+
+<<< Families walking along the avenue towards the Koutoubia minaret in Marrakech
+>>> Familias paseando por la avenida que lleva al minarete de la Kutubía, en Marrakech
+
+<<< Pexels photo 14412355<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 14412355<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< <strong>Casablanca</strong> — The Twin Center towers rising above central Casablanca.
+>>> <strong>Casablanca</strong> — Las torres del Twin Center sobre el centro de Casablanca.
+
+<<< Casablanca
+>>> Casablanca
+
+<<< The Twin Center towers rising above central Casablanca
+>>> Las torres del Twin Center sobre el centro de Casablanca
+
+<<< Pexels photo 30362212<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 30362212<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< <strong>Football fans, Morocco</strong> — Moroccan fans forming a red and green flag display in a packed stadium.
+>>> <strong>Afición al fútbol, Marruecos</strong> — Aficionados marroquíes forman un mosaico rojo y verde en un estadio lleno.
+
+<<< Football fans, Morocco
+>>> Afición al fútbol, Marruecos
+
+<<< Moroccan fans forming a red and green flag display in a packed stadium
+>>> Aficionados marroquíes forman un mosaico rojo y verde en un estadio lleno
+
+<<< Pexels photo 34201726<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 34201726<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< Pexels License<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels License<span class="visually-hidden"> (se abre en una pestaña nueva)</span>

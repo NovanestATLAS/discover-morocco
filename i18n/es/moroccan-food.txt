@@ -249,3 +249,6 @@
 
 <<< Freshly caught sardines for sale at the harbour of Essaouira
 >>> Sardinas recién pescadas a la venta en el puerto de Essaouira
+
+<<< Bowls of harira with lemon wedges and flatbread
+>>> Cuencos de harira con gajos de limón y pan
