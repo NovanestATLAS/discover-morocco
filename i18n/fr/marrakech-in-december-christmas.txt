@@ -302,3 +302,6 @@
 
 <<< A desert camp in Agafay, with the Atlas behind
 >>> Un campement dans le désert d’Agafay, avec l’Atlas en arrière-plan
+
+<<< The Koutoubia Mosque minaret seen from its gardens
+>>> Le minaret de la mosquée Koutoubia vu depuis ses jardins

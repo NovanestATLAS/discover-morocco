@@ -12,3 +12,6 @@
 
 <<< Morocco routes that start in Fes or pass through it: the imperial cities by train, the north, the Sahara and the winter snow, with quick travel answers.
 >>> Itinéraires qui partent de Fès ou y passent : les villes impériales en train, le nord, le Sahara et la neige en hiver, avec des réponses rapides sur le voyage.
+
+<<< Bab Bou Jeloud, the blue-tiled gate into the medina of Fes
+>>> Bab Bou Jeloud, la porte aux zelliges bleus qui ouvre sur la médina de Fès
