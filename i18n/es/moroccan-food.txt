@@ -249,3 +249,6 @@
 
 <<< Bowls of harira with lemon wedges and flatbread
 >>> Cuencos de harira con gajos de limón y pan
+
+<<< A large dish of rfissa: shredded flatbread with chicken, lentils, dates and boiled eggs
+>>> Una gran fuente de rfissa: pan plano desmenuzado con pollo, lentejas, dátiles y huevos duros
