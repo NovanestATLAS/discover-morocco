@@ -75,8 +75,8 @@
 <<< Casa-Voyageurs station in Casablanca; Marrakech station on Avenue Hassan II, opposite the Royal Theatre.
 >>> Gare de Casa-Voyageurs à Casablanca&nbsp;; gare de Marrakech sur l’avenue Hassan II, face au Théâtre royal.
 
-<<< The Al Boraq high-speed train does not reach Marrakech yet. An extension from Kenitra to Marrakech via Rabat and Casablanca began construction in April 2025 and is planned for 2029.
->>> Le TGV Al Boraq ne dessert pas encore Marrakech. Une extension de Kénitra à Marrakech via Rabat et Casablanca est en chantier depuis avril 2025 et prévue pour 2029.
+<<< The Al Boraq high-speed train does not reach Marrakech yet. Work on a high-speed line from Kenitra to Marrakech via Rabat and Casablanca began in April 2025, and no opening date has been confirmed.
+>>> Le TGV Al Boraq ne dessert pas encore Marrakech. Les travaux d’une ligne à grande vitesse de Kénitra à Marrakech via Rabat et Casablanca ont commencé en avril 2025, sans date d’ouverture confirmée.
 
 <<< Buy tickets at the station or on the <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">ONCF website<span class="visually-hidden"> (opens in a new tab)</span></a>, where you can also check current times and fares.
 >>> Achetez vos billets en gare ou sur le <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">site de l’ONCF<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span></a>, où vous pouvez aussi vérifier les horaires et tarifs actuels.
@@ -372,8 +372,8 @@
 <<< Which train should I take from Casablanca to Marrakech?
 >>> Quel train prendre de Casablanca à Marrakech&nbsp;?
 
-<<< An ONCF intercity train from Casa-Voyageurs station to Marrakech; there are direct trains. The Al Boraq high-speed train does not reach Marrakech yet: the extension is planned for 2029.
->>> Un train grandes lignes de l’ONCF depuis la gare de Casa-Voyageurs jusqu’à Marrakech&nbsp;; il existe des trains directs. Le TGV Al Boraq ne dessert pas encore Marrakech&nbsp;: l’extension est prévue pour 2029.
+<<< An ONCF intercity train from Casa-Voyageurs station to Marrakech; there are direct trains. The Al Boraq high-speed train does not reach Marrakech yet: a new high-speed line is under construction, with no confirmed opening date.
+>>> Un train grandes lignes de l’ONCF depuis la gare de Casa-Voyageurs jusqu’à Marrakech&nbsp;; il existe des trains directs. Le TGV Al Boraq ne dessert pas encore Marrakech&nbsp;: une nouvelle ligne à grande vitesse est en construction, sans date d’ouverture confirmée.
 
 <<< Can I visit Chefchaouen without renting a car?
 >>> Peut-on visiter Chefchaouen sans louer de voiture&nbsp;?

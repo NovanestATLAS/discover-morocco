@@ -228,8 +228,8 @@
 <<< Is there an Al Boraq train from Casablanca to Marrakech?
 >>> Y a-t-il un train Al Boraq de Casablanca à Marrakech&nbsp;?
 
-<<< Not yet. Al Boraq links Tangier, Kenitra, Rabat and Casablanca. The high-speed line from Kenitra to Marrakech is under construction and planned for 2029. Until then, regular ONCF trains run between Casablanca and Marrakech: check times and fares on the ONCF website.
->>> Pas encore. Al Boraq relie Tanger, Kénitra, Rabat et Casablanca. La ligne à grande vitesse de Kénitra à Marrakech est en construction et prévue pour 2029. D’ici là, des trains ONCF classiques circulent entre Casablanca et Marrakech&nbsp;: vérifiez les horaires et les tarifs sur le site de l’ONCF.
+<<< Not yet. Al Boraq links Tangier, Kenitra, Rabat and Casablanca. The high-speed line from Kenitra to Marrakech has been under construction since April 2025, with no confirmed opening date. Until then, regular ONCF trains run between Casablanca and Marrakech: check times and fares on the ONCF website.
+>>> Pas encore. Al Boraq relie Tanger, Kénitra, Rabat et Casablanca. La ligne à grande vitesse de Kénitra à Marrakech est en construction depuis avril 2025, sans date d’ouverture confirmée. D’ici là, des trains ONCF classiques circulent entre Casablanca et Marrakech&nbsp;: vérifiez les horaires et les tarifs sur le site de l’ONCF.
 
 <<< How should I handle taxis in Marrakech?
 >>> Comment prendre un taxi à Marrakech&nbsp;?
@@ -246,8 +246,8 @@
 <<< Official website of the Jardin Majorelle (hours, online tickets), checked 17 December 2026; National Museums Foundation (museum days), via our <a href="destinations/marrakech.html#museums">Marrakech guide</a>, checked 13 December 2026.
 >>> Site officiel du jardin Majorelle (horaires, billets en ligne), consulté le 17 décembre 2026&nbsp;; Fondation nationale des musées (jours d’ouverture), via notre <a href="destinations/marrakech.html#museums">guide de Marrakech</a>, consulté le 13 décembre 2026.
 
-<<< Wikipedia, “Kenitra–Marrakesh high-speed rail line” (under construction, planned for 2029), checked 17 December 2026; our <a href="getting-around.html">getting around</a> page for trains and taxis.
->>> Wikipédia (en anglais), «&nbsp;Kenitra–Marrakesh high-speed rail line&nbsp;» (en construction, prévue pour 2029), consulté le 17 décembre 2026&nbsp;; notre page <a href="getting-around.html">se déplacer</a> pour les trains et les taxis.
+<<< MAP Express, 24 April 2025: the King launches work on the Kenitra–Marrakech high-speed line (about 430&nbsp;km, Tangier to Marrakech in 2&nbsp;h&nbsp;40 once complete, no opening date given), checked 19 December 2026; our <a href="getting-around.html">getting around</a> page for trains and taxis.
+>>> MAP Express, 24 avril 2025&nbsp;: le Roi lance les travaux de la LGV Kénitra–Marrakech (environ 430&nbsp;km, Tanger–Marrakech en 2&nbsp;h&nbsp;40 une fois achevée, sans date d’ouverture), consulté le 19 décembre 2026&nbsp;; notre page <a href="getting-around.html">se déplacer</a> pour les trains et les taxis.
 
 <<< Moroccan National Tourist Office (Agafay about 45 minutes from Marrakech); Bladi.net (Christmas Eve Masses held in Marrakech and other cities); Made in City Marrakech (the Church of the Holy Martyrs in Gueliz).
 >>> Office national marocain du tourisme (Agafay à environ 45 minutes de Marrakech)&nbsp;; Bladi.net (messes de la veille de Noël célébrées à Marrakech et dans d’autres villes)&nbsp;; Made in City Marrakech (l’église des Saints-Martyrs à Guéliz).
