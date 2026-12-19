@@ -35,6 +35,7 @@ test.describe('accessibility', () => {
 
 test.describe('performance and security hygiene', () => {
   test('images: verified sources only, dimensions set, below-the-fold lazy, all load', async ({ page }) => {
+    test.setTimeout(120_000); // walks every page of the site, which takes longer as pages gain photos
     for (const p of ALL) {
       await page.goto(p);
       const imgs = await page.$$eval('img', (els) => els.map((i) => ({ src: i.currentSrc || i.src, alt: i.getAttribute('alt'), w: i.getAttribute('width'), h: i.getAttribute('height'), loading: i.getAttribute('loading'), priority: i.getAttribute('fetchpriority') })));
@@ -49,6 +50,7 @@ test.describe('performance and security hygiene', () => {
   });
 
   test('self-hosted photos: every size exists and every photo is credited in the gallery', async ({ page, request }) => {
+    test.setTimeout(120_000); // walks every page of the site, which takes longer as pages gain photos
     const files = new Set();
     const slugs = new Set();
     for (const p of ALL) {
@@ -77,6 +79,7 @@ test.describe('performance and security hygiene', () => {
   });
 
   test('no inline scripts or styles (CSP-safe), external links use noopener, no console errors', async ({ page }) => {
+    test.setTimeout(120_000); // walks every page of the site, which takes longer as pages gain photos
     for (const p of ALL) {
       const errors = [];
       page.removeAllListeners('console');
