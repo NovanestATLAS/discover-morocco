@@ -252,3 +252,28 @@
 
 <<< A large dish of rfissa: shredded flatbread with chicken, lentils, dates and boiled eggs
 >>> Una gran fuente de rfissa: pan plano desmenuzado con pollo, lentejas, dátiles y huevos duros
+
+<<< Chebakia
+>>> Chebakia
+
+<<< Flower-shaped cookies of fried dough soaked in honey and rolled in sesame. They are a Ramadan classic, served with harira and dates when the fast is broken.
+>>> Galletas en forma de flor, de masa frita bañada en miel y rebozada en sésamo. Son un clásico del Ramadán y se sirven con harira y dátiles al romper el ayuno.
+
+<<< A rich sweet of toasted flour, ground almonds, sesame and honey, served by the spoonful with mint tea. Families make it for Ramadan, Eid and after a birth.
+>>> Un dulce contundente de harina tostada, almendra molida, sésamo y miel, que se sirve a cucharadas con té a la menta. Las familias lo preparan para el Ramadán, el Eid y tras un nacimiento.
+
+<<< Olives and preserved lemons
+>>> Aceitunas y limones en conserva
+
+<<< Every market has a stall of marinated olives in a dozen colours, sold by weight next to lemons preserved in salt. Both flavour tagines, and a small bag makes a good snack.
+>>> Todos los mercados tienen un puesto de aceitunas aliñadas de una docena de colores, vendidas al peso junto a limones conservados en sal. Ambos dan sabor a los tajines, y una bolsita es un buen tentempié.
+
+<<< Pastries and honey sweets
+>>> Pasteles y dulces de miel
+
+<<< Pastry shops and market stalls sell almond briouats, gazelle horns and honey-glazed cookies by the kilo. Ask for a mixed box; the price is usually per kilo, so check it first.
+>>> Pastelerías y puestos de mercado venden al kilo briouats de almendra, cuernos de gacela y galletas glaseadas con miel. Pida una caja surtida; el precio suele ser por kilo, así que confírmelo antes.
+
+<<< Sellou
+>>> Sellou
+
