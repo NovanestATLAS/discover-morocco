@@ -1500,3 +1500,90 @@
 
 <<< Pexels photo 36542831<span class="visually-hidden"> (opens in a new tab)</span>
 >>> Pexels photo 36542831<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>
+
+<<< <strong>Marrakech</strong> — The Koutoubia minaret rising above the rooftops of the Marrakech medina in evening light.
+>>> <strong>Marrakech</strong> — Le minaret de la Koutoubia au-dessus des toits de la médina de Marrakech, dans la lumière du soir.
+
+<<< Marrakech
+>>> Marrakech
+
+<<< The Koutoubia minaret rising above the rooftops of the Marrakech medina in evening light
+>>> Le minaret de la Koutoubia au-dessus des toits de la médina de Marrakech, dans la lumière du soir
+
+<<< Pexels photo 17649841<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 17649841<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>
+
+<<< <strong>El Badi Palace, Marrakech</strong> — The great pool of the El Badi Palace reflecting its ruined walls and a palm tree.
+>>> <strong>Palais El Badi, Marrakech</strong> — Le grand bassin du palais El Badi, où se reflètent ses murs en ruine et un palmier.
+
+<<< The great pool of the El Badi Palace reflecting its ruined walls and a palm tree
+>>> Le grand bassin du palais El Badi, où se reflètent ses murs en ruine et un palmier
+
+<<< Pexels photo 15260622<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 15260622<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>
+
+<<< <strong>Casablanca</strong> — Sunset over Casablanca, with the Hassan II Mosque and the Atlantic beyond the rooftops.
+>>> <strong>Casablanca</strong> — Coucher de soleil sur Casablanca, avec la mosquée Hassan II et l’Atlantique au-delà des toits.
+
+<<< Sunset over Casablanca, with the Hassan II Mosque and the Atlantic beyond the rooftops
+>>> Coucher de soleil sur Casablanca, avec la mosquée Hassan II et l’Atlantique au-delà des toits
+
+<<< Pexels photo 30638280<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 30638280<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>
+
+<<< <strong>Chefchaouen</strong> — Blue and white houses of Chefchaouen climbing the hillside under a cloudy sky.
+>>> <strong>Chefchaouen</strong> — Les maisons bleues et blanches de Chefchaouen qui grimpent à flanc de colline sous un ciel nuageux.
+
+<<< Chefchaouen
+>>> Chefchaouen
+
+<<< Blue and white houses of Chefchaouen climbing the hillside under a cloudy sky
+>>> Les maisons bleues et blanches de Chefchaouen qui grimpent à flanc de colline sous un ciel nuageux
+
+<<< Pexels photo 34362535<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 34362535<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>
+
+<<< <strong>Fes medina</strong> — A lantern and striped awnings in a Fes alley, with the tiled minaret of the Bou Inania Madrasa behind.
+>>> <strong>Médina de Fès</strong> — Une lanterne et des auvents rayés dans une ruelle de Fès, avec derrière le minaret carrelé de la médersa Bou Inania.
+
+<<< Fes medina
+>>> Médina de Fès
+
+<<< A lantern and striped awnings in a Fes alley, with the tiled minaret of the Bou Inania Madrasa behind
+>>> Une lanterne et des auvents rayés dans une ruelle de Fès, avec derrière le minaret carrelé de la médersa Bou Inania
+
+<<< Pexels photo 21282801<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 21282801<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>
+
+<<< <strong>Fes medina</strong> — The rooftops of the Fes medina with a minaret and a green-tiled mosque roof, hills behind.
+>>> <strong>Médina de Fès</strong> — Les toits de la médina de Fès avec un minaret et un toit de mosquée en tuiles vertes, les collines au fond.
+
+<<< The rooftops of the Fes medina with a minaret and a green-tiled mosque roof, hills behind
+>>> Les toits de la médina de Fès avec un minaret et un toit de mosquée en tuiles vertes, les collines au fond
+
+<<< Pexels photo 30398389<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 30398389<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>
+
+<<< <strong>Lamb tagine with prunes</strong> — A clay tagine of lamb with prunes, almonds, sesame and boiled eggs.
+>>> <strong>Tajine d’agneau aux pruneaux</strong> — Un tajine en terre d’agneau aux pruneaux, amandes, sésame et œufs durs.
+
+<<< Lamb tagine with prunes
+>>> Tajine d’agneau aux pruneaux
+
+<<< A clay tagine of lamb with prunes, almonds, sesame and boiled eggs
+>>> Un tajine en terre d’agneau aux pruneaux, amandes, sésame et œufs durs
+
+<<< Pexels photo 30068445<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 30068445<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>
+
+<<< <strong>Breakfast, Fes</strong> — A breakfast table in Fes with painted ceramic dishes, coffee and fruit.
+>>> <strong>Petit-déjeuner, Fès</strong> — Une table de petit-déjeuner à Fès, avec des plats en céramique peinte, du café et des fruits.
+
+<<< Breakfast, Fes
+>>> Petit-déjeuner, Fès
+
+<<< A breakfast table in Fes with painted ceramic dishes, coffee and fruit
+>>> Une table de petit-déjeuner à Fès, avec des plats en céramique peinte, du café et des fruits
+
+<<< Pexels photo 14017961<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 14017961<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>
