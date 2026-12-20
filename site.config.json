@@ -65,6 +65,14 @@
     "what-to-wear-in-morocco.html": {
       "fr": "que-porter-au-maroc.html",
       "es": "que-ponerse-en-marruecos.html"
+    },
+    "agafay-or-sahara.html": {
+      "fr": "agafay-ou-sahara.html",
+      "es": "agafay-o-sahara.html"
+    },
+    "marrakech-or-fes.html": {
+      "fr": "marrakech-ou-fes.html",
+      "es": "marrakech-o-fez.html"
     }
   }
 }

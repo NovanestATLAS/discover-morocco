@@ -571,3 +571,25 @@ test('every itinerary opens a full day-by-day plan in the planner', async ({ pag
     expect(Number(new URL(href, 'https://x/').searchParams.get('n')) + 1, title).toBe(days);
   }
 });
+
+test.describe('decision helpers', () => {
+  test('Agafay or the Sahara: two answers show one pick', async ({ page }) => {
+    await page.goto('agafay-or-sahara.html');
+    const picks = page.locator('#desert-results [data-when]');
+    await expect(picks).toHaveCount(5);
+    for (let i = 0; i < 5; i++) await expect(picks.nth(i)).toBeVisible();
+    await page.locator('input[name="days"][value="3"]').check();
+    await page.locator('input[name="from"][value="fes"]').check();
+    await expect(page.locator('#desert-results [data-when]:visible')).toHaveCount(1);
+    await expect(page.locator('#desert-results [data-when]:visible h3')).toContainText('Fes');
+    await page.locator('input[name="days"][value="1"]').check();
+    await expect(page.locator('#desert-results [data-when]:visible h3')).toContainText('Agafay');
+  });
+  test('Marrakech or Fes works in French', async ({ page }) => {
+    await page.goto('fr/marrakech-ou-fes.html');
+    await page.locator('input[name="days"][value="short"]').check();
+    await page.locator('input[name="like"][value="south"]').check();
+    await expect(page.locator('#city-results [data-when]:visible')).toHaveCount(1);
+    await expect(page.locator('#city-results [data-when]:visible h3')).toContainText('Marrakech');
+  });
+});

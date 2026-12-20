@@ -1,0 +1,329 @@
+<<< Agafay or Sahara? Is Merzouga worth it? | Discover Morocco
+>>> Agafay ou Sahara&nbsp;? Quel désert choisir | Discover Morocco
+
+<<< Agafay or the Sahara?
+>>> Agafay ou le Sahara&nbsp;?
+
+<<< Agafay or the Sahara? Which desert fits your trip
+>>> Agafay ou le Sahara&nbsp;? Quel désert pour votre voyage
+
+<<< Agafay is about 45 minutes from Marrakech; the tall dunes of Merzouga are a full day’s drive away. Answer two questions and we will point you to the desert that fits your time and your route.
+>>> Agafay est à environ 45&nbsp;minutes de Marrakech&nbsp;; les hautes dunes de Merzouga sont à une journée de route. Répondez à deux questions et nous vous indiquerons le désert qui convient à votre temps et à votre itinéraire.
+
+<<< Find your desert
+>>> Trouver votre désert
+
+<<< Agafay, Zagora and Merzouga compared
+>>> Agafay, Zagora et Merzouga comparés
+
+<<< Is Merzouga worth the long drive?
+>>> Merzouga vaut-il le long trajet&nbsp;?
+
+<<< Find your desert in two questions
+>>> Trouvez votre désert en deux questions
+
+<<< How many days can you give the desert?
+>>> Combien de jours pouvez-vous consacrer au désert&nbsp;?
+
+<<< <input type="radio" name="days" value="1"> One evening or one night
+>>> <input type="radio" name="days" value="1"> Une soirée ou une nuit
+
+<<< <input type="radio" name="days" value="2"> Two days
+>>> <input type="radio" name="days" value="2"> Deux jours
+
+<<< <input type="radio" name="days" value="3"> Three days or more
+>>> <input type="radio" name="days" value="3"> Trois jours ou plus
+
+<<< Where does your trip start or end?
+>>> D’où part ou où se termine votre voyage&nbsp;?
+
+<<< <input type="radio" name="from" value="marrakech"> Marrakech
+>>> <input type="radio" name="from" value="marrakech"> Marrakech
+
+<<< <input type="radio" name="from" value="fes"> Fes
+>>> <input type="radio" name="from" value="fes"> Fès
+
+<<< <input type="radio" name="from" value="other"> Somewhere else, such as Casablanca
+>>> <input type="radio" name="from" value="other"> Ailleurs, par exemple Casablanca
+
+<<< Our pick for each answer:
+>>> Notre choix pour chaque réponse&nbsp;:
+
+<<< One evening or one night: Agafay
+>>> Une soirée ou une nuit&nbsp;: Agafay
+
+<<< The Agafay desert is about 45 minutes from Marrakech. It is a stony desert with camps, but no sand dunes. Go for a sunset dinner or a night in a camp without a long drive. See <a href="day-trips-from-marrakech.html">day trips from Marrakech</a>.
+>>> Le désert d’Agafay est à environ 45&nbsp;minutes de Marrakech. C’est un désert de pierres avec des camps, mais sans dunes de sable. Allez-y pour un dîner au coucher du soleil ou une nuit en camp sans long trajet. Voir les <a href="day-trips-from-marrakech.html">excursions depuis Marrakech</a>.
+
+<<< Two days from Marrakech: Zagora
+>>> Deux jours depuis Marrakech&nbsp;: Zagora
+
+<<< Zagora is about 360 km from Marrakech, 6 to 7 hours’ driving, so a two-day trip is possible. Expect stony desert and the palm groves of the Draa valley; the dunes near Zagora are lower and scattered. For tall dunes, you need three days or more.
+>>> Zagora est à environ 360&nbsp;km de Marrakech, soit 6 à 7&nbsp;heures de route&nbsp;: un voyage de deux jours est possible. Attendez-vous à un désert de pierres et aux palmeraies de la vallée du Drâa&nbsp;; les dunes près de Zagora sont basses et dispersées. Pour de hautes dunes, il faut trois jours ou plus.
+
+<<< Two days from Fes: Merzouga, one way
+>>> Deux jours depuis Fès&nbsp;: Merzouga, en aller simple
+
+<<< From Fes, two days take you to the dunes of Erg Chebbi at Merzouga, one way. Many tours continue to Marrakech on a third day, so you cross the country instead of going back.
+>>> Depuis Fès, deux jours vous mènent aux dunes de l’Erg Chebbi à Merzouga, en aller simple. Beaucoup d’excursions continuent vers Marrakech le troisième jour&nbsp;: vous traversez le pays au lieu de revenir sur vos pas.
+
+<<< Three days or more from Marrakech: Merzouga
+>>> Trois jours ou plus depuis Marrakech&nbsp;: Merzouga
+
+<<< Merzouga is about 560 km from Marrakech, 8 to 9 hours’ driving each way, so three days is the shortest sensible trip, and two nights in the region feel far less rushed than one. In return you get Erg Chebbi, a sea of orange dunes up to 150 m high.
+>>> Merzouga est à environ 560&nbsp;km de Marrakech, soit 8 à 9&nbsp;heures de route dans chaque sens&nbsp;: trois jours sont le minimum raisonnable, et deux nuits sur place sont bien moins précipitées qu’une. En échange, vous découvrez l’Erg Chebbi, une mer de dunes orangées jusqu’à 150&nbsp;m de haut.
+
+<<< Three days from Fes: Merzouga, ending in Marrakech
+>>> Trois jours depuis Fès&nbsp;: Merzouga, avec arrivée à Marrakech
+
+<<< The classic crossing: many three-day tours leave Fes for Merzouga and end in Marrakech. You see the tall dunes without driving back the way you came.
+>>> La traversée classique&nbsp;: beaucoup d’excursions de trois jours partent de Fès pour Merzouga et se terminent à Marrakech. Vous voyez les hautes dunes sans reprendre la même route.
+
+<<< Three deserts within reach of Marrakech
+>>> Trois déserts à portée de Marrakech
+
+<<< Agafay
+>>> Agafay
+
+<<< Zagora
+>>> Zagora
+
+<<< About 360 km, 6 to 7 hours
+>>> Environ 360&nbsp;km, 6 à 7&nbsp;heures
+
+<<< About 560 km, 8 to 9 hours
+>>> Environ 560&nbsp;km, 8 à 9&nbsp;heures
+
+<<< Stony desert, no sand dunes
+>>> Désert de pierres, sans dunes de sable
+
+<<< Stony desert and palm groves; big dunes only at Erg Chigaga, past M’Hamid
+>>> Désert de pierres et palmeraies&nbsp;; grandes dunes seulement à l’Erg Chigaga, au-delà de M’Hamid
+
+<<< Erg Chebbi, a sea of orange dunes up to 150 m high
+>>> L’Erg Chebbi, une mer de dunes orangées jusqu’à 150&nbsp;m de haut
+
+<<< An evening or one night
+>>> Une soirée ou une nuit
+
+<<< Two days (three for Erg Chigaga)
+>>> Deux jours (trois pour l’Erg Chigaga)
+
+<<< Three days from Marrakech, or two from Fes one way
+>>> Trois jours depuis Marrakech, ou deux depuis Fès en aller simple
+
+<<< A desert evening on a city break
+>>> Une soirée dans le désert pendant un séjour en ville
+
+<<< A short trip with kasbahs and palm groves
+>>> Un court voyage entre kasbahs et palmeraies
+
+<<< The classic dune landscape, sunrise and sunset on the sand
+>>> Le paysage de dunes classique, lever et coucher de soleil sur le sable
+
+<<< Driving times are rounded figures given by tour operators and the Moroccan National Tourist Office; real times depend on the road, the stops and the weather. Details and sources are in <a href="sahara-desert-guide.html">Merzouga or Zagora</a> and <a href="day-trips-from-marrakech.html">day trips from Marrakech</a>.
+>>> Les temps de route sont des chiffres arrondis donnés par les agences et l’Office national marocain du tourisme&nbsp;; la durée réelle dépend de la route, des arrêts et de la météo. Détails et sources dans <a href="sahara-desert-guide.html">Merzouga ou Zagora</a> et les <a href="day-trips-from-marrakech.html">excursions depuis Marrakech</a>.
+
+<<< <strong>Yes, if:</strong> you have three days or more, you want tall sand dunes, or you are travelling between Fes and Marrakech anyway.
+>>> <strong>Oui, si&nbsp;:</strong> vous avez trois jours ou plus, vous voulez de hautes dunes de sable, ou vous allez de toute façon de Fès à Marrakech.
+
+<<< <strong>No, if:</strong> you have one or two days. At 8 to 9 hours each way from Marrakech, a shorter trip spends most of its time in the car; Agafay or Zagora fit better.
+>>> <strong>Non, si&nbsp;:</strong> vous avez un ou deux jours. À 8 à 9&nbsp;heures de route dans chaque sens depuis Marrakech, un voyage plus court se passe surtout en voiture&nbsp;; Agafay ou Zagora conviennent mieux.
+
+<<< <strong>Season:</strong> the desert season runs from October to April. Summer is very hot, and winter nights are cold; see <a href="morocco-in-winter.html">Morocco in winter</a> and <a href="morocco-in-summer.html">Morocco in summer</a>.
+>>> <strong>Saison&nbsp;:</strong> la saison du désert va d’octobre à avril. L’été est très chaud et les nuits d’hiver sont froides&nbsp;; voir <a href="morocco-in-winter.html">le Maroc en hiver</a> et <a href="morocco-in-summer.html">le Maroc en été</a>.
+
+<<< Choosing a tour or a camp? Agree the price, what is included and the cancellation terms in writing before you pay; see <a href="sahara-desert-guide.html">choosing a desert tour or camp</a>.
+>>> Vous choisissez une excursion ou un camp&nbsp;? Convenez par écrit du prix, de ce qui est inclus et des conditions d’annulation avant de payer&nbsp;; voir <a href="sahara-desert-guide.html">choisir une excursion ou un camp dans le désert</a>.
+
+<<< Marrakech or Fes?
+>>> Marrakech ou Fès&nbsp;?
+
+<<< Is Agafay a real desert?
+>>> Agafay est-il un vrai désert&nbsp;?
+
+<<< Yes, but a stony one: Agafay is a desert landscape with camps and no sand dunes, good for a half-day or a sunset. For dunes, go to Merzouga or Erg Chigaga.
+>>> Oui, mais un désert de pierres&nbsp;: Agafay offre un paysage désertique avec des camps et sans dunes de sable, idéal pour une demi-journée ou un coucher de soleil. Pour les dunes, allez à Merzouga ou à l’Erg Chigaga.
+
+<<< Can you visit Merzouga in one or two days from Marrakech?
+>>> Peut-on visiter Merzouga en un ou deux jours depuis Marrakech&nbsp;?
+
+<<< Not sensibly. Merzouga is about 560 km from Marrakech, 8 to 9 hours’ driving each way, so plan at least three days. With two days, Zagora is closer.
+>>> Pas raisonnablement. Merzouga est à environ 560&nbsp;km de Marrakech, soit 8 à 9&nbsp;heures de route dans chaque sens&nbsp;: prévoyez au moins trois jours. Avec deux jours, Zagora est plus proche.
+
+<<< Which desert is best from Fes?
+>>> Quel désert choisir depuis Fès&nbsp;?
+
+<<< Merzouga. Many tours go from Fes to Merzouga and end in Marrakech three days later, so you cross the country instead of going back.
+>>> Merzouga. Beaucoup d’excursions vont de Fès à Merzouga et se terminent à Marrakech trois jours plus tard&nbsp;: vous traversez le pays au lieu de revenir sur vos pas.
+
+<<< Is Agafay or Merzouga better?
+>>> Agafay ou Merzouga, lequel est le mieux&nbsp;?
+
+<<< It depends on your time. Agafay suits an evening or a night from Marrakech; Merzouga, with its tall dunes, needs three days from Marrakech.
+>>> Tout dépend de votre temps. Agafay convient pour une soirée ou une nuit depuis Marrakech&nbsp;; Merzouga, avec ses hautes dunes, demande trois jours depuis Marrakech.
+
+<<< Moroccan National Tourist Office, via our <a href="day-trips-from-marrakech.html">day trips from Marrakech</a> page (Agafay about 45 minutes from Marrakech), checked 20 December 2026.
+>>> Office national marocain du tourisme, via notre page <a href="day-trips-from-marrakech.html">excursions depuis Marrakech</a> (Agafay à environ 45&nbsp;minutes de Marrakech), vérifié le 20&nbsp;décembre 2026.
+
+<<< Our <a href="sahara-desert-guide.html">Merzouga or Zagora</a> guide (distances, driving times, dunes, the Fes to Marrakech crossing, desert season), which cites tour operators and its own sources.
+>>> Notre guide <a href="sahara-desert-guide.html">Merzouga ou Zagora</a> (distances, temps de route, dunes, traversée de Fès à Marrakech, saison du désert), qui cite les agences et ses propres sources.
+
+<<< Agafay, Zagora or Merzouga? Answer two questions to find the desert that fits your days and route, and see when the long drive to Merzouga is worth it.
+>>> Agafay, Zagora ou Merzouga&nbsp;? Deux questions pour trouver le désert adapté à vos jours et à votre route, et savoir quand Merzouga vaut le trajet.
+
+<<< The orange sand dunes of the Sahara near Merzouga
+>>> Les dunes de sable orangées du Sahara près de Merzouga
+
+<<< Agafay, Zagora and Merzouga compared (scrolls sideways on small screens)
+>>> Agafay, Zagora et Merzouga comparés (défilement horizontal sur petit écran)
+
+<<< Marrakech or Fes? Which city to choose | Discover Morocco
+>>> Marrakech ou Fès&nbsp;? Quelle ville choisir | Discover Morocco
+
+<<< Marrakech or Fes? Which city fits your trip
+>>> Marrakech ou Fès&nbsp;? Quelle ville pour votre voyage
+
+<<< Both have UNESCO-listed medinas, and many trips include both. If you have time for only one, or need to choose where to start, answer two questions and we will point you to the city that fits.
+>>> Les deux ont une médina inscrite à l’UNESCO, et beaucoup de voyages incluent les deux. Si vous n’avez le temps que pour une seule, ou devez choisir où commencer, répondez à deux questions et nous vous indiquerons la ville qui vous convient.
+
+<<< Find your city
+>>> Trouver votre ville
+
+<<< Marrakech and Fes compared
+>>> Marrakech et Fès comparées
+
+<<< Seeing both
+>>> Voir les deux
+
+<<< Find your city in two questions
+>>> Trouvez votre ville en deux questions
+
+<<< How long is your whole trip in Morocco?
+>>> Combien de temps dure tout votre voyage au Maroc&nbsp;?
+
+<<< <input type="radio" name="days" value="short"> Up to 4 days
+>>> <input type="radio" name="days" value="short"> Jusqu’à 4&nbsp;jours
+
+<<< <input type="radio" name="days" value="week"> 5 days or more
+>>> <input type="radio" name="days" value="week"> 5&nbsp;jours ou plus
+
+<<< What do you most want to add to the city?
+>>> Qu’aimeriez-vous le plus ajouter à la ville&nbsp;?
+
+<<< <input type="radio" name="like" value="south"> The Atlas mountains, the desert or the coast at Essaouira
+>>> <input type="radio" name="like" value="south"> Les montagnes de l’Atlas, le désert ou la côte à Essaouira
+
+<<< <input type="radio" name="like" value="north"> Chefchaouen, Meknes and Volubilis or the north
+>>> <input type="radio" name="like" value="north"> Chefchaouen, Meknès et Volubilis ou le nord
+
+<<< <input type="radio" name="like" value="history"> Mostly the medina, its monuments and crafts
+>>> <input type="radio" name="like" value="history"> Surtout la médina, ses monuments et son artisanat
+
+<<< A short trip with mountains, desert or coast: Marrakech
+>>> Un court voyage avec montagne, désert ou côte&nbsp;: Marrakech
+
+<<< Marrakech Menara airport is 3.5 km from the city centre, and the National Tourist Office puts the Agafay desert about 45 minutes away, the Ourika Valley about 1 hour and Essaouira about 2 hours 30 minutes. Two full days cover the main medina sights; three or four leave time for a day trip. See <a href="destinations/marrakech.html">Marrakech</a>.
+>>> L’aéroport de Marrakech-Ménara est à 3,5&nbsp;km du centre-ville, et l’Office national du tourisme situe le désert d’Agafay à environ 45&nbsp;minutes, la vallée de l’Ourika à environ 1&nbsp;heure et Essaouira à environ 2&nbsp;h&nbsp;30. Deux journées complètes suffisent pour l’essentiel de la médina&nbsp;; trois ou quatre laissent le temps d’une excursion. Voir <a href="destinations/marrakech.html">Marrakech</a>.
+
+<<< A short trip with the north: Fes
+>>> Un court voyage avec le nord&nbsp;: Fès
+
+<<< Fes has trains to Meknes, the base for Volubilis, and on to Rabat, Casablanca and Tangier. Chefchaouen is a long day by road, with no railway. Plan at least two nights in Fes. See <a href="destinations/fes.html">Fes</a>.
+>>> Fès a des trains vers Meknès, point de départ pour Volubilis, puis vers Rabat, Casablanca et Tanger. Chefchaouen demande une longue journée par la route, sans train. Prévoyez au moins deux nuits à Fès. Voir <a href="destinations/fes.html">Fès</a>.
+
+<<< A short trip for the medina: Fes
+>>> Un court voyage pour la médina&nbsp;: Fès
+
+<<< The medina of Fes was listed by UNESCO in 1981. Plan one full day for it, from the Bou Inania Madrasa down to the Al Quaraouiyine area and the Chouara Tannery, and three nights for a comfortable pace. See <a href="destinations/fes.html">Fes</a>.
+>>> La médina de Fès est inscrite à l’UNESCO depuis 1981. Prévoyez une journée complète, de la médersa Bou Inania jusqu’au quartier d’Al Quaraouiyine et à la tannerie Chouara, et trois nuits pour un rythme confortable. Voir <a href="destinations/fes.html">Fès</a>.
+
+<<< Five days or more: both, linked by the desert or the train
+>>> Cinq jours ou plus&nbsp;: les deux, reliées par le désert ou le train
+
+<<< With five days or more, you can see both. Many three-day desert tours leave Fes for Merzouga and end in Marrakech, so the desert links the two cities. By train, direct trains run every hour between Marrakech and Fes and take about 7 hours. See <a href="itineraries/10-days-morocco.html">10 days in Morocco</a> and <a href="agafay-or-sahara.html">Agafay or the Sahara?</a>
+>>> Avec cinq jours ou plus, vous pouvez voir les deux. Beaucoup d’excursions de trois jours partent de Fès pour Merzouga et se terminent à Marrakech&nbsp;: le désert relie les deux villes. En train, des trains directs relient Marrakech et Fès toutes les heures en 7&nbsp;heures environ. Voir <a href="itineraries/10-days-morocco.html">10&nbsp;jours au Maroc</a> et <a href="agafay-or-sahara.html">Agafay ou le Sahara&nbsp;?</a>
+
+<<< Marrakech or Fes at a glance
+>>> Marrakech ou Fès en un coup d’œil
+
+<<< UNESCO, 1985, with the great square of Jemaa el-Fnaa
+>>> UNESCO, 1985, avec la grande place Jemaa el-Fna
+
+<<< UNESCO, 1981, the medieval medina of Fes el-Bali
+>>> UNESCO, 1981, la médina médiévale de Fès el-Bali
+
+<<< Two full days, three or four with a day trip
+>>> Deux journées complètes, trois ou quatre avec une excursion
+
+<<< At least two nights, three for a comfortable pace
+>>> Au moins deux nuits, trois pour un rythme confortable
+
+<<< Marrakech Menara, 3.5 km from the centre
+>>> Marrakech-Ménara, à 3,5&nbsp;km du centre
+
+<<< Fes Saïss
+>>> Fès-Saïss
+
+<<< Easy trips from the city
+>>> Excursions faciles depuis la ville
+
+<<< Agafay desert, Ourika Valley, the High Atlas, Essaouira
+>>> Désert d’Agafay, vallée de l’Ourika, Haut Atlas, Essaouira
+
+<<< Meknes and Volubilis, Ifrane, Chefchaouen (a long day)
+>>> Meknès et Volubilis, Ifrane, Chefchaouen (une longue journée)
+
+<<< Merzouga needs three days there and back; Agafay is close
+>>> Merzouga demande trois jours aller-retour&nbsp;; Agafay est tout près
+
+<<< Three-day tours to Merzouga that end in Marrakech
+>>> Des excursions de trois jours vers Merzouga qui se terminent à Marrakech
+
+<<< From our <a href="destinations/marrakech.html">Marrakech</a>, <a href="destinations/fes.html">Fes</a>, <a href="history.html">history</a>, <a href="morocco-airports.html">airports</a> and <a href="day-trips-from-marrakech.html">day trips</a> guides, which cite their own sources.
+>>> D’après nos guides <a href="destinations/marrakech.html">Marrakech</a>, <a href="destinations/fes.html">Fès</a>, <a href="history.html">histoire</a>, <a href="morocco-airports.html">aéroports</a> et <a href="day-trips-from-marrakech.html">excursions</a>, qui citent leurs propres sources.
+
+<<< <strong>Through the desert:</strong> start in Fes, cross to Merzouga and end in Marrakech three days later, or the other way round.
+>>> <strong>Par le désert&nbsp;:</strong> partez de Fès, traversez jusqu’à Merzouga et terminez à Marrakech trois jours plus tard, ou l’inverse.
+
+<<< <strong>By train:</strong> direct trains every hour, about 7 hours, via Casa-Voyageurs, Rabat and Meknes; see <a href="routes.html#train-times">train times and stations</a>.
+>>> <strong>En train&nbsp;:</strong> des trains directs toutes les heures, environ 7&nbsp;heures, via Casa-Voyageurs, Rabat et Meknès&nbsp;; voir les <a href="routes.html#train-times">horaires des trains et gares</a>.
+
+<<< <strong>By air:</strong> fly into one city and home from the other to save a day; see <a href="morocco-airports.html">which airport to fly into</a>.
+>>> <strong>En avion&nbsp;:</strong> arrivez dans une ville et repartez de l’autre pour gagner une journée&nbsp;; voir <a href="morocco-airports.html">dans quel aéroport atterrir</a>.
+
+<<< Is Marrakech or Fes better for a first trip?
+>>> Marrakech ou Fès pour un premier voyage&nbsp;?
+
+<<< For a short first trip, Marrakech is the easier base: its airport is 3.5 km from the centre and the Atlas, the Agafay desert and Essaouira are within a day. Choose Fes if the medina and its monuments are what you came for.
+>>> Pour un premier voyage court, Marrakech est la base la plus simple&nbsp;: son aéroport est à 3,5&nbsp;km du centre, et l’Atlas, le désert d’Agafay et Essaouira sont à moins d’une journée. Choisissez Fès si vous venez surtout pour la médina et ses monuments.
+
+<<< How far is Fes from Marrakech?
+>>> Quelle distance entre Fès et Marrakech&nbsp;?
+
+<<< Direct trains run every hour and take about 7 hours, via Casa-Voyageurs, Rabat and Meknes. Many travellers link the two through the desert instead, on a three-day tour via Merzouga.
+>>> Des trains directs circulent toutes les heures et mettent environ 7&nbsp;heures, via Casa-Voyageurs, Rabat et Meknès. Beaucoup de voyageurs relient plutôt les deux par le désert, avec une excursion de trois jours via Merzouga.
+
+<<< Can I see Marrakech and Fes in one week?
+>>> Peut-on voir Marrakech et Fès en une semaine&nbsp;?
+
+<<< Yes. Two or three nights in each, linked by the train or by a three-day desert crossing via Merzouga, fit into a week.
+>>> Oui. Deux ou trois nuits dans chaque ville, reliées par le train ou par une traversée du désert de trois jours via Merzouga, tiennent dans une semaine.
+
+<<< Our <a href="destinations/marrakech.html">Marrakech</a> and <a href="destinations/fes.html">Fes</a> guides (how long to stay, trains, day trips), the <a href="history.html">history</a> page (UNESCO listings) and the <a href="day-trips-from-marrakech.html">day trips</a> page (National Tourist Office travel times), which cite their own sources.
+>>> Nos guides <a href="destinations/marrakech.html">Marrakech</a> et <a href="destinations/fes.html">Fès</a> (durée du séjour, trains, excursions), la page <a href="history.html">histoire</a> (inscriptions à l’UNESCO) et la page <a href="day-trips-from-marrakech.html">excursions</a> (temps de trajet de l’Office national du tourisme), qui citent leurs propres sources.
+
+<<< ONCF timetables in force since 14 September 2026, as in our <a href="routes.html#train-times">train times and stations</a>, and the airports authority ONDA, as in our <a href="morocco-airports.html">airports guide</a>.
+>>> Horaires de l’ONCF en vigueur depuis le 14&nbsp;septembre 2026, comme dans nos <a href="routes.html#train-times">horaires des trains et gares</a>, et Office national des aéroports, comme dans notre <a href="morocco-airports.html">guide des aéroports</a>.
+
+<<< Marrakech or Fes? Answer two questions to find the city that fits your trip, compare the two side by side, and see how to visit both by train or desert.
+>>> Marrakech ou Fès&nbsp;? Deux questions pour trouver la ville qui vous convient, les deux villes comparées, et comment voir les deux en train ou par le désert.
+
+<<< The rooftops of the Fes medina with a minaret
+>>> Les toits de la médina de Fès avec un minaret
+
+<<< Marrakech and Fes compared (scrolls sideways on small screens)
+>>> Marrakech et Fès comparées (défilement horizontal sur petit écran)
+
+<<< Show my pick
+>>> Voir notre choix
