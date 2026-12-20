@@ -21,9 +21,6 @@
 <<< Independence and transparency
 >>> Indépendance et transparence
 
-<<< Discover Morocco is not an official government tourism website and is not affiliated with any Moroccan public authority. In the future, some pages may include affiliate links or sponsored placements. If so, these relationships should be clearly disclosed, and commercial relationships will not guarantee a positive recommendation.
->>> Discover Morocco n'est pas un site officiel de tourisme et n'est affilié à aucune autorité publique marocaine. À l'avenir, certaines pages pourront contenir des liens d'affiliation ou des placements sponsorisés. Le cas échéant, ces relations devront être clairement signalées, et une relation commerciale ne garantira jamais une recommandation favorable.
-
 <<< Contact and corrections
 >>> Contact et corrections
 
@@ -60,9 +57,6 @@
 <<< Things change: prices, hours, timetables, access rules and safety conditions. Check time-sensitive details with the operator or venue before you book, and tell us when something is out of date.
 >>> Les choses changent&nbsp;: prix, horaires, conditions d'accès et de sécurité. Vérifiez les informations sensibles au temps auprès de l'opérateur ou du lieu avant de réserver, et signalez-nous ce qui n'est plus à jour.
 
-<<< Discover Morocco is not an official government tourism website and is not affiliated with any Moroccan public authority. In the future, some pages may include affiliate links or sponsored placements. If so, these relationships should be clearly disclosed, and commercial relationships will not guarantee a positive recommendation.
->>> Discover Morocco n'est pas un site officiel de tourisme et il n'est affilié à aucune autorité publique marocaine. À l'avenir, certaines pages pourront contenir des liens d'affiliation ou des placements sponsorisés. Le cas échéant, ces relations devront être clairement signalées, et une relation commerciale ne garantira jamais une recommandation favorable.
-
 <<< This site has no advertising trackers. It uses Google Analytics to count visits; visitors in Europe are asked first, and anyone can change their choice with <em>Cookie settings</em> at the bottom of each page. Read the <a href="privacy.html">privacy notice</a> for details.
 >>> Ce site n'a aucun traceur publicitaire. Il utilise Google Analytics pour compter les visites&nbsp;; les visiteurs en Europe sont consultés d'abord, et chacun peut modifier son choix avec <em>Paramètres des cookies</em> en bas de chaque page. Lisez la <a href="privacy.html">politique de confidentialité</a> pour en savoir plus.
 
@@ -83,3 +77,6 @@
 
 <<< We check every timetable, opening hour and rule against the official source, and when we can't find one, we say so rather than guess. No business pays to appear here.
 >>> Nous vérifions chaque horaire et chaque règle auprès de la source officielle et, quand nous n’en trouvons pas, nous le disons plutôt que de deviner. Aucune entreprise ne paie pour figurer ici.
+
+<<< Discover Morocco is not an official government tourism website and is not affiliated with any Moroccan public authority. Some guides include affiliate links to booking partners, such as GetYourGuide, Viator and DiscoverCars. They are always labelled, a partner may pay us a commission when you book through them, and that never decides what we recommend.
+>>> Discover Morocco n'est pas un site officiel de tourisme et il n'est affilié à aucune autorité publique marocaine. Certains guides contiennent des liens d'affiliation vers des partenaires de réservation, comme GetYourGuide, Viator et DiscoverCars. Ils sont toujours signalés, un partenaire peut nous verser une commission quand vous réservez par leur intermédiaire, et cela ne décide jamais de nos recommandations.

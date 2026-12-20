@@ -9,9 +9,6 @@
 <<< Discover Morocco is a static information website. It has no accounts, no contact forms and no advertising trackers. It uses Google Analytics to count visits.
 >>> Discover Morocco est un site d'information statique. Il n'a ni comptes, ni formulaires de contact, ni traceurs publicitaires. Il utilise Google Analytics pour compter les visites.
 
-<<< <strong>Last updated:</strong> 17 December 2026
->>> <strong>Dernière mise à jour&nbsp;:</strong> 17 décembre 2026
-
 <<< What we collect
 >>> Ce que nous collectons
 
@@ -69,9 +66,6 @@
 <<< Changes
 >>> Modifications
 
-<<< If advertising, affiliate links or contact forms are ever added, or analytics changes, this notice will be updated before the change goes live. Questions about this notice: <a href="mailto:support@godiscovermorocco.com">support@godiscovermorocco.com</a>.
->>> Si de la publicité, des liens d'affiliation ou des formulaires de contact sont un jour ajoutés, ou si la mesure d'audience change, cette politique sera mise à jour avant la mise en ligne du changement. Questions sur cette politique&nbsp;: <a href="mailto:support@godiscovermorocco.com">support@godiscovermorocco.com</a>.
-
 <<< How Discover Morocco handles data: Google Analytics visit counts and how to opt out, no ad trackers, what your browser stores and the third parties involved.
 >>> Comment Discover Morocco traite les données&nbsp;: Google Analytics et comment le refuser, aucun traceur publicitaire, stockage local et tiers concernés.
 
@@ -107,3 +101,21 @@
 
 <<< <strong>Page feedback:</strong> if you answer <em>Was this page helpful?</em> at the end of a guide, your yes or no is sent to Google Analytics with the page address, only if Google Analytics is allowed to load, and the answer is saved in your browser&#x27;s local storage under the name <code>dm-feedback</code> so the question is not shown again on that page. It contains no personal data.
 >>> <strong>Avis sur la page&nbsp;:</strong> si vous répondez à <em>Cette page vous a-t-elle été utile&nbsp;?</em> à la fin d'un guide, votre oui ou non est envoyé à Google Analytics avec l'adresse de la page, uniquement si Google Analytics est autorisé à se charger, et la réponse est enregistrée dans le stockage local de votre navigateur sous le nom <code>dm-feedback</code> pour que la question ne s'affiche plus sur cette page. Elle ne contient aucune donnée personnelle.
+
+<<< <strong>Last updated:</strong> 20 December 2026
+>>> <strong>Dernière mise à jour&nbsp;:</strong> 20 décembre 2026
+
+<<< Partner links
+>>> Liens partenaires
+
+<<< Some guides end with links to booking partners, such as GetYourGuide, Viator and DiscoverCars, each marked <em>Affiliate link</em>. If you book through one of them, the partner may pay Discover Morocco a commission, at no extra cost to you.
+>>> Certains guides se terminent par des liens vers des partenaires de réservation, comme GetYourGuide, Viator et DiscoverCars, chacun marqué <em>Lien affilié</em>. Si vous réservez par l'un d'eux, le partenaire peut verser une commission à Discover Morocco, sans frais supplémentaires pour vous.
+
+<<< Our pages send nothing to these partners. The link carries only our partner code, so the partner can see that the visit came from us. Once you are on the partner's website, it may set its own cookies to record this, under its own privacy policy. Partners report bookings and commissions to us, but we do not receive your name, payment details or contact information.
+>>> Nos pages n'envoient rien à ces partenaires. Le lien ne contient que notre code partenaire, pour que le partenaire voie que la visite vient de chez nous. Une fois sur le site du partenaire, celui-ci peut déposer ses propres cookies pour l'enregistrer, selon sa propre politique de confidentialité. Les partenaires nous indiquent les réservations et les commissions, mais nous ne recevons ni votre nom, ni vos données de paiement, ni vos coordonnées.
+
+<<< If Google Analytics is allowed to load, a click on a partner link is counted as an event with the partner's name and the page. It contains no personal data.
+>>> Si Google Analytics est autorisé à se charger, un clic sur un lien partenaire est compté comme un événement, avec le nom du partenaire et la page. Il ne contient aucune donnée personnelle.
+
+<<< If advertising, new partners or contact forms are ever added, or analytics changes, this notice will be updated before the change goes live. Questions about this notice: <a href="mailto:support@godiscovermorocco.com">support@godiscovermorocco.com</a>.
+>>> Si de la publicité, de nouveaux partenaires ou des formulaires de contact sont un jour ajoutés, ou si la mesure d'audience change, cette politique sera mise à jour avant la mise en ligne du changement. Questions sur cette politique&nbsp;: <a href="mailto:support@godiscovermorocco.com">support@godiscovermorocco.com</a>.

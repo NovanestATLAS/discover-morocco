@@ -25,9 +25,18 @@ test.beforeEach(async ({ page }) => {
   await page.route(GOOGLE, (route) => route.fulfill({ contentType: 'text/javascript', body: 'window.__googleStubRuns = (window.__googleStubRuns || 0) + 1;' }));
 });
 
-test.describe('shipped config (all partners off)', () => {
-  for (const p of PAGES) {
-    test(`${p}: planning tips, no commercial links`, async ({ page }) => {
+// Shipped config: Viator, GetYourGuide and DiscoverCars are on (approved 20 Dec 2026), the others are off.
+// Each guide links to the partners' own page for its place, with the site's tracking on it.
+const SHIPPED = [
+  ['destinations/marrakech.html', 'https://www.getyourguide.com/marrakech-l208/', 'https://www.viator.com/Marrakech/d5408-ttd', 'https://www.discovercars.com/morocco/marrakech'],
+  ['fr/destinations/fes.html', 'https://www.getyourguide.com/fes-l829/', 'https://www.viator.com/Fez/d22151-ttd', 'https://www.discovercars.com/morocco/fez'],
+  ['es/itineraries/7-days-morocco.html', 'https://www.getyourguide.com/morocco-l169143/', 'https://www.viator.com/Morocco/d825-ttd', 'https://www.discovercars.com/morocco'],
+  ['itineraries/3-days-marrakech.html', 'https://www.getyourguide.com/marrakech-l208/', 'https://www.viator.com/Marrakech/d5408-ttd', 'https://www.discovercars.com/morocco/marrakech'],
+];
+
+test.describe('shipped config (approved partners only)', () => {
+  for (const [p, gyg, viator, cars] of SHIPPED) {
+    test(`${p}: planning tips, then the approved partners for this place`, async ({ page }) => {
       const errors = [];
       page.on('pageerror', (e) => errors.push(e.message));
       const loaded = page.waitForResponse('**/data/affiliates.json');
@@ -35,12 +44,18 @@ test.describe('shipped config (all partners off)', () => {
       expect((await loaded).ok()).toBe(true);
       const reco = page.locator('aside.reco');
       await expect(reco).toHaveCount(1);
-      await expect(reco.locator('li')).toHaveCount(3);
+      await expect(reco.locator(':scope > ul > li')).toHaveCount(3);
       await expect(reco).toBeVisible();
-      await page.waitForTimeout(200);
-      await expect(page.locator('.reco-partners')).toHaveCount(0);
-      await expect(page.locator('a[rel~="sponsored"], a[data-affiliate-provider]')).toHaveCount(0);
-      for (const href of await reco.locator('a').evaluateAll((as) => as.map((a) => a.getAttribute('href')))) expect(href).toMatch(/^\.\.\/[a-z-]+\.html$/);
+      for (const href of await reco.locator(':scope > ul a').evaluateAll((as) => as.map((a) => a.getAttribute('href')))) expect(href).toMatch(/^\.\.\/[a-z-]+\.html$/);
+      const links = page.locator('.reco-partners a');
+      await expect(links).toHaveCount(3);
+      const got = await links.evaluateAll((as) => as.map((a) => [a.dataset.affiliateProvider, a.href, a.rel, a.target]));
+      expect(got.map((g) => g[0])).toEqual(['getyourguide', 'viator', 'discovercars']);
+      expect(got[0][1]).toBe(`${gyg}?partner_id=ZACR2KK`);
+      expect(got[1][1].startsWith(`${viator}?pid=P00338134&mcid=42383&medium=link`)).toBe(true);
+      expect(got[2][1]).toBe(`${cars}?a_aid=gomorocco`);
+      for (const g of got) expect(g.slice(2)).toEqual(['sponsored noopener', '_blank']);
+      await expect(page.locator('a[data-affiliate-provider="booking"], a[data-affiliate-provider="agoda"], a[data-affiliate-provider="airalo"]')).toHaveCount(0);
       expect(errors).toEqual([]);
     });
   }

@@ -2,8 +2,9 @@
 
 ## 1. Partner configuration: `data/affiliates.json`
 
-There is one file for every page and every language (EN, FR and ES). As shipped, **every provider is
-switched off** and has no link or ID, so no commercial link appears anywhere on the site.
+There is one file for every page and every language (EN, FR and ES). Since 20 December 2026,
+**GetYourGuide, Viator and DiscoverCars are switched on** with the links from their partner dashboards.
+Booking.com, Agoda and Airalo stay off, with no link or ID, until their programmes approve the site.
 
 | Field | Meaning |
 |---|---|
@@ -16,6 +17,11 @@ switched off** and has no link or ID, so no commercial link appears anywhere on 
 | `trackingParam` | Use this only if the link from the dashboard does not already carry your ID: the name of the query parameter the partner's documentation gives for it. Leave it empty otherwise. |
 | `disclosureLabel` | Shown beside the link. It is translated for FR and ES (`Affiliate link` → `Lien affilié` / `Enlace de afiliado`). |
 | `domains` | The hosts the link may point to. A link anywhere else is ignored. |
+| `placeUrls` | Optional. The partner's own page for each place (`marrakech`, `merzouga`, `fes`…), such as its Marrakech tours or Marrakech car hire. The query parameters of the checked `baseUrl` (the tracking) are copied onto it. A page on another host, or a place with no entry, falls back to `baseUrl`. |
+
+Top level, `contextPlaces` maps each slot's `data-reco-context` (`3-days-marrakech`, `meknes`…) to one of
+those places, so the Meknes guide links to Fes tours and the Sahara route to Merzouga desert trips. A
+context missing from the map is used as the place name itself.
 
 Ways to put your ID in the link:
 
@@ -33,8 +39,10 @@ Ways to put your ID in the link:
 3. Run `npm run test:unit` (this checks the rules in `assets/js/affiliates.js`), then open a city page
    and check the "Book with our partners" block.
 
-   The test `shipped config: six providers, all off` in `scripts/test/affiliates.test.mjs` exists to
-   stop partners being switched on by accident. Update it in the same pull request as the real link.
+   The tests `shipped config: six providers, only approved ones on` and `every page context has a place
+   page` in `scripts/test/affiliates.test.mjs`, and `shipped config (approved partners only)` in
+   `tests/affiliates.spec.js`, stop partners being switched on by accident. Update them in the same
+   commit as the real link.
 4. To disable a provider, set `"enabled": false`. Its link disappears from every page in every language.
 
 ## 2. Recommendation component

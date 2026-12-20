@@ -2,25 +2,30 @@
 // data-reco-context="marrakech">. The aside holds useful non-commercial planning tips in the page
 // itself (translated with the page). Partner links are added only for providers that are switched
 // on in data/affiliates.json and pass the checks in affiliates.js; otherwise nothing is added.
+// data-reco-context picks the partner page through contextPlaces and each provider's placeUrls.
 import { t } from './i18n.js';
-import { activeProviders } from './affiliates.js';
+import { activeProviders, placeFor } from './affiliates.js';
 
 const LABEL = { accommodation: 'Places to stay', activity: 'Tours and activities', transport: 'Car hire and mobile data' };
 
-async function loadProviders() {
+async function loadConfig() {
   try {
     const res = await fetch(new URL('../../data/affiliates.json', import.meta.url));
-    if (!res.ok) return [];
-    return (await res.json()).providers || [];
-  } catch { return []; }
+    if (!res.ok) return {};
+    return (await res.json()) || {};
+  } catch { return {}; }
 }
 
 export async function initRecommendations(root = document) {
   const slots = root.querySelectorAll('[data-reco]');
   if (!slots.length) return;
-  const providers = await loadProviders();
+  const config = await loadConfig();
+  const providers = Array.isArray(config.providers) ? config.providers : [];
   for (const slot of slots) {
-    const items = (slot.dataset.reco || '').split(/\s+/).flatMap((c) => activeProviders(providers, c).map((p) => [c, p]));
+    // Each partner links to its own page for the place this guide is about (Merzouga desert trips on
+    // the Merzouga guide), or to its home page when it has none.
+    const place = placeFor(config, slot.dataset.recoContext || '');
+    const items = (slot.dataset.reco || '').split(/\s+/).flatMap((c) => activeProviders(providers, c, place).map((p) => [c, p]));
     if (!items.length) continue;
     const box = document.createElement('div');
     box.className = 'reco-partners';
@@ -36,6 +41,7 @@ export async function initRecommendations(root = document) {
       a.rel = 'sponsored noopener';
       a.dataset.affiliateProvider = p.id;
       a.dataset.affiliateCategory = category;
+      if (place) a.dataset.affiliatePlace = place;
       a.textContent = p.name;
       const hidden = document.createElement('span');
       hidden.className = 'visually-hidden';

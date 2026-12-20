@@ -2,22 +2,76 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { affiliateUrl, activeProviders } from '../../assets/js/affiliates.js';
+import { affiliateUrl, activeProviders, placeUrl, placeFor } from '../../assets/js/affiliates.js';
 
 const base = { id: 'booking', name: 'Booking.com', category: 'accommodation', enabled: true, baseUrl: '', trackingId: '', trackingParam: '', disclosureLabel: 'Affiliate link', domains: ['booking.com'] };
 
-test('shipped config: six providers, all off, no URLs or IDs', () => {
-  const { providers } = JSON.parse(fs.readFileSync('data/affiliates.json', 'utf8'));
+// Viator, GetYourGuide and DiscoverCars were approved and switched on on 20 Dec 2026 with the links
+// from their partner dashboards. Every other provider stays off until its programme approves the site.
+const ON = ['getyourguide', 'viator', 'discovercars'];
+
+test('shipped config: six providers, only approved ones on', () => {
+  const config = JSON.parse(fs.readFileSync('data/affiliates.json', 'utf8'));
+  const { providers } = config;
   assert.deepEqual(providers.map((p) => p.id), ['booking', 'agoda', 'getyourguide', 'viator', 'discovercars', 'airalo']);
   for (const p of providers) {
-    assert.equal(p.enabled, false, p.id);
-    assert.equal(p.baseUrl, '', p.id);
-    assert.equal(p.trackingId, '', p.id);
     assert.ok(['accommodation', 'activity', 'transport'].includes(p.category), p.id);
     assert.ok(p.disclosureLabel && p.domains.length, p.id);
-    assert.equal(affiliateUrl(p), null, p.id);
+    if (ON.includes(p.id)) {
+      assert.equal(p.enabled, true, p.id);
+      assert.ok(affiliateUrl(p), p.id);
+    } else {
+      assert.equal(p.enabled, false, p.id);
+      assert.equal(p.baseUrl, '', p.id);
+      assert.equal(p.trackingId, '', p.id);
+      assert.equal(affiliateUrl(p), null, p.id);
+    }
   }
   assert.equal(activeProviders(providers, 'accommodation').length, 0);
+  assert.deepEqual(activeProviders(providers, 'transport').map((p) => p.id), ['discovercars']);
+  assert.deepEqual(activeProviders(providers, 'activity').map((p) => p.id), ['getyourguide', 'viator']);
+  assert.equal(affiliateUrl(providers.find((p) => p.id === 'discovercars')), 'https://www.discovercars.com/?a_aid=gomorocco');
+  assert.equal(affiliateUrl(providers.find((p) => p.id === 'getyourguide')), 'https://www.getyourguide.com/?partner_id=ZACR2KK');
+  assert.match(affiliateUrl(providers.find((p) => p.id === 'viator')), /^https:\/\/www\.viator\.com\/\?pid=P00338134&mcid=42383&medium=link/);
+});
+
+test('shipped config: every page context has a place page on both partners, with tracking', () => {
+  const config = JSON.parse(fs.readFileSync('data/affiliates.json', 'utf8'));
+  const contexts = new Set();
+  const walk = (dir) => {
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      if (e.isDirectory() && !['node_modules', '.git'].includes(e.name)) walk(`${dir}/${e.name}`);
+      else if (e.name.endsWith('.html')) for (const m of fs.readFileSync(`${dir}/${e.name}`, 'utf8').matchAll(/data-reco-context="([^"]+)"/g)) contexts.add(m[1]);
+    }
+  };
+  walk('.');
+  assert.ok(contexts.size > 10);
+  for (const c of contexts) {
+    const place = placeFor(config, c);
+    for (const id of ON) {
+      const p = config.providers.find((x) => x.id === id);
+      assert.ok(Object.hasOwn(p.placeUrls, place), `${id} has no page for ${c} -> ${place}`);
+      const url = new URL(placeUrl(p, place));
+      assert.equal(url.origin + url.pathname, new URL(p.placeUrls[place]).href, `${id} ${place}`);
+      if (id === 'discovercars') assert.equal(url.searchParams.get('a_aid'), 'gomorocco');
+      if (id === 'viator') for (const k of ['pid', 'mcid', 'medium']) assert.ok(url.searchParams.get(k), `${id} ${place} ${k}`);
+      if (id === 'getyourguide') assert.equal(url.searchParams.get('partner_id'), 'ZACR2KK');
+    }
+  }
+});
+
+test('place pages: tracking copied, wrong hosts and disabled providers fall back safely', () => {
+  const v = { ...base, id: 'viator', category: 'activity', domains: ['viator.com'], baseUrl: 'https://www.viator.com/?pid=P1&mcid=2', placeUrls: { fes: 'https://www.viator.com/Fez/d22151-ttd', bad: 'https://evil.example/Fez', http: 'http://www.viator.com/x' } };
+  assert.equal(placeUrl(v, 'fes'), 'https://www.viator.com/Fez/d22151-ttd?pid=P1&mcid=2');
+  assert.equal(placeUrl(v, 'bad'), 'https://www.viator.com/?pid=P1&mcid=2');
+  assert.equal(placeUrl(v, 'http'), 'https://www.viator.com/?pid=P1&mcid=2');
+  assert.equal(placeUrl(v, 'nowhere'), 'https://www.viator.com/?pid=P1&mcid=2');
+  assert.equal(placeUrl(v, 'toString'), 'https://www.viator.com/?pid=P1&mcid=2');
+  assert.equal(placeUrl({ ...v, enabled: false }, 'fes'), null);
+  assert.deepEqual(activeProviders([v], 'activity', 'fes').map((p) => p.url), ['https://www.viator.com/Fez/d22151-ttd?pid=P1&mcid=2']);
+  assert.equal(placeFor({ contextPlaces: { meknes: 'fes' } }, 'meknes'), 'fes');
+  assert.equal(placeFor({ contextPlaces: {} }, 'fes'), 'fes');
+  assert.equal(placeFor({}, 'constructor'), 'constructor');
 });
 
 test('disabled, empty or malformed links are never shown', () => {
