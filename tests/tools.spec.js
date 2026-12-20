@@ -388,7 +388,7 @@ test.describe('trip planner without JavaScript', () => {
   test('hides the interactive controls and offers the suggested stays instead', async ({ page }) => {
     await page.goto('planner.html');
     await expect(page.locator('#route-planner')).toBeHidden();
-    await expect(page.locator('#stay-guide table tbody tr')).toHaveCount(14);
+    await expect(page.locator('#stay-guide table tbody tr')).toHaveCount(15);
     await expect(page.locator('noscript')).toHaveCount(1);
   });
 });
