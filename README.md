@@ -19,6 +19,7 @@ Independent travel discovery and trip-planning website for visitors to Morocco, 
 | `ramadan-in-morocco.html` | Visiting Morocco during Ramadan 2027 (FR `ramadan-au-maroc.html`, ES `ramadan-en-marruecos.html`); the 2027 dates are estimates until the moon sighting, so review the page each year |
 | `morocco-visa.html` | Visas and the eVisa (FR `visa-maroc.html`, ES `visado-marruecos.html`); every rule comes from consulat.ma or acces-maroc.ma with the date checked, so recheck the list and fees regularly |
 | `morocco-airports.html` | Which airport to fly into (FR `aeroports-maroc.html`, ES `aeropuertos-marruecos.html`); distances and taxi fares from ONDA's airport pages, no airline route list on purpose |
+| `morocco-in-autumn.html`, `morocco-in-winter.html` | Seasonal guides (FR `maroc-en-automne.html`, `maroc-en-hiver.html`; ES `marruecos-en-otono.html`, `marruecos-en-invierno.html`); same NOAA tables, festival dates from their latest edition |
 | `is-morocco-safe.html` | Safety guide (FR `le-maroc-est-il-sur.html`, ES `es-seguro-marruecos.html`); US, UK and Canadian advice with dates, common problems, laws, natural hazards |
 | `morocco-in-spring.html`, `morocco-in-summer.html` | Seasonal guides (FR `maroc-au-printemps.html`, `maroc-en-ete.html`; ES `marruecos-en-primavera.html`, `marruecos-en-verano.html`); temperature tables from NOAA 1991–2020 normals, festival dates only when announced |
 | `essentials.html`, `getting-around.html` | Emergency numbers, money, plugs, SIM/eSIM, entry, laws; airports, trains, coaches, taxis |

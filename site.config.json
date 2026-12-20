@@ -53,6 +53,14 @@
     "is-morocco-safe.html": {
       "fr": "le-maroc-est-il-sur.html",
       "es": "es-seguro-marruecos.html"
+    },
+    "morocco-in-autumn.html": {
+      "fr": "maroc-en-automne.html",
+      "es": "marruecos-en-otono.html"
+    },
+    "morocco-in-winter.html": {
+      "fr": "maroc-en-hiver.html",
+      "es": "marruecos-en-invierno.html"
     }
   }
 }
