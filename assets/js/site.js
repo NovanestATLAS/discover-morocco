@@ -39,6 +39,7 @@ if (ANALYTICS_ID) {
 import('./track.js').then((m) => m.initTracking()).catch(() => {});
 import('./feedback.js').then((m) => m.initFeedback()).catch(() => {});
 if (document.querySelector('[data-reco]')) import('./recommendations.js').then((m) => m.initRecommendations()).catch(() => {});
+if (document.querySelector('[data-yt]')) import('./embed.js').then((m) => m.initEmbeds()).catch(() => {});
 
 // Language menu (<details class="langs">): close it on a click elsewhere or with Escape.
 document.addEventListener('click', (e) => {
