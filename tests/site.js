@@ -28,4 +28,4 @@ export const LANG_PAGES = Object.fromEntries(LANGS.map((l) => [l, TRANSLATED.map
 export const ALL_PAGES = [...PAGES, ...LANGS.flatMap((l) => LANG_PAGES[l])];
 export const langOf = (p) => LANGS.find((l) => p.startsWith(`${l}/`)) || 'en';
 
-// Every photo is self-hosted in assets/photos/ and credited on gallery.html#credits.
+// Every photo is self-hosted in assets/photos/; its source and licence are recorded in data/photo-sources.json.

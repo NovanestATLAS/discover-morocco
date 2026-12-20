@@ -1,6 +1,8 @@
+import fs from 'node:fs';
 import { test, expect } from '@playwright/test';
 import { AxeBuilder } from '@axe-core/playwright';
 import { ALL_PAGES } from './site.js';
+const SOURCES = JSON.parse(fs.readFileSync(new URL('../data/photo-sources.json', import.meta.url), 'utf8')).photos;
 
 const ALL = [...ALL_PAGES, '404.html'];
 
@@ -49,7 +51,7 @@ test.describe('performance and security hygiene', () => {
     }
   });
 
-  test('self-hosted photos: every size exists and every photo is credited in the gallery', async ({ page, request }) => {
+  test('self-hosted photos: every size exists and every photo has a source record', async ({ page, request }) => {
     test.setTimeout(120_000); // walks every page of the site, which takes longer as pages gain photos
     const files = new Set();
     const slugs = new Set();
@@ -66,8 +68,19 @@ test.describe('performance and security hygiene', () => {
     }
     expect(slugs.size).toBeGreaterThan(20);
     for (const f of files) expect((await request.get(f)).status(), f).toBe(200);
+    // Where each photo comes from and its licence is kept in data/photo-sources.json (not shown on the site).
+    for (const slug of slugs) expect(SOURCES[slug], `source record for ${slug}`).toBeTruthy();
+  });
+
+  test('no photo credits on the site, except where a licence requires one beside the photo', async ({ page }) => {
+    for (const p of ['index.html', 'gallery.html', 'fr/gallery.html', 'es/gallery.html', 'moroccan-food.html', 'about.html']) {
+      await page.goto(p);
+      await expect(page.locator('#credits, .credit-table, a[href$="gallery.html#credits"]'), p).toHaveCount(0);
+    }
+    const attribution = Object.entries(SOURCES).filter(([, r]) => /\bCC BY\b/.test(r.licence)).map(([s]) => s);
     await page.goto('gallery.html');
-    for (const slug of slugs) await expect(page.locator(`#credits [id="credit-${slug}"]`), `credit for ${slug}`).toHaveCount(1);
+    for (const s of attribution) await expect(page.locator(`figure.g-item[id="${s}"] figcaption a[rel~="license"]`), s).toHaveCount(1);
+    await expect(page.locator('figure.g-item figcaption a[rel~="license"]')).toHaveCount(attribution.length);
   });
 
   test('remote photos actually load (needs internet access)', async ({ page }) => {
@@ -127,7 +140,7 @@ test.describe('food page photos', () => {
       }
     });
   }
-  test('every dish photo has a gallery figure and a credit row', async ({ page }) => {
+  test('every dish photo has a gallery figure and a source record', async ({ page }) => {
     await page.goto('moroccan-food.html');
     // Credits live on the gallery page; most dish photos carry no caption, so read the slug from the file name.
     const slugs = await page.locator('.dish-photo img').evaluateAll((imgs) => imgs.map((i) => i.getAttribute('src').match(/photos\/([a-z0-9-]+)-\d+\.webp$/)[1]));
@@ -135,7 +148,7 @@ test.describe('food page photos', () => {
     await page.goto('gallery.html');
     for (const s of slugs) {
       await expect(page.locator(`figure.g-item[id="${s}"]`)).toHaveCount(1);
-      await expect(page.locator(`#credits [id="credit-${s}"]`)).toHaveCount(1);
+      expect(SOURCES[s], s).toBeTruthy();
     }
   });
 });
@@ -216,7 +229,7 @@ test.describe('traveller experiences', () => {
     }
   });
 
-  test('photo credits on the gallery match the photos used', async ({ page }) => {
+  test('photos linked from the articles exist in the gallery and have a source record', async ({ page }) => {
     const anchors = new Set();
     for (const slug of ['', ...ARTICLES.map((s) => `${s}.html`)]) {
       await page.goto(`traveller-experiences/${slug}`);
@@ -225,7 +238,7 @@ test.describe('traveller experiences', () => {
     await page.goto('gallery.html');
     for (const id of anchors) {
       await expect(page.locator(`figure#${id}`)).toHaveCount(1);
-      await expect(page.locator(`#credit-${id} a[rel~="license"]`)).toHaveCount(1);
+      expect(SOURCES[id], id).toBeTruthy();
     }
   });
 });
