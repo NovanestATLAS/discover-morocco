@@ -54,13 +54,42 @@ test.describe('shipped config (approved partners only)', () => {
       expect(got[0][1]).toBe(`${gyg}?partner_id=ZACR2KK`);
       expect(got[1][1].startsWith(`${viator}?pid=P00338134&mcid=42383&medium=link`)).toBe(true);
       expect(got[2][1]).toBe(`${cars}?a_aid=gomorocco`);
-      if (!p.startsWith('fr/') && !p.startsWith('es/')) await expect(page.locator('.reco-partners li').nth(2)).toContainText('Car hire · Affiliate link');
-      if (p.startsWith('fr/')) await expect(page.locator('.reco-partners li').nth(2)).toContainText('Location de voiture · Lien affilié');
+      const cards = page.locator('.reco-partners .pcard');
+      expect(await cards.evaluateAll((cs) => cs.map((c) => c.dataset.kind))).toEqual(['activity', 'transport']);
+      if (!p.startsWith('fr/') && !p.startsWith('es/')) {
+        await expect(cards.nth(1).locator('.pcard-title')).toHaveText('Car hire');
+        await expect(cards.nth(1).locator('.pcard-tag')).toHaveText('Affiliate link');
+        await expect(cards.nth(0).locator('.pcard-tag')).toHaveText('Affiliate links');
+      }
+      if (p.startsWith('fr/')) {
+        await expect(cards.nth(1).locator('.pcard-title')).toHaveText('Location de voiture');
+        await expect(cards.nth(1).locator('.pcard-tag')).toHaveText('Lien affilié');
+      }
+      for (const img of await cards.locator('img').all()) expect(await img.getAttribute('src')).toMatch(/assets\/photos\/[a-z0-9-]+-480\.webp$/);
+      // The same offers near the top of the guide, before the end box.
+      const strip = page.locator('.reco-strip');
+      await expect(strip).toHaveCount(1);
+      expect(await strip.locator('a').evaluateAll((as) => as.map((a) => a.href))).toEqual(got.map((g) => g[1]));
+      expect(await strip.evaluate((el) => !!(el.compareDocumentPosition(document.querySelector('aside.reco')) & Node.DOCUMENT_POSITION_FOLLOWING))).toBe(true);
       for (const g of got) expect(g.slice(2)).toEqual(['sponsored noopener', '_blank']);
       await expect(page.locator('a[data-affiliate-provider="booking"], a[data-affiliate-provider="agoda"], a[data-affiliate-provider="airalo"]')).toHaveCount(0);
       expect(errors).toEqual([]);
     });
   }
+});
+
+test('desert pages show desert trips, transport pages lead with car hire, and sections get their own card', async ({ page }) => {
+  await page.goto('destinations/merzouga.html');
+  await expect(page.locator('.reco-strip .pcard').first().locator('.pcard-title')).toHaveText('Desert trips and camps');
+  await expect(page.locator('.reco-strip .pcard img').first()).toHaveAttribute('src', /erg-chebbi-camels-480\.webp$/);
+  await page.goto('getting-around.html');
+  await expect(page.locator('.reco-strip .pcard').first()).toHaveAttribute('data-kind', 'transport');
+  const inline = page.locator('#driving .reco-inline a');
+  await expect(inline).toHaveCount(1);
+  expect(await inline.getAttribute('href')).toBe('https://www.discovercars.com/morocco?a_aid=gomorocco');
+  await page.goto('es/agafay-o-sahara.html');
+  await expect(page.locator('.reco-strip .pcard').first().locator('.pcard-title')).toHaveText('Excursiones y campamentos en el desierto');
+  await expect(page.locator('.reco-inline a').first()).toHaveAttribute('href', /merzouga-l1002/);
 });
 
 test.describe('with partners switched on (test config)', () => {
@@ -74,7 +103,9 @@ test.describe('with partners switched on (test config)', () => {
       ['airalo', 'https://www.airalo.com/morocco-esim?ref=T9', 'sponsored noopener', '_blank'],
     ]);
     await expect(page.locator('.reco-partners')).toContainText('Affiliate links: if you book through them, Discover Morocco may earn a commission');
-    await expect(page.locator('.reco-partners li').first()).toContainText('Places to stay · Affiliate link');
+    await expect(page.locator('.reco-partners .pcard').first().locator('.pcard-title')).toHaveText('Places to stay');
+    await expect(page.locator('.reco-partners .pcard').first().locator('.pcard-tag')).toHaveText('Affiliate link');
+    await expect(page.locator('.reco-strip a')).toHaveCount(1); // places to stay stay in the end box
     await expect(links.first().locator('.visually-hidden')).toHaveText(' (opens in a new tab)');
   });
 
@@ -88,7 +119,8 @@ test.describe('with partners switched on (test config)', () => {
       const box = page.locator('.reco-partners');
       await expect(box.locator('h3')).toHaveText(heading);
       await expect(box.locator('.reco-disclosure')).toContainText(disclosure);
-      await expect(box.locator('li').first()).toContainText(label);
+      await expect(box.locator('.pcard').first()).toContainText(label.split(' · ')[0]);
+      await expect(box.locator('.pcard-tag').first()).toHaveText(label.split(' · ')[1]);
       await expect(box).not.toContainText('Affiliate link');
     });
   }

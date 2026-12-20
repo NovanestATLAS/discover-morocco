@@ -38,7 +38,7 @@ if (ANALYTICS_ID) {
 // blocking the page; recommendations only where a page has a [data-reco] slot.
 import('./track.js').then((m) => m.initTracking()).catch(() => {});
 import('./feedback.js').then((m) => m.initFeedback()).catch(() => {});
-if (document.querySelector('[data-reco]')) import('./recommendations.js').then((m) => m.initRecommendations()).catch(() => {});
+if (document.querySelector('[data-reco], [data-reco-inline]')) import('./recommendations.js').then((m) => m.initRecommendations()).catch(() => {});
 if (document.querySelector('img[data-hero-rotate]')) import('./hero-rotate.js').then((m) => m.initHeroRotation()).catch(() => {});
 if (document.querySelector('[data-yt]')) import('./embed.js').then((m) => m.initEmbeds()).catch(() => {});
 
