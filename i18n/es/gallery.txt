@@ -1740,3 +1740,24 @@
 
 <<< Pexels photo 30906051<span class="visually-hidden"> (opens in a new tab)</span>
 >>> Pexels photo 30906051<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< <strong>Casablanca Finance City</strong> — The glass towers of Casablanca Finance City, with Moroccan flags along the avenue.
+>>> <strong>Casablanca Finance City</strong> — Las torres de cristal de Casablanca Finance City, con banderas marroquíes a lo largo de la avenida.
+
+<<< Casablanca Finance City
+>>> Casablanca Finance City
+
+<<< The glass towers of Casablanca Finance City, with Moroccan flags along the avenue
+>>> Las torres de cristal de Casablanca Finance City, con banderas marroquíes a lo largo de la avenida
+
+<<< Pexels photo 29735561<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 29735561<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< <strong>Koutoubia, Marrakech</strong> — The carved stone top of the Koutoubia minaret, with its green tile band and golden finials, beside palm trees.
+>>> <strong>Kutubía, Marrakech</strong> — La parte alta de piedra tallada del alminar de la Kutubía, con su franja de cerámica verde y sus esferas doradas, junto a palmeras.
+
+<<< The carved stone top of the Koutoubia minaret, with its green tile band and golden finials, beside palm trees
+>>> La parte alta de piedra tallada del alminar de la Kutubía, con su franja de cerámica verde y sus esferas doradas, junto a palmeras
+
+<<< Pexels photo 25748808<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 25748808<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
