@@ -436,3 +436,6 @@
 <<< Taxis, guides, souks and customs in one place: <a href="travel-with-confidence.html">travel with confidence in Morocco</a>.
 >>> Taxis, guías, zocos y costumbres en un solo lugar: <a href="travel-with-confidence.html">viajar con confianza a Marruecos</a>.
 
+
+<<< Who needs a visa, and how the online eVisa works: see our <a href="morocco-visa.html">Morocco visa and eVisa guide</a>.
+>>> Quién necesita visado y cómo funciona el eVisa por internet: consulta nuestra <a href="morocco-visa.html">guía de visados y eVisa para Marruecos</a>.

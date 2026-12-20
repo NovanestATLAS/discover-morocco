@@ -33,6 +33,10 @@
     "discover-islam.html": {
       "fr": "decouvrir-l-islam.html",
       "es": "descubrir-el-islam.html"
+    },
+    "morocco-visa.html": {
+      "fr": "visa-maroc.html",
+      "es": "visado-marruecos.html"
     }
   }
 }
