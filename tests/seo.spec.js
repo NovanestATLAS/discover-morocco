@@ -33,8 +33,8 @@ test.describe('SEO metadata', () => {
         expect(data['@context'], p).toBe('https://schema.org');
         for (const url of JSON.stringify(data).match(/https:\/\/[^"]+/g) || []) {
           if (url.startsWith('https://schema.org')) continue;
-          // Photo licences and their source pages, and the official tourism source or public forum threads an article is based on, are the only external links allowed.
-          if (/^https:\/\/(creativecommons\.org|commons\.wikimedia\.org|pixabay\.com|stock\.adobe\.com|www\.123rf\.com|www\.visitmorocco\.com|community\.ricksteves\.com)\//.test(url)) continue;
+          // Photo licences and their source pages, the official tourism source or public forum threads an article is based on, and the publisher's own site are the only external links allowed.
+          if (/^https:\/\/(creativecommons\.org|commons\.wikimedia\.org|pixabay\.com|stock\.adobe\.com|www\.123rf\.com|www\.visitmorocco\.com|community\.ricksteves\.com|novanest-atlas\.net)\//.test(url)) continue;
           expect(url.startsWith(SITE), `${p} JSON-LD URL ${url}`).toBe(true);
         }
       }
