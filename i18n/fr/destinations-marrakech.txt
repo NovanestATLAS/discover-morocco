@@ -484,8 +484,8 @@
 <<< The souks
 >>> Les souks
 
-<<< Koutoubia, Marrakech · Photo: <a class="ext" href="https://www.vecteezy.com/" target="_blank" rel="noopener">Vecteezy<span class="visually-hidden"> (opens in a new tab)</span></a>
->>> Koutoubia, Marrakech · Photo&nbsp;: <a class="ext" href="https://www.vecteezy.com/" target="_blank" rel="noopener">Vecteezy<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span></a>
+<<< Koutoubia, Marrakech · Photo: Veeravong Komalamena, <a class="ext" href="https://www.vecteezy.com/photo/51132391-koutoubia-mosque-or-kutubiyya-mosque-the-largest-mosque-in-marrakech" target="_blank" rel="noopener">Vecteezy<span class="visually-hidden"> (opens in a new tab)</span></a>
+>>> Koutoubia, Marrakech · Photo&nbsp;: Veeravong Komalamena, <a class="ext" href="https://www.vecteezy.com/photo/51132391-koutoubia-mosque-or-kutubiyya-mosque-the-largest-mosque-in-marrakech" target="_blank" rel="noopener">Vecteezy<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span></a>
 
 <<< From a riad roof terrace, Marrakech
 >>> Depuis la terrasse d’un riad, Marrakech

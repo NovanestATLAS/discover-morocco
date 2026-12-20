@@ -513,8 +513,8 @@
 <<< The souks
 >>> Los zocos
 
-<<< Koutoubia, Marrakech · Photo: <a class="ext" href="https://www.vecteezy.com/" target="_blank" rel="noopener">Vecteezy<span class="visually-hidden"> (opens in a new tab)</span></a>
->>> Kutubía, Marrakech · Foto: <a class="ext" href="https://www.vecteezy.com/" target="_blank" rel="noopener">Vecteezy<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
+<<< Koutoubia, Marrakech · Photo: Veeravong Komalamena, <a class="ext" href="https://www.vecteezy.com/photo/51132391-koutoubia-mosque-or-kutubiyya-mosque-the-largest-mosque-in-marrakech" target="_blank" rel="noopener">Vecteezy<span class="visually-hidden"> (opens in a new tab)</span></a>
+>>> Kutubía, Marrakech · Foto: Veeravong Komalamena, <a class="ext" href="https://www.vecteezy.com/photo/51132391-koutoubia-mosque-or-kutubiyya-mosque-the-largest-mosque-in-marrakech" target="_blank" rel="noopener">Vecteezy<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
 
 <<< From a riad roof terrace, Marrakech
 >>> Desde la azotea de un riad, Marrakech

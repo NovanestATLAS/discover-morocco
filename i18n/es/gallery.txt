@@ -1841,8 +1841,8 @@
 <<< Pexels photo 36871970<span class="visually-hidden"> (opens in a new tab)</span>
 >>> Pexels photo 36871970<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
 
-<<< <strong>Koutoubia esplanade</strong> — The Koutoubia minaret under a deep blue sky, with the ochre walls of the esplanade and a palm tree. Photo: <a class="ext" href="https://www.vecteezy.com/" target="_blank" rel="noopener">Vecteezy<span class="visually-hidden"> (opens in a new tab)</span></a>.
->>> <strong>Explanada de la Kutubía</strong> — El alminar de la Kutubía bajo un cielo azul intenso, con los muros ocres de la explanada y una palmera. Foto: <a class="ext" href="https://www.vecteezy.com/" target="_blank" rel="noopener">Vecteezy<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>.
+<<< <strong>Koutoubia esplanade</strong> — The Koutoubia minaret under a deep blue sky, with the ochre walls of the esplanade and a palm tree. Photo: Veeravong Komalamena, <a class="ext" href="https://www.vecteezy.com/photo/51132391-koutoubia-mosque-or-kutubiyya-mosque-the-largest-mosque-in-marrakech" target="_blank" rel="noopener">Vecteezy<span class="visually-hidden"> (opens in a new tab)</span></a>.
+>>> <strong>Explanada de la Kutubía</strong> — El alminar de la Kutubía bajo un cielo azul intenso, con los muros ocres de la explanada y una palmera. Foto: Veeravong Komalamena, <a class="ext" href="https://www.vecteezy.com/photo/51132391-koutoubia-mosque-or-kutubiyya-mosque-the-largest-mosque-in-marrakech" target="_blank" rel="noopener">Vecteezy<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>.
 
 <<< Koutoubia esplanade
 >>> Explanada de la Kutubía
@@ -1894,3 +1894,15 @@
 
 <<< Miruna Daiana
 >>> Miruna Daiana
+
+<<< Veeravong Komalamena
+>>> Veeravong Komalamena
+
+<<< Kristen Haennel
+>>> Kristen Haennel
+
+<<< Vecteezy photo 51132391<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Vecteezy photo 51132391<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< Pexels photo 30757354<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 30757354<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
