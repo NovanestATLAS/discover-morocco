@@ -156,3 +156,6 @@
 
 <<< Merzouga or Zagora?
 >>> Merzouga ou Zagora&nbsp;?
+
+<<< Discover Islam
+>>> Découvrir l’islam

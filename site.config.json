@@ -29,6 +29,10 @@
     "ramadan-in-morocco.html": {
       "fr": "ramadan-au-maroc.html",
       "es": "ramadan-en-marruecos.html"
+    },
+    "discover-islam.html": {
+      "fr": "decouvrir-l-islam.html",
+      "es": "descubrir-el-islam.html"
     }
   }
 }
