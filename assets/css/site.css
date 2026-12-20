@@ -411,9 +411,9 @@ table.data tbody th{color:var(--green)}
 @media (max-width:700px){.modes{grid-template-columns:1fr}}
 @media (max-width:800px){.history-teaser{grid-template-columns:1fr;gap:24px}}
 .top .cta{white-space:nowrap}
-@media (max-width:1400px){.top .cta{display:none}}
-@media (max-width:1260px){.top{gap:12px}.site-nav ul{gap:2px}.site-nav a{padding:8px 7px}}
-@media (max-width:1120px){
+@media (max-width:1560px){.top .cta{display:none}}
+@media (max-width:1320px){.top{gap:12px}.site-nav ul{gap:2px}.site-nav a{padding:8px 7px}}
+@media (max-width:1220px){
   .menu{display:inline-flex;order:3}
   .top-actions{order:2;margin-left:auto}
   .site-nav{display:none;position:absolute;top:var(--header-h);left:0;right:0;background:#fff;padding:10px 5% 20px;box-shadow:0 12px 20px #0000001a;max-height:calc(100vh - var(--header-h));overflow:auto}

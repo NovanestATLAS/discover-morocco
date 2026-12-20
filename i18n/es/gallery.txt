@@ -1761,3 +1761,33 @@
 
 <<< Pexels photo 25748808<span class="visually-hidden"> (opens in a new tab)</span>
 >>> Pexels photo 25748808<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< <a href="discover-islam.html">Kaaba, Mecca</a>
+>>> <a href="discover-islam.html">Kaaba, La Meca</a>
+
+<<< Pixabay image 4372296<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pixabay image 4372296<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< <a href="discover-islam.html">Door of the Kaaba, Mecca</a>
+>>> <a href="discover-islam.html">Puerta de la Kaaba, La Meca</a>
+
+<<< Pixabay image 2217859<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pixabay image 2217859<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< <a href="discover-islam.html">Prayer in a mosque</a>
+>>> <a href="discover-islam.html">Oración en una mezquita</a>
+
+<<< Pixabay image 1077793<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pixabay image 1077793<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< <a href="discover-islam.html">The Quran</a>
+>>> <a href="discover-islam.html">El Corán</a>
+
+<<< Pixabay image 1283468<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pixabay image 1283468<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< <a href="discover-islam.html">Mount Arafat</a>
+>>> <a href="discover-islam.html">Monte Arafat</a>
+
+<<< Pixabay image 4399822<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pixabay image 4399822<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
