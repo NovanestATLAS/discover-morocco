@@ -257,7 +257,7 @@ test.describe('day trips from Marrakech', () => {
     for (const [prefix, h1] of [['', 'Day trips from Marrakech'], ['fr/', 'Excursions d’une journée depuis Marrakech'], ['es/', 'Excursiones de un día desde Marrakech']]) {
       await page.goto(`${prefix}destinations/marrakech.html`);
       await expect(page.locator('footer a[href="../day-trips-from-marrakech.html"]')).toHaveCount(1);
-      await page.locator('main a[href="../day-trips-from-marrakech.html"]').click();
+      await page.locator('main a[href="../day-trips-from-marrakech.html"]').first().click();
       await expect(page).toHaveURL(new RegExp(`/${prefix}day-trips-from-marrakech\\.html$`));
       await expect(page.locator('h1')).toHaveText(h1);
       await expect(page.locator('table.data tbody tr')).toHaveCount(7);
@@ -282,7 +282,7 @@ test.describe('where to stay', () => {
     await expect(page.locator('main')).not.toContainText(/MAD|€|\$|dirham/i);
     for (const [from, hash] of [['destinations/marrakech.html', 'marrakech'], ['destinations/fes.html', 'fes']]) {
       await page.goto(from);
-      await page.locator(`main a[href="../where-to-stay.html#${hash}"]`).click();
+      await page.locator(`main a[href="../where-to-stay.html#${hash}"]`).first().click();
       await expect(page.locator(`h2#${hash}`)).toBeVisible();
     }
     await page.goto('fr/where-to-stay.html');
