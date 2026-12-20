@@ -73,6 +73,10 @@
     "marrakech-or-fes.html": {
       "fr": "marrakech-ou-fes.html",
       "es": "marrakech-o-fez.html"
+    },
+    "morocco-scams.html": {
+      "fr": "arnaques-maroc.html",
+      "es": "estafas-marruecos.html"
     }
   }
 }
