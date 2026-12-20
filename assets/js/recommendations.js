@@ -10,7 +10,8 @@ const LABEL = { accommodation: 'Places to stay', activity: 'Tours and activities
 
 async function loadConfig() {
   try {
-    const res = await fetch(new URL('../../data/affiliates.json', import.meta.url));
+    // no-cache: revalidate with the server each time, so a partner switched on or off shows at once.
+    const res = await fetch(new URL('../../data/affiliates.json', import.meta.url), { cache: 'no-cache' });
     if (!res.ok) return {};
     return (await res.json()) || {};
   } catch { return {}; }
