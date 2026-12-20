@@ -96,7 +96,7 @@ To report on these parameters in GA4, register them as custom dimensions
 - **Approval:** be approved by each programme and use only the links and IDs from your own dashboard.
 - **Privacy notice:** update `privacy.html` (EN, FR and ES catalogues) to say the site contains
   affiliate links and that partners may set their own cookies after a click.
-- **About page:** update the editorial policy in `about.html`. It currently says the guide sells no
-  tours. Explain that affiliate links may earn a commission and do not affect what is recommended.
+- **About page:** update the editorial policy in `about.html`. It currently says
+  the guide is independent. Explain that affiliate links may earn a commission and do not affect what is recommended.
 - **Partner rules:** check each programme's own rules on disclosure, link format and allowed
   placements.

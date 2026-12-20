@@ -349,7 +349,7 @@ Prices of SIM plans, taxis, transfers or entry tickets; opening hours; named res
 An outside audit rated the site 3.5/10. Each claim was checked on the live site:
 
 - **Tour operator, OTA listings, Viator/TripAdvisor reviews, hotel pickups:** not this site. It is
-  an independent guide that sells no tours, so no TravelAgency schema, reviews or discounts were
+  an independent travel guide, not a tour company, so no TravelAgency schema, reviews or discounts were
   added (they would be false).
 - **Crawlability:** fine. No `noindex`, robots.txt allows everything and names the sitemap (82
   URLs, all 200), canonical and hreflang tags are on every page, and `www` redirects to the apex
@@ -373,7 +373,7 @@ Response to an outside review (brand collision, thin landmark details, anonymous
 GDPR, hotlinked photos).
 
 - **One identity.** "Discover Morocco" with the tagline *Independent travel guide* in the header
-  (fr/es too) and "We sell no tours" in the footer. The homepage WebSite data no longer lists
+  (fr/es too) and "We are not an official tourism authority" in the footer (updated on 19 December 2026). The homepage WebSite data no longer lists
   "Go Discover Morocco" (a tour operator's name) as an alternate name. The domain is unchanged.
 - **Marrakech sights.** Seven sights with location, Google Maps link, time to allow, best time,
   nearby sights, mistakes to avoid and access. Majorelle Garden prices, hours, online-only tickets
