@@ -4,6 +4,7 @@
 @font-face{font-family:'DM Sans';font-style:normal;font-weight:400 800;font-display:swap;src:url('../fonts/dm-sans-latin-var.woff2') format('woff2')}
 @font-face{font-family:'Playfair Display';font-style:normal;font-weight:600 800;font-display:swap;src:url('../fonts/playfair-display-latin-var.woff2') format('woff2')}
 @font-face{font-family:'Playfair Display';font-style:italic;font-weight:600 800;font-display:swap;src:url('../fonts/playfair-display-italic-latin-var.woff2') format('woff2')}
+@font-face{font-family:'Amiri';font-style:normal;font-weight:400;font-display:swap;src:url('../fonts/amiri-arabic-400.woff2') format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0898-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
 
 :root{
   /* Palette: Majorelle night blue, terracotta, saffron and warm sand.
@@ -659,3 +660,12 @@ figure.infographic{max-width:420px;margin:24px auto}figure.infographic img{borde
 
 /* Homepage: more route ideas under the route cards */
 #routes .more-routes{margin:28px 0 12px;font-size:18px}
+
+.fatiha{background:var(--sand);border-radius:8px;padding:20px 22px;margin:20px 0 28px}
+.fatiha audio{width:100%;margin-bottom:8px}
+.fatiha-verses{margin:0;padding-left:1.6em}
+.fatiha-verses li{padding:12px 0;border-bottom:1px solid #0000001a}
+.fatiha-verses li:last-child{border-bottom:0}
+.fatiha-verses p{margin:0}
+.fatiha-verses .ar{font-size:1.9em;line-height:1.9;text-align:right;margin-bottom:4px;font-family:"Amiri",serif;font-weight:400}
+.fatiha-note{font-size:14px;margin:12px 0 0}
