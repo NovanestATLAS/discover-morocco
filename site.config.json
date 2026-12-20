@@ -49,6 +49,10 @@
     "morocco-in-summer.html": {
       "fr": "maroc-en-ete.html",
       "es": "marruecos-en-verano.html"
+    },
+    "is-morocco-safe.html": {
+      "fr": "le-maroc-est-il-sur.html",
+      "es": "es-seguro-marruecos.html"
     }
   }
 }

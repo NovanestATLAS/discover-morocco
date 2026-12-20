@@ -159,3 +159,6 @@
 
 <<< Discover Islam
 >>> Descubrir el islam
+
+<<< Visa for Morocco
+>>> Visado para Marruecos
