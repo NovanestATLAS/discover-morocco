@@ -25,6 +25,10 @@
     "sahara-desert-guide.html": {
       "fr": "desert-sahara-maroc.html",
       "es": "desierto-sahara-marruecos.html"
+    },
+    "ramadan-in-morocco.html": {
+      "fr": "ramadan-au-maroc.html",
+      "es": "ramadan-en-marruecos.html"
     }
   }
 }
