@@ -288,7 +288,7 @@ test.describe('where to stay', () => {
     await page.goto('fr/where-to-stay.html');
     await expect(page.locator('h1')).toHaveText('Où dormir à Marrakech et à Fès, quartier par quartier');
     await page.goto('es/destinations/fes.html');
-    await page.locator('main a[href="../where-to-stay.html#fes"]').click();
+    await page.locator('main a[href="../where-to-stay.html#fes"]').first().click();
     await expect(page).toHaveURL(/\/es\/where-to-stay\.html#fes$/);
   });
 });
