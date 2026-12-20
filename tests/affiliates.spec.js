@@ -54,6 +54,8 @@ test.describe('shipped config (approved partners only)', () => {
       expect(got[0][1]).toBe(`${gyg}?partner_id=ZACR2KK`);
       expect(got[1][1].startsWith(`${viator}?pid=P00338134&mcid=42383&medium=link`)).toBe(true);
       expect(got[2][1]).toBe(`${cars}?a_aid=gomorocco`);
+      if (!p.startsWith('fr/') && !p.startsWith('es/')) await expect(page.locator('.reco-partners li').nth(2)).toContainText('Car hire · Affiliate link');
+      if (p.startsWith('fr/')) await expect(page.locator('.reco-partners li').nth(2)).toContainText('Location de voiture · Lien affilié');
       for (const g of got) expect(g.slice(2)).toEqual(['sponsored noopener', '_blank']);
       await expect(page.locator('a[data-affiliate-provider="booking"], a[data-affiliate-provider="agoda"], a[data-affiliate-provider="airalo"]')).toHaveCount(0);
       expect(errors).toEqual([]);

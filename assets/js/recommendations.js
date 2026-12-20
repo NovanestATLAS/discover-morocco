@@ -49,7 +49,7 @@ export async function initRecommendations(root = document) {
       hidden.textContent = ` ${t('(opens in a new tab)')}`;
       a.append(hidden);
       const small = document.createElement('small');
-      small.textContent = `${t(LABEL[category])} · ${t(p.disclosureLabel || 'Affiliate link')}`;
+      small.textContent = `${t(LABEL[category] && p.label ? p.label : LABEL[category])} · ${t(p.disclosureLabel || 'Affiliate link')}`;
       li.append(a, ' ', small);
       ul.append(li);
     }

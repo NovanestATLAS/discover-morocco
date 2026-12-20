@@ -1,5 +1,5 @@
 {
-  "_readme": "Affiliate partners for every page and language. To turn one on: paste the approved link from the partner's dashboard into baseUrl, add your partner ID in trackingId (and {trackingId} in baseUrl, or the parameter name in trackingParam), then set enabled to true. placeUrls points a provider at its own page for one place (for example Marrakech tours or car hire); the tracking parameters of baseUrl are copied onto it. contextPlaces maps each page's data-reco-context to one of those places. A provider is only shown when its link is https and its host is one of its domains. See docs/AFFILIATES-AND-EVENTS.md.",
+  "_readme": "Affiliate partners for every page and language. To turn one on: paste the approved link from the partner's dashboard into baseUrl, add your partner ID in trackingId (and {trackingId} in baseUrl, or the parameter name in trackingParam), then set enabled to true. placeUrls points a provider at its own page for one place (for example Marrakech tours or car hire); the tracking parameters of baseUrl are copied onto it. label, where given, replaces the category's name beside the link (DiscoverCars is car hire only). contextPlaces maps each page's data-reco-context to one of those places. A provider is only shown when its link is https and its host is one of its domains. See docs/AFFILIATES-AND-EVENTS.md.",
   "providers": [
     {"id": "booking", "name": "Booking.com", "category": "accommodation", "enabled": false, "baseUrl": "", "trackingId": "", "trackingParam": "", "disclosureLabel": "Affiliate link", "domains": ["booking.com"]},
     {"id": "agoda", "name": "Agoda", "category": "accommodation", "enabled": false, "baseUrl": "", "trackingId": "", "trackingParam": "", "disclosureLabel": "Affiliate link", "domains": ["agoda.com"]},
@@ -29,7 +29,7 @@
       "rabat": "https://www.viator.com/Rabat/d26851-ttd",
       "morocco": "https://www.viator.com/Morocco/d825-ttd"
     } },
-    {"id": "discovercars", "name": "DiscoverCars", "category": "transport", "enabled": true, "baseUrl": "https://www.discovercars.com/?a_aid=gomorocco", "trackingId": "gomorocco", "trackingParam": "", "disclosureLabel": "Affiliate link", "domains": ["discovercars.com"], "placeUrls": {
+    {"id": "discovercars", "name": "DiscoverCars", "category": "transport", "label": "Car hire", "enabled": true, "baseUrl": "https://www.discovercars.com/?a_aid=gomorocco", "trackingId": "gomorocco", "trackingParam": "", "disclosureLabel": "Affiliate link", "domains": ["discovercars.com"], "placeUrls": {
       "marrakech": "https://www.discovercars.com/morocco/marrakech",
       "agadir": "https://www.discovercars.com/morocco/agadir",
       "essaouira": "https://www.discovercars.com/morocco/essaouira",
@@ -42,7 +42,7 @@
       "ouarzazate": "https://www.discovercars.com/morocco",
       "morocco": "https://www.discovercars.com/morocco"
     } },
-    {"id": "airalo", "name": "Airalo (eSIM)", "category": "transport", "enabled": false, "baseUrl": "", "trackingId": "", "trackingParam": "", "disclosureLabel": "Affiliate link", "domains": ["airalo.com"]}
+    {"id": "airalo", "name": "Airalo (eSIM)", "category": "transport", "label": "Mobile data", "enabled": false, "baseUrl": "", "trackingId": "", "trackingParam": "", "disclosureLabel": "Affiliate link", "domains": ["airalo.com"]}
   ],
   "contextPlaces": {
     "marrakech": "marrakech",

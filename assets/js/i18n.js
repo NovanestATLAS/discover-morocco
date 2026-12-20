@@ -11,6 +11,8 @@ const STRINGS = {
     'Places to stay': 'Hébergement',
     'Tours and activities': 'Visites et activités',
     'Car hire and mobile data': 'Location de voiture et données mobiles',
+    'Car hire': 'Location de voiture',
+    'Mobile data': 'Données mobiles',
     'Affiliate link': 'Lien affilié',
     'Affiliate links: if you book through them, Discover Morocco may earn a commission, at no extra cost to you.': 'Liens affiliés\u00a0: si vous réservez par leur intermédiaire, Discover Morocco peut percevoir une commission, sans frais supplémentaires pour vous.',
     // Page feedback (feedback.js)
@@ -202,6 +204,8 @@ const STRINGS = {
     'Places to stay': 'Alojamiento',
     'Tours and activities': 'Visitas y actividades',
     'Car hire and mobile data': 'Alquiler de coches y datos móviles',
+    'Car hire': 'Alquiler de coches',
+    'Mobile data': 'Datos móviles',
     'Affiliate link': 'Enlace de afiliado',
     'Affiliate links: if you book through them, Discover Morocco may earn a commission, at no extra cost to you.': 'Enlaces de afiliado: si reservas a través de ellos, Discover Morocco puede recibir una comisión, sin coste adicional para ti.',
     // Page feedback (feedback.js)
