@@ -48,8 +48,8 @@
 <<< <strong>No paid rankings.</strong> No business pays to appear. The map links on our guides open a live Google Maps search: we do not choose or rank the places it shows.
 >>> <strong>Sin clasificaciones pagadas.</strong> Ninguna empresa paga por aparecer. Los enlaces de mapa de nuestras guías abren una búsqueda en directo en Google Maps: no elegimos ni ordenamos los lugares que muestra.
 
-<<< <strong>Licensed photographs.</strong> Every photo is used under its licence and credited in the <a href="gallery.html#credits">photo credits</a>.
->>> <strong>Fotos con licencia.</strong> Cada foto se usa según su licencia y figura en los <a href="gallery.html#credits">créditos de las fotos</a>.
+<<< <strong>Licensed photographs.</strong> Every photo is used under its licence.
+>>> <strong>Fotos con licencia.</strong> Cada foto se usa según su licencia.
 
 <<< <strong>Three languages, same facts.</strong> The French and Spanish pages are translated from the English ones and carry the same facts, prices and sources.
 >>> <strong>Tres idiomas, los mismos datos.</strong> Las páginas en español y en francés se traducen de las inglesas y recogen los mismos datos, precios y fuentes.
