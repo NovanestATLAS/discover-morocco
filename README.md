@@ -18,6 +18,7 @@ Independent travel discovery and trip-planning website for visitors to Morocco, 
 | `sahara-desert-guide.html` | Merzouga vs Zagora desert guide (FR `desert-sahara-maroc.html`, ES `desierto-sahara-marruecos.html`) |
 | `ramadan-in-morocco.html` | Visiting Morocco during Ramadan 2027 (FR `ramadan-au-maroc.html`, ES `ramadan-en-marruecos.html`); the 2027 dates are estimates until the moon sighting, so review the page each year |
 | `morocco-visa.html` | Visas and the eVisa (FR `visa-maroc.html`, ES `visado-marruecos.html`); every rule comes from consulat.ma or acces-maroc.ma with the date checked, so recheck the list and fees regularly |
+| `morocco-airports.html` | Which airport to fly into (FR `aeroports-maroc.html`, ES `aeropuertos-marruecos.html`); distances and taxi fares from ONDA's airport pages, no airline route list on purpose |
 | `essentials.html`, `getting-around.html` | Emergency numbers, money, plugs, SIM/eSIM, entry, laws; airports, trains, coaches, taxis |
 | `routes.html` | Route finder: pick two places to see which train or coach to take, where to board and whether you need a car (answers are written in the page; `assets/js/routes.js` only picks them and builds a Google Maps directions link) |
 | `in-morocco.html` | Pocket guide for travellers already in Morocco (one page, answer-first, built from the facts on the two pages above) |

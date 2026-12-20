@@ -37,6 +37,10 @@
     "morocco-visa.html": {
       "fr": "visa-maroc.html",
       "es": "visado-marruecos.html"
+    },
+    "morocco-airports.html": {
+      "fr": "aeroports-maroc.html",
+      "es": "aeropuertos-marruecos.html"
     }
   }
 }
