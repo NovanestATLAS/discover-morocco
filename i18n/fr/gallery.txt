@@ -1809,3 +1809,24 @@
 
 <<< Adobe Stock image 562926808<span class="visually-hidden"> (opens in a new tab)</span>
 >>> Adobe Stock image 562926808<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>
+
+<<< <strong>Essaouira</strong> — A stone archway at the end of a craft street in the Essaouira medina, with whitewashed walls and blue shutters.
+>>> <strong>Essaouira</strong> — Une arche en pierre au bout d’une rue d’artisans de la médina d’Essaouira, entre murs blanchis et volets bleus.
+
+<<< Essaouira
+>>> Essaouira
+
+<<< A stone archway at the end of a craft street in the Essaouira medina, with whitewashed walls and blue shutters
+>>> Une arche en pierre au bout d’une rue d’artisans de la médina d’Essaouira, entre murs blanchis et volets bleus
+
+<<< Pexels photo 30588279<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 30588279<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>
+
+<<< <strong>Fes medina</strong> — The whole medina of Fes seen from the hills at sunset, with its minarets and the green roofs of the Qarawiyyin.
+>>> <strong>Médina de Fès</strong> — Toute la médina de Fès vue des collines au coucher du soleil, avec ses minarets et les toits verts de la Qaraouiyine.
+
+<<< The whole medina of Fes seen from the hills at sunset, with its minarets and the green roofs of the Qarawiyyin
+>>> Toute la médina de Fès vue des collines au coucher du soleil, avec ses minarets et les toits verts de la Qaraouiyine
+
+<<< Pexels photo 6545522<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 6545522<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>
