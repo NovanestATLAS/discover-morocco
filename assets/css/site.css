@@ -669,3 +669,11 @@ figure.infographic{max-width:420px;margin:24px auto}figure.infographic img{borde
 .fatiha-verses p{margin:0}
 .fatiha-verses .ar{font-size:1.9em;line-height:1.9;text-align:right;margin-bottom:4px;font-family:"Amiri",serif;font-weight:400}
 .fatiha-note{font-size:14px;margin:12px 0 0}
+.yt-embed{position:relative;aspect-ratio:16/9;margin:20px 0 8px;border-radius:8px;overflow:hidden;background:#111}
+.yt-embed img{width:100%;height:100%;object-fit:cover;display:block;filter:brightness(.72)}
+.yt-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.yt-play{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:none;border:0;color:#fff;font:inherit;font-size:18px;font-weight:700;cursor:pointer}
+.yt-icon{width:72px;height:72px;border-radius:50%;background:var(--rust);box-shadow:0 6px 18px #0006;position:relative}
+.yt-icon::after{content:"";position:absolute;left:29px;top:22px;border-style:solid;border-width:14px 0 14px 22px;border-color:transparent transparent transparent #fff}
+.yt-play:hover .yt-icon,.yt-play:focus-visible .yt-icon{transform:scale(1.08)}
+.yt-play:focus-visible{outline:3px solid #fff;outline-offset:-6px}
