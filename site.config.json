@@ -41,6 +41,14 @@
     "morocco-airports.html": {
       "fr": "aeroports-maroc.html",
       "es": "aeropuertos-marruecos.html"
+    },
+    "morocco-in-spring.html": {
+      "fr": "maroc-au-printemps.html",
+      "es": "marruecos-en-primavera.html"
+    },
+    "morocco-in-summer.html": {
+      "fr": "maroc-en-ete.html",
+      "es": "marruecos-en-verano.html"
     }
   }
 }
