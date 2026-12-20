@@ -202,8 +202,8 @@
 <<< How far is Marrakech airport from the medina?
 >>> À quelle distance l’aéroport de Marrakech est-il de la médina&nbsp;?
 
-<<< The airports authority puts Marrakech Menara 3.5 km from the city centre. A shuttle bus and taxis link it with the city around the clock.
->>> L’office des aéroports situe Marrakech-Ménara à 3,5&nbsp;km du centre-ville. Une navette de bus et des taxis le relient à la ville jour et nuit.
+<<< The airports authority puts Marrakech Menara 3.5 km from the city centre. A shuttle bus links it with the city, and taxis run around the clock.
+>>> L’office des aéroports situe Marrakech-Ménara à 3,5&nbsp;km du centre-ville. Une navette de bus le relie à la ville, et des taxis circulent jour et nuit.
 
 <<< Is there a train from Casablanca airport?
 >>> Y a-t-il un train depuis l’aéroport de Casablanca&nbsp;?
