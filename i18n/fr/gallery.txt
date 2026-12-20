@@ -1791,3 +1791,21 @@
 
 <<< Pixabay image 4399822<span class="visually-hidden"> (opens in a new tab)</span>
 >>> Pixabay image 4399822<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>
+
+<<< <strong>Casablanca Finance City</strong> — The pointed glass tower and modern office towers of Casablanca Finance City under a clear blue sky.
+>>> <strong>Casablanca Finance City</strong> — La tour de verre pointue et les tours de bureaux modernes de Casablanca Finance City sous un ciel bleu.
+
+<<< The pointed glass tower and modern office towers of Casablanca Finance City under a clear blue sky
+>>> La tour de verre pointue et les tours de bureaux modernes de Casablanca Finance City sous un ciel bleu
+
+<<< Adobe Stock image 1430617315<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Adobe Stock image 1430617315<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>
+
+<<< <strong>Koutoubia, Marrakech</strong> — The Koutoubia minaret and mosque at sunrise, under a gold and blue sky.
+>>> <strong>Koutoubia, Marrakech</strong> — Le minaret et la mosquée de la Koutoubia au lever du soleil, sous un ciel or et bleu.
+
+<<< The Koutoubia minaret and mosque at sunrise, under a gold and blue sky
+>>> Le minaret et la mosquée de la Koutoubia au lever du soleil, sous un ciel or et bleu
+
+<<< Adobe Stock image 562926808<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Adobe Stock image 562926808<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span>
