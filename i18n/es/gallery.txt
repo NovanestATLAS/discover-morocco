@@ -1587,3 +1587,156 @@
 
 <<< Pexels photo 14017961<span class="visually-hidden"> (opens in a new tab)</span>
 >>> Pexels photo 14017961<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< <strong>Kasbah of the Udayas, Rabat</strong> — The terrace of the Kasbah of the Udayas in Rabat, looking out over the Atlantic and the river mouth.
+>>> <strong>Kasbah de los Udayas, Rabat</strong> — La terraza de la kasbah de los Udayas en Rabat, frente al Atlántico y la desembocadura del río.
+
+<<< Kasbah of the Udayas, Rabat
+>>> Kasbah de los Udayas, Rabat
+
+<<< The terrace of the Kasbah of the Udayas in Rabat, looking out over the Atlantic and the river mouth
+>>> La terraza de la kasbah de los Udayas en Rabat, frente al Atlántico y la desembocadura del río
+
+<<< Pexels photo 30563471<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 30563471<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< <strong>Bou Regreg, Rabat</strong> — Blue rowing boats on the Bou Regreg river, with the walls of the Kasbah of the Udayas across the water.
+>>> <strong>Bu Regreg, Rabat</strong> — Barcas azules en el río Bu Regreg, con las murallas de la kasbah de los Udayas en la otra orilla.
+
+<<< Bou Regreg, Rabat
+>>> Bu Regreg, Rabat
+
+<<< Blue rowing boats on the Bou Regreg river, with the walls of the Kasbah of the Udayas across the water
+>>> Barcas azules en el río Bu Regreg, con las murallas de la kasbah de los Udayas en la otra orilla
+
+<<< Pexels photo 31239789<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 31239789<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< <strong>Mausoleum of Mohammed V, Rabat</strong> — The Mausoleum of Mohammed V at dusk, seen past the old stone columns of the Hassan esplanade.
+>>> <strong>Mausoleo de Mohammed V, Rabat</strong> — El mausoleo de Mohammed V al anochecer, visto entre las antiguas columnas de piedra de la explanada Hassan.
+
+<<< Mausoleum of Mohammed V, Rabat
+>>> Mausoleo de Mohammed V, Rabat
+
+<<< The Mausoleum of Mohammed V at dusk, seen past the old stone columns of the Hassan esplanade
+>>> El mausoleo de Mohammed V al anochecer, visto entre las antiguas columnas de piedra de la explanada Hassan
+
+<<< Pexels photo 31027334<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 31027334<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< <strong>Tangier</strong> — The bay of Tangier from above, with the seafront mosque, the port and the city along the shore.
+>>> <strong>Tánger</strong> — La bahía de Tánger desde lo alto, con la mezquita del paseo marítimo, el puerto y la ciudad junto a la orilla.
+
+<<< Tangier
+>>> Tánger
+
+<<< The bay of Tangier from above, with the seafront mosque, the port and the city along the shore
+>>> La bahía de Tánger desde lo alto, con la mezquita del paseo marítimo, el puerto y la ciudad junto a la orilla
+
+<<< Pexels photo 20890430<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 20890430<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< <strong>Ait Benhaddou</strong> — The earthen towers and houses of Ait Benhaddou climbing the hill, seen from above.
+>>> <strong>Aït Benhaddou</strong> — Las torres y casas de tierra de Aït Benhaddou subiendo por la colina, vistas desde arriba.
+
+<<< Ait Benhaddou
+>>> Aït Benhaddou
+
+<<< The earthen towers and houses of Ait Benhaddou climbing the hill, seen from above
+>>> Las torres y casas de tierra de Aït Benhaddou subiendo por la colina, vistas desde arriba
+
+<<< Pexels photo 5541277<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 5541277<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< <strong>Essaouira port</strong> — Blue fishing boats crowded below the Skala du Port bastion in Essaouira, with gulls overhead.
+>>> <strong>Puerto de Esauira</strong> — Barcas de pesca azules apiñadas al pie del bastión de la Skala del puerto, en Esauira, con gaviotas encima.
+
+<<< Essaouira port
+>>> Puerto de Esauira
+
+<<< Blue fishing boats crowded below the Skala du Port bastion in Essaouira, with gulls overhead
+>>> Barcas de pesca azules apiñadas al pie del bastión de la Skala del puerto, en Esauira, con gaviotas encima
+
+<<< Pexels photo 13308439<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 13308439<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< <strong>Todra Gorge, near Tinghir</strong> — The sheer red limestone walls of the Todra Gorge near Tinghir.
+>>> <strong>Garganta del Todra, cerca de Tinghir</strong> — Las paredes verticales de caliza roja de la garganta del Todra, cerca de Tinghir.
+
+<<< Todra Gorge, near Tinghir
+>>> Garganta del Todra, cerca de Tinghir
+
+<<< The sheer red limestone walls of the Todra Gorge near Tinghir
+>>> Las paredes verticales de caliza roja de la garganta del Todra, cerca de Tinghir
+
+<<< Pexels photo 30369008<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 30369008<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< <strong>Dades Gorges</strong> — The road winding down into the Dades Gorge between steep ochre slopes.
+>>> <strong>Garganta del Dades</strong> — La carretera que serpentea por la garganta del Dades entre empinadas laderas ocres.
+
+<<< The road winding down into the Dades Gorge between steep ochre slopes
+>>> La carretera que serpentea por la garganta del Dades entre empinadas laderas ocres
+
+<<< Pexels photo 38314744<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 38314744<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< <strong>Erg Chebbi, Merzouga</strong> — A date palm among the orange dunes of Erg Chebbi, with a desert camp and palm grove behind.
+>>> <strong>Erg Chebbi, Merzouga</strong> — Una palmera datilera entre las dunas anaranjadas del Erg Chebbi, con un campamento y un palmeral al fondo.
+
+<<< Erg Chebbi, Merzouga
+>>> Erg Chebbi, Merzouga
+
+<<< A date palm among the orange dunes of Erg Chebbi, with a desert camp and palm grove behind
+>>> Una palmera datilera entre las dunas anaranjadas del Erg Chebbi, con un campamento y un palmeral al fondo
+
+<<< Pexels photo 36218738<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 36218738<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< <strong>Agadir</strong> — The long curve of Agadir beach, the marina and the city, seen from the hill of Agadir Oufella.
+>>> <strong>Agadir</strong> — La larga curva de la playa de Agadir, el puerto deportivo y la ciudad, vistos desde la colina de Agadir Oufella.
+
+<<< Agadir
+>>> Agadir
+
+<<< The long curve of Agadir beach, the marina and the city, seen from the hill of Agadir Oufella
+>>> La larga curva de la playa de Agadir, el puerto deportivo y la ciudad, vistos desde la colina de Agadir Oufella
+
+<<< Pexels photo 35627666<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 35627666<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< <strong>Meknes</strong> — Carved plaster archways and zellige tilework leading to a wooden door in Meknes.
+>>> <strong>Mequinez</strong> — Arcos de yeso tallado y azulejos de zellige que llevan a una puerta de madera, en Mequinez.
+
+<<< Meknes
+>>> Mequinez
+
+<<< Carved plaster archways and zellige tilework leading to a wooden door in Meknes
+>>> Arcos de yeso tallado y azulejos de zellige que llevan a una puerta de madera, en Mequinez
+
+<<< Pexels photo 31004588<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 31004588<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< <strong>Couscous</strong> — Couscous topped with meat, chickpeas, carrots, squash and courgette.
+>>> <strong>Cuscús</strong> — Cuscús cubierto de carne, garbanzos, zanahorias, calabaza y calabacín.
+
+<<< Couscous
+>>> Cuscús
+
+<<< Couscous topped with meat, chickpeas, carrots, squash and courgette
+>>> Cuscús cubierto de carne, garbanzos, zanahorias, calabaza y calabacín
+
+<<< Pexels photo 29594950<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 29594950<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
+
+<<< <strong>Mint tea</strong> — A silver teapot with glasses of mint tea and fresh mint sprigs on a red carpet.
+>>> <strong>Té a la menta</strong> — Una tetera plateada con vasos de té a la menta y ramitas de menta fresca sobre una alfombra roja.
+
+<<< Mint tea
+>>> Té a la menta
+
+<<< A silver teapot with glasses of mint tea and fresh mint sprigs on a red carpet
+>>> Una tetera plateada con vasos de té a la menta y ramitas de menta fresca sobre una alfombra roja
+
+<<< Pexels photo 30906051<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Pexels photo 30906051<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
