@@ -61,6 +61,10 @@
     "morocco-in-winter.html": {
       "fr": "maroc-en-hiver.html",
       "es": "marruecos-en-invierno.html"
+    },
+    "what-to-wear-in-morocco.html": {
+      "fr": "que-porter-au-maroc.html",
+      "es": "que-ponerse-en-marruecos.html"
     }
   }
 }

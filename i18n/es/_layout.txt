@@ -162,3 +162,6 @@
 
 <<< Visa for Morocco
 >>> Visado para Marruecos
+
+<<< What to wear in Morocco
+>>> Qué ponerse en Marruecos
