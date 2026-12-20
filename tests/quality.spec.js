@@ -144,7 +144,7 @@ test('the About page names who makes the site, in every language', async ({ page
   for (const [p, h] of [['about.html', 'Who makes Discover Morocco'], ['fr/about.html', 'Qui fait Discover Morocco'], ['es/about.html', 'Quién hace Discover Morocco']]) {
     await page.goto(p);
     await expect(page.locator('h2#who')).toHaveText(h);
-    await expect(page.locator('h2#who + p')).toContainText('Hicham');
+    await expect(page.locator('h2#who + p')).toContainText('Novanest ATLAS');
     for (const a of await page.locator('h2#who + p + p + p a').all()) {
       const r = await page.request.get(new URL(await a.getAttribute('href'), page.url()).href);
       expect(r.ok()).toBeTruthy();

@@ -72,12 +72,14 @@
 <<< Who makes Discover Morocco
 >>> Qui fait Discover Morocco
 
-<<< I'm Hicham, a Moroccan engineer from Marrakech. I built this site because I want to share my country with the people who come to visit it, in English, French and Spanish.
->>> Je m'appelle Hicham, ingénieur marocain, originaire de Marrakech. J'ai créé ce site pour partager mon pays avec celles et ceux qui viennent le visiter, en anglais, en français et en espagnol.
 
-<<< I check every timetable, opening hour and rule against the official source, and when I can't find one, I say so rather than guess. No business pays to appear here.
->>> Je vérifie chaque horaire, chaque heure d'ouverture et chaque règle auprès de la source officielle, et quand je n'en trouve pas, je le dis au lieu de deviner. Aucune entreprise ne paie pour apparaître ici.
 
-<<< If you remember only two tips from me: take your time in <a href="destinations/marrakech.html">the Marrakech medina</a>, and sit down to a <a href="moroccan-food.html">couscous</a>, ideally on a Friday, the day many Moroccan families share it.
+<<< If you remember only two tips from us: take your time in <a href="destinations/marrakech.html">the Marrakech medina</a>, and sit down to a <a href="moroccan-food.html">couscous</a>, ideally on a Friday, the day many Moroccan families share it.
 >>> Si vous ne retenez que deux conseils&nbsp;: prenez votre temps dans <a href="destinations/marrakech.html">la médina de Marrakech</a>, et attablez-vous devant un <a href="moroccan-food.html">couscous</a>, de préférence un vendredi, le jour où beaucoup de familles marocaines le partagent.
 
+
+<<< Discover Morocco is published by <a class="ext" href="https://novanest-atlas.net/" target="_blank" rel="noopener">Novanest ATLAS<span class="visually-hidden"> (opens in a new tab)</span></a>, a Moroccan digital publisher based in Casablanca. We built this site to share Morocco with the people who come to visit it, in English, French and Spanish.
+>>> Discover Morocco est publié par <a class="ext" href="https://novanest-atlas.net/" target="_blank" rel="noopener">Novanest ATLAS<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span></a>, un éditeur numérique marocain basé à Casablanca. Nous avons créé ce site pour partager le Maroc avec celles et ceux qui viennent le visiter, en anglais, en français et en espagnol.
+
+<<< We check every timetable, opening hour and rule against the official source, and when we can't find one, we say so rather than guess. No business pays to appear here.
+>>> Nous vérifions chaque horaire et chaque règle auprès de la source officielle et, quand nous n’en trouvons pas, nous le disons plutôt que de deviner. Aucune entreprise ne paie pour figurer ici.
