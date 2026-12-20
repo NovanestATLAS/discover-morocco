@@ -155,6 +155,35 @@ test.describe('trip planner', () => {
     await expect(page.locator('#stop-list > li')).toHaveCount(0);
   });
 
+  test('the ready-made Sahara route has a map, linked journeys and where to stay', async ({ page }) => {
+    await page.goto('planner.html?n=6&p=2&s=mid&r=marrakech.1_ouarzazate.1_merzouga.1_marrakech.1_essaouira.2');
+    const stops = page.locator('#stop-list > li');
+    await expect(stops).toHaveCount(5);
+    // Marrakech is judged on its two nights in total; one night at Merzouga is flagged.
+    await expect(stops.nth(0).locator('.stop-hint')).not.toHaveClass(/warn/);
+    await expect(stops.nth(3).locator('.stop-hint')).not.toHaveClass(/warn/);
+    await expect(stops.nth(2).locator('.stop-hint')).toHaveClass(/warn/);
+    await expect(page.locator('#plan-status')).toHaveText('All 6 nights are allocated.');
+    const glance = page.locator('#itin-glance');
+    await expect(glance.locator('svg.rm')).toBeVisible();
+    await expect(glance.locator('.rm-stop')).toHaveCount(4);
+    await expect(glance.locator('tbody tr')).toHaveCount(5);
+    await expect(glance.locator('a[href="routes.html#ouarzazate-merzouga"]')).toHaveCount(1);
+    await expect(glance.locator('a[href="where-to-stay.html#merzouga-camp"]')).toHaveCount(1);
+    await expect(page.locator('#itin-days a[href="routes.html#marrakech-merzouga"]')).toHaveCount(1);
+    await expect(page.locator('#itinerary')).not.toContainText('Our route finder does not cover this journey yet.');
+    await expect(page.locator('#itin-stops')).toContainText('Where to stay in Essaouira');
+    await expect(page.locator('#itin-days > li')).toHaveCount(7);
+  });
+
+  test('the Sahara route page links to the planner and can be printed', async ({ page }) => {
+    await page.goto('itineraries/7-days-marrakech-sahara-essaouira.html');
+    await expect(page.locator('svg.rm')).toBeVisible();
+    await expect(page.getByRole('button', { name: 'Print this route' })).toBeVisible();
+    await page.getByRole('link', { name: 'Open this route in the trip planner' }).click();
+    await expect(page.locator('#stop-list > li')).toHaveCount(5);
+  });
+
   test('"Add to your trip planner" links from guides append without wiping the plan', async ({ page, baseURL }) => {
     await addStop(page, 'marrakech');
     await page.goto('destinations/fes.html');
@@ -498,6 +527,12 @@ test.describe('route finder', () => {
     await expect(page.locator('#route-result h3')).toHaveText('Fes ↔ Chefchaouen');
   });
 
+  test('Ouarzazate to Merzouga has its own card', async ({ page }) => {
+    await page.goto('routes.html?from=ouarzazate&to=merzouga');
+    await expect(page.locator('#route-result h3')).toHaveText('Ouarzazate ↔ Merzouga');
+    await expect(page.locator('#route-result')).toContainText('Easiest with a tour or driver');
+  });
+
   test('every listed pair and place uses known place ids', async ({ page }) => {
     await page.goto('routes.html');
     const ids = await page.locator('#route-from option').evaluateAll((os) => os.map((o) => o.value).filter(Boolean));
@@ -552,7 +587,7 @@ test('guides link to Google Maps searches for places to stay, eat and visit', as
 test('every itinerary opens a full day-by-day plan in the planner', async ({ page }) => {
   await page.goto('itineraries.html');
   const links = await page.locator('.itin-open a[href^="planner"]').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
-  expect(links.length).toBe(11);
+  expect(links.length).toBe(12);
   for (const href of links) {
     const n = Number(new URL(href, 'https://x/').searchParams.get('n'));
     await page.goto(href);
@@ -565,7 +600,7 @@ test('every itinerary opens a full day-by-day plan in the planner', async ({ pag
     let el = h.nextElementSibling; while (el && !el.matches('.itin-open, h2')) el = el.nextElementSibling;
     return el && el.matches('.itin-open') ? [h.textContent, el.querySelector('a[href^="planner"]').getAttribute('href')] : null;
   }).filter(Boolean));
-  expect(pairs.length).toBe(11);
+  expect(pairs.length).toBe(12);
   for (const [title, href] of pairs) {
     const days = Number(title.match(/^(\d+) days/)[1]);
     expect(Number(new URL(href, 'https://x/').searchParams.get('n')) + 1, title).toBe(days);

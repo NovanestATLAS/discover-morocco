@@ -2,28 +2,30 @@
 // recommendations, estimate a budget, open the route in Google Maps, share or print it.
 //
 // Stay suggestions below are taken from the published destination guides on this site.
+// `at` is each place's approximate position [latitude, longitude], used only to draw the route map.
 // Do not add travel times or distances here: the Google Maps link computes those live.
 // The day-by-day itinerary reads its sights from the guide pages themselves (the grid marked
 // data-plan-sights) and its transfers from the route finder, so it never says more than they do.
 import { t, LOCALE } from './i18n.js';
 import { STYLES, estimate, describe, fmt } from './budget.js';
+import { routeMapSvg } from './route-map.js';
 
 export const GUIDES = {
-  marrakech: { name: 'Marrakech', url: 'destinations/marrakech.html', map: 'Marrakech, Morocco', min: 2, max: 4, hint: 'Guide suggests 2–4 days, longer with day trips.' },
-  fes: { name: 'Fes', url: 'destinations/fes.html', map: 'Fes, Morocco', min: 2, max: 3, hint: 'Guide suggests at least two nights; three for a comfortable pace.' },
-  chefchaouen: { name: 'Chefchaouen', url: 'destinations/chefchaouen.html', map: 'Chefchaouen, Morocco', min: 1, max: 3, hint: 'Guide suggests one or two nights, plus one for a mountain walk.' },
-  essaouira: { name: 'Essaouira', url: 'destinations/essaouira.html', map: 'Essaouira, Morocco', min: 2, max: 3, hint: 'Guide suggests two nights for a short break; three for a slower pace.' },
-  rabat: { name: 'Rabat', url: 'destinations/rabat.html', map: 'Rabat, Morocco', min: 1, max: 2, hint: 'Guide suggests one or two nights.' },
-  casablanca: { name: 'Casablanca', url: 'destinations/casablanca.html', map: 'Casablanca, Morocco', min: 1, max: 2, hint: 'Guide suggests one full day; two for a slower pace.' },
-  meknes: { name: 'Meknes & Volubilis', url: 'destinations/meknes.html', map: 'Meknes, Morocco', min: 1, max: 2, hint: 'Guide suggests one or two nights, with half a day for Volubilis.' },
-  tangier: { name: 'Tangier & Asilah', url: 'destinations/tangier.html', map: 'Tangier, Morocco', min: 1, max: 2, hint: 'Guide suggests one or two nights, including Cap Spartel or Asilah.' },
-  ouarzazate: { name: 'Ouarzazate & Aït Benhaddou', url: 'destinations/ouarzazate.html', map: 'Ouarzazate, Morocco', min: 1, max: 2, hint: 'Guide suggests one or two nights on the way to the desert.' },
-  'high-atlas': { name: 'Imlil, Toubkal & Ouzoud', url: 'destinations/high-atlas.html', map: 'Imlil, Morocco', min: 2, max: null, hint: 'Guide suggests at least two days for the Toubkal climb.' },
-  merzouga: { name: 'Merzouga & the Sahara', url: 'destinations/merzouga.html', map: 'Merzouga, Morocco', min: 2, max: null, hint: 'Guide suggests at least two nights in the region.' },
-  agadir: { name: 'Agadir & Taghazout', url: 'destinations/agadir.html', map: 'Agadir, Morocco', min: 2, max: 5, hint: 'Guide suggests two nights for Agadir, more for surfing in Taghazout.' },
-  'al-hoceima': { name: 'Al Hoceima', url: 'destinations/al-hoceima.html', map: 'Al Hoceima, Morocco', min: 2, max: 4, hint: 'Guide suggests two or three nights, longer for a summer beach break.' },
-  dakhla: { name: 'Dakhla', url: 'destinations/dakhla.html', map: 'Dakhla, Morocco', min: 3, max: 7, hint: 'Guide suggests three or four nights, a week or more for kitesurfing.' },
-  ski: { name: 'Ifrane & Michlifen (snow)', url: 'destinations/ski.html', map: 'Ifrane, Morocco', min: 1, max: 2, hint: 'Guide suggests one or two nights, often combined with Fes or Meknes.' },
+  marrakech: { name: 'Marrakech', url: 'destinations/marrakech.html', map: 'Marrakech, Morocco', min: 2, max: 4, hint: 'Guide suggests 2–4 days, longer with day trips.', at: [31.63, -7.99] },
+  fes: { name: 'Fes', url: 'destinations/fes.html', map: 'Fes, Morocco', min: 2, max: 3, hint: 'Guide suggests at least two nights; three for a comfortable pace.', at: [34.03, -5.00] },
+  chefchaouen: { name: 'Chefchaouen', url: 'destinations/chefchaouen.html', map: 'Chefchaouen, Morocco', min: 1, max: 3, hint: 'Guide suggests one or two nights, plus one for a mountain walk.', at: [35.17, -5.27] },
+  essaouira: { name: 'Essaouira', url: 'destinations/essaouira.html', map: 'Essaouira, Morocco', min: 2, max: 3, hint: 'Guide suggests two nights for a short break; three for a slower pace.', at: [31.51, -9.77] },
+  rabat: { name: 'Rabat', url: 'destinations/rabat.html', map: 'Rabat, Morocco', min: 1, max: 2, hint: 'Guide suggests one or two nights.', at: [34.02, -6.84] },
+  casablanca: { name: 'Casablanca', url: 'destinations/casablanca.html', map: 'Casablanca, Morocco', min: 1, max: 2, hint: 'Guide suggests one full day; two for a slower pace.', at: [33.57, -7.59] },
+  meknes: { name: 'Meknes & Volubilis', url: 'destinations/meknes.html', map: 'Meknes, Morocco', min: 1, max: 2, hint: 'Guide suggests one or two nights, with half a day for Volubilis.', at: [33.89, -5.55] },
+  tangier: { name: 'Tangier & Asilah', url: 'destinations/tangier.html', map: 'Tangier, Morocco', min: 1, max: 2, hint: 'Guide suggests one or two nights, including Cap Spartel or Asilah.', at: [35.77, -5.80] },
+  ouarzazate: { name: 'Ouarzazate & Aït Benhaddou', url: 'destinations/ouarzazate.html', map: 'Ouarzazate, Morocco', min: 1, max: 2, hint: 'Guide suggests one or two nights on the way to the desert.', at: [30.92, -6.89] },
+  'high-atlas': { name: 'Imlil, Toubkal & Ouzoud', url: 'destinations/high-atlas.html', map: 'Imlil, Morocco', min: 2, max: null, hint: 'Guide suggests at least two days for the Toubkal climb.', at: [31.14, -7.92] },
+  merzouga: { name: 'Merzouga & the Sahara', url: 'destinations/merzouga.html', map: 'Merzouga, Morocco', min: 2, max: null, hint: 'Guide suggests at least two nights in the region.', at: [31.10, -4.01] },
+  agadir: { name: 'Agadir & Taghazout', url: 'destinations/agadir.html', map: 'Agadir, Morocco', min: 2, max: 5, hint: 'Guide suggests two nights for Agadir, more for surfing in Taghazout.', at: [30.42, -9.60] },
+  'al-hoceima': { name: 'Al Hoceima', url: 'destinations/al-hoceima.html', map: 'Al Hoceima, Morocco', min: 2, max: 4, hint: 'Guide suggests two or three nights, longer for a summer beach break.', at: [35.25, -3.93] },
+  dakhla: { name: 'Dakhla', url: 'destinations/dakhla.html', map: 'Dakhla, Morocco', min: 3, max: 7, hint: 'Guide suggests three or four nights, a week or more for kitesurfing.', at: [23.68, -15.96] },
+  ski: { name: 'Ifrane & Michlifen (snow)', url: 'destinations/ski.html', map: 'Ifrane, Morocco', min: 1, max: 2, hint: 'Guide suggests one or two nights, often combined with Fes or Meknes.', at: [33.53, -5.11] },
 };
 
 // Route finder place ids where they differ from the planner's.
@@ -259,11 +261,15 @@ export function analyse(s) {
   else if (diff === 0) status = { kind: 'ok', text: t('All {n} nights are allocated.', { n: s.nights }) };
   else if (diff > 0) status = { kind: 'warn', text: t(diff > 1 ? '{n} nights still to allocate.' : '{n} night still to allocate.', { n: diff }) };
   else status = { kind: 'warn', text: t(diff < -1 ? '{n} nights over your trip length.' : '{n} night over your trip length.', { n: -diff }) };
+  // A place visited twice (Marrakech before and after the desert) is judged on its total nights.
+  const totals = {};
+  for (const x of s.stops) totals[x.id] = (totals[x.id] || 0) + x.nights;
   const stopNotes = s.stops.map((x) => {
     if (x.id === 'other') return { warn: false, text: t('No Discover Morocco guide yet — research this stop separately.') };
     const g = GUIDES[x.id];
-    if (x.nights < g.min) return { warn: true, text: t('Shorter than suggested. {hint}', { hint: t(g.hint) }) };
-    if (g.max && x.nights > g.max) return { warn: false, text: t("Longer than the guide's suggestion — fine for a slower pace or day trips. {hint}", { hint: t(g.hint) }) };
+    const nights = totals[x.id];
+    if (nights < g.min) return { warn: true, text: t('Shorter than suggested. {hint}', { hint: t(g.hint) }) };
+    if (g.max && nights > g.max) return { warn: false, text: t("Longer than the guide's suggestion — fine for a slower pace or day trips. {hint}", { hint: t(g.hint) }) };
     return { warn: false, text: t(g.hint) };
   });
   const est = estimate({ days: Math.max(s.nights, 1), people: s.people, style: s.style, customMin: s.customMin, customMax: s.customMax });
@@ -304,7 +310,7 @@ function initUI(rootEl) {
     maps: $('open-maps'), mapsNote: $('maps-note'), copy: $('copy-link'), copyStatus: $('copy-status'), print: $('print-plan'), reset: $('reset-plan'),
     fixWrap: $('fix-nights-wrap'), fix: $('fix-nights'), days: $('plan-days'), daysTitle: $('plan-days-title'),
     share: $('share-plan'), printMaps: $('print-maps'), printLink: $('print-link'),
-    itin: $('itinerary'), itinDays: $('itin-days'), itinStops: $('itin-stops'), printHead: $('print-head'), mapsWrap: $('open-maps-wrap'),
+    itin: $('itinerary'), glance: $('itin-glance'), itinDays: $('itin-days'), itinStops: $('itin-stops'), printHead: $('print-head'), mapsWrap: $('open-maps-wrap'),
   };
   let itineraryReady = Promise.resolve();
   let itineraryRun = 0;
@@ -570,6 +576,7 @@ function initUI(rootEl) {
     if (!card) return null;
     const textOf = clean;
     return {
+      id: card.id,
       badge: card.querySelector('.car-badge')?.textContent.trim() || '',
       facts: [...card.querySelectorAll('.route-facts dt')].map((dt) => [dt.textContent.trim(), dt.nextElementSibling ? textOf(dt.nextElementSibling) : '']),
       notes: [...card.querySelectorAll('.route-notes li')].map((li) => ({
@@ -577,6 +584,65 @@ function initUI(rootEl) {
         links: [...li.querySelectorAll('a[href^="https://"]')].map((x) => ({ href: x.getAttribute('href'), text: textOf(x) })),
       })),
     };
+  };
+
+  // Areas to stay in, from the where-to-stay guide's cards marked data-stay="<place id>".
+  const readStay = (doc, id) => [...(doc?.querySelectorAll(`[data-stay="${id}"][id]`) || [])].map((c) => {
+    const dt = [...c.querySelectorAll('dt')];
+    const dd = (i) => (dt[i]?.nextElementSibling ? clean(dt[i].nextElementSibling) : '');
+    return { id: c.id, name: clean(c.querySelector('h3')), suits: dd(2) };
+  });
+  const stayLinks = (areas) => {
+    const span = el('span');
+    areas.forEach((a, i) => {
+      if (i) span.append(' · ');
+      const link = el('a', null, a.name); link.href = `where-to-stay.html#${a.id}`; span.append(link);
+    });
+    return span;
+  };
+
+  const glance = (legs, stayOf) => {
+    const wrap = el('div', 'glance');
+    wrap.append(el('h3', null, t('Your route at a glance')));
+    const known = state.stops.filter((x) => x.id !== 'other' && GUIDES[x.id].at);
+    if (known.length) {
+      const fig = el('figure', 'route-map-fig');
+      const box = el('div');
+      box.innerHTML = routeMapSvg(known.map((x) => ({ lat: GUIDES[x.id].at[0], lon: GUIDES[x.id].at[1], name: x.label })), { title: t('Map of your route'), id: 'plan-map' });
+      fig.append(box.firstElementChild || box);
+      fig.append(el('figcaption', null, t('Stops are shown at their real position. The dashed lines join them in order and do not follow the roads.')));
+      wrap.append(fig);
+    }
+    const scroll = el('section', 'table-scroll');
+    scroll.tabIndex = 0; scroll.setAttribute('aria-label', t('Your route at a glance'));
+    const table = el('table', 'data');
+    const head = el('tr');
+    for (const h of [t('Nights'), t('Stop'), t('Getting there'), t('Where to stay')]) { const th = el('th', null, h); th.scope = 'col'; head.append(th); }
+    const thead = el('thead'); thead.append(head);
+    const tbody = el('tbody');
+    const sched = schedule(state);
+    state.stops.forEach((x, i) => {
+      const tr = el('tr');
+      const d = sched[i];
+      tr.append(el('td', null, d.from === d.to ? t('Night {a}', { a: d.from }) : t('Nights {a}–{b}', { a: d.from, b: d.to })));
+      const th = el('th'); th.scope = 'row';
+      th.append(x.id === 'other' ? x.label : guideLink(x.id, x.label));
+      tr.append(th);
+      const go = el('td');
+      if (i === 0) go.textContent = t('Start of the trip');
+      else if (legs[i]) {
+        go.append(legs[i].badge ? `${legs[i].badge}. ` : '');
+        const a = el('a', null, t('Route details')); a.href = `routes.html#${legs[i].id}`; go.append(a);
+      } else go.textContent = t('Not in the route finder yet');
+      tr.append(go);
+      const stay = el('td');
+      const areas = x.id === 'other' ? [] : stayOf(x.id);
+      if (areas.length) stay.append(stayLinks(areas)); else stay.textContent = '—';
+      tr.append(stay);
+      tbody.append(tr);
+    });
+    table.append(thead, tbody); scroll.append(table); wrap.append(scroll);
+    return wrap;
   };
 
   const sightLine = (s, withDetails) => {
@@ -628,6 +694,11 @@ function initUI(rootEl) {
         box.append(p);
       }
     }
+    if (leg?.id) {
+      const d = el('p', 'itin-walk');
+      const a = el('a', null, t('Route details: trains, coaches and driving')); a.href = `routes.html#${leg.id}`;
+      d.append(a); box.append(d);
+    }
     const q = new URLSearchParams({ api: '1', origin: placeName(prev), destination: placeName(stop), travelmode: 'driving' });
     const p = el('p', 'itin-walk');
     p.append(extLink(`https://www.google.com/maps/dir/?${q}`, t('Road route and driving time in Google Maps')));
@@ -638,11 +709,14 @@ function initUI(rootEl) {
   async function renderItinerary() {
     const run = ++itineraryRun;
     els.itin.hidden = state.stops.length === 0;
-    if (!state.stops.length) { els.itinDays.replaceChildren(); els.itinStops.replaceChildren(); return; }
+    if (!state.stops.length) { els.itinDays.replaceChildren(); els.itinStops.replaceChildren(); els.glance.replaceChildren(); return; }
     const ids = [...new Set(state.stops.filter((x) => x.id !== 'other').map((x) => x.id))];
-    const [routesDoc, ...guideDocs] = await Promise.all([state.stops.length > 1 ? fetchDoc('routes.html') : null, ...ids.map((id) => fetchDoc(GUIDES[id].url))]);
+    const [routesDoc, stayDoc, ...guideDocs] = await Promise.all([state.stops.length > 1 ? fetchDoc('routes.html') : null, ids.length ? fetchDoc('where-to-stay.html') : null, ...ids.map((id) => fetchDoc(GUIDES[id].url))]);
     if (run !== itineraryRun) return; // a newer render started meanwhile
     const sightsOf = new Map(ids.map((id, i) => [id, readGuide(guideDocs[i])]));
+    const stayOf = (id) => readStay(stayDoc, id);
+    const legs = state.stops.map((x, i) => (i ? readLeg(routesDoc, state.stops[i - 1], x) : null));
+    els.glance.replaceChildren(glance(legs, stayOf));
     const days = dayPlan(state);
     const frag = document.createDocumentFragment();
     for (const d of days) {
@@ -654,7 +728,7 @@ function initUI(rootEl) {
       if (d.kind === 'arrive') li.append(el('p', null, t('Arrive in {place} and settle in.', { place: name })));
       if (d.kind === 'travel') {
         li.append(el('p', null, t('Travel from {from} to {to}.', { from: d.prev.label, to: name })));
-        li.append(legEl(readLeg(routesDoc, d.prev, d.stop), d.prev, d.stop));
+        li.append(legEl(legs[state.stops.indexOf(d.stop)], d.prev, d.stop));
       }
       if (d.kind === 'full') {
         if (d.blocks.length) d.blocks.forEach((b) => li.append(blockEl(b, sights)));
@@ -692,6 +766,19 @@ function initUI(rootEl) {
           sights.forEach((s) => ul.append(sightLine(s, true)));
           sec.append(ul);
         } else sec.append(el('p', 'warn', t('The guide could not be loaded. Check your connection, or open the guide.')));
+        const areas = stayOf(id);
+        if (areas.length) {
+          sec.append(el('p', 'itin-block-title', t('Where to stay in {place}', { place: label })));
+          const ul = el('ul', 'itin-sights');
+          for (const a of areas) {
+            const li = el('li');
+            const link = el('a', null, a.name); link.href = `where-to-stay.html#${a.id}`;
+            li.append(link);
+            if (a.suits) li.append(el('span', 'itin-detail', a.suits));
+            ul.append(li);
+          }
+          sec.append(ul);
+        }
         const p = el('p', 'itin-guide');
         p.append(guideLink(id, t('Read the full {place} guide', { place: label })));
         sec.append(p);

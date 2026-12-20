@@ -49,3 +49,9 @@ document.addEventListener('keydown', (e) => {
   if (e.key !== 'Escape') return;
   for (const d of document.querySelectorAll('details.langs[open]')) { d.open = false; d.querySelector('summary').focus(); }
 });
+
+// "Print this route" buttons: hidden without JavaScript, so there is no dead control.
+for (const b of document.querySelectorAll('button[data-print]')) {
+  b.hidden = false;
+  b.addEventListener('click', () => window.print());
+}

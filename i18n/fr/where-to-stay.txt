@@ -9,9 +9,6 @@
 <<< Where to stay in Marrakech and Fes, area by area
 >>> Où dormir à Marrakech et à Fès, quartier par quartier
 
-<<< Both cities have a walled medina, full of history and best explored on foot, and modern districts outside the walls. Here is how the areas differ, so you can choose the one that suits your trip.
->>> Les deux villes ont une médina entourée de remparts, riche d’histoire et à découvrir à pied, et des quartiers modernes hors les murs. Voici ce qui distingue chaque quartier, pour choisir celui qui convient à votre voyage.
-
 <<< <strong>To reach the sights on foot:</strong> stay in the medina, in a <a href="#riad">riad</a>. In Marrakech, that means near Jemaa el-Fnaa; in Fes, in Fes el-Bali.
 >>> <strong>Pour visiter à pied&nbsp;:</strong> logez dans la médina, dans un <a href="#riad">riad</a>. À Marrakech, près de Jemaa el-Fna&nbsp;; à Fès, à Fès el-Bali.
 
