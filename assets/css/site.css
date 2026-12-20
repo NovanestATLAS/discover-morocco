@@ -86,6 +86,11 @@ h2{font:700 clamp(34px,4.5vw,54px)/1.08 var(--serif);color:var(--ink);margin:16p
 .hero p{max-width:540px;line-height:1.8;color:#f0eee8;font-size:17px}
 .photo-credit{position:absolute;right:0;bottom:0;z-index:1;font-size:12px;line-height:1.4;color:#fff;margin:0;padding:6px 12px;background:#1a120cb3;max-width:100%}
 
+/* Rotating hero photo (hero-rotate.js): the next photo sits on top of the current one and fades in. */
+.hero-media img{position:absolute;inset:0}
+img.hero-rot{transition:opacity 1.2s ease}
+img.hero-rot-in{opacity:0}
+
 /* ---------- Home: destination cards ---------- */
 .cards{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:250px 250px;gap:14px}
 .place{position:relative;isolation:isolate;overflow:hidden;color:#fff;background:var(--green);border-radius:2px;display:flex;flex-direction:column;justify-content:flex-end;padding:20px 22px}

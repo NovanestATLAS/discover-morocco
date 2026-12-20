@@ -483,3 +483,21 @@
 
 <<< The souks
 >>> Les souks
+
+<<< Koutoubia, Marrakech · Photo: <a class="ext" href="https://www.vecteezy.com/" target="_blank" rel="noopener">Vecteezy<span class="visually-hidden"> (opens in a new tab)</span></a>
+>>> Koutoubia, Marrakech · Photo&nbsp;: <a class="ext" href="https://www.vecteezy.com/" target="_blank" rel="noopener">Vecteezy<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span></a>
+
+<<< From a riad roof terrace, Marrakech
+>>> Depuis la terrasse d’un riad, Marrakech
+
+<<< A riad courtyard, Marrakech
+>>> Le patio d’un riad, Marrakech
+
+<<< The Koutoubia minaret under a deep blue sky, with the ochre walls of the esplanade and a palm tree
+>>> Le minaret de la Koutoubia sous un ciel bleu profond, avec les murs ocre de l’esplanade et un palmier
+
+<<< The Koutoubia minaret rising over palms and riad roof terraces in Marrakech, in the warm evening light
+>>> Le minaret de la Koutoubia au-dessus des palmiers et des terrasses de riads de Marrakech, dans la lumière chaude du soir
+
+<<< A riad courtyard with a long tiled pool, carved white arches and shaded seating
+>>> Le patio d’un riad avec un long bassin carrelé, des arcs blancs sculptés et des salons à l’ombre
