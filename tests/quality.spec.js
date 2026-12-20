@@ -211,7 +211,7 @@ test.describe('traveller experiences', () => {
       const canonical = await page.locator('link[rel="canonical"]').getAttribute('href');
       for (const href of await page.locator('.share-links a').evaluateAll((as) => as.map((a) => a.href))) expect(decodeURIComponent(href)).toContain(canonical);
       await expect(page.locator('.sources a[href^="mailto:support@godiscovermorocco.com"]')).toHaveCount(1);
-      await expect(page.locator('.sources')).toContainText('Last reviewed: 14 December 2026');
+      await expect(page.locator('.sources')).toContainText('Last reviewed: 20 December 2026');
       expect(await page.locator('main .grid [data-exp-card]').count()).toBe(ARTICLES.length - 1);
     }
   });
@@ -247,7 +247,7 @@ test.describe('day trips from Marrakech', () => {
     await expect(page.locator('#agafay dd').first()).toContainText('About 45 minutes');
     await expect(page.locator('#essaouira dd').first()).toContainText('About 2 hours 30 minutes');
     await expect(page.locator('.sources')).toContainText('visitmorocco.com');
-    await expect(page.locator('.sources')).toContainText('Last reviewed: 14 December 2026');
+    await expect(page.locator('.sources')).toContainText('Last reviewed: 20 December 2026');
     await expect(page.locator('main')).not.toContainText(/MAD|€|\$|dirham/i);
     await page.locator('table.data a[href="#ouzoud"]').click();
     await expect(page.locator('article#ouzoud h3')).toBeInViewport();
@@ -278,7 +278,7 @@ test.describe('where to stay', () => {
       }
     }
     await expect(page.locator('.sources')).toContainText('visitmorocco.com');
-    await expect(page.locator('.sources')).toContainText('Last reviewed: 14 December 2026');
+    await expect(page.locator('.sources')).toContainText('Last reviewed: 20 December 2026');
     await expect(page.locator('main')).not.toContainText(/MAD|€|\$|dirham/i);
     for (const [from, hash] of [['destinations/marrakech.html', 'marrakech'], ['destinations/fes.html', 'fes']]) {
       await page.goto(from);
@@ -332,7 +332,7 @@ test.describe('best time to visit', () => {
       expect(await card.locator('a[href^="destinations/"]').count()).toBeGreaterThan(0);
     }
     await expect(page.locator('.sources')).toContainText('Climate of Morocco');
-    await expect(page.locator('.sources')).toContainText('Last reviewed: 14 December 2026');
+    await expect(page.locator('.sources')).toContainText('Last reviewed: 20 December 2026');
     for (const from of ['itineraries.html', 'travel-tips.html']) {
       await page.goto(from);
       await expect(page.locator('main a[href="best-time-to-visit.html"]')).toHaveCount(1);

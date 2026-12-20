@@ -426,7 +426,7 @@ table.data tbody th{color:var(--green)}
 @media (max-width:980px){
   .routes,.tips,.citystrip{grid-template-columns:1fr 1fr}
   .foot{grid-template-columns:1fr 1fr}
-  .planner-tool{grid-template-columns:1fr}
+  .planner-tool{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:980px){.themes{grid-template-columns:1fr 1fr}.photo-strip{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:800px){.era,.era:nth-of-type(even){grid-template-columns:1fr;gap:18px}.era:nth-of-type(even)>figure{order:0}.era figure.era-photo img{aspect-ratio:16/10}}
