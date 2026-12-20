@@ -562,12 +562,14 @@ table.data tbody th{color:var(--green)}
 .reco-disclosure{margin:10px 0 0;font-size:.85rem}
 /* Partner photo cards: photo, short benefit line, a clear button per partner, visible affiliate tag */
 .reco-strip,.reco-inline{margin:22px 0 26px}
-.reco-strip-title{margin:0 0 10px;font:700 .8rem/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--rust)}
+main .reco-strip h2.reco-strip-title{margin:0 0 10px;padding:0;border:0;font:700 .8rem/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--rust)}
+main .reco-strip h2.reco-strip-title::before,main .reco-strip h2.reco-strip-title::after{content:none}
 .pcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
 .pcard{position:relative;display:grid;grid-template-columns:minmax(120px,40%) 1fr;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
 .pcard::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;z-index:1;background:linear-gradient(90deg,var(--rust) 0 67%,var(--saffron) 67% 100%)}
 .pcard-photo{position:relative;min-height:150px;background:var(--sand)}
 .pcard-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pcard-photo img[src*="erg-chebbi-camels"]{object-position:88% 50%}
 .pcard-tag{position:absolute;left:8px;bottom:8px;padding:3px 8px;border-radius:999px;background:#13294bd9;color:#fff;font:600 11px/1.3 var(--sans)}
 .pcard-body{padding:16px 16px 14px;display:flex;flex-direction:column;gap:6px}
 .pcard-title{margin:0;font:700 1.1rem/1.25 var(--serif);color:var(--green)}
