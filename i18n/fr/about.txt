@@ -6,6 +6,9 @@
 <<< About GoDiscoverMorocco.com
 >>> À propos de GoDiscoverMorocco.com
 
+<<< About GoDiscover<wbr>Morocco.com
+>>> À propos de GoDiscover<wbr>Morocco.com
+
 <<< GoDiscoverMorocco.com is an independent English-language travel guide helping visitors plan thoughtful, practical trips around Morocco.
 >>> GoDiscoverMorocco.com est un guide de voyage indépendant qui aide les visiteurs à préparer des voyages réfléchis et pratiques à travers le Maroc.
 
@@ -65,6 +68,9 @@
 
 <<< Who makes GoDiscoverMorocco.com
 >>> Qui fait GoDiscoverMorocco.com
+
+<<< Who makes GoDiscover<wbr>Morocco.com
+>>> Qui fait GoDiscover<wbr>Morocco.com
 
 
 

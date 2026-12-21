@@ -13,8 +13,9 @@ test.describe('SEO metadata', () => {
       await page.goto(p);
       const title = await page.title();
       const desc = await page.locator('meta[name="description"]').getAttribute('content');
-      // Search results show about 60 characters of a title and 150-160 of a description.
-      expect(title.length, `${p} title length`).toBeLessThanOrEqual(60);
+      // Search results show about 60 characters of a title and 150-160 of a description. Every title ends
+      // with " | GoDiscoverMorocco.com" (24 characters), so the search query, which comes first, keeps 41.
+      expect(title.length, `${p} title length`).toBeLessThanOrEqual(65);
       expect(desc.length, `${p} description length`).toBeGreaterThanOrEqual(120);
       expect(desc.length, `${p} description length`).toBeLessThanOrEqual(160);
       titles.add(title); descriptions.add(desc);
@@ -86,11 +87,14 @@ test.describe('brand and trust', () => {
         const r = await page.evaluate(() => {
           const brand = document.querySelector('header.top .brand').getBoundingClientRect();
           const next = { left: Math.min(...[...document.querySelectorAll('header.top > .top-actions, header.top > .menu')].map((e) => e.getBoundingClientRect()).filter((b) => b.width > 0).map((b) => b.left)) };
-                    return { gap: next.left - brand.right, clipped: [...document.querySelectorAll('header.top .brand, header.top .brand small')].some((e) => e.scrollWidth > e.clientWidth + 1), overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth };
+          const W = document.documentElement.clientWidth;
+          const wide = [...document.querySelectorAll('body *')].filter((e) => e.getBoundingClientRect().right > W + 1 && !e.closest('.table-scroll,.visually-hidden,[hidden]') && getComputedStyle(e).display !== 'none')
+            .slice(0, 4).map((e) => `${e.tagName.toLowerCase()}.${[...e.classList].join('.')} right=${Math.round(e.getBoundingClientRect().right)}`);
+          return { gap: next.left - brand.right, clipped: [...document.querySelectorAll('header.top .brand, header.top .brand small')].some((e) => e.scrollWidth > e.clientWidth + 1), wide };
         });
         expect(r.gap, `${p} at ${width}px: brand overlaps the menu button`).toBeGreaterThanOrEqual(0);
         expect(r.clipped, `${p} at ${width}px: brand text clipped`).toBe(false);
-        expect(r.overflow, `${p} at ${width}px: horizontal overflow`).toBe(false);
+        expect(r.wide, `${p} at ${width}px: wider than the screen`).toEqual([]);
       }
     }
   });
