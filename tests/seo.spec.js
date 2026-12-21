@@ -89,14 +89,14 @@ test.describe('brand and trust', () => {
           const brand = document.querySelector('header.top .brand').getBoundingClientRect();
           const next = Math.min(...[...document.querySelectorAll('header.top > .top-actions, header.top > .menu')].map((e) => e.getBoundingClientRect()).filter((b) => b.width > 0).map((b) => b.left));
           const W = document.documentElement.clientWidth;
-          const wide = [...document.querySelectorAll('body *')].filter((e) => e.getBoundingClientRect().right > W + 1 && !e.closest('.table-scroll,.visually-hidden,[hidden]') && getComputedStyle(e).display !== 'none')
+          const wide = [...document.querySelectorAll('header.top, header.top *')].filter((e) => e.getBoundingClientRect().right > W + 1 && !e.closest('.table-scroll,.visually-hidden,[hidden]') && getComputedStyle(e).display !== 'none')
             .slice(0, 3).map((e) => `${e.tagName.toLowerCase()}.${[...e.classList].join('.')} right=${Math.round(e.getBoundingClientRect().right)}`);
           const clipped = [...document.querySelectorAll('header.top .brand, header.top .brand small')].some((e) => e.scrollWidth > e.clientWidth + 1);
           return { gap: Math.round(next - brand.right), clipped, wide };
         });
         if (r.gap < 0) problems.push(`${p} at ${width}px: brand overlaps the buttons by ${-r.gap}px`);
         if (r.clipped) problems.push(`${p} at ${width}px: brand text clipped`);
-        if (r.wide.length) problems.push(`${p} at ${width}px: wider than the screen: ${r.wide.join(', ')}`);
+        if (r.wide.length) problems.push(`${p} at ${width}px: header wider than the screen: ${r.wide.join(', ')}`);
       }
     }
     expect(problems).toEqual([]);

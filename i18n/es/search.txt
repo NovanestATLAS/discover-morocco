@@ -31,7 +31,7 @@
 >>> Cocina
 
 <<< Search every GoDiscoverMorocco.com guide: cities, history, food, transport, emergency numbers, money, SIM cards and travel tips, in one place.
->>> Busca en todas las guías de GoDiscoverMorocco.com: ciudades, historia, cocina, transporte, emergencias, dinero, tarjetas SIM y consejos de viaje, en un solo lugar.
+>>> Busca en las guías de GoDiscoverMorocco.com: ciudades, historia, cocina, transporte, emergencias, dinero, tarjetas SIM y consejos de viaje, en un solo lugar.
 
 <<< Search every GoDiscoverMorocco.com guide: cities, history, food, transport, emergency numbers and travel tips.
 >>> Busca en todas las guías de GoDiscoverMorocco.com: ciudades, historia, cocina, transporte, números de emergencia y consejos de viaje.

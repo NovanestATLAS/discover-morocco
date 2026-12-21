@@ -143,7 +143,7 @@
 >>> Uniquement si vous avez accepté Google Analytics, un clic sur un lien partenaire est compté comme un événement, avec le nom du partenaire et la page. Il ne contient aucune donnée personnelle. Si vous n'avez pas accepté, le clic n'est pas compté.
 
 <<< How GoDiscoverMorocco.com handles data: Google Analytics only after you accept, no ad trackers, partner links, and what your browser stores.
->>> Comment GoDiscoverMorocco.com traite les données&nbsp;: Google Analytics seulement après votre accord, aucun traceur publicitaire, liens partenaires et stockage local.
+>>> Comment GoDiscoverMorocco.com traite les données&nbsp;: Google Analytics après votre accord, aucun traceur publicitaire, liens partenaires et stockage local.
 
 <<< Google Analytics only after you accept, no advertising trackers, partner links. What your browser stores and which third parties serve content.
 >>> Google Analytics seulement après votre accord, aucun traceur publicitaire, liens partenaires. Ce que stocke votre navigateur et quels tiers fournissent du contenu.
