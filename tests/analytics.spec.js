@@ -178,8 +178,11 @@ test('automated browsers send nothing to Google, so tests and bots never count a
   expect(await page.evaluate(() => window.dataLayer)).toBeUndefined();
 });
 
-test('a Tag Manager container ID also works (gtm.js), for switching back', async ({ page }) => {
+test.describe('Tag Manager', () => {
+  test.use({ storageState: EMPTY });
+  test('a Tag Manager container ID also works (gtm.js), for switching back, once accepted', async ({ page }) => {
   await asOrdinaryBrowser(page);
+  await accepted(page);
   const src = fs.readFileSync('assets/js/site.js', 'utf8').replace(`const ANALYTICS_ID = '${GA_ID}';`, "const ANALYTICS_ID = 'GTM-TEST000';");
   expect(src).toContain("const ANALYTICS_ID = 'GTM-TEST000';");
   await page.route('**/assets/js/site.js', (route) => route.fulfill({ contentType: 'text/javascript', body: src }));
@@ -188,6 +191,7 @@ test('a Tag Manager container ID also works (gtm.js), for switching back', async
   await expect.poll(() => hits.length).toBeGreaterThan(0);
   expect(hits[0]).toBe('https://www.googletagmanager.com/gtm.js?id=GTM-TEST000');
   await expect.poll(() => page.evaluate(() => window.__googleStubRuns)).toBe(1);
+  });
 });
 
 test('the privacy notice and About page describe what the site does', async ({ page }) => {

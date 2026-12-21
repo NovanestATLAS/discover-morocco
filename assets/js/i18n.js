@@ -344,6 +344,8 @@ const STRINGS = {
     'Go': 'Y aller',
     'Possible': 'Possible',
     'Skip': 'À éviter',
+    'Warm afternoons, a little over 30 °C on average.': 'Après-midi chauds, un peu plus de 30\u00a0°C en moyenne.',
+    'Cool afternoons, under 18 °C on average.': 'Après-midi frais, moins de 18\u00a0°C en moyenne.',
   },
   es: {
     // Partner recommendations (recommendations.js)
@@ -684,6 +686,8 @@ const STRINGS = {
     'Go': 'Ir',
     'Possible': 'Posible',
     'Skip': 'Mejor evitar',
+    'Warm afternoons, a little over 30 °C on average.': 'Tardes cálidas, algo más de 30 °C de media.',
+    'Cool afternoons, under 18 °C on average.': 'Tardes frescas, menos de 18 °C de media.',
   },
 };
 

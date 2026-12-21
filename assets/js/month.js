@@ -5,7 +5,7 @@
 // CLIMATE: NOAA climate normals as given in Wikipedia's climate tables for each station (average
 // daily high and low in °C, monthly rain in mm), checked 20 December 2026. Merzouga uses the
 // Errachidia station, the nearest one with published normals.
-import { t } from './i18n.js';
+import { t, LANG } from './i18n.js';
 
 export const CLIMATE = {"Marrakech": {"hi": [19.1, 20.7, 23.6, 25.7, 29.4, 33.6, 37.7, 37.4, 32.5, 28.5, 23.1, 20.1], "lo": [5.9, 7.6, 10.3, 12.4, 15.2, 17.9, 20.6, 21.1, 18.6, 15.7, 10.7, 7.3], "rain": [25.0, 25.7, 35.2, 26.3, 10.5, 3.1, 2.2, 4.7, 15.2, 19.1, 29.8, 24.2]}, "Fes": {"hi": [16.0, 17.3, 19.9, 22.0, 26.4, 31.2, 35.1, 35.1, 30.3, 26.1, 20.2, 17.2], "lo": [3.7, 4.4, 6.6, 8.3, 11.5, 14.9, 17.9, 18.3, 15.6, 12.6, 8.1, 5.2], "rain": [60.1, 54.3, 59.2, 54.7, 38.2, 11.1, 1.1, 4.9, 22.1, 53.9, 66.1, 62.0]}, "Agadir": {"hi": [21.2, 22.0, 23.4, 23.2, 24.2, 25.6, 26.7, 27.0, 26.1, 26.1, 24.1, 22.1], "lo": [8.4, 10.1, 12.3, 14.1, 15.9, 18.1, 19.2, 19.5, 18.6, 16.7, 12.9, 10.1], "rain": [32.0, 28.6, 31.3, 13.8, 5.6, 0.8, 0.2, 3.1, 3.7, 21.2, 42.3, 49.0]}, "Ouarzazate": {"hi": [17.3, 19.3, 22.7, 26.7, 30.7, 35.5, 38.8, 37.5, 33.1, 27.5, 21.7, 17.7], "lo": [1.8, 4.5, 8.2, 11.9, 15.7, 19.6, 22.7, 22.1, 18.1, 13.3, 7.2, 3.2], "rain": [5.5, 14.2, 16.5, 6.6, 4.4, 6.6, 3.8, 12.3, 13.2, 14.8, 7.8, 9.5]}, "Tangier": {"hi": [16.2, 16.8, 17.9, 19.2, 21.9, 24.9, 28.3, 28.6, 27.3, 23.7, 19.6, 17.0], "lo": [8.8, 9.4, 10.1, 11.2, 13.4, 16.2, 18.7, 19.1, 18.3, 15.6, 12.2, 9.7], "rain": [103.5, 98.7, 71.8, 62.2, 37.3, 13.9, 2.1, 2.5, 14.9, 65.1, 134.6, 129.3]}, "Essaouira": {"hi": [18.4, 18.7, 19.4, 19.5, 20.6, 21.4, 21.9, 22.4, 22.6, 22.2, 20.5, 19.4], "lo": [11.1, 12.0, 13.3, 14.1, 15.7, 17.1, 17.7, 18.1, 18.0, 17.0, 14.4, 12.6], "rain": [48.5, 37.3, 38.1, 17.3, 9.4, 0.5, 0.0, 0.8, 4.3, 33.3, 54.5, 55.7]}, "Errachidia": {"hi": [15.9, 18.2, 22.1, 26.1, 30.3, 35.4, 39.5, 38.2, 32.9, 26.8, 20.6, 16.7], "lo": [2.0, 4.6, 8.8, 13.0, 17.3, 22.0, 25.8, 24.9, 19.9, 14.2, 7.7, 3.5], "rain": [10.0, 12.6, 14.0, 9.4, 8.7, 5.6, 3.1, 6.3, 18.2, 20.8, 16.3, 8.0]}, "Al Hoceima": {"hi": [17.4, 17.7, 19.1, 20.5, 22.9, 25.7, 28.3, 28.9, 26.5, 23.7, 20.5, 18.4], "lo": [7.9, 8.6, 10.2, 11.8, 14.6, 17.7, 20.1, 20.9, 18.6, 15.5, 11.5, 9.0], "rain": [45.7, 43.6, 37.0, 33.3, 21.1, 9.4, 1.7, 5.2, 14.6, 43.7, 45.8, 34.3]}, "Ifrane": {"hi": [9.4, 10.6, 13.1, 15.4, 19.6, 25.2, 30.3, 30.3, 24.6, 19.3, 13.0, 10.6], "lo": [-1.0, -0.2, 2.2, 4.1, 7.5, 11.3, 15.2, 15.3, 11.5, 7.8, 2.7, 0.4], "rain": [125.8, 113.8, 115.5, 94.1, 52.4, 20.4, 11.7, 17.0, 40.2, 90.6, 137.0, 142.9]}};
 
@@ -49,6 +49,7 @@ export function verdict(id, m) {
   if (!DESERT.has(id) && hi >= 33) { warn('Very hot afternoons: sightsee in the morning and evening.'); if (level === 'good') level = 'ok'; }
   if (rain >= 60) { warn('One of the wettest months here.'); if (level === 'good' && id !== 'ifrane') level = 'ok'; }
   if (!notes.length && hi >= 18 && hi <= 30 && rain < 60) good('Pleasant for sightseeing.');
+  if (!notes.length) warn(hi > 30 ? 'Warm afternoons, a little over 30 °C on average.' : 'Cool afternoons, under 18 °C on average.');
   if (lo <= 4) warn('Cold nights: bring warm layers.');
   return { level, notes };
 }
@@ -69,8 +70,6 @@ export const DATES = [
 // The seasonal guide for each month.
 export const SEASON = ['morocco-in-winter.html', 'morocco-in-winter.html', 'morocco-in-spring.html', 'morocco-in-spring.html', 'morocco-in-spring.html', 'morocco-in-summer.html', 'morocco-in-summer.html', 'morocco-in-summer.html', 'morocco-in-autumn.html', 'morocco-in-autumn.html', 'morocco-in-autumn.html', 'morocco-in-winter.html'];
 
-const form = document.getElementById('month-form');
-if (form) init(form);
 
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 const r = (x) => Math.round(x);
@@ -83,7 +82,8 @@ function init(form) {
   const render = () => {
     const m = Number(sel.value);
     history.replaceState(null, '', `${location.pathname}?m=${m + 1}`);
-    const month = sel.options[sel.selectedIndex].textContent;
+    const label = sel.options[sel.selectedIndex].textContent;
+    const month = LANG === 'en' ? label : label.toLocaleLowerCase(LANG); // French and Spanish write months in lower case
     const rows = PLACES.map((p) => ({ p, v: verdict(p.id, m) })).sort((a, b) => ['good', 'ok', 'avoid'].indexOf(a.v.level) - ['good', 'ok', 'avoid'].indexOf(b.v.level));
     const frag = document.createDocumentFragment();
     frag.append(el('h3', null, t('Morocco in {month}', { month })));
@@ -116,3 +116,7 @@ function init(form) {
   form.addEventListener('submit', (e) => { e.preventDefault(); render(); });
   render();
 }
+
+// Start once every constant above is defined.
+const form = document.getElementById('month-form');
+if (form) init(form);

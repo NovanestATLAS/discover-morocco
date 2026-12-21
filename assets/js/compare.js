@@ -3,8 +3,6 @@
 import { t } from './i18n.js';
 import { PLACES, RAIL, TRAINS, COACHES, NO_COACH, FLIGHTS, pairKey, road, hours, km } from './travel-data.js';
 
-const form = document.getElementById('cmp-form');
-if (form) init(form);
 
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 function link(href, text, ext) {
@@ -96,3 +94,7 @@ function init(form) {
   document.getElementById('cmp-swap')?.addEventListener('click', () => { [from.value, to.value] = [to.value, from.value]; render(); });
   render();
 }
+
+// Start once every constant above is defined.
+const form = document.getElementById('cmp-form');
+if (form) init(form);

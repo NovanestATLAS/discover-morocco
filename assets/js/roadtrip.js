@@ -9,8 +9,6 @@ const LONG = 300; // minutes of driving that make a long day
 const FINDER = new Set(['casablanca', 'rabat', 'tangier', 'fes', 'meknes', 'marrakech', 'chefchaouen', 'essaouira', 'agadir', 'ouarzazate', 'imlil', 'merzouga', 'al-hoceima', 'dakhla', 'ifrane']);
 const MAX = 10;
 
-const root = document.getElementById('rt-tool');
-if (root) init(root);
 
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 function link(href, text, ext) {
@@ -122,3 +120,7 @@ function init(root) {
   }
   render();
 }
+
+// Start once every constant above is defined.
+const root = document.getElementById('rt-tool');
+if (root) init(root);
