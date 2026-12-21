@@ -1,12 +1,12 @@
 // Transport comparison (compare-transport.html): pick two places and compare the train, the coach,
 // driving and a domestic flight, with the facts in travel-data.js and their sources. No fares.
-import { t } from './i18n.js';
+import { t, localHref } from './i18n.js';
 import { PLACES, RAIL, TRAINS, COACHES, NO_COACH, FLIGHTS, pairKey, road, hours, km } from './travel-data.js';
 
 
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 function link(href, text, ext) {
-  const a = el('a', ext ? 'ext' : null, text); a.href = href;
+  const a = el('a', ext ? 'ext' : null, text); a.href = ext ? href : localHref(href);
   if (ext) { a.target = '_blank'; a.rel = 'noopener'; a.append(el('span', 'visually-hidden', ` ${t('(opens in a new tab)')}`)); }
   return a;
 }

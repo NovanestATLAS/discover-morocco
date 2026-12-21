@@ -1,6 +1,8 @@
 // Interface text for the site's scripts, in the page's language (<html lang="…">).
 // English is the key; a missing translation shows the English text. Placeholders: {name}.
 // Page text itself is translated by scripts/translate-pages.mjs from i18n/<lang>/*.txt.
+import { LOCAL_PATHS } from './local-paths.js';
+
 export const LANG = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
 export const LOCALE = { en: 'en-US', fr: 'fr-FR', es: 'es-ES' }[LANG] || 'en-US';
 
@@ -344,7 +346,7 @@ const STRINGS = {
     'Go': 'Y aller',
     'Possible': 'Possible',
     'Skip': 'À éviter',
-    'Warm afternoons, a little over 30 °C on average.': 'Après-midi chauds, un peu plus de 30\u00a0°C en moyenne.',
+    'Warm afternoons, around 30 °C.': 'Après-midi chauds, autour de 30\u00a0°C.',
     'Cool afternoons, under 18 °C on average.': 'Après-midi frais, moins de 18\u00a0°C en moyenne.',
   },
   es: {
@@ -686,7 +688,7 @@ const STRINGS = {
     'Go': 'Ir',
     'Possible': 'Posible',
     'Skip': 'Mejor evitar',
-    'Warm afternoons, a little over 30 °C on average.': 'Tardes cálidas, algo más de 30 °C de media.',
+    'Warm afternoons, around 30 °C.': 'Tardes cálidas, en torno a 30 °C.',
     'Cool afternoons, under 18 °C on average.': 'Tardes frescas, menos de 18 °C de media.',
   },
 };
@@ -694,4 +696,12 @@ const STRINGS = {
 export function t(text, vars = {}) {
   const s = STRINGS[LANG]?.[text] ?? text;
   return s.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? String(vars[k]) : m));
+}
+
+/** A link written with the English file name, pointed at this language's file name where it has its own. */
+export function localHref(href) {
+  if (LANG === 'en') return href;
+  const m = /^([^?#/]+\.html)(.*)$/.exec(href);
+  const local = m && LOCAL_PATHS[m[1]] && LOCAL_PATHS[m[1]][LANG];
+  return local ? local + m[2] : href;
 }

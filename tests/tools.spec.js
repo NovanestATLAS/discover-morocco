@@ -651,7 +651,7 @@ test.describe('trip decision tools', () => {
     const result = page.locator('#rt-result');
     await expect(result).toContainText('Long day.');
     await expect(result).toContainText('Break it at Boumalne Dadès and the Dades Gorges');
-    await expect(result.locator('#rt-map')).toBeVisible();
+    await expect(result.locator('.route-map-fig svg')).toBeVisible();
     await page.click('#rt-add');
     await expect(page.locator('.rt-stop')).toHaveCount(3);
     await expect(page).toHaveURL(/r=marrakech,merzouga,/);

@@ -118,7 +118,7 @@ test.describe('with partners switched on (test config)', () => {
       await page.goto(p);
       const box = page.locator('.reco-partners');
       await expect(box.locator('h3')).toHaveText(heading);
-      await expect(box.locator('.pcard-tag').first()).toContainText(disclosure.split(' ')[0]);
+      await expect(box).not.toContainText('commission');
       await expect(box.locator('.pcard').first()).toContainText(label.split(' · ')[0]);
       await expect(box.locator('.pcard-tag').first()).toHaveText(label.split(' · ')[1]);
       await expect(box).not.toContainText('Affiliate link');

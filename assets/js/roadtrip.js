@@ -1,7 +1,7 @@
 // Road-trip planner (road-trip-planner.html): stops in order, the driving distance and time of each
 // leg from travel-data.js (OpenStreetMap routing, no stops), and a place to break any leg longer than
 // five hours of driving. No costs. The plan lives in the page address (?r=marrakech,ouarzazate) only.
-import { t } from './i18n.js';
+import { t, localHref } from './i18n.js';
 import { PLACES, ROAD_IDS, road, hours, km } from './travel-data.js';
 import { routeMapSvg } from './route-map.js';
 
@@ -12,7 +12,7 @@ const MAX = 10;
 
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 function link(href, text, ext) {
-  const a = el('a', ext ? 'ext' : null, text); a.href = href;
+  const a = el('a', ext ? 'ext' : null, text); a.href = ext ? href : localHref(href);
   if (ext) { a.target = '_blank'; a.rel = 'noopener'; a.append(el('span', 'visually-hidden', ` ${t('(opens in a new tab)')}`)); }
   return a;
 }
