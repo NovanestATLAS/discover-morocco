@@ -80,23 +80,26 @@ test.describe('brand and trust', () => {
   });
 
   test('header brand fits on small phones in every language', async ({ page }) => {
+    const problems = [];
     for (const width of [320, 360, 390]) {
       await page.setViewportSize({ width, height: 740 });
       for (const p of ['index.html', 'fr/index.html', 'es/index.html', 'destinations/marrakech.html']) {
         await page.goto(p);
         const r = await page.evaluate(() => {
           const brand = document.querySelector('header.top .brand').getBoundingClientRect();
-          const next = { left: Math.min(...[...document.querySelectorAll('header.top > .top-actions, header.top > .menu')].map((e) => e.getBoundingClientRect()).filter((b) => b.width > 0).map((b) => b.left)) };
+          const next = Math.min(...[...document.querySelectorAll('header.top > .top-actions, header.top > .menu')].map((e) => e.getBoundingClientRect()).filter((b) => b.width > 0).map((b) => b.left));
           const W = document.documentElement.clientWidth;
           const wide = [...document.querySelectorAll('body *')].filter((e) => e.getBoundingClientRect().right > W + 1 && !e.closest('.table-scroll,.visually-hidden,[hidden]') && getComputedStyle(e).display !== 'none')
-            .slice(0, 4).map((e) => `${e.tagName.toLowerCase()}.${[...e.classList].join('.')} right=${Math.round(e.getBoundingClientRect().right)}`);
-          return { gap: next.left - brand.right, clipped: [...document.querySelectorAll('header.top .brand, header.top .brand small')].some((e) => e.scrollWidth > e.clientWidth + 1), wide };
+            .slice(0, 3).map((e) => `${e.tagName.toLowerCase()}.${[...e.classList].join('.')} right=${Math.round(e.getBoundingClientRect().right)}`);
+          const clipped = [...document.querySelectorAll('header.top .brand, header.top .brand small')].some((e) => e.scrollWidth > e.clientWidth + 1);
+          return { gap: Math.round(next - brand.right), clipped, wide };
         });
-        expect(r.gap, `${p} at ${width}px: brand overlaps the menu button`).toBeGreaterThanOrEqual(0);
-        expect(r.clipped, `${p} at ${width}px: brand text clipped`).toBe(false);
-        expect(r.wide, `${p} at ${width}px: wider than the screen`).toEqual([]);
+        if (r.gap < 0) problems.push(`${p} at ${width}px: brand overlaps the buttons by ${-r.gap}px`);
+        if (r.clipped) problems.push(`${p} at ${width}px: brand text clipped`);
+        if (r.wide.length) problems.push(`${p} at ${width}px: wider than the screen: ${r.wide.join(', ')}`);
       }
     }
+    expect(problems).toEqual([]);
   });
 
   test('About lists only the evidence label in use, and the Marrakech guide uses it', async ({ page }) => {
