@@ -570,7 +570,7 @@ main .reco-strip h2.reco-strip-title::before,main .reco-strip h2.reco-strip-titl
 .pcard-photo{position:relative;min-height:150px;background:var(--sand)}
 .pcard-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .pcard-photo img[src*="erg-chebbi-camels"]{object-position:88% 50%}
-.pcard-tag{position:absolute;left:8px;bottom:8px;padding:3px 8px;border-radius:999px;background:#13294bd9;color:#fff;font:600 11px/1.3 var(--sans)}
+.pcard-tag{position:absolute;left:8px;bottom:8px;padding:3px 8px;border-radius:999px;background:#13294bd9;color:#fff;font:600 12px/1.3 var(--sans)}
 .pcard-body{padding:16px 16px 14px;display:flex;flex-direction:column;gap:6px}
 .pcard-title{margin:0;font:700 1.1rem/1.25 var(--serif);color:var(--green)}
 .pcard-text{margin:0;font-size:.92rem;line-height:1.45;color:var(--ink)}
@@ -585,7 +585,7 @@ main .reco-strip h2.reco-strip-title::before,main .reco-strip h2.reco-strip-titl
   .pcard-text{font-size:.85rem}
   .pcard-actions{flex-direction:column;gap:6px}
   .pcard-btn{display:block;padding:10px 12px}
-  .pcard-tag{left:6px;bottom:6px;font-size:10px;padding:2px 6px}
+  .pcard-tag{left:6px;bottom:6px;padding:2px 7px}
 }
 @media print{.reco-strip,.reco-inline,.pcards{display:none}}
 .sight-photo{margin:-22px -22px 14px}
