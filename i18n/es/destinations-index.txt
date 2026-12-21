@@ -1,7 +1,7 @@
 # destinations/index.html — English → es
 
-<<< Morocco destination guides | Discover Morocco
->>> Guías de destinos en Marruecos | Discover Morocco
+<<< Morocco destination guides | GoDiscoverMorocco.com
+>>> Guías de destinos en Marruecos | GoDiscoverMorocco.com
 
 <<< Home
 >>> Inicio

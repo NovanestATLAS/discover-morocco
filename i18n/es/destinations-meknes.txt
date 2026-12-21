@@ -1,7 +1,7 @@
 # destinations/meknes.html — English → es
 
-<<< Meknes and Volubilis travel guide | Discover Morocco
->>> Guía de viaje de Mequinez y Volubilis | Discover Morocco
+<<< Meknes and Volubilis travel guide | GoDiscoverMorocco.com
+>>> Guía de viaje de Mequinez y Volubilis | GoDiscoverMorocco.com
 
 <<< Meknes and Volubilis travel guide
 >>> Guía de viaje de Mequinez y Volubilis
@@ -206,5 +206,5 @@
 <<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> A place of pilgrimage on two hills, best seen respectfully on the same trip as Volubilis.
 >>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Un lugar de peregrinación sobre dos colinas, para conocer con respeto en la misma salida que Volubilis.
 
-<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
->>> « Nuestra opinión » es el punto de vista editorial de Discover Morocco, basado solo en la información de esta página. No es una valoración de visitantes y ninguna empresa paga por ella.
+<<< “Our take” is the editorial view of GoDiscoverMorocco.com, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Nuestra opinión » es el punto de vista editorial de GoDiscoverMorocco.com, basado solo en la información de esta página. No es una valoración de visitantes y ninguna empresa paga por ella.

@@ -1,7 +1,7 @@
 # destinations/merzouga.html — English → fr
 
-<<< Merzouga and the Sahara travel guide | Discover Morocco
->>> Guide de Merzouga et du Sahara | Discover Morocco
+<<< Merzouga and the Sahara travel guide | GoDiscoverMorocco.com
+>>> Guide de Merzouga et du Sahara | GoDiscoverMorocco.com
 
 <<< Merzouga and the Sahara travel guide
 >>> Guide de voyage de Merzouga et du Sahara
@@ -129,5 +129,5 @@
 <<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> A short visit close to the dunes, often with a Gnawa music session.
 >>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> Une courte visite près des dunes, souvent avec un moment de musique gnaoua.
 
-<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
->>> « Notre avis » est le point de vue éditorial de Discover Morocco, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.
+<<< “Our take” is the editorial view of GoDiscoverMorocco.com, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Notre avis » est le point de vue éditorial de GoDiscoverMorocco.com, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.

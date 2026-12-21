@@ -1,7 +1,7 @@
 # index.html — English → es
 
-<<< Discover Morocco | Plan Your Perfect Morocco Trip
->>> Discover Morocco | Planifica tu viaje a Marruecos
+<<< GoDiscoverMorocco.com | Plan Your Perfect Morocco Trip
+>>> GoDiscoverMorocco.com | Planifica tu viaje a Marruecos
 
 <<< North Africa · A world of its own
 >>> Norte de África · Un mundo aparte
@@ -339,8 +339,8 @@
 <<< The estimator needs JavaScript. Without it, multiply your daily budget per person by days and travellers.
 >>> La calculadora necesita JavaScript. Sin él, multiplica tu presupuesto diario por persona por los días y los viajeros.
 
-<<< Illustrative planning ranges set by Discover Morocco, not quotes or researched averages. Excludes international flights. Costs vary by season, city and exchange rate — verify locally.
->>> Horquillas orientativas fijadas por Discover Morocco, no presupuestos ni medias obtenidas de estudios. Sin vuelos internacionales. Los costes varían según la temporada, la ciudad y el tipo de cambio: compruébalos allí.
+<<< Illustrative planning ranges set by GoDiscoverMorocco.com, not quotes or researched averages. Excludes international flights. Costs vary by season, city and exchange rate — verify locally.
+>>> Horquillas orientativas fijadas por GoDiscoverMorocco.com, no presupuestos ni medias obtenidas de estudios. Sin vuelos internacionales. Los costes varían según la temporada, la ciudad y el tipo de cambio: compruébalos allí.
 
 <<< Taste, listen, connect
 >>> Saborea, escucha, conecta
@@ -651,8 +651,8 @@
 <<< Explore Morocco with practical city guides, suggested itineraries, a trip planner, budget estimates, Darija phrases, Moroccan food and honest travel tips.
 >>> Explora Marruecos con guías de ciudades, itinerarios, un planificador de viaje, presupuestos, frases en dariya, cocina marroquí y consejos de viaje sinceros.
 
-<<< Discover Morocco — plan your Morocco trip
->>> Discover Morocco: planifica tu viaje a Marruecos
+<<< GoDiscoverMorocco.com — plan your Morocco trip
+>>> GoDiscoverMorocco.com: planifica tu viaje a Marruecos
 
 <<< City guides, realistic itineraries, a route planner and practical advice for visiting Morocco.
 >>> Guías de ciudades, itinerarios realistas, un planificador de rutas y consejos prácticos para visitar Marruecos.
@@ -726,8 +726,8 @@
 <<< godiscovermorocco.com
 >>> godiscovermorocco.com
 
-<<< Discover Morocco – independent travel guide
->>> Discover Morocco – guía de viaje independiente
+<<< GoDiscoverMorocco.com – independent travel guide
+>>> GoDiscoverMorocco.com – guía de viaje independiente
 
 <<< Independent travel guide to Morocco in English, French and Spanish, with free trip-planning tools.
 >>> Guía de viaje independiente sobre Marruecos, en español, inglés y francés, con herramientas gratuitas para preparar el viaje.
@@ -764,8 +764,8 @@
 <<< More routes and planning guides
 >>> Más rutas y guías prácticas
 
-<<< Morocco travel guide and trip planner | Discover Morocco
->>> Guía de viaje y planificador de Marruecos | Discover Morocco
+<<< Morocco travel guide and trip planner | GoDiscoverMorocco.com
+>>> Guía de viaje y planificador de Marruecos | GoDiscoverMorocco.com
 
 <<< Morocco travel guide and trip planner
 >>> Guía de viaje y planificador de viajes a Marruecos

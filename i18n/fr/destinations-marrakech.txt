@@ -1,7 +1,7 @@
 # destinations/marrakech.html — English → fr
 
-<<< Marrakech travel guide | Discover Morocco
->>> Guide de voyage de Marrakech | Discover Morocco
+<<< Marrakech travel guide | GoDiscoverMorocco.com
+>>> Guide de voyage de Marrakech | GoDiscoverMorocco.com
 
 <<< Morocco travel guide
 >>> Guide de voyage au Maroc
@@ -433,8 +433,8 @@
 <<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> Book an early slot online well ahead. It is outside the medina and wheelchair accessible.
 >>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> Réservez tôt en ligne un créneau matinal. Le jardin est hors de la médina et accessible en fauteuil roulant.
 
-<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
->>> « Notre avis » est le point de vue éditorial de Discover Morocco, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.
+<<< “Our take” is the editorial view of GoDiscoverMorocco.com, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Notre avis » est le point de vue éditorial de GoDiscoverMorocco.com, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.
 
 <<< Plan your Marrakech trip: all our guides
 >>> Préparer votre voyage à Marrakech&nbsp;: tous nos guides
@@ -442,8 +442,8 @@
 <<< This page covers the sights, museums and souks. These guides cover the rest of a trip to Marrakech, from the airport to the day trips.
 >>> Cette page présente les sites, les musées et les souks. Ces guides couvrent le reste d’un voyage à Marrakech, de l’aéroport aux excursions.
 
-<<< Marrakech Menara airport is 3.5 km from the city centre, served by a shuttle bus and by taxis around the clock. ONCF intercity trains link Marrakech station, on Avenue Hassan II, with Casa-Voyageurs; the Al Boraq high-speed train does not reach Marrakech yet.
->>> L’aéroport de Marrakech-Ménara est à 3,5&nbsp;km du centre-ville, desservi par une navette de bus et par des taxis jour et nuit. Les trains Intercités de l’ONCF relient la gare de Marrakech, avenue Hassan&nbsp;II, à Casa-Voyageurs&nbsp;; le train à grande vitesse Al Boraq ne dessert pas encore Marrakech.
+<<< Marrakech Menara airport is served by a shuttle bus and by taxis around the clock. ONCF intercity trains link Marrakech station, on Avenue Hassan II, with Casa-Voyageurs; the Al Boraq high-speed train does not reach Marrakech yet.
+>>> L’aéroport de Marrakech-Ménara est desservi par une navette de bus et par des taxis jour et nuit. Les trains Intercités de l’ONCF relient la gare de Marrakech, avenue Hassan&nbsp;II, à Casa-Voyageurs&nbsp;; le train à grande vitesse Al Boraq ne dessert pas encore Marrakech.
 
 <<< Which airport to fly into
 >>> Dans quel aéroport atterrir
@@ -501,3 +501,12 @@
 
 <<< A riad courtyard with a long tiled pool, carved white arches and shaded seating
 >>> Le patio d’un riad avec un long bassin carrelé, des arcs blancs sculptés et des salons à l’ombre
+
+<<< Officially verified. Source: official websites of the Jardin Majorelle and the Musée Yves Saint Laurent Marrakech. Checked: 13 December 2026.
+>>> Vérifié officiellement. Source&nbsp;: sites officiels du Jardin Majorelle et du Musée Yves Saint Laurent Marrakech. Contrôlé le&nbsp;: 13&nbsp;décembre 2026.
+
+<<< Officially verified. Source: National Museums Foundation (FNM). Checked: 13 December 2026.
+>>> Vérifié officiellement. Source&nbsp;: Fondation nationale des musées (FNM). Contrôlé le&nbsp;: 13&nbsp;décembre 2026.
+
+<<< Officially verified. Source: Moroccan National Tourist Office, Marrakesh page. Checked: 14 December 2026.
+>>> Vérifié officiellement. Source&nbsp;: Office national marocain du tourisme, page Marrakech. Contrôlé le&nbsp;: 14&nbsp;décembre 2026.

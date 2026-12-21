@@ -32,7 +32,7 @@ const clean = (s) => s.replace(/\s+/g, ' ').trim();
 const attr = (tag, name) => { const m = tag.match(new RegExp(`\\s${name}\\s*=\\s*"([^"]*)"`, 'i')); return m ? decode(m[1]) : null; };
 
 export function indexPage(html, url) {
-  const title = clean(decode((html.match(/<title>([\s\S]*?)<\/title>/i) || [, ''])[1])).replace(/\s*\|\s*Discover Morocco$/, '');
+  const title = clean(decode((html.match(/<title>([\s\S]*?)<\/title>/i) || [, ''])[1])).replace(/\s*\|\s*GoDiscoverMorocco.com$/, '');
   const description = clean(decode(attr(html.match(/<meta\s+name="description"[^>]*>/i)?.[0] || '', 'content') || ''));
   const main = (html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i) || [, ''])[1];
   const sections = [];

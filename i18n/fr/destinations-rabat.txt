@@ -1,7 +1,7 @@
 # destinations/rabat.html — English → fr
 
-<<< Rabat travel guide | Discover Morocco
->>> Guide de voyage de Rabat | Discover Morocco
+<<< Rabat travel guide | GoDiscoverMorocco.com
+>>> Guide de voyage de Rabat | GoDiscoverMorocco.com
 
 <<< Rabat travel guide
 >>> Guide de voyage de Rabat
@@ -255,5 +255,5 @@
 <<< <span class="our-take-label">Our take:</span> <strong>If you have time.</strong> A look from outside for Zaha Hadid’s design, or an evening at a show.
 >>> <span class="our-take-label">Notre avis :</span> <strong>Si vous avez le temps.</strong> Un coup d’œil de l’extérieur pour l’architecture de Zaha Hadid, ou une soirée de spectacle.
 
-<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
->>> « Notre avis » est le point de vue éditorial de Discover Morocco, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.
+<<< “Our take” is the editorial view of GoDiscoverMorocco.com, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Notre avis » est le point de vue éditorial de GoDiscoverMorocco.com, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.

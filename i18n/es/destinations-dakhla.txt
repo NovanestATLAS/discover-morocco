@@ -1,7 +1,7 @@
 # destinations/dakhla.html — English → es
 
-<<< Dakhla: lagoon, kitesurfing and sun | Discover Morocco
->>> Dajla: laguna, kitesurf y sol | Discover Morocco
+<<< Dakhla: lagoon, kitesurfing and sun | GoDiscoverMorocco.com
+>>> Dajla: laguna, kitesurf y sol | GoDiscoverMorocco.com
 
 <<< Dakhla: lagoon, kitesurfing and desert
 >>> Dajla: laguna, kitesurf y desierto
@@ -147,5 +147,5 @@
 <<< <span class="our-take-label">Our take:</span> <strong>If you have time.</strong> Best in winter, with binoculars, when flamingos and waders gather.
 >>> <span class="our-take-label">Nuestra opinión:</span> <strong>Si tienes tiempo.</strong> Sobre todo en invierno, con prismáticos, cuando se reúnen flamencos y limícolas.
 
-<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
->>> « Nuestra opinión » es el punto de vista editorial de Discover Morocco, basado solo en la información de esta página. No es una valoración de visitantes y ninguna empresa paga por ella.
+<<< “Our take” is the editorial view of GoDiscoverMorocco.com, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Nuestra opinión » es el punto de vista editorial de GoDiscoverMorocco.com, basado solo en la información de esta página. No es una valoración de visitantes y ninguna empresa paga por ella.

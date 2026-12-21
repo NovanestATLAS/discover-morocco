@@ -1,16 +1,16 @@
 # about.html — English → es
 
-<<< About Discover Morocco | Discover Morocco
->>> Acerca de Discover Morocco | Discover Morocco
+<<< About GoDiscoverMorocco.com | GoDiscoverMorocco.com
+>>> Acerca de GoDiscoverMorocco.com | GoDiscoverMorocco.com
 
-<<< About Discover Morocco
->>> Acerca de Discover Morocco
+<<< About GoDiscoverMorocco.com
+>>> Acerca de GoDiscoverMorocco.com
 
-<<< Discover Morocco is an independent English-language travel guide helping visitors plan thoughtful, practical trips around Morocco.
->>> Discover Morocco es una guía de viaje independiente, escrita originalmente en inglés, que ayuda a planificar viajes meditados y prácticos por Marruecos.
+<<< GoDiscoverMorocco.com is an independent English-language travel guide helping visitors plan thoughtful, practical trips around Morocco.
+>>> GoDiscoverMorocco.com es una guía de viaje independiente, escrita originalmente en inglés, que ayuda a planificar viajes meditados y prácticos por Marruecos.
 
-<<< Discover Morocco is an independent travel information project for people planning a visit to Morocco. Our aim is to make trip planning clearer through destination guides, route ideas, food explainers, Darija phrases and practical visitor advice.
->>> Discover Morocco es un proyecto independiente de información de viaje para quienes planean una visita a Marruecos. Nuestro objetivo es aclarar la planificación del viaje con guías de destinos, ideas de rutas, explicaciones de la cocina, frases en dariya y consejos prácticos para visitantes.
+<<< GoDiscoverMorocco.com is an independent travel information project for people planning a visit to Morocco. Our aim is to make trip planning clearer through destination guides, route ideas, food explainers, Darija phrases and practical visitor advice.
+>>> GoDiscoverMorocco.com es un proyecto independiente de información de viaje para quienes planean una visita a Marruecos. Nuestro objetivo es aclarar la planificación del viaje con guías de destinos, ideas de rutas, explicaciones de la cocina, frases en darija y consejos prácticos para visitantes.
 
 <<< Editorial approach
 >>> Enfoque editorial
@@ -30,8 +30,8 @@
 <<< This site has no advertising trackers. It uses Google Analytics to count visits. Read the <a href="privacy.html">privacy notice</a> for details and for how to opt out.
 >>> Este sitio no tiene rastreadores publicitarios. Usa Google Analytics para contar las visitas. Lee el <a href="privacy.html">aviso de privacidad</a> para más detalles y para saber cómo rechazarlo.
 
-<<< Discover Morocco is an independent travel guide in English, French and Spanish, helping visitors plan thoughtful, practical trips around Morocco.
->>> Discover Morocco es una guía de viaje independiente, en español, inglés y francés, que ayuda a los visitantes a preparar viajes bien pensados y prácticos por Marruecos.
+<<< GoDiscoverMorocco.com is an independent travel guide in English, French and Spanish, helping visitors plan thoughtful, practical trips around Morocco.
+>>> GoDiscoverMorocco.com es una guía de viaje independiente, en español, inglés y francés, que ayuda a los visitantes a preparar viajes bien pensados y prácticos por Marruecos.
 
 <<< How we check facts
 >>> Cómo comprobamos los datos
@@ -60,11 +60,11 @@
 <<< This site has no advertising trackers. It uses Google Analytics to count visits; visitors in Europe are asked first, and anyone can change their choice with <em>Cookie settings</em> at the bottom of each page. Read the <a href="privacy.html">privacy notice</a> for details.
 >>> Este sitio no tiene rastreadores publicitarios. Usa Google Analytics para contar las visitas; a los visitantes en Europa se les pregunta antes, y cualquiera puede cambiar su elección con <em>Configuración de cookies</em> al pie de cada página. Lee el <a href="privacy.html">aviso de privacidad</a> para más detalles.
 
-<<< Discover Morocco is an independent travel guide in English, French and Spanish for planning practical trips around Morocco.
->>> Discover Morocco es una guía de viaje independiente, en español, inglés y francés, para preparar viajes prácticos por Marruecos.
+<<< GoDiscoverMorocco.com is an independent travel guide in English, French and Spanish for planning practical trips around Morocco.
+>>> GoDiscoverMorocco.com es una guía de viaje independiente, en español, inglés y francés, para preparar viajes prácticos por Marruecos.
 
-<<< Who makes Discover Morocco
->>> Quién hace Discover Morocco
+<<< Who makes GoDiscoverMorocco.com
+>>> Quién hace GoDiscoverMorocco.com
 
 
 
@@ -72,11 +72,32 @@
 >>> Si solo recuerdas dos consejos: tómate tu tiempo en <a href="destinations/marrakech.html">la medina de Marrakech</a> y siéntate ante un <a href="moroccan-food.html">cuscús</a>, a ser posible un viernes, el día en que muchas familias marroquíes lo comparten.
 
 
-<<< Discover Morocco is published by <a class="ext" href="https://novanest-atlas.net/" target="_blank" rel="noopener">Novanest ATLAS<span class="visually-hidden"> (opens in a new tab)</span></a>, a Moroccan digital publisher based in Casablanca. We built this site to share Morocco with the people who come to visit it, in English, French and Spanish.
->>> Discover Morocco está publicado por <a class="ext" href="https://novanest-atlas.net/" target="_blank" rel="noopener">Novanest ATLAS<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>, una editorial digital marroquí con sede en Casablanca. Creamos este sitio para compartir Marruecos con quienes vienen a visitarlo, en inglés, francés y español.
+<<< GoDiscoverMorocco.com is published by <a class="ext" href="https://novanest-atlas.net/" target="_blank" rel="noopener">Novanest ATLAS<span class="visually-hidden"> (opens in a new tab)</span></a>, a Moroccan digital publisher based in Casablanca. We built this site to share Morocco with the people who come to visit it, in English, French and Spanish.
+>>> GoDiscoverMorocco.com está publicado por <a class="ext" href="https://novanest-atlas.net/" target="_blank" rel="noopener">Novanest ATLAS<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>, una editorial digital marroquí con sede en Casablanca. Creamos este sitio para compartir Marruecos con quienes vienen a visitarlo, en inglés, francés y español.
 
 <<< We check every timetable, opening hour and rule against the official source, and when we can't find one, we say so rather than guess. No business pays to appear here.
 >>> Comprobamos cada horario y cada norma en la fuente oficial y, cuando no la encontramos, lo decimos en lugar de suponer. Ninguna empresa paga por aparecer aquí.
 
-<<< Discover Morocco is not an official government tourism website and is not affiliated with any Moroccan public authority. Some guides include affiliate links to booking partners, such as GetYourGuide, Viator and DiscoverCars. They are always labelled, a partner may pay us a commission when you book through them, and that never decides what we recommend.
->>> Discover Morocco no es un sitio web oficial de turismo del Gobierno y no está afiliado a ninguna autoridad pública marroquí. Algunas guías incluyen enlaces de afiliado a socios de reserva, como GetYourGuide, Viator y DiscoverCars. Siempre están señalados, un socio puede pagarnos una comisión cuando reservas a través de ellos, y eso nunca decide lo que recomendamos.
+<<< GoDiscoverMorocco.com is not an official government tourism website and is not affiliated with any Moroccan public authority. Some guides include affiliate links to booking partners, such as GetYourGuide, Viator and DiscoverCars. They are always labelled, a partner may pay us a commission when you book through them, and that never decides what we recommend.
+>>> GoDiscoverMorocco.com no es un sitio web oficial de turismo del Gobierno y no está afiliado a ninguna autoridad pública marroquí. Algunas guías incluyen enlaces de afiliado a socios de reserva, como GetYourGuide, Viator y DiscoverCars. Siempre están señalados, un socio puede pagarnos una comisión cuando reservas a través de ellos, y eso nunca decide lo que recomendamos.
+
+<<< Evidence labels
+>>> Etiquetas de verificación
+
+<<< Some guides add a short line under a fact to show how we checked it. This is the label our pages use today:
+>>> Algunas guías añaden una línea breve bajo un dato para mostrar cómo lo comprobamos. Esta es la etiqueta que usan hoy nuestras páginas:
+
+<<< Evidence labels (scrolls sideways on small screens)
+>>> Etiquetas de verificación (se desplaza en horizontal en pantallas pequeñas)
+
+<<< Label
+>>> Etiqueta
+
+<<< What it means
+>>> Qué significa
+
+<<< Officially verified
+>>> Verificado oficialmente
+
+<<< The page names an identifiable official source and the date we checked it. A “Last reviewed” date is not a check date, and Wikipedia is not an official source.
+>>> La página nombra una fuente oficial identificable y la fecha en que la comprobamos. Una fecha de «última revisión» no es una fecha de comprobación, y Wikipedia no es una fuente oficial.

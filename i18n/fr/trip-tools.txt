@@ -1,8 +1,8 @@
 <<< This site has no advertising trackers. It uses Google Analytics to count visits; every visitor is asked first, and anyone can change their choice with <em>Cookie settings</em> at the bottom of each page. Read the <a href="privacy.html">privacy notice</a> for details.
 >>> Ce site n'utilise aucun traceur publicitaire. Il utilise Google Analytics pour compter les visites&nbsp;; chaque visiteur est d'abord invité à donner son accord, et chacun peut changer d'avis avec <em>Paramètres des cookies</em> en bas de chaque page. Consultez la <a href="privacy.html">politique de confidentialité</a> pour en savoir plus.
 
-<<< Train, bus, car or plane in Morocco? | Discover Morocco
->>> Train, bus, voiture ou avion au Maroc&nbsp;? | Discover Morocco
+<<< Train, bus, car or plane in Morocco? | GoDiscoverMorocco.com
+>>> Train, bus, voiture ou avion au Maroc&nbsp;? | GoDiscoverMorocco.com
 
 <<< Compare transport
 >>> Comparer les transports
@@ -112,8 +112,8 @@
 <<< Driving distances and times: computed on 21 December 2026 with OSRM, the Open Source Routing Machine, on OpenStreetMap data (© OpenStreetMap contributors, ODbL), with no stops, traffic or weather.
 >>> Distances et temps de route&nbsp;: calculés le 21&nbsp;décembre 2026 avec OSRM, l'Open Source Routing Machine, sur les données OpenStreetMap (© contributeurs d'OpenStreetMap, ODbL), sans arrêts, trafic ni météo.
 
-<<< Last reviewed: 21 December 2026. Discover Morocco is an independent guide, not an official tourism authority.
->>> Dernière vérification&nbsp;: 21&nbsp;décembre 2026. Discover Morocco est un guide indépendant, pas un office de tourisme officiel.
+<<< Last reviewed: 21 December 2026. GoDiscoverMorocco.com is an independent guide, not an official tourism authority.
+>>> Dernière vérification&nbsp;: 21&nbsp;décembre 2026. GoDiscoverMorocco.com est un guide indépendant, pas un office de tourisme officiel.
 
 <<< Compare the train, the coach, driving and domestic flights between Moroccan cities: travel times, how often, and which one to pick. Sourced, no fares.
 >>> Comparez le train, le car, la voiture et l'avion entre les villes du Maroc&nbsp;: durées, fréquences et le meilleur choix. Sources citées, sans tarifs.
@@ -121,8 +121,8 @@
 <<< Ways of travelling (scrolls sideways on small screens)
 >>> Modes de transport (défile horizontalement sur petit écran)
 
-<<< Discover Morocco is a static information website. It has no accounts, no contact forms and no advertising trackers. It uses Google Analytics to count visits, only if you accept it first.
->>> Discover Morocco est un site d'information statique. Il n'a ni comptes, ni formulaires de contact, ni traceurs publicitaires. Il utilise Google Analytics pour compter les visites, uniquement si vous l'acceptez d'abord.
+<<< GoDiscoverMorocco.com is a static information website. It has no accounts, no contact forms and no advertising trackers. It uses Google Analytics to count visits, only if you accept it first.
+>>> GoDiscoverMorocco.com est un site d'information statique. Il n'a ni comptes, ni formulaires de contact, ni traceurs publicitaires. Il utilise Google Analytics pour compter les visites, uniquement si vous l'acceptez d'abord.
 
 <<< <strong>Last updated:</strong> 21 December 2026
 >>> <strong>Dernière mise à jour&nbsp;:</strong> 21 décembre 2026
@@ -136,20 +136,20 @@
 <<< <strong>Video:</strong> the <a href="discover-islam.html">Discover Islam</a> page has a video that loads from YouTube's privacy-enhanced domain, youtube-nocookie.com, only when you press play. YouTube's own privacy policy then applies.
 >>> <strong>Vidéo&nbsp;:</strong> la page <a href="discover-islam.html">Découvrir l’islam</a> contient une vidéo qui se charge depuis le domaine à confidentialité renforcée de YouTube, youtube-nocookie.com, uniquement quand vous appuyez sur lecture. La politique de confidentialité de YouTube s'applique alors.
 
-<<< Some guides show cards with links to booking partners, such as GetYourGuide, Viator and DiscoverCars, each labelled as an affiliate link. If you book through one of them, the partner may pay Discover Morocco a commission, at no extra cost to you.
->>> Certains guides affichent des cartes avec des liens vers des partenaires de réservation, comme GetYourGuide, Viator et DiscoverCars, chacun signalé comme lien affilié. Si vous réservez par l'un d'eux, le partenaire peut verser une commission à Discover Morocco, sans surcoût pour vous.
+<<< Some guides show cards with links to booking partners, such as GetYourGuide, Viator and DiscoverCars, each labelled as an affiliate link. If you book through one of them, the partner may pay GoDiscoverMorocco.com a commission, at no extra cost to you.
+>>> Certains guides affichent des cartes avec des liens vers des partenaires de réservation, comme GetYourGuide, Viator et DiscoverCars, chacun signalé comme lien affilié. Si vous réservez par l'un d'eux, le partenaire peut verser une commission à GoDiscoverMorocco.com, sans surcoût pour vous.
 
 <<< Only if you have accepted Google Analytics, a click on a partner link is counted as an event with the partner's name and the page. It contains no personal data. If you have not accepted, the click is not counted.
 >>> Uniquement si vous avez accepté Google Analytics, un clic sur un lien partenaire est compté comme un événement, avec le nom du partenaire et la page. Il ne contient aucune donnée personnelle. Si vous n'avez pas accepté, le clic n'est pas compté.
 
-<<< How Discover Morocco handles data: Google Analytics only after you accept, no ad trackers, partner links, and what your browser stores.
->>> Comment Discover Morocco traite les données&nbsp;: Google Analytics seulement après votre accord, aucun traceur publicitaire, liens partenaires et stockage local.
+<<< How GoDiscoverMorocco.com handles data: Google Analytics only after you accept, no ad trackers, partner links, and what your browser stores.
+>>> Comment GoDiscoverMorocco.com traite les données&nbsp;: Google Analytics seulement après votre accord, aucun traceur publicitaire, liens partenaires et stockage local.
 
 <<< Google Analytics only after you accept, no advertising trackers, partner links. What your browser stores and which third parties serve content.
 >>> Google Analytics seulement après votre accord, aucun traceur publicitaire, liens partenaires. Ce que stocke votre navigateur et quels tiers fournissent du contenu.
 
-<<< Morocco road-trip planner | Discover Morocco
->>> Road trip au Maroc&nbsp;: planificateur | Discover Morocco
+<<< Morocco road-trip planner | GoDiscoverMorocco.com
+>>> Road trip au Maroc&nbsp;: planificateur | GoDiscoverMorocco.com
 
 <<< Morocco road-trip planner: distances, driving times and stops
 >>> Road trip au Maroc&nbsp;: distances, temps de route et étapes
@@ -226,8 +226,8 @@
 <<< Plan a Moroccan road trip: driving distance and time for each leg, long days flagged, and where to break them, from OpenStreetMap routing. No costs.
 >>> Préparez un road trip au Maroc&nbsp;: distance et temps de route de chaque trajet, longues journées signalées et où les couper, d'après OpenStreetMap. Sans coûts.
 
-<<< Where to go in Morocco by month | Discover Morocco
->>> Où partir au Maroc selon le mois | Discover Morocco
+<<< Where to go in Morocco by month | GoDiscoverMorocco.com
+>>> Où partir au Maroc selon le mois | GoDiscoverMorocco.com
 
 <<< Where to go in Morocco, month by month
 >>> Où partir au Maroc, mois par mois

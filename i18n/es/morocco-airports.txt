@@ -1,5 +1,5 @@
-<<< Morocco airports: which one to fly into | Discover Morocco
->>> Aeropuertos de Marruecos: cuál elegir | Discover Morocco
+<<< Morocco airports: which one to fly into | GoDiscoverMorocco.com
+>>> Aeropuertos de Marruecos: cuál elegir | GoDiscoverMorocco.com
 
 <<< Airports
 >>> Aeropuertos
@@ -241,8 +241,8 @@
 <<< Our <a href="getting-around.html#airport">getting around guide</a> (Casablanca Aérobus and airport trains), which cites its own sources.
 >>> Nuestra guía de <a href="getting-around.html#airport">cómo moverse</a> (Aérobus de Casablanca y trenes del aeropuerto), que cita sus propias fuentes.
 
-<<< Last reviewed: 20 December 2026. Discover Morocco is an independent guide, not an official tourism authority: check flights, fares and timetables with the airline or operator before you travel.
->>> Última revisión: 20 de diciembre de 2026. Discover Morocco es una guía independiente, no una oficina de turismo oficial: comprueba vuelos, tarifas y horarios con la aerolínea o el operador antes de viajar.
+<<< Last reviewed: 20 December 2026. GoDiscoverMorocco.com is an independent guide, not an official tourism authority: check flights, fares and timetables with the airline or operator before you travel.
+>>> Última revisión: 20 de diciembre de 2026. GoDiscoverMorocco.com es una guía independiente, no una oficina de turismo oficial: comprueba vuelos, tarifas y horarios con la aerolínea o el operador antes de viajar.
 
 <<< Which Moroccan airport to fly into: Marrakech, Casablanca, Fes, Tangier, Agadir and more, how far each is from town, how to get in and finding direct flights.
 >>> A qué aeropuerto de Marruecos volar: Marrakech, Casablanca, Fez, Tánger, Agadir y más, distancia a la ciudad, cómo llegar y cómo encontrar vuelos directos.

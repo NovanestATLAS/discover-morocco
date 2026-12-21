@@ -1,7 +1,7 @@
 # destinations/al-hoceima.html — English → es
 
-<<< Al Hoceima: Mediterranean beaches | Discover Morocco
->>> Alhucemas: playas del Mediterráneo | Discover Morocco
+<<< Al Hoceima: Mediterranean beaches | GoDiscoverMorocco.com
+>>> Alhucemas: playas del Mediterráneo | GoDiscoverMorocco.com
 
 <<< Al Hoceima: beaches of the Mediterranean Rif
 >>> Alhucemas: las playas del Rif mediterráneo
@@ -164,5 +164,5 @@
 <<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> Cliffs, a wild coast and ospreys: pair it with Cala Iris for a full day.
 >>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Acantilados, costa salvaje y águilas pescadoras: combínalo con Cala Iris para un día completo.
 
-<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
->>> « Nuestra opinión » es el punto de vista editorial de Discover Morocco, basado solo en la información de esta página. No es una valoración de visitantes y ninguna empresa paga por ella.
+<<< “Our take” is the editorial view of GoDiscoverMorocco.com, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Nuestra opinión » es el punto de vista editorial de GoDiscoverMorocco.com, basado solo en la información de esta página. No es una valoración de visitantes y ninguna empresa paga por ella.

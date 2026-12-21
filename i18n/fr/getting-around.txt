@@ -328,8 +328,8 @@
 <<< The winding road up through the Dades Gorges
 >>> La route en lacets qui monte dans les gorges du Dadès
 
-<<< Morocco train vs bus: ONCF, CTM and Supratours | Discover Morocco
->>> Train ou bus au Maroc : ONCF, CTM et Supratours | Discover Morocco
+<<< Morocco train vs bus: ONCF, CTM and Supratours | GoDiscoverMorocco.com
+>>> Train ou bus au Maroc : ONCF, CTM et Supratours | GoDiscoverMorocco.com
 
 <<< Getting around Morocco: train vs bus, taxis and driving
 >>> Se déplacer au Maroc&nbsp;: train ou bus, taxis et voiture
@@ -550,8 +550,8 @@
 <<< Sample train and coach fares and journey times (scrolls sideways on small screens)
 >>> Exemples de prix et de durées en train et en autocar (défilement horizontal sur petit écran)
 
-<<< Morocco train vs bus: ONCF and CTM | Discover Morocco
->>> Train ou bus au Maroc&nbsp;: ONCF et CTM | Discover Morocco
+<<< Morocco train vs bus: ONCF and CTM | GoDiscoverMorocco.com
+>>> Train ou bus au Maroc&nbsp;: ONCF et CTM | GoDiscoverMorocco.com
 
 <<< Morocco train vs bus: when to take ONCF and Al Boraq trains or CTM and Supratours coaches, sample fares and times, metered taxis, driving, eSIM and cash.
 >>> Train ou bus au Maroc&nbsp;: trains ONCF et Al Boraq ou autocars CTM et Supratours, exemples de prix et durées, taxis au compteur, voiture, eSIM, espèces.

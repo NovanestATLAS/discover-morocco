@@ -1,7 +1,7 @@
 # itineraries.html — English → es
 
-<<< Morocco itineraries: 3, 7, 10 and 14 days | Discover Morocco
->>> Rutas por Marruecos: 3, 7, 10 y 14 días | Discover Morocco
+<<< Morocco itineraries: 3, 7, 10 and 14 days | GoDiscoverMorocco.com
+>>> Rutas por Marruecos: 3, 7, 10 y 14 días | GoDiscoverMorocco.com
 
 <<< Morocco itineraries: 3, 7, 10 and 14 days
 >>> Itinerarios por Marruecos: 3, 7, 10 y 14 días
@@ -60,11 +60,11 @@
 <<< Start with the destination guides: <a href="destinations/marrakech.html">Marrakech</a>, <a href="destinations/fes.html">Fes</a>, <a href="destinations/chefchaouen.html">Chefchaouen</a>, <a href="destinations/essaouira.html">Essaouira</a> and <a href="destinations/merzouga.html">Merzouga</a>.
 >>> Empieza por las guías de destinos: <a href="destinations/marrakech.html">Marrakech</a>, <a href="destinations/fes.html">Fez</a>, <a href="destinations/chefchaouen.html">Chefchaouen</a>, <a href="destinations/essaouira.html">Essaouira</a> y <a href="destinations/merzouga.html">Merzouga</a>.
 
-<<< Discover Morocco — independent Morocco travel guide
->>> Discover Morocco: guía de viaje independiente de Marruecos
+<<< GoDiscoverMorocco.com — independent Morocco travel guide
+>>> GoDiscoverMorocco.com: guía de viaje independiente de Marruecos
 
-<<< Morocco itineraries: 3 to 14 days | Discover Morocco
->>> Rutas por Marruecos de 3 a 14 días | Discover Morocco
+<<< Morocco itineraries: 3 to 14 days | GoDiscoverMorocco.com
+>>> Rutas por Marruecos de 3 a 14 días | GoDiscoverMorocco.com
 
 <<< Morocco itineraries: from 3 to 14 days, region by region
 >>> Rutas por Marruecos: de 3 a 14 días, región por región

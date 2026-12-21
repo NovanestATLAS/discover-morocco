@@ -115,7 +115,7 @@ test.describe('trip planner', () => {
     await page.fill('#other-place', 'Rabat');
     await page.getByRole('button', { name: 'Add stop' }).click();
     await expect(page.locator('#stop-list')).toContainText('Rabat');
-    await expect(page.locator('#stop-list')).toContainText('No Discover Morocco guide yet');
+    await expect(page.locator('#stop-list')).toContainText('No GoDiscoverMorocco.com guide yet');
     await page.selectOption('#trip-style', 'custom');
     await expect(page.locator('#trip-custom-min')).toBeVisible();
     await expect(page.locator('#sum-budget')).toHaveText('—');
@@ -302,7 +302,7 @@ test.describe('trip planner', () => {
     // Two nights in Marrakech: one full day, so the Majorelle half-day is offered as an extra.
     await expect(days.nth(1)).toContainText('If you have more time: Majorelle Garden');
     await expect(days.nth(4)).toContainText('Our route finder does not cover this journey yet.');
-    await expect(page.locator('#itin-stops')).toContainText('No Discover Morocco guide yet');
+    await expect(page.locator('#itin-stops')).toContainText('No GoDiscoverMorocco.com guide yet');
     await expect(page.locator('#itin-stops')).toContainText('Bou Inania Madrasa');
   });
 });

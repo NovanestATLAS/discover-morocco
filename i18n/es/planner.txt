@@ -1,7 +1,7 @@
 # planner.html — English → es
 
-<<< Morocco trip planner: build your route | Discover Morocco
->>> Planificador de viaje por Marruecos | Discover Morocco
+<<< Morocco trip planner: build your route | GoDiscoverMorocco.com
+>>> Planificador de viaje por Marruecos | GoDiscoverMorocco.com
 
 <<< Build your Morocco route
 >>> Crea tu ruta por Marruecos
@@ -99,8 +99,8 @@
 <<< Arrange your stops, allocate nights, estimate a budget and open your Morocco route in Google Maps.
 >>> Ordena tus paradas, reparte las noches, calcula un presupuesto y abre tu ruta por Marruecos en Google Maps.
 
-<<< Discover Morocco trip planner
->>> Planificador de viaje de Discover Morocco
+<<< GoDiscoverMorocco.com trip planner
+>>> Planificador de viaje de GoDiscoverMorocco.com
 
 <<< e.g. Rabat
 >>> p. ej. Rabat

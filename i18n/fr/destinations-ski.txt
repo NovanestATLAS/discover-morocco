@@ -1,7 +1,7 @@
 # destinations/ski.html — English → fr
 
-<<< Skiing in Morocco: Oukaïmeden &amp; Ifrane | Discover Morocco
->>> Ski au Maroc&nbsp;: Oukaïmeden et Ifrane | Discover Morocco
+<<< Skiing in Morocco: Oukaïmeden &amp; Ifrane | GoDiscoverMorocco.com
+>>> Ski au Maroc&nbsp;: Oukaïmeden et Ifrane | GoDiscoverMorocco.com
 
 <<< Ifrane, Michlifen &amp; Oukaïmeden
 >>> Ifrane, Michlifen et Oukaïmeden
@@ -176,5 +176,5 @@
 <<< <span class="our-take-label">Our take:</span> <strong>If you have time.</strong> A half-day for a lake and a spring close to Ifrane.
 >>> <span class="our-take-label">Notre avis :</span> <strong>Si vous avez le temps.</strong> Une demi-journée pour un lac et une source près d’Ifrane.
 
-<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
->>> « Notre avis » est le point de vue éditorial de Discover Morocco, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.
+<<< “Our take” is the editorial view of GoDiscoverMorocco.com, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Notre avis » est le point de vue éditorial de GoDiscoverMorocco.com, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.

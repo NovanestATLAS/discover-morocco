@@ -1,7 +1,7 @@
 # search.html — English → es
 
-<<< Search the guide | Discover Morocco
->>> Buscar en la guía | Discover Morocco
+<<< Search the guide | GoDiscoverMorocco.com
+>>> Buscar en la guía | GoDiscoverMorocco.com
 
 <<< Search
 >>> Buscar
@@ -30,11 +30,11 @@
 <<< Food
 >>> Cocina
 
-<<< Search every Discover Morocco guide: cities, history, food, transport, emergency numbers, money, SIM cards and travel tips, in one place.
->>> Busca en todas las guías de Discover Morocco: ciudades, historia, cocina, transporte, emergencias, dinero, tarjetas SIM y consejos de viaje, en un solo lugar.
+<<< Search every GoDiscoverMorocco.com guide: cities, history, food, transport, emergency numbers, money, SIM cards and travel tips, in one place.
+>>> Busca en todas las guías de GoDiscoverMorocco.com: ciudades, historia, cocina, transporte, emergencias, dinero, tarjetas SIM y consejos de viaje, en un solo lugar.
 
-<<< Search every Discover Morocco guide: cities, history, food, transport, emergency numbers and travel tips.
->>> Busca en todas las guías de Discover Morocco: ciudades, historia, cocina, transporte, números de emergencia y consejos de viaje.
+<<< Search every GoDiscoverMorocco.com guide: cities, history, food, transport, emergency numbers and travel tips.
+>>> Busca en todas las guías de GoDiscoverMorocco.com: ciudades, historia, cocina, transporte, números de emergencia y consejos de viaje.
 
 <<< e.g. taxi meter, Ramadan, train to Fes
 >>> p. ej. taxímetro, Ramadán, tren a Fez
