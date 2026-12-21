@@ -491,7 +491,7 @@ table.data tbody th{color:var(--green)}
   a{color:#000}
   .ext::after{content:''}
 }
-@media (max-width:350px){.brand{letter-spacing:0}.brand small{display:none}.top-actions{gap:4px}}
+@media (max-width:350px){.top{gap:4px}.brand{font-size:12px;letter-spacing:0}.brand small{display:none}.top-actions{gap:4px}}
 /* Route finder */
 .route-finder .field-row{align-items:flex-end}
 .route-go{display:flex;gap:10px;align-items:center}
