@@ -1,8 +1,5 @@
 # about.html — English → fr
 
-<<< About GoDiscoverMorocco.com | GoDiscoverMorocco.com
->>> À propos de GoDiscoverMorocco.com | GoDiscoverMorocco.com
-
 <<< About GoDiscoverMorocco.com
 >>> À propos de GoDiscoverMorocco.com
 
