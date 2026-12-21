@@ -725,3 +725,15 @@ figure.infographic{max-width:420px;margin:24px auto}figure.infographic img{borde
 .glance{margin:8px 0 20px}.glance td,.glance th{vertical-align:top}
 @media print{.route-map-fig{max-width:420px}.glance{break-inside:avoid}}
 .ready-route .btn,.ready-route .btn:hover{color:#fff}
+/* Trip tools: transport comparison, road-trip planner, month selector */
+.cmp-result,.rt-result,.month-result{margin-top:18px}
+.cmp-pick{font-weight:700;background:var(--sand);border-left:4px solid var(--saffron);padding:10px 14px;border-radius:8px}
+.cmp-table th[scope="row"],.rt-table th[scope="row"]{white-space:nowrap}
+.rt-stops{list-style:none;padding:0;margin:0 0 10px;display:grid;gap:10px;max-width:560px}
+.rt-stop{display:grid;grid-template-columns:5.5em 1fr auto;gap:10px;align-items:center}
+.rt-stop select{min-height:44px}
+.rt-table tfoot th,.rt-table tfoot td{font-weight:700}
+.month-table .verdict{font-weight:700;white-space:nowrap}
+.month-table .verdict.good{color:#1d6b3a}.month-table .verdict.avoid{color:#8a3a14}
+.tool-links{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.rt-stop .icon-btn{width:44px;height:44px;font-size:18px}

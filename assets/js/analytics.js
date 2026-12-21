@@ -1,29 +1,16 @@
-// Google Analytics 4, with consent for visitors in Europe.
+// Google Analytics 4, loaded only after the visitor accepts.
 //
-// Visitors whose device is set to a European time zone (where EU, EEA, UK or Swiss data rules
-// apply) are asked first: nothing is loaded and no cookie is set until they click "Accept".
-// Elsewhere Google Analytics loads on the first visit (the owner's choice). Everyone can change
-// their answer with "Cookie settings" in the footer; the answer is kept in localStorage.
-// The time zone is a best guess of where a visitor is, not a legal test: when it cannot be read,
-// the visitor is asked. Advertising storage, ad user data and ad personalisation always stay
+// Every visitor, wherever they are, is asked first in a small banner: nothing is loaded from Google
+// and no cookie is set until they click "Accept analytics". Declining, or ignoring the banner, keeps
+// Google Analytics off, and partner-link clicks are then not counted either (track.js sends events
+// only through the loaded tag). The answer is kept in localStorage, and "Cookie settings" in the
+// footer lets anyone change it. Advertising storage, ad user data and ad personalisation always stay
 // denied through Google's consent mode, because the site does no advertising.
 // Works with a GA4 Measurement ID (G-…) or a Google Tag Manager container (GTM-…).
 // Loaded by site.js only when an ID is configured there.
 import { t } from './i18n.js';
 
 const KEY = 'dm-analytics-consent';
-
-// IANA time zones where EU, EEA, UK or Swiss rules apply, including the EU's outermost regions.
-// Every Europe/* zone is included: asking a few visitors too many is the safe side.
-const ASK = /^(Europe\/|Arctic\/Longyearbyen$|Atlantic\/(Azores|Madeira|Canary|Reykjavik|Faroe)$|Asia\/(Nicosia|Famagusta)$|Africa\/Ceuta$|America\/(Guadeloupe|Martinique|Cayenne|Marigot|St_Barthelemy)$|Indian\/(Reunion|Mayotte)$)/;
-
-export function mustAsk(timeZone) {
-  return !timeZone || ASK.test(timeZone);
-}
-
-function timeZone() {
-  try { return Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch { return ''; }
-}
 
 // Not loaded for automated browsers (tests, crawlers that identify themselves as such), so that
 // they never add fake visits to the statistics. The consent choice itself still works for them.
@@ -102,8 +89,7 @@ export function init(id, { privacyHref = 'privacy.html' } = {}) {
   const choice = stored();
   if (choice === 'granted') load(id);
   else if (choice === 'denied') clearCookies();
-  else if (mustAsk(timeZone())) banner(id, privacyHref);
-  else load(id);
+  else banner(id, privacyHref);
   for (const btn of document.querySelectorAll('[data-consent-open]')) {
     btn.hidden = false;
     btn.addEventListener('click', () => {

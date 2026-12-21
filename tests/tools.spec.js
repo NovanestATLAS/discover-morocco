@@ -628,3 +628,49 @@ test.describe('decision helpers', () => {
     await expect(page.locator('#city-results [data-when]:visible h3')).toContainText('Marrakech');
   });
 });
+
+test.describe('trip decision tools', () => {
+  test('transport comparison picks the train between Marrakech and Fes', async ({ page }) => {
+    await page.goto('compare-transport.html?from=marrakech&to=fes');
+    const result = page.locator('#cmp-result');
+    await expect(result).toContainText('Our pick: the train');
+    await expect(page.locator('#cmp-train')).toContainText('About 7 hours');
+    await expect(page.locator('#cmp-car')).toContainText('525 km');
+  });
+
+  test('transport comparison picks a flight to Dakhla, and the form updates the address', async ({ page }) => {
+    await page.goto('compare-transport.html');
+    await page.selectOption('#cmp-from', 'casablanca');
+    await page.selectOption('#cmp-to', 'dakhla');
+    await expect(page.locator('#cmp-result')).toContainText('Our pick: fly');
+    await expect(page).toHaveURL(/from=casablanca&to=dakhla/);
+  });
+
+  test('road-trip planner flags the long drive to Merzouga and suggests a break', async ({ page }) => {
+    await page.goto('road-trip-planner.html?r=marrakech,merzouga');
+    const result = page.locator('#rt-result');
+    await expect(result).toContainText('Long day.');
+    await expect(result).toContainText('Break it at Boumalne Dadès and the Dades Gorges');
+    await expect(result.locator('#rt-map')).toBeVisible();
+    await page.click('#rt-add');
+    await expect(page.locator('.rt-stop')).toHaveCount(3);
+    await expect(page).toHaveURL(/r=marrakech,merzouga,/);
+  });
+
+  test('month selector: skip the desert in July, go to Ifrane for snow in January', async ({ page }) => {
+    await page.goto('where-to-go-by-month.html?m=7');
+    const merzouga = page.locator('#month-result tr', { hasText: 'Merzouga' });
+    await expect(merzouga.locator('.verdict')).toHaveText('Skip');
+    await page.selectOption('#month-pick', '0');
+    const ifrane = page.locator('#month-result tr', { hasText: 'Ifrane' });
+    await expect(ifrane.locator('.verdict')).toHaveText('Go');
+    await expect(page).toHaveURL(/m=1$/);
+  });
+
+  test('the tools work in French', async ({ page }) => {
+    await page.goto('fr/comparer-les-transports.html?from=marrakech&to=fes');
+    await expect(page.locator('#cmp-result')).toContainText('Notre choix');
+    await page.goto('fr/ou-partir-selon-le-mois.html?m=7');
+    await expect(page.locator('#month-result tr', { hasText: 'Merzouga' }).locator('.verdict')).toHaveText('À éviter');
+  });
+});

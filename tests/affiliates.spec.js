@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 
 // Partner recommendations (data/affiliates.json + recommendations.js) and consent-aware GA4 events
 // (track.js). Google's scripts are stubbed locally as in analytics.spec.js, so nothing leaves the
-// machine. The suite runs in UTC, where GA4 loads on the first visit for an ordinary browser.
+// machine. GA4 loads only after "Accept analytics": the tests that need it accept first.
 const GOOGLE = /googletagmanager\.com|google-analytics\.com|analytics\.google\.com/;
 const asOrdinaryBrowser = (page) => page.addInitScript(() => Object.defineProperty(navigator, 'webdriver', { get: () => false }));
 // Clicks are tracked in the capture phase; stop the navigation afterwards so tests stay on the page.
@@ -133,8 +133,12 @@ test.describe('with partners switched on (test config)', () => {
   });
 });
 
-test.describe('GA4 events when analytics is allowed (UTC, ordinary browser)', () => {
-  test.beforeEach(async ({ page }) => { await asOrdinaryBrowser(page); await stayOnPage(page); });
+test.describe('GA4 events when analytics is accepted (ordinary browser)', () => {
+  test.use({ storageState: { cookies: [], origins: [] } });
+  test.beforeEach(async ({ page }) => {
+    await asOrdinaryBrowser(page); await stayOnPage(page);
+    await page.addInitScript(() => localStorage.setItem('dm-analytics-consent', 'granted'));
+  });
 
   test('one GA4 tag, affiliate and CTA clicks', async ({ page }) => {
     await withTestConfig(page);
@@ -171,8 +175,8 @@ test.describe('GA4 events when analytics is allowed (UTC, ordinary browser)', ()
   });
 });
 
-test.describe('no consent (Europe/Paris, nothing accepted)', () => {
-  test.use({ timezoneId: 'Europe/Paris' });
+test.describe('no consent (first visit, nothing accepted)', () => {
+  test.use({ storageState: { cookies: [], origins: [] } });
 
   test('no GA4, no events, everything still works', async ({ page }) => {
     const hits = [];

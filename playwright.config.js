@@ -16,9 +16,11 @@ export default defineConfig({
   use: {
     baseURL: BASE,
     trace: 'off',
-    // A fixed, non-European time zone: the analytics consent banner only shows in European ones
-    // (tests/analytics.spec.js sets a European zone where it needs the banner).
     timezoneId: 'UTC',
+    // Every visitor is asked about analytics first. Most tests start with that question already
+    // answered "no", so the banner does not cover the page; tests/analytics.spec.js and
+    // tests/affiliates.spec.js start from an empty browser or an accepted choice where they need to.
+    storageState: { cookies: [], origins: [{ origin: new URL(BASE).origin, localStorage: [{ name: 'dm-analytics-consent', value: 'denied' }] }] },
   },
   webServer: LIVE ? undefined : { command: 'node scripts/serve.mjs', url: BASE, reuseExistingServer: !process.env.CI, env: { PORT: String(PORT) } },
   projects: [

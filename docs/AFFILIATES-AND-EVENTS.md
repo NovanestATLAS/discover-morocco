@@ -77,8 +77,7 @@ There is no second script and no extra configuration.
 
 `window.gtag` only exists once analytics is allowed:
 
-- after "Accept" for visitors in European time zones;
-- on the first visit elsewhere;
+- only after the visitor clicks "Accept analytics" (every visitor is asked first);
 - never for automated browsers.
 
 Before that, `track()` sends nothing, and every tool works the same. No personal data is sent: only

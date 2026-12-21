@@ -1,13 +1,13 @@
 import { test, expect } from '@playwright/test';
 import fs from 'node:fs';
 
-// Google Analytics 4 with consent for visitors in Europe. Visitors whose device is set to a
-// European time zone see a banner and nothing loads until they accept; elsewhere GA4 loads on the
-// first visit. Everyone gets "Cookie settings" in the footer. These tests keep the site's real
+// Google Analytics 4 with consent for every visitor: a banner asks first, wherever the visitor is,
+// and nothing loads until they accept. Everyone gets "Cookie settings" in the footer. These tests keep the site's real
 // Content-Security-Policy, so a blocked Google script would fail them. Google's script URLs are
 // answered locally with a stub, so no request leaves the machine and no test visit is ever counted.
 // The site does not load analytics for automated browsers (navigator.webdriver), so the tests that
-// need it to load pretend to be an ordinary browser. The suite runs in UTC (playwright.config.js).
+// need it to load pretend to be an ordinary browser. playwright.config.js starts every test with the
+// question answered "no"; these tests start from an empty browser, or with "yes" where they need it.
 const GA_ID = 'G-2FFHK3VT14';
 const GOOGLE = /googletagmanager\.com|google-analytics\.com|analytics\.google\.com/;
 const GTAG = `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`;
@@ -18,6 +18,9 @@ function trackGoogle(page) {
   return hits;
 }
 
+const EMPTY = { cookies: [], origins: [] };
+// "Accept analytics" already chosen on an earlier visit (unless the test changes it).
+const accepted = (page) => page.addInitScript(() => { if (localStorage.getItem('dm-analytics-consent') !== 'denied') localStorage.setItem('dm-analytics-consent', 'granted'); });
 const asOrdinaryBrowser = (page) => page.addInitScript(() => Object.defineProperty(navigator, 'webdriver', { get: () => false }));
 
 test.beforeEach(async ({ page }) => {
@@ -29,23 +32,29 @@ test('site.js uses the GA4 Measurement ID', () => {
   expect(fs.readFileSync('assets/js/site.js', 'utf8')).toContain(`const ANALYTICS_ID = '${GA_ID}';`);
 });
 
-test('which time zones are asked first', async ({ page }) => {
-  await page.goto('index.html');
-  const ask = await page.evaluate(async () => {
-    const { mustAsk } = await import('/assets/js/analytics.js');
-    const zones = ['Europe/Paris', 'Europe/London', 'Europe/Madrid', 'Europe/Dublin', 'Europe/Zurich', 'Atlantic/Canary', 'Atlantic/Madeira',
-      'Atlantic/Azores', 'Atlantic/Reykjavik', 'Asia/Nicosia', 'Indian/Reunion', 'America/Martinique', 'America/Cayenne', '',
-      'Africa/Casablanca', 'America/New_York', 'Asia/Tokyo', 'UTC', 'Etc/UTC', 'Australia/Sydney', 'America/Sao_Paulo'];
-    return Object.fromEntries(zones.map((z) => [z, mustAsk(z)]));
-  });
-  for (const z of ['Europe/Paris', 'Europe/London', 'Europe/Madrid', 'Europe/Dublin', 'Europe/Zurich', 'Atlantic/Canary', 'Atlantic/Madeira',
-    'Atlantic/Azores', 'Atlantic/Reykjavik', 'Asia/Nicosia', 'Indian/Reunion', 'America/Martinique', 'America/Cayenne', '']) expect(ask[z], z || '(unknown)').toBe(true);
-  for (const z of ['Africa/Casablanca', 'America/New_York', 'Asia/Tokyo', 'UTC', 'Etc/UTC', 'Australia/Sydney', 'America/Sao_Paulo']) expect(ask[z], z).toBe(false);
+test.describe('first visit, in any time zone', () => {
+  test.use({ storageState: EMPTY });
+  for (const timezoneId of ['Africa/Casablanca', 'America/New_York', 'Asia/Tokyo']) {
+    test.describe(timezoneId, () => {
+      test.use({ timezoneId });
+      test('asks first and loads nothing', async ({ page }) => {
+        await asOrdinaryBrowser(page);
+        const hits = trackGoogle(page);
+        await page.goto('destinations/fes.html');
+        await expect(page.getByRole('region', { name: 'Cookie choice' })).toBeVisible();
+        await page.waitForLoadState('networkidle');
+        expect(hits).toEqual([]);
+        expect(await page.evaluate(() => typeof window.gtag)).toBe('undefined');
+      });
+    });
+  }
 });
 
-test.describe('outside Europe', () => {
-  test('loads Google Analytics 4 on the first visit, with no banner and advertising denied', async ({ page }) => {
+test.describe('after accepting', () => {
+  test.use({ storageState: EMPTY });
+  test('loads Google Analytics 4, with no banner and advertising denied', async ({ page }) => {
     await asOrdinaryBrowser(page);
+    await accepted(page);
     const hits = trackGoogle(page);
     const cspErrors = [];
     page.on('console', (m) => { if (/Content Security Policy/i.test(m.text())) cspErrors.push(m.text()); });
@@ -64,6 +73,7 @@ test.describe('outside Europe', () => {
 
   test('every page loads it once, on each visit', async ({ page }) => {
     await asOrdinaryBrowser(page);
+    await accepted(page);
     const hits = trackGoogle(page);
     for (const p of ['index.html', 'fr/index.html', 'es/index.html', 'privacy.html']) {
       hits.length = 0;
@@ -76,6 +86,7 @@ test.describe('outside Europe', () => {
 
   test('Cookie settings lets a visitor decline: cookies are removed and nothing loads again', async ({ page, context }) => {
     await asOrdinaryBrowser(page);
+    await accepted(page);
     const hits = trackGoogle(page);
     await page.goto('index.html');
     await expect.poll(() => hits.length).toBe(1);
@@ -95,8 +106,8 @@ test.describe('outside Europe', () => {
   });
 });
 
-test.describe('in Europe', () => {
-  test.use({ timezoneId: 'Europe/Paris' });
+test.describe('the banner', () => {
+  test.use({ storageState: EMPTY, timezoneId: 'Europe/Paris' });
 
   test('asks first and loads nothing until the visitor accepts', async ({ page }) => {
     await asOrdinaryBrowser(page);
@@ -182,11 +193,12 @@ test('a Tag Manager container ID also works (gtm.js), for switching back', async
 test('the privacy notice and About page describe what the site does', async ({ page }) => {
   await page.goto('privacy.html');
   const analytics = page.locator('#analytics').locator('xpath=following-sibling::ul[1]');
-  await expect(analytics).toContainText('European time zone');
+  await expect(analytics).toContainText('every visitor');
+  await expect(analytics).not.toContainText('time zone');
   await expect(analytics).toContainText('Cookie settings');
   await expect(analytics.getByRole('link', { name: /opt-out browser add-on/ })).toHaveAttribute('href', 'https://tools.google.com/dlpage/gaoptout');
   await expect(page.locator('main')).toContainText('dm-analytics-consent');
   await expect(page.locator('main')).not.toContainText(/no cookie banner|Unsplash/i);
   await page.goto('about.html');
-  await expect(page.locator('main')).toContainText('visitors in Europe are asked first');
+  await expect(page.locator('main')).toContainText('every visitor is asked first');
 });

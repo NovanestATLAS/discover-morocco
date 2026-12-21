@@ -77,6 +77,18 @@
     "morocco-scams.html": {
       "fr": "arnaques-maroc.html",
       "es": "estafas-marruecos.html"
+    },
+    "compare-transport.html": {
+      "fr": "comparer-les-transports.html",
+      "es": "comparar-transportes.html"
+    },
+    "road-trip-planner.html": {
+      "fr": "road-trip-maroc.html",
+      "es": "road-trip-marruecos.html"
+    },
+    "where-to-go-by-month.html": {
+      "fr": "ou-partir-selon-le-mois.html",
+      "es": "donde-ir-segun-el-mes.html"
     }
   }
 }

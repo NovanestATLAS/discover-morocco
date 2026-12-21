@@ -1,0 +1,312 @@
+<<< This site has no advertising trackers. It uses Google Analytics to count visits; every visitor is asked first, and anyone can change their choice with <em>Cookie settings</em> at the bottom of each page. Read the <a href="privacy.html">privacy notice</a> for details.
+>>> Este sitio no tiene rastreadores publicitarios. Usa Google Analytics para contar las visitas; se pregunta antes a cada visitante, y cualquiera puede cambiar su elección con <em>Configuración de cookies</em> al pie de cada página. Lee el <a href="privacy.html">aviso de privacidad</a> para más detalles.
+
+<<< Train, bus, car or plane in Morocco? | Discover Morocco
+>>> ¿Tren, bus, coche o avión en Marruecos? | Discover Morocco
+
+<<< Compare transport
+>>> Comparar transportes
+
+<<< Train, coach, car or plane? Compare how to travel in Morocco
+>>> ¿Tren, autocar, coche o avión? Compara cómo viajar por Marruecos
+
+<<< Pick two places and see, side by side, whether a train, a coach, a car or a domestic flight links them, how long each takes and which one we would pick. Every time comes from a named source; we print no fares.
+>>> Elige dos lugares y mira, uno junto a otro, si los une un tren, un autocar, un coche o un vuelo nacional, cuánto tarda cada opción y cuál elegiríamos. Cada tiempo viene de una fuente citada; no publicamos tarifas.
+
+<<< Compare two places
+>>> Comparar dos lugares
+
+<<< Compare
+>>> Comparar
+
+<<< The comparison needs JavaScript. The <a href="routes.html">route finder</a> lists the same journeys without it.
+>>> La comparación necesita JavaScript. El <a href="routes.html">buscador de rutas</a> muestra los mismos trayectos sin él.
+
+<<< Each way of travelling, at a glance
+>>> Cada forma de viajar, de un vistazo
+
+<<< Comfort
+>>> Comodidad
+
+<<< Tangier, Rabat, Casablanca, Meknes, Fes, Marrakech and Oujda. Al Boraq runs from Tangier to Casablanca at up to 320&nbsp;km/h.
+>>> Tánger, Rabat, Casablanca, Mequinez, Fez, Marrakech y Uchda. Al Boraq une Tánger y Casablanca a hasta 320&nbsp;km/h.
+
+<<< Fast between the big cities. Booking opens about 3 months ahead: book early for weekends and holidays.
+>>> Rápido entre las grandes ciudades. La reserva abre unos 3 meses antes: reserva pronto para fines de semana y festivos.
+
+<<< Anyone going between the big cities without a car.
+>>> Quien va de una gran ciudad a otra sin coche.
+
+<<< Coach
+>>> Autocar
+
+<<< CTM serves more than 100 destinations; Supratours, linked to ONCF, continues train journeys to places such as Essaouira and Agadir.
+>>> CTM llega a más de 100 destinos; Supratours, vinculada a la ONCF, prolonga los viajes en tren hasta lugares como Essaouira y Agadir.
+
+<<< Long-distance coaches on fixed timetables. Check where your coach leaves from: company stations and bus stations are often in different places.
+>>> Autocares de largo recorrido con horarios fijos. Comprueba de dónde sale tu autocar: las estaciones de las compañías y las estaciones de autobuses suelen estar en sitios distintos.
+
+<<< Travellers going where the railway stops: Essaouira, Agadir, Chefchaouen, the Atlas and the south.
+>>> Viajeros que van donde no llega el tren: Essaouira, Agadir, Chefchaouen, el Atlas y el sur.
+
+<<< Car
+>>> Coche
+
+<<< Everywhere, including the desert, the gorges and the mountain villages.
+>>> A todas partes, incluidos el desierto, las gargantas y los pueblos de montaña.
+
+<<< The most freedom, but mountain roads are winding, and driving at night is more dangerous because of poor lighting.
+>>> La mayor libertad, pero las carreteras de montaña son sinuosas y conducir de noche es más peligroso por la mala iluminación.
+
+<<< Road trips through the south and the Atlas, and small groups who want to stop when they like.
+>>> Road trips por el sur y el Atlas, y grupos pequeños que quieren parar cuando les apetezca.
+
+<<< Domestic flight
+>>> Vuelo nacional
+
+<<< Royal Air Maroc flies from its hub in Casablanca, and to Dakhla from Casablanca, Marrakech and Agadir.
+>>> Royal Air Maroc vuela desde su centro de operaciones de Casablanca, y a Dajla desde Casablanca, Marrakech y Agadir.
+
+<<< Fast in the air, but add the trips to and from the airports and the time at security.
+>>> Rápido en el aire, pero suma los trayectos a los aeropuertos y el tiempo del control de seguridad.
+
+<<< Very long distances, such as Dakhla in the far south.
+>>> Distancias muy largas, como Dajla en el extremo sur.
+
+<<< Driving yourself? Read what you need to hire a car and how to drive safely in <a href="getting-around.html#driving">getting around</a>, and plan your stops with the <a href="road-trip-planner.html">road-trip planner</a>.
+>>> ¿Conduces tú? Lee qué necesitas para alquilar un coche y cómo conducir con seguridad en <a href="getting-around.html#driving">cómo moverse</a>, y planifica tus paradas con el <a href="road-trip-planner.html">planificador de road trip</a>.
+
+<<< Turn your dates into a plan: add your stops and nights to the <a href="planner.html">trip planner</a> for a day-by-day itinerary.
+>>> Convierte tus fechas en un plan: añade tus paradas y noches al <a href="planner.html">planificador</a> para un itinerario día a día.
+
+<<< Road-trip planner
+>>> Planificador de road trip
+
+<<< Where to go by month
+>>> Dónde ir según el mes
+
+<<< The train, wherever the railway goes: it is the fastest way between Tangier, Rabat, Casablanca, Meknes, Fes and Marrakech. Take a CTM or Supratours coach for places beyond the railway, such as Essaouira, Agadir and Chefchaouen.
+>>> El tren, allí donde llega: es la forma más rápida entre Tánger, Rabat, Casablanca, Mequinez, Fez y Marrakech. Toma un autocar de CTM o Supratours para los lugares sin tren, como Essaouira, Agadir y Chefchaouen.
+
+<<< How long is the train from Marrakech to Fes?
+>>> ¿Cuánto tarda el tren de Marrakech a Fez?
+
+<<< About 7 hours on a direct train, with a train every hour, according to ONCF’s timetables read on 20 December 2026.
+>>> Unas 7 horas en tren directo, con un tren cada hora, según los horarios de la ONCF consultados el 20 de diciembre de 2026.
+
+<<< Are there domestic flights in Morocco?
+>>> ¿Hay vuelos nacionales en Marruecos?
+
+<<< Yes. Royal Air Maroc flies from Casablanca to cities such as Agadir, Ouarzazate and Dakhla, and to Dakhla from Marrakech and Agadir. Flights make most sense for very long distances.
+>>> Sí. Royal Air Maroc vuela de Casablanca a ciudades como Agadir, Ouarzazate y Dajla, y a Dajla desde Marrakech y Agadir. El avión compensa sobre todo en distancias muy largas.
+
+<<< Train times: ONCF timetables in force since 14 September 2026, read on 20 December 2026, as listed on our <a href="routes.html#train-times">route finder</a>; Tangier to Marrakech from Seat61.
+>>> Horarios de tren: horarios de la ONCF vigentes desde el 14 de septiembre de 2026, consultados el 20 de diciembre de 2026, tal como figuran en nuestro <a href="routes.html#train-times">buscador de rutas</a>; Tánger–Marrakech según Seat61.
+
+<<< Coach times: Seat61 (Marrakech to Agadir) and Rough Guides (Marrakech to Essaouira), via our <a href="getting-around.html">getting around</a> guide, checked 17 December 2026.
+>>> Tiempos en autocar: Seat61 (Marrakech–Agadir) y Rough Guides (Marrakech–Essaouira), a través de nuestra guía <a href="getting-around.html">cómo moverse</a>, consultadas el 17 de diciembre de 2026.
+
+<<< Domestic flights: Royal Air Maroc’s domestic flights page, checked 21 December 2026. It lists offers, so routes missing from it may still exist.
+>>> Vuelos nacionales: página de vuelos nacionales de Royal Air Maroc, consultada el 21 de diciembre de 2026. Muestra ofertas, así que pueden existir rutas que no aparecen en ella.
+
+<<< Driving distances and times: computed on 21 December 2026 with OSRM, the Open Source Routing Machine, on OpenStreetMap data (© OpenStreetMap contributors, ODbL), with no stops, traffic or weather.
+>>> Distancias y tiempos de conducción: calculados el 21 de diciembre de 2026 con OSRM, el Open Source Routing Machine, sobre datos de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL), sin paradas, tráfico ni meteorología.
+
+<<< Last reviewed: 21 December 2026. Discover Morocco is an independent guide, not an official tourism authority.
+>>> Última revisión: 21 de diciembre de 2026. Discover Morocco es una guía independiente, no un organismo oficial de turismo.
+
+<<< Compare the train, the coach, driving and domestic flights between Moroccan cities: travel times, how often, and which one to pick. Sourced, no fares.
+>>> Compara el tren, el autocar, el coche y los vuelos nacionales entre ciudades de Marruecos: tiempos, frecuencia y cuál elegir. Con fuentes, sin tarifas.
+
+<<< Ways of travelling (scrolls sideways on small screens)
+>>> Formas de viajar (se desplaza en horizontal en pantallas pequeñas)
+
+<<< Discover Morocco is a static information website. It has no accounts, no contact forms and no advertising trackers. It uses Google Analytics to count visits, only if you accept it first.
+>>> Discover Morocco es un sitio web informativo estático. No tiene cuentas, ni formularios de contacto, ni rastreadores publicitarios. Usa Google Analytics para contar las visitas, solo si antes lo aceptas.
+
+<<< <strong>Last updated:</strong> 21 December 2026
+>>> <strong>Última actualización:</strong> 21 de diciembre de 2026
+
+<<< <strong>When it loads:</strong> the site asks every visitor first, wherever you are, in a small banner. Google Analytics loads, and sets its cookies, only if you click <em>Accept analytics</em>. If you click <em>Decline</em> or do not answer, it does not load. You can change your choice at any time with <em>Cookie settings</em> at the bottom of every page.
+>>> <strong>Cuándo se carga:</strong> el sitio pregunta antes a cada visitante, estés donde estés, en un pequeño aviso. Google Analytics se carga, y pone sus cookies, solo si haces clic en <em>Aceptar la analítica</em>. Si haces clic en <em>Rechazar</em> o no respondes, no se carga. Puedes cambiar tu elección en cualquier momento con <em>Configuración de cookies</em> al pie de cada página.
+
+<<< <strong>Transport comparison, road-trip planner and month selector:</strong> they run entirely in your browser. Your choices are kept in the page address, so you can bookmark or share them, and nothing else is saved.
+>>> <strong>Comparador de transportes, planificador de road trip y selector de mes:</strong> funcionan por completo en tu navegador. Tus elecciones se guardan en la dirección de la página, para que puedas guardarla en favoritos o compartirla, y no se guarda nada más.
+
+<<< <strong>Video:</strong> the <a href="discover-islam.html">Discover Islam</a> page has a video that loads from YouTube's privacy-enhanced domain, youtube-nocookie.com, only when you press play. YouTube's own privacy policy then applies.
+>>> <strong>Vídeo:</strong> la página <a href="discover-islam.html">Descubrir el islam</a> tiene un vídeo que se carga desde el dominio de privacidad mejorada de YouTube, youtube-nocookie.com, solo cuando pulsas reproducir. Entonces se aplica la política de privacidad de YouTube.
+
+<<< Some guides show cards with links to booking partners, such as GetYourGuide, Viator and DiscoverCars, each labelled as an affiliate link. If you book through one of them, the partner may pay Discover Morocco a commission, at no extra cost to you.
+>>> Algunas guías muestran tarjetas con enlaces a socios de reservas, como GetYourGuide, Viator y DiscoverCars, cada uno señalado como enlace de afiliado. Si reservas a través de uno de ellos, el socio puede pagar una comisión a Discover Morocco, sin coste adicional para ti.
+
+<<< Only if you have accepted Google Analytics, a click on a partner link is counted as an event with the partner's name and the page. It contains no personal data. If you have not accepted, the click is not counted.
+>>> Solo si has aceptado Google Analytics, un clic en un enlace de un socio se cuenta como un evento con el nombre del socio y la página. No contiene datos personales. Si no has aceptado, el clic no se cuenta.
+
+<<< How Discover Morocco handles data: Google Analytics only after you accept, no ad trackers, partner links, and what your browser stores.
+>>> Cómo trata los datos Discover Morocco: Google Analytics solo si lo aceptas, sin rastreadores publicitarios, enlaces de socios y lo que guarda tu navegador.
+
+<<< Google Analytics only after you accept, no advertising trackers, partner links. What your browser stores and which third parties serve content.
+>>> Google Analytics solo si lo aceptas, sin rastreadores publicitarios, enlaces de socios. Lo que guarda tu navegador y qué terceros sirven contenido.
+
+<<< Morocco road-trip planner | Discover Morocco
+>>> Planificador de road trip en Marruecos | Discover Morocco
+
+<<< Morocco road-trip planner: distances, driving times and stops
+>>> Road trip por Marruecos: distancias, tiempos de conducción y paradas
+
+<<< Add your stops in order and see the distance and driving time of each leg, which days are long, and where to break them. No costs, no guesswork: the times come from OpenStreetMap routing, and we say how far to trust them.
+>>> Añade tus paradas en orden y mira la distancia y el tiempo de conducción de cada tramo, qué jornadas son largas y dónde partirlas. Sin costes ni conjeturas: los tiempos vienen del cálculo de rutas de OpenStreetMap, y te decimos hasta qué punto fiarte.
+
+<<< Your road trip
+>>> Tu road trip
+
+<<< Tinghir and the Todra Gorge
+>>> Tinghir y la garganta del Todra
+
+<<< Boumalne Dadès and the Dades Gorges
+>>> Boumalne Dadès y las gargantas del Dadès
+
+<<< Print this road trip
+>>> Imprimir este road trip
+
+<<< The road-trip planner needs JavaScript. The <a href="routes.html">route finder</a> explains each journey without it.
+>>> El planificador de road trip necesita JavaScript. El <a href="routes.html">buscador de rutas</a> explica cada trayecto sin él.
+
+<<< How the times are worked out
+>>> Cómo se calculan los tiempos
+
+<<< <strong>Source:</strong> each distance and time comes from OpenStreetMap routing (OSRM), worked out on 21 December 2026 for the fastest road, with no stops, traffic or weather.
+>>> <strong>Fuente:</strong> cada distancia y cada tiempo vienen del cálculo de rutas de OpenStreetMap (OSRM), hecho el 21 de diciembre de 2026 para la carretera más rápida, sin paradas, tráfico ni meteorología.
+
+<<< <strong>Rounding:</strong> distances are rounded to 5&nbsp;km and times to 15 minutes.
+>>> <strong>Redondeo:</strong> las distancias se redondean a 5&nbsp;km y los tiempos a 15 minutos.
+
+<<< <strong>How far to trust them:</strong> real days are longer, with stops for photos, meals and fuel. Routing estimates can also differ from what tour operators quote: for Marrakech to Merzouga, operators give 8 to 9 hours, routing gives about 10.
+>>> <strong>Hasta qué punto fiarte:</strong> los días reales son más largos, con paradas para fotos, comidas y combustible. Las estimaciones de rutas también pueden diferir de lo que indican las agencias: para Marrakech–Merzouga, las agencias dan de 8 a 9 horas y el cálculo, unas 10.
+
+<<< <strong>Long days:</strong> we flag any leg over five hours of driving, and suggest a place on the way to break it when one lies on the road and leaves two shorter drives.
+>>> <strong>Jornadas largas:</strong> marcamos cualquier tramo de más de cinco horas de conducción y proponemos un lugar en el camino para partirlo cuando hay uno en la ruta que deja dos trayectos más cortos.
+
+<<< Before you drive
+>>> Antes de conducir
+
+<<< <strong>Daylight:</strong> driving at night is more dangerous because of poor lighting, so plan your stages for daylight.
+>>> <strong>Luz del día:</strong> conducir de noche es más peligroso por la mala iluminación, así que planifica tus etapas de día.
+
+<<< <strong>Mountain roads:</strong> the Tizi n’Tichka pass, at about 2,205&nbsp;m, and the roads to the gorges are winding: allow extra time, and more in bad weather.
+>>> <strong>Carreteras de montaña:</strong> el puerto del Tizi n’Tichka, a unos 2.205&nbsp;m, y las carreteras de las gargantas son sinuosas: calcula tiempo extra, y más con mal tiempo.
+
+<<< <strong>Papers:</strong> carry your driving licence, an international driving permit if your country requires one, and the rental and insurance papers.
+>>> <strong>Documentos:</strong> lleva tu permiso de conducir, un permiso internacional si tu país lo exige, y los papeles del alquiler y del seguro.
+
+<<< <strong>Without a car:</strong> the <a href="compare-transport.html">transport comparison</a> shows when a train or a coach does the same journey.
+>>> <strong>Sin coche:</strong> el <a href="compare-transport.html">comparador de transportes</a> muestra cuándo un tren o un autocar hace el mismo trayecto.
+
+<<< More on hiring a car, fuel and accidents in <a href="getting-around.html#driving">getting around</a>.
+>>> Más sobre el alquiler de coches, el combustible y los accidentes en <a href="getting-around.html#driving">cómo moverse</a>.
+
+<<< How long is the drive from Marrakech to Merzouga?
+>>> ¿Cuánto se tarda en coche de Marrakech a Merzouga?
+
+<<< About 555&nbsp;km. Routing on OpenStreetMap gives about 10 hours without stops, and tour operators quote 8 to 9 hours, so most travellers break the journey in Ouarzazate or the Dades valley.
+>>> Unos 555&nbsp;km. El cálculo de rutas sobre OpenStreetMap da unas 10 horas sin paradas, y las agencias indican de 8 a 9 horas, así que la mayoría de los viajeros hace noche en Ouarzazate o en el valle del Dadès.
+
+<<< Yes, with care: the UK government warns that road accidents are frequent. Plan daylight stages, take extra care on mountain roads and avoid driving at night.
+>>> Sí, con cuidado: el Gobierno británico advierte de que los accidentes de tráfico son frecuentes. Planifica etapas de día, extrema la prudencia en las carreteras de montaña y evita conducir de noche.
+
+<<< How many hours a day should I drive?
+>>> ¿Cuántas horas al día conviene conducir?
+
+<<< The planner flags any leg over five hours of driving as a long day and suggests where to break it, so you keep time for stops and arrive before dark.
+>>> El planificador marca cualquier tramo de más de cinco horas de conducción como jornada larga y propone dónde partirlo, para que tengas tiempo para paradas y llegues antes de que anochezca.
+
+<<< Our <a href="agafay-or-sahara.html">Agafay or the Sahara</a> guide (tour operators’ driving time from Marrakech to Merzouga) and our <a href="getting-around.html">getting around</a> guide and <a href="is-morocco-safe.html">safety guide</a> (UK government advice on driving, roads and night driving).
+>>> Nuestra guía <a href="agafay-or-sahara.html">Agafay o el Sáhara</a> (tiempo de conducción de Marrakech a Merzouga según las agencias), nuestra guía <a href="getting-around.html">cómo moverse</a> y nuestra <a href="is-morocco-safe.html">guía de seguridad</a> (consejos del Gobierno británico sobre conducción, carreteras y conducción nocturna).
+
+<<< Plan a Moroccan road trip: driving distance and time for each leg, long days flagged, and where to break them, from OpenStreetMap routing. No costs.
+>>> Prepara un road trip por Marruecos: distancia y tiempo de cada tramo, jornadas largas señaladas y dónde partirlas, según OpenStreetMap. Sin costes.
+
+<<< Where to go in Morocco by month | Discover Morocco
+>>> Dónde ir en Marruecos según el mes | Discover Morocco
+
+<<< Where to go in Morocco, month by month
+>>> Dónde ir en Marruecos, mes a mes
+
+<<< Pick a month and see, place by place, the average temperatures and rain, where to go, what to skip and why, and the dates to plan around. Every verdict follows a rule we spell out below.
+>>> Elige un mes y mira, lugar a lugar, las temperaturas y la lluvia medias, adónde ir, qué evitar y por qué, y las fechas a tener en cuenta. Cada veredicto sigue una regla que explicamos más abajo.
+
+<<< Pick your month
+>>> Elige tu mes
+
+<<< Show this month
+>>> Ver este mes
+
+<<< The month selector needs JavaScript. Our guides to <a href="morocco-in-spring.html">spring</a>, <a href="morocco-in-summer.html">summer</a>, <a href="morocco-in-autumn.html">autumn</a> and <a href="morocco-in-winter.html">winter</a> give the same facts without it.
+>>> El selector de mes necesita JavaScript. Nuestras guías de <a href="morocco-in-spring.html">primavera</a>, <a href="morocco-in-summer.html">verano</a>, <a href="morocco-in-autumn.html">otoño</a> e <a href="morocco-in-winter.html">invierno</a> dan la misma información sin él.
+
+<<< How we decide
+>>> Cómo decidimos
+
+<<< <strong>Desert:</strong> Merzouga and Ouarzazate are “Go” in the desert season, from October to April, and “Skip” from June to August, when the desert is very hot.
+>>> <strong>Desierto:</strong> Merzouga y Ouarzazate son «Ir» en la temporada del desierto, de octubre a abril, y «Mejor evitar» de junio a agosto, cuando el desierto da mucho calor.
+
+<<< <strong>Heat:</strong> where afternoons average 33&nbsp;°C or more, we suggest sightseeing in the morning and evening.
+>>> <strong>Calor:</strong> donde las tardes alcanzan de media 33&nbsp;°C o más, aconsejamos hacer turismo por la mañana y al atardecer.
+
+<<< <strong>Rain:</strong> a month with 60&nbsp;mm of rain or more is one of the wettest at that place.
+>>> <strong>Lluvia:</strong> un mes con 60&nbsp;mm de lluvia o más es de los más lluviosos en ese lugar.
+
+<<< <strong>Seasons for activities:</strong> snow at Michlifen, usually from mid-November to the end of March; swimming at Al Hoceima from July to September; surf at Taghazout from September to April.
+>>> <strong>Temporadas de actividades:</strong> la nieve en Michlifen, normalmente de mediados de noviembre a finales de marzo; el baño en Alhucemas de julio a septiembre; el surf en Taghazout de septiembre a abril.
+
+<<< <strong>Pleasant:</strong> otherwise, a month is “Go” when afternoons average 18 to 30&nbsp;°C and it is not one of the wettest.
+>>> <strong>Agradable:</strong> si no, un mes es «Ir» cuando las tardes alcanzan de media de 18 a 30&nbsp;°C y no es de los más lluviosos.
+
+<<< Averages are long-term normals: any year can be hotter, colder or wetter. Check the forecast before you travel, and the weather alerts on <a class="ext" href="https://www.marocmeteo.ma/fr/vigilance/guide" target="_blank" rel="noopener">marocmeteo.ma<span class="visually-hidden"> (opens in a new tab)</span></a>.
+>>> Las medias son normales a largo plazo: cualquier año puede ser más caluroso, más frío o más lluvioso. Consulta la previsión antes de viajar, y los avisos meteorológicos en <a class="ext" href="https://www.marocmeteo.ma/fr/vigilance/guide" target="_blank" rel="noopener">marocmeteo.ma<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>.
+
+<<< What is the best month to visit Morocco?
+>>> ¿Cuál es el mejor mes para visitar Marruecos?
+
+<<< For the cities and the Sahara together, October to April, outside the summer heat inland and in the desert season. For beaches, July to September at Al Hoceima, and all year at Agadir and Dakhla. Pick a month above to see each place.
+>>> Para las ciudades y el Sáhara juntos, de octubre a abril, fuera del calor del verano en el interior y en la temporada del desierto. Para playas, de julio a septiembre en Alhucemas, y todo el año en Agadir y Dajla. Elige un mes arriba para ver cada lugar.
+
+<<< Which months should I avoid for the Sahara?
+>>> ¿Qué meses conviene evitar para el Sáhara?
+
+<<< June, July and August, when the desert is very hot. The desert season runs from October to April.
+>>> Junio, julio y agosto, cuando el desierto da mucho calor. La temporada del desierto va de octubre a abril.
+
+<<< Where is warm in Morocco in winter?
+>>> ¿Dónde hace calor en Marruecos en invierno?
+
+<<< The southern Atlantic coast: Agadir averages about 21&nbsp;°C in the afternoon in January, and Dakhla is mild all year.
+>>> La costa atlántica del sur: Agadir alcanza de media unos 21&nbsp;°C por la tarde en enero, y Dajla es templada todo el año.
+
+<<< Temperatures and rain: NOAA climate normals as given in Wikipedia’s climate tables for each station, checked 20 December 2026. Merzouga uses the Errachidia station, the nearest with published normals; Dakhla has no station in this set, so its verdict comes from our <a href="destinations/dakhla.html">Dakhla guide</a>.
+>>> Temperaturas y lluvia: normales climáticas de la NOAA tal como figuran en las tablas climáticas de Wikipedia de cada estación, consultadas el 20 de diciembre de 2026. Merzouga usa la estación de Errachidia, la más cercana con normales publicadas; Dajla no tiene estación en este conjunto, así que su veredicto viene de nuestra <a href="destinations/dakhla.html">guía de Dajla</a>.
+
+<<< Seasons for the desert, snow, swimming and surf, and the dates to plan around: our <a href="best-time-to-visit.html">best time to visit</a>, seasonal and <a href="ramadan-in-morocco.html">Ramadan</a> guides and our itineraries, which cite their own sources.
+>>> Temporadas del desierto, la nieve, el baño y el surf, y fechas a tener en cuenta: nuestras guías de <a href="best-time-to-visit.html">cuándo ir</a>, de las estaciones y del <a href="ramadan-in-morocco.html">ramadán</a>, y nuestros itinerarios, que citan sus propias fuentes.
+
+<<< Pick a month and see where to go in Morocco: average temperatures and rain place by place, the desert, snow, surf and swimming seasons, and the key dates.
+>>> Elige un mes y mira adónde ir en Marruecos: temperaturas y lluvia medias por lugar, temporadas del desierto, la nieve, el surf y el baño, y fechas clave.
+
+<<< Train, bus, car or plane?
+>>> ¿Tren, bus, coche o avión?
+
+<<< Planning the drive? The <a href="road-trip-planner.html">road-trip planner</a> gives the distance and driving time of each leg and flags the long days.
+>>> ¿Preparas el viaje en coche? El <a href="road-trip-planner.html">planificador de road trip</a> da la distancia y el tiempo de conducción de cada tramo y marca las jornadas largas.
+
+<<< Pick two places in the <a href="compare-transport.html">transport comparison</a> to see the train, coach, car and plane side by side, with travel times and how often they run.
+>>> Elige dos lugares en el <a href="compare-transport.html">comparador de transportes</a> para ver, uno junto a otro, el tren, el autocar, el coche y el avión, con los tiempos de viaje y la frecuencia.
+
+<<< Drive this route: road-trip planner
+>>> Haz esta ruta en coche: planificador de road trip
+
+<<< Not sure how to get between your stops, or when to go? Compare the train, coach, car and plane in the <a href="compare-transport.html">transport comparison</a>, check driving times in the <a href="road-trip-planner.html">road-trip planner</a>, and see <a href="where-to-go-by-month.html">where to go by month</a>.
+>>> ¿No sabes cómo ir de una parada a otra, o cuándo viajar? Compara el tren, el autocar, el coche y el avión en el <a href="compare-transport.html">comparador de transportes</a>, consulta los tiempos de conducción en el <a href="road-trip-planner.html">planificador de road trip</a> y mira <a href="where-to-go-by-month.html">dónde ir según el mes</a>.
+
+<<< Compare the options side by side in the <a href="compare-transport.html">transport comparison</a>, or check drive times and where to stop in the <a href="road-trip-planner.html">road-trip planner</a>.
+>>> Compara las opciones una junto a otra en el <a href="compare-transport.html">comparador de transportes</a>, o consulta los tiempos de conducción y dónde parar en el <a href="road-trip-planner.html">planificador de road trip</a>.
+

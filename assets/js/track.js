@@ -1,6 +1,6 @@
 // Google Analytics 4 events, only where consent allows. window.gtag exists only after
-// analytics.js has loaded GA4 (after "Accept" in European time zones, on the first visit
-// elsewhere, never for automated browsers), so before that nothing is sent and nothing
+// analytics.js has loaded GA4 (only after the visitor clicks "Accept analytics", never for
+// automated browsers), so before that nothing is sent and nothing
 // breaks. No second GA4 set-up and no extra page views: events go through the existing tag.
 // Parameters are page paths, place ids and tool settings only, never personal data.
 import { LANG } from './i18n.js';
