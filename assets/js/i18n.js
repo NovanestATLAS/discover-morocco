@@ -26,7 +26,6 @@ const STRINGS = {
     'See stays on {name}': 'Voir les hébergements sur {name}',
     'Go to {name}': 'Aller sur {name}',
     'Affiliate link': 'Lien affilié',
-    'Affiliate links: if you book through them, Discover Morocco may earn a commission, at no extra cost to you.': 'Liens affiliés\u00a0: si vous réservez par leur intermédiaire, Discover Morocco peut percevoir une commission, sans frais supplémentaires pour vous.',
     // Page feedback (feedback.js)
     'Page feedback': 'Votre avis sur cette page',
     'Was this page helpful?': 'Cette page vous a-t-elle été utile\u00a0?',
@@ -367,7 +366,6 @@ const STRINGS = {
     'See stays on {name}': 'Ver alojamientos en {name}',
     'Go to {name}': 'Ir a {name}',
     'Affiliate link': 'Enlace de afiliado',
-    'Affiliate links: if you book through them, Discover Morocco may earn a commission, at no extra cost to you.': 'Enlaces de afiliado: si reservas a través de ellos, Discover Morocco puede recibir una comisión, sin coste adicional para ti.',
     // Page feedback (feedback.js)
     'Page feedback': 'Tu opinión sobre esta página',
     'Was this page helpful?': '¿Te ha resultado útil esta página?',

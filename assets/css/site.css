@@ -559,7 +559,6 @@ table.data tbody th{color:var(--green)}
 .reco li{margin:6px 0}
 .reco-partners{margin-top:16px;padding-top:12px;border-top:1px solid var(--line)}
 .reco-partners h3{margin:0 0 10px;font-size:1.05rem}
-.reco-disclosure{margin:10px 0 0;font-size:.85rem}
 /* Partner photo cards: photo, short benefit line, a clear button per partner, visible affiliate tag */
 .reco-inline{margin:22px 0 26px;max-width:640px}
 .pcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
@@ -737,3 +736,8 @@ figure.infographic{max-width:420px;margin:24px auto}figure.infographic img{borde
 .month-table .verdict.good{color:#1d6b3a}.month-table .verdict.avoid{color:#8a3a14}
 .tool-links{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
 .rt-stop .icon-btn{width:44px;height:44px;font-size:18px}
+
+/* Buttons that are links keep their own text colour, inside notes and paragraphs too */
+a.btn,a.cta,a.btn:hover,a.cta:hover,a.btn:focus,a.cta:focus{color:#fff}
+a.btn.ghost{color:var(--rust)}
+a.btn.ghost:hover,a.btn.ghost:focus{color:#fff}

@@ -118,13 +118,6 @@ function cards(config, providers, el, kinds) {
   return list;
 }
 
-function disclosure() {
-  const note = document.createElement('p');
-  note.className = 'fineprint reco-disclosure';
-  note.textContent = t('Affiliate links: if you book through them, Discover Morocco may earn a commission, at no extra cost to you.');
-  return note;
-}
-
 function grid(list) {
   const g = document.createElement('div');
   g.className = 'pcards';
@@ -146,11 +139,11 @@ export async function initRecommendations(root = document) {
     box.className = 'reco-partners';
     const h = document.createElement('h3');
     h.textContent = t('Book with our partners');
-    box.append(h, grid(list), disclosure());
+    box.append(h, grid(list));
     slot.append(box);
   }
   for (const el of inline) {
     const list = cards(config, providers, el, (el.dataset.recoInline || '').split(/\s+/).filter(Boolean));
-    if (list.length) el.append(grid(list), disclosure());
+    if (list.length) el.append(grid(list));
   }
 }

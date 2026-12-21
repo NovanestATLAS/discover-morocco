@@ -62,7 +62,7 @@ Ways to put your ID in the link:
   - Links use `target="_blank"` and `rel="sponsored noopener"`, and include a screen-reader "(opens in a
     new tab)".
   - Each link shows its category and disclosure label.
-  - The block ends with a disclosure sentence.
+  - No closing disclosure sentence: the "Affiliate link" label on each card is the disclosure (decided 21 December 2026).
 - **What it never adds:** popups, banners, prices, availability or invented offers.
 - **When a provider fails a check:** it is skipped silently. A provider fails if it is disabled, has an
   empty, malformed or non-https link, points to the wrong domain, or uses `{trackingId}` with no ID.

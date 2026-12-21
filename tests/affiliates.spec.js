@@ -102,7 +102,8 @@ test.describe('with partners switched on (test config)', () => {
       ['booking', 'https://www.booking.com/index.html?aid=TEST123', 'sponsored noopener', '_blank'],
       ['airalo', 'https://www.airalo.com/morocco-esim?ref=T9', 'sponsored noopener', '_blank'],
     ]);
-    await expect(page.locator('.reco-partners')).toContainText('Affiliate links: if you book through them, Discover Morocco may earn a commission');
+    await expect(page.locator('.reco-partners')).not.toContainText('commission');
+    await expect(page.locator('.reco-disclosure')).toHaveCount(0);
     await expect(page.locator('.reco-partners .pcard').first().locator('.pcard-title')).toHaveText('Places to stay');
     await expect(page.locator('.reco-partners .pcard').first().locator('.pcard-tag')).toHaveText('Affiliate link');
     await expect(links.first().locator('.visually-hidden')).toHaveText(' (opens in a new tab)');
@@ -117,7 +118,7 @@ test.describe('with partners switched on (test config)', () => {
       await page.goto(p);
       const box = page.locator('.reco-partners');
       await expect(box.locator('h3')).toHaveText(heading);
-      await expect(box.locator('.reco-disclosure')).toContainText(disclosure);
+      await expect(box.locator('.pcard-tag').first()).toContainText(disclosure.split(' ')[0]);
       await expect(box.locator('.pcard').first()).toContainText(label.split(' · ')[0]);
       await expect(box.locator('.pcard-tag').first()).toHaveText(label.split(' · ')[1]);
       await expect(box).not.toContainText('Affiliate link');
