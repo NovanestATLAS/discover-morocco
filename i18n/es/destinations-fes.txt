@@ -1,7 +1,7 @@
 # destinations/fes.html — English → es
 
-<<< Fes travel guide | Discover Morocco
->>> Guía de viaje de Fez | Discover Morocco
+<<< Fes travel guide | GoDiscoverMorocco.com
+>>> Guía de viaje de Fez | GoDiscoverMorocco.com
 
 <<< Fes travel guide
 >>> Guía de viaje de Fez
@@ -213,8 +213,8 @@
 <<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> An afternoon to watch traditional crafts at work. Ask before photographing workers.
 >>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Una tarde para ver la artesanía tradicional en acción. Pide permiso antes de fotografiar a los artesanos.
 
-<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
->>> « Nuestra opinión » es el punto de vista editorial de Discover Morocco, basado solo en la información de esta página. No es una valoración de visitantes y ninguna empresa paga por ella.
+<<< “Our take” is the editorial view of GoDiscoverMorocco.com, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Nuestra opinión » es el punto de vista editorial de GoDiscoverMorocco.com, basado solo en la información de esta página. No es una valoración de visitantes y ninguna empresa paga por ella.
 
 <<< Bab Bou Jeloud, the blue-tiled gate into the medina of Fes
 >>> Bab Bou Jeloud, la puerta de azulejos azules que da a la medina de Fez

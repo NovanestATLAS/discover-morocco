@@ -1,7 +1,7 @@
 # moroccan-food.html — English → fr
 
-<<< Moroccan food: what to eat and where | Discover Morocco
->>> Cuisine marocaine&nbsp;: que manger et où | Discover Morocco
+<<< Moroccan food: what to eat and where | GoDiscoverMorocco.com
+>>> Cuisine marocaine&nbsp;: que manger et où | GoDiscoverMorocco.com
 
 <<< Moroccan food guide: dishes to try in Morocco
 >>> Guide de la cuisine marocaine&nbsp;: les plats à goûter au Maroc

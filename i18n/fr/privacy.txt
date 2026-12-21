@@ -1,13 +1,13 @@
 # privacy.html — English → fr
 
-<<< Privacy notice | Discover Morocco
->>> Politique de confidentialité | Discover Morocco
+<<< Privacy notice | GoDiscoverMorocco.com
+>>> Politique de confidentialité | GoDiscoverMorocco.com
 
 <<< Privacy notice
 >>> Politique de confidentialité
 
-<<< Discover Morocco is a static information website. It has no accounts, no contact forms and no advertising trackers. It uses Google Analytics to count visits.
->>> Discover Morocco est un site d'information statique. Il n'a ni comptes, ni formulaires de contact, ni traceurs publicitaires. Il utilise Google Analytics pour compter les visites.
+<<< GoDiscoverMorocco.com is a static information website. It has no accounts, no contact forms and no advertising trackers. It uses Google Analytics to count visits.
+>>> GoDiscoverMorocco.com est un site d'information statique. Il n'a ni comptes, ni formulaires de contact, ni traceurs publicitaires. Il utilise Google Analytics pour compter les visites.
 
 <<< What we collect
 >>> Ce que nous collectons
@@ -66,14 +66,14 @@
 <<< Changes
 >>> Modifications
 
-<<< How Discover Morocco handles data: Google Analytics visit counts and how to opt out, no ad trackers, what your browser stores and the third parties involved.
->>> Comment Discover Morocco traite les données&nbsp;: Google Analytics et comment le refuser, aucun traceur publicitaire, stockage local et tiers concernés.
+<<< How GoDiscoverMorocco.com handles data: Google Analytics visit counts and how to opt out, no ad trackers, what your browser stores and the third parties involved.
+>>> Comment GoDiscoverMorocco.com traite les données&nbsp;: Google Analytics et comment le refuser, aucun traceur publicitaire, stockage local et tiers concernés.
 
 <<< Google Analytics visit counts and how to opt out, no advertising trackers. What your browser stores and which third parties serve content.
 >>> Comptage des visites par Google Analytics et comment le refuser, aucun traceur publicitaire. Ce que conserve votre navigateur et quels tiers fournissent du contenu.
 
-<<< Discover Morocco is a static information website. It has no accounts, no contact forms and no advertising trackers. It uses Google Analytics to count visits, and asks visitors in Europe first.
->>> Discover Morocco est un site d'information statique. Il n'a ni comptes, ni formulaires de contact, ni traceurs publicitaires. Il utilise Google Analytics pour compter les visites, et demande d'abord l'accord des visiteurs en Europe.
+<<< GoDiscoverMorocco.com is a static information website. It has no accounts, no contact forms and no advertising trackers. It uses Google Analytics to count visits, and asks visitors in Europe first.
+>>> GoDiscoverMorocco.com est un site d'information statique. Il n'a ni comptes, ni formulaires de contact, ni traceurs publicitaires. Il utilise Google Analytics pour compter les visites, et demande d'abord l'accord des visiteurs en Europe.
 
 <<< <strong>When it loads:</strong> if your device is set to a European time zone, where EU, UK and similar data-protection rules apply, the site asks you first in a small banner, and Google Analytics loads only if you click <em>Accept analytics</em>. Elsewhere it loads when you open a page. In both cases you can change your choice at any time with <em>Cookie settings</em> at the bottom of every page.
 >>> <strong>Quand il se charge&nbsp;:</strong> si votre appareil est réglé sur un fuseau horaire européen, où s'appliquent les règles de protection des données de l'UE, du Royaume-Uni et équivalentes, le site vous demande d'abord votre accord dans un petit bandeau, et Google Analytics ne se charge que si vous cliquez sur <em>Accepter la mesure d'audience</em>. Ailleurs, il se charge à l'ouverture d'une page. Dans les deux cas, vous pouvez changer d'avis à tout moment avec <em>Paramètres des cookies</em> en bas de chaque page.
@@ -90,14 +90,14 @@
 <<< <strong>Photographs:</strong> all photos are hosted on this site, so no image service is contacted.
 >>> <strong>Photos&nbsp;:</strong> toutes les photos sont hébergées sur ce site, aucun service d'images n'est donc contacté.
 
-<<< How Discover Morocco handles data: Google Analytics visit counts, the cookie choice for visitors in Europe, no ad trackers, what your browser stores and the third parties involved.
->>> Comment Discover Morocco traite les données&nbsp;: mesure d'audience Google Analytics, choix des cookies pour les visiteurs en Europe, aucun traceur publicitaire, ce que stocke votre navigateur et les tiers concernés.
+<<< How GoDiscoverMorocco.com handles data: Google Analytics visit counts, the cookie choice for visitors in Europe, no ad trackers, what your browser stores and the third parties involved.
+>>> Comment GoDiscoverMorocco.com traite les données&nbsp;: mesure d'audience Google Analytics, choix des cookies pour les visiteurs en Europe, aucun traceur publicitaire, ce que stocke votre navigateur et les tiers concernés.
 
 <<< Google Analytics visit counts, the cookie choice for visitors in Europe, no advertising trackers. What your browser stores and which third parties serve content.
 >>> Mesure d'audience Google Analytics, choix des cookies pour les visiteurs en Europe, aucun traceur publicitaire. Ce que stocke votre navigateur et quels tiers fournissent du contenu.
 
-<<< How Discover Morocco handles data: Google Analytics visit counts, a cookie choice for visitors in Europe, no ad trackers, and what your browser stores.
->>> Comment Discover Morocco traite les données : mesure d'audience Google Analytics, choix des cookies en Europe, aucun traceur publicitaire.
+<<< How GoDiscoverMorocco.com handles data: Google Analytics visit counts, a cookie choice for visitors in Europe, no ad trackers, and what your browser stores.
+>>> Comment GoDiscoverMorocco.com traite les données : mesure d'audience Google Analytics, choix des cookies en Europe, aucun traceur publicitaire.
 
 <<< <strong>Page feedback:</strong> if you answer <em>Was this page helpful?</em> at the end of a guide, your yes or no is sent to Google Analytics with the page address, only if Google Analytics is allowed to load, and the answer is saved in your browser&#x27;s local storage under the name <code>dm-feedback</code> so the question is not shown again on that page. It contains no personal data.
 >>> <strong>Avis sur la page&nbsp;:</strong> si vous répondez à <em>Cette page vous a-t-elle été utile&nbsp;?</em> à la fin d'un guide, votre oui ou non est envoyé à Google Analytics avec l'adresse de la page, uniquement si Google Analytics est autorisé à se charger, et la réponse est enregistrée dans le stockage local de votre navigateur sous le nom <code>dm-feedback</code> pour que la question ne s'affiche plus sur cette page. Elle ne contient aucune donnée personnelle.
@@ -108,8 +108,8 @@
 <<< Partner links
 >>> Liens partenaires
 
-<<< Some guides end with links to booking partners, such as GetYourGuide, Viator and DiscoverCars, each marked <em>Affiliate link</em>. If you book through one of them, the partner may pay Discover Morocco a commission, at no extra cost to you.
->>> Certains guides se terminent par des liens vers des partenaires de réservation, comme GetYourGuide, Viator et DiscoverCars, chacun marqué <em>Lien affilié</em>. Si vous réservez par l'un d'eux, le partenaire peut verser une commission à Discover Morocco, sans frais supplémentaires pour vous.
+<<< Some guides end with links to booking partners, such as GetYourGuide, Viator and DiscoverCars, each marked <em>Affiliate link</em>. If you book through one of them, the partner may pay GoDiscoverMorocco.com a commission, at no extra cost to you.
+>>> Certains guides se terminent par des liens vers des partenaires de réservation, comme GetYourGuide, Viator et DiscoverCars, chacun marqué <em>Lien affilié</em>. Si vous réservez par l'un d'eux, le partenaire peut verser une commission à GoDiscoverMorocco.com, sans frais supplémentaires pour vous.
 
 <<< Our pages send nothing to these partners. The link carries only our partner code, so the partner can see that the visit came from us. Once you are on the partner's website, it may set its own cookies to record this, under its own privacy policy. Partners report bookings and commissions to us, but we do not receive your name, payment details or contact information.
 >>> Nos pages n'envoient rien à ces partenaires. Le lien ne contient que notre code partenaire, pour que le partenaire voie que la visite vient de chez nous. Une fois sur le site du partenaire, celui-ci peut déposer ses propres cookies pour l'enregistrer, selon sa propre politique de confidentialité. Les partenaires nous indiquent les réservations et les commissions, mais nous ne recevons ni votre nom, ni vos données de paiement, ni vos coordonnées.

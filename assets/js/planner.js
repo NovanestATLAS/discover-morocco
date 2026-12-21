@@ -265,7 +265,7 @@ export function analyse(s) {
   const totals = {};
   for (const x of s.stops) totals[x.id] = (totals[x.id] || 0) + x.nights;
   const stopNotes = s.stops.map((x) => {
-    if (x.id === 'other') return { warn: false, text: t('No Discover Morocco guide yet — research this stop separately.') };
+    if (x.id === 'other') return { warn: false, text: t('No GoDiscoverMorocco.com guide yet — research this stop separately.') };
     const g = GUIDES[x.id];
     const nights = totals[x.id];
     if (nights < g.min) return { warn: true, text: t('Shorter than suggested. {hint}', { hint: t(g.hint) }) };
@@ -756,7 +756,7 @@ function initUI(rootEl) {
       if (id.startsWith('other:')) {
         const label = id.slice(6);
         sec.append(el('h3', null, label));
-        sec.append(el('p', null, t('No Discover Morocco guide yet — research this stop separately.')));
+        sec.append(el('p', null, t('No GoDiscoverMorocco.com guide yet — research this stop separately.')));
       } else {
         const label = t(GUIDES[id].name);
         sec.append(el('h3', null, t('What to see in {place}', { place: label })));

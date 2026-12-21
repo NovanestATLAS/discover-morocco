@@ -1,7 +1,7 @@
 # destinations/essaouira.html — English → es
 
-<<< Essaouira travel guide | Discover Morocco
->>> Guía de viaje de Essaouira | Discover Morocco
+<<< Essaouira travel guide | GoDiscoverMorocco.com
+>>> Guía de viaje de Essaouira | GoDiscoverMorocco.com
 
 <<< Essaouira travel guide
 >>> Guía de viaje de Essaouira
@@ -168,5 +168,5 @@
 <<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> Good for long walks and wind sports. Bring a layer, as the wind can be strong.
 >>> <span class="our-take-label">Nuestra opinión:</span> <strong>Merece la pena.</strong> Buena para largos paseos y deportes de viento. Lleva una capa de abrigo, porque el viento puede ser fuerte.
 
-<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
->>> « Nuestra opinión » es el punto de vista editorial de Discover Morocco, basado solo en la información de esta página. No es una valoración de visitantes y ninguna empresa paga por ella.
+<<< “Our take” is the editorial view of GoDiscoverMorocco.com, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Nuestra opinión » es el punto de vista editorial de GoDiscoverMorocco.com, basado solo en la información de esta página. No es una valoración de visitantes y ninguna empresa paga por ella.

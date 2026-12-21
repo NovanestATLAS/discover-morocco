@@ -3,8 +3,8 @@
 <<< Skip to main content
 >>> Aller au contenu principal
 
-<<< <span aria-hidden="true">✦</span> DISCOVER <b>MOROCCO</b><small>INDEPENDENT TRAVEL GUIDE</small>
->>> <span aria-hidden="true">✦</span> DISCOVER <b>MOROCCO</b><small>GUIDE DE VOYAGE INDÉPENDANT</small>
+<<< <span aria-hidden="true">✦</span> GoDiscover<b>Morocco</b>.com<small>Independent guide to Morocco.</small>
+>>> <span aria-hidden="true">✦</span> GoDiscover<b>Morocco</b>.com<small>Guide indépendant du Maroc.</small>
 
 <<< Menu
 >>> Menu
@@ -117,8 +117,8 @@
 <<< Photo credits
 >>> Crédits photo
 
-<<< © <span data-year>2026</span> Discover Morocco
->>> © <span data-year>2026</span> Discover Morocco
+<<< © <span data-year>2026</span> GoDiscoverMorocco.com
+>>> © <span data-year>2026</span> GoDiscoverMorocco.com
 
 <<< Independent travel guide · We are not an official tourism authority. Always verify current transport, opening hours, prices and local guidance before travelling.
 >>> Guide de voyage indépendant · Nous ne sommes pas un office de tourisme officiel. Vérifiez toujours les transports, horaires d'ouverture, prix et consignes locales en vigueur avant de partir.
@@ -165,3 +165,6 @@
 
 <<< What to wear in Morocco
 >>> Que porter au Maroc
+
+<<< GoDiscoverMorocco.com
+>>> GoDiscoverMorocco.com

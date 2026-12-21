@@ -1,7 +1,7 @@
 # routes.html — English → fr
 
-<<< Morocco routes: train, coach or car? | Discover Morocco
->>> Trajets au Maroc&nbsp;: train ou autocar&nbsp;? | Discover Morocco
+<<< Morocco routes: train, coach or car? | GoDiscoverMorocco.com
+>>> Trajets au Maroc : train ou autocar ? | GoDiscoverMorocco.com
 
 <<< Route finder
 >>> Calculateur d’itinéraire
@@ -408,8 +408,8 @@
 <<< Which train, which station, when a coach takes over, and whether you need a car: city-to-city answers for Morocco.
 >>> Quel train, quelle gare, quand l’autocar prend le relais, et faut-il une voiture&nbsp;: les réponses ville par ville au Maroc.
 
-<<< Discover Morocco route finder
->>> Calculateur d’itinéraire Discover Morocco
+<<< GoDiscoverMorocco.com route finder
+>>> Calculateur d’itinéraire GoDiscoverMorocco.com
 
 <<< Swap from and to
 >>> Inverser départ et arrivée

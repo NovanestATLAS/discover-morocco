@@ -1,7 +1,7 @@
 # destinations/chefchaouen.html — English → fr
 
-<<< Chefchaouen travel guide | Discover Morocco
->>> Guide de voyage de Chefchaouen | Discover Morocco
+<<< Chefchaouen travel guide | GoDiscoverMorocco.com
+>>> Guide de voyage de Chefchaouen | GoDiscoverMorocco.com
 
 <<< Chefchaouen travel guide
 >>> Guide de voyage de Chefchaouen
@@ -183,8 +183,8 @@
 <<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> For walkers with a spare day, with a responsible local guide.
 >>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> Pour les marcheurs qui ont une journée de plus, avec un guide local responsable.
 
-<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
->>> « Notre avis » est le point de vue éditorial de Discover Morocco, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.
+<<< “Our take” is the editorial view of GoDiscoverMorocco.com, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Notre avis » est le point de vue éditorial de GoDiscoverMorocco.com, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.
 
 <<< The tall Akchour waterfall in Talassemtane National Park, in the Rif near Chefchaouen
 >>> La haute cascade d’Akchour, dans le parc national de Talassemtane, dans le Rif près de Chefchaouen

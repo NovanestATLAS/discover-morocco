@@ -1,7 +1,7 @@
 # destinations/high-atlas.html — English → fr
 
-<<< Imlil, Toubkal and Ouzoud Falls guide | Discover Morocco
->>> Guide d'Imlil, du Toubkal et d'Ouzoud | Discover Morocco
+<<< Imlil, Toubkal and Ouzoud Falls guide | GoDiscoverMorocco.com
+>>> Guide d'Imlil, du Toubkal et d'Ouzoud | GoDiscoverMorocco.com
 
 <<< Imlil, High Atlas
 >>> Imlil, Haut Atlas
@@ -143,5 +143,5 @@
 <<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> Impressive 110 m falls, but a long day from Marrakech, in another part of the Atlas.
 >>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> Des chutes impressionnantes de 110 m, mais une longue journée depuis Marrakech, dans une autre partie de l’Atlas.
 
-<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
->>> « Notre avis » est le point de vue éditorial de Discover Morocco, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.
+<<< “Our take” is the editorial view of GoDiscoverMorocco.com, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Notre avis » est le point de vue éditorial de GoDiscoverMorocco.com, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.

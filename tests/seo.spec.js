@@ -63,16 +63,45 @@ test.describe('SEO metadata', () => {
 });
 
 test.describe('brand and trust', () => {
-  test('one identity: Discover Morocco, an independent guide', async ({ page }) => {
+  test('one identity: GoDiscoverMorocco.com, an independent guide', async ({ page }) => {
     await page.goto('index.html');
-    await expect(page.locator('header.top .brand small')).toHaveText('INDEPENDENT TRAVEL GUIDE');
+    await expect(page.locator('header.top .brand small')).toHaveText('Independent guide to Morocco.');
     await expect(page.locator('footer .copy')).toContainText('not an official tourism authority');
     const site = await page.$$eval('script[type="application/ld+json"]', (els) => els.map((e) => JSON.parse(e.textContent)).find((d) => d['@type'] === 'WebSite'));
-    expect(site.name).toBe('Discover Morocco');
+    expect(site.name).toBe('GoDiscoverMorocco.com');
     // "Go Discover Morocco" is a tour operator's name: the site never claims it.
     expect(JSON.stringify(site)).not.toMatch(/Go Discover Morocco|English-language/);
     await page.goto('fr/index.html');
-    await expect(page.locator('header.top .brand small')).toHaveText('GUIDE DE VOYAGE INDÉPENDANT');
+    await expect(page.locator('header.top .brand small')).toHaveText('Guide indépendant du Maroc.');
+    await expect(page.locator('header.top .brand')).toContainText('GoDiscoverMorocco.com');
+    await page.goto('es/index.html');
+    await expect(page.locator('header.top .brand small')).toHaveText('Guía independiente de Marruecos.');
+  });
+
+  test('header brand fits on small phones in every language', async ({ page }) => {
+    for (const width of [320, 360, 390]) {
+      await page.setViewportSize({ width, height: 740 });
+      for (const p of ['index.html', 'fr/index.html', 'es/index.html', 'destinations/marrakech.html']) {
+        await page.goto(p);
+        const r = await page.evaluate(() => {
+          const brand = document.querySelector('header.top .brand').getBoundingClientRect();
+          const next = { left: Math.min(...[...document.querySelectorAll('header.top > .top-actions, header.top > .menu')].map((e) => e.getBoundingClientRect()).filter((b) => b.width > 0).map((b) => b.left)) };
+                    return { gap: next.left - brand.right, clipped: [...document.querySelectorAll('header.top .brand, header.top .brand small')].some((e) => e.scrollWidth > e.clientWidth + 1), overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth };
+        });
+        expect(r.gap, `${p} at ${width}px: brand overlaps the menu button`).toBeGreaterThanOrEqual(0);
+        expect(r.clipped, `${p} at ${width}px: brand text clipped`).toBe(false);
+        expect(r.overflow, `${p} at ${width}px: horizontal overflow`).toBe(false);
+      }
+    }
+  });
+
+  test('About lists only the evidence label in use, and the Marrakech guide uses it', async ({ page }) => {
+    await page.goto('about.html');
+    await expect(page.locator('#labels ~ .table-scroll tbody tr')).toHaveCount(1);
+    await expect(page.locator('main')).not.toContainText('If you remember only two tips');
+    await page.goto('destinations/marrakech.html');
+    await expect(page.locator('main p.fineprint', { hasText: 'Officially verified.' })).toHaveCount(3);
+    await expect(page.locator('main')).not.toContainText('3.5 km');
   });
 
   test('About explains how facts are checked and no longer says English-only', async ({ page }) => {

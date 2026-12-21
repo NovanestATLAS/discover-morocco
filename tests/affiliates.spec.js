@@ -102,7 +102,7 @@ test.describe('with partners switched on (test config)', () => {
       ['booking', 'https://www.booking.com/index.html?aid=TEST123', 'sponsored noopener', '_blank'],
       ['airalo', 'https://www.airalo.com/morocco-esim?ref=T9', 'sponsored noopener', '_blank'],
     ]);
-    await expect(page.locator('.reco-partners')).toContainText('Affiliate links: if you book through them, Discover Morocco may earn a commission');
+    await expect(page.locator('.reco-partners')).toContainText('Affiliate links: if you book through them, GoDiscoverMorocco.com may earn a commission');
     await expect(page.locator('.reco-partners .pcard').first().locator('.pcard-title')).toHaveText('Places to stay');
     await expect(page.locator('.reco-partners .pcard').first().locator('.pcard-tag')).toHaveText('Affiliate link');
     await expect(links.first().locator('.visually-hidden')).toHaveText(' (opens in a new tab)');

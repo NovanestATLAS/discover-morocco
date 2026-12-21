@@ -1,7 +1,7 @@
 # routes.html — English → es
 
-<<< Morocco routes: train, coach or car? | Discover Morocco
->>> Rutas en Marruecos: ¿tren o autocar? | Discover Morocco
+<<< Morocco routes: train, coach or car? | GoDiscoverMorocco.com
+>>> Rutas en Marruecos: ¿tren o autocar? | GoDiscoverMorocco.com
 
 <<< Route finder
 >>> Buscador de rutas
@@ -408,8 +408,8 @@
 <<< Which train, which station, when a coach takes over, and whether you need a car: city-to-city answers for Morocco.
 >>> Qué tren, qué estación, cuándo toma el relevo el autocar y si necesitas coche: respuestas de ciudad a ciudad en Marruecos.
 
-<<< Discover Morocco route finder
->>> Buscador de rutas de Discover Morocco
+<<< GoDiscoverMorocco.com route finder
+>>> Buscador de rutas de GoDiscoverMorocco.com
 
 <<< Swap from and to
 >>> Intercambiar origen y destino

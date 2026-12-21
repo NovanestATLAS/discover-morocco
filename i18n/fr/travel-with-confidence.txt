@@ -1,7 +1,7 @@
 # travel-with-confidence.html — English → fr
 
-<<< Travel with confidence in Morocco | Discover Morocco
->>> Voyager en confiance au Maroc | Discover Morocco
+<<< Travel with confidence in Morocco | GoDiscoverMorocco.com
+>>> Voyager en confiance au Maroc | GoDiscoverMorocco.com
 
 <<< Travel with confidence
 >>> Voyager en confiance

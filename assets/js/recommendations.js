@@ -121,7 +121,7 @@ function cards(config, providers, el, kinds) {
 function disclosure() {
   const note = document.createElement('p');
   note.className = 'fineprint reco-disclosure';
-  note.textContent = t('Affiliate links: if you book through them, Discover Morocco may earn a commission, at no extra cost to you.');
+  note.textContent = t('Affiliate links: if you book through them, GoDiscoverMorocco.com may earn a commission, at no extra cost to you.');
   return note;
 }
 

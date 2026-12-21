@@ -1,4 +1,4 @@
-# Discover Morocco
+# GoDiscoverMorocco.com
 
 > An independent, non-commercial travel guide to Morocco: where to go, its history and monuments, practical essentials (emergency numbers, money, SIM cards, plugs), getting around (trains, coaches, taxis, airport transfers), food and suggested itineraries. Facts are checked against official sources such as the UK Foreign Office travel advice, the Moroccan National Tourist Office and UNESCO; prices and opening hours are deliberately not listed because they change often.
 
@@ -62,7 +62,7 @@ Key facts on this site: emergency numbers in Morocco are 150 (ambulance and fire
 - [Morocco in photos](https://godiscovermorocco.com/gallery.html): identified and credited photos of real places, with licences.
 
 ## En français
-- [Discover Morocco en français : préparez votre voyage au Maroc](https://godiscovermorocco.com/fr/): the whole guide in French (every page except the photo gallery), translated from the English pages with the same facts, links and tools.
+- [GoDiscoverMorocco.com en français : préparez votre voyage au Maroc](https://godiscovermorocco.com/fr/): the whole guide in French (every page except the photo gallery), translated from the English pages with the same facts, links and tools.
 - [L'essentiel du Maroc et numéros d'urgence](https://godiscovermorocco.com/fr/essentials.html)
 - [Déjà au Maroc ? Guide de poche](https://godiscovermorocco.com/fr/in-morocco.html)
 - [Se déplacer au Maroc : trains, bus et taxis](https://godiscovermorocco.com/fr/getting-around.html)
@@ -70,7 +70,7 @@ Key facts on this site: emergency numbers in Morocco are 150 (ambulance and fire
 - [Guides des destinations au Maroc](https://godiscovermorocco.com/fr/destinations/)
 
 ## En español
-- [Discover Morocco: planifica tu viaje a Marruecos](https://godiscovermorocco.com/es/): the whole guide in Spanish (every page except the photo gallery), translated from the English pages with the same facts, links and tools.
+- [GoDiscoverMorocco.com: planifica tu viaje a Marruecos](https://godiscovermorocco.com/es/): the whole guide in Spanish (every page except the photo gallery), translated from the English pages with the same facts, links and tools.
 - [Lo esencial de Marruecos y emergencias](https://godiscovermorocco.com/es/essentials.html)
 - [¿Ya en Marruecos? Guía de bolsillo](https://godiscovermorocco.com/es/in-morocco.html)
 - [Cómo moverse por Marruecos: trenes, autobuses y taxis](https://godiscovermorocco.com/es/getting-around.html)

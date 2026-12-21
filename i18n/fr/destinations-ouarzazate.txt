@@ -1,7 +1,7 @@
 # destinations/ouarzazate.html — English → fr
 
-<<< Ouarzazate and Aït Benhaddou guide | Discover Morocco
->>> Guide de Ouarzazate et d'Aït Benhaddou | Discover Morocco
+<<< Ouarzazate and Aït Benhaddou guide | GoDiscoverMorocco.com
+>>> Guide de Ouarzazate et d'Aït Benhaddou | GoDiscoverMorocco.com
 
 <<< Ouarzazate and Aït Benhaddou travel guide
 >>> Guide de voyage de Ouarzazate et d'Aït Benhaddou
@@ -171,5 +171,5 @@
 <<< <span class="our-take-label">Our take:</span> <strong>Worth the detour.</strong> Best with a night on the way to Merzouga, so you can see both gorges without rushing.
 >>> <span class="our-take-label">Notre avis :</span> <strong>Vaut le détour.</strong> Idéal avec une nuit sur la route de Merzouga, pour voir les deux gorges sans vous presser.
 
-<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
->>> « Notre avis » est le point de vue éditorial de Discover Morocco, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.
+<<< “Our take” is the editorial view of GoDiscoverMorocco.com, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Notre avis » est le point de vue éditorial de GoDiscoverMorocco.com, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.

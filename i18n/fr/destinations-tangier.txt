@@ -1,7 +1,7 @@
 # destinations/tangier.html — English → fr
 
-<<< Tangier and Asilah travel guide | Discover Morocco
->>> Guide de Tanger et d'Asilah | Discover Morocco
+<<< Tangier and Asilah travel guide | GoDiscoverMorocco.com
+>>> Guide de Tanger et d'Asilah | GoDiscoverMorocco.com
 
 <<< Tangier and Asilah travel guide
 >>> Guide de voyage de Tanger et d'Asilah
@@ -258,8 +258,8 @@
 <<< <span class="our-take-label">Our take:</span> <strong>If you have time.</strong> A short visit below Cap Spartel, best on the same trip.
 >>> <span class="our-take-label">Notre avis :</span> <strong>Si vous avez le temps.</strong> Une courte visite sous le cap Spartel, à faire lors de la même sortie.
 
-<<< “Our take” is the editorial view of Discover Morocco, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
->>> « Notre avis » est le point de vue éditorial de Discover Morocco, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.
+<<< “Our take” is the editorial view of GoDiscoverMorocco.com, based only on the facts on this page. It is not a visitor rating, and no business pays for it.
+>>> « Notre avis » est le point de vue éditorial de GoDiscoverMorocco.com, fondé uniquement sur les informations de cette page. Ce n’est pas une note de visiteurs, et aucune entreprise ne paie pour y figurer.
 
 <<< The Cap Spartel lighthouse among palm trees above the sea, west of Tangier
 >>> Le phare du cap Spartel entre les palmiers, au-dessus de la mer, à l’ouest de Tanger

@@ -1,7 +1,7 @@
 # destinations/agadir.html — English → es
 
-<<< Agadir &amp; Taghazout: beaches and surfing | Discover Morocco
->>> Agadir y Taghazout: playas y surf | Discover Morocco
+<<< Agadir &amp; Taghazout: beaches and surfing | GoDiscoverMorocco.com
+>>> Agadir y Taghazout: playas y surf | GoDiscoverMorocco.com
 
 <<< Agadir and Taghazout: beaches and surfing
 >>> Agadir y Taghazout: playas y surf
@@ -246,8 +246,8 @@
 <<< <strong>Sources:</strong> Wikipedia article on Mission: Impossible – Rogue Nation (checked December 2026).
 >>> <strong>Fuentes:</strong> artículo de Wikipedia sobre Misión: Imposible – Nación Secreta (consultado en diciembre de 2026).
 
-<<< Agadir &amp; Taghazout: winter sun and surfing | Discover Morocco
->>> Agadir y Taghazout en invierno: sol, playas y surf | Discover Morocco
+<<< Agadir &amp; Taghazout: winter sun and surfing | GoDiscoverMorocco.com
+>>> Agadir y Taghazout en invierno: sol, playas y surf | GoDiscoverMorocco.com
 
 <<< Agadir and Taghazout: winter sun, beaches and surfing
 >>> Agadir y Taghazout: sol de invierno, playas y surf
@@ -378,8 +378,8 @@
 <<< Agadir winter weather (scrolls sideways on small screens)
 >>> El tiempo en invierno en Agadir (se desplaza en horizontal en pantallas pequeñas)
 
-<<< Agadir and Taghazout: winter sun and surf | Discover Morocco
->>> Agadir y Taghazout: invierno, sol y surf | Discover Morocco
+<<< Agadir and Taghazout: winter sun and surf | GoDiscoverMorocco.com
+>>> Agadir y Taghazout: invierno, sol y surf | GoDiscoverMorocco.com
 
 <<< Agadir or Taghazout for winter sun? December to February weather, the best beaches, beginner surf spots, the Kasbah of Agadir Oufella and how to get there.
 >>> ¿Agadir o Taghazout para el sol de invierno? El tiempo de diciembre a febrero, las mejores playas, surf para principiantes y la alcazaba de Agadir Oufella.

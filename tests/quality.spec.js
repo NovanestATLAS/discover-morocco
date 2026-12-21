@@ -141,7 +141,7 @@ test.describe('food page photos', () => {
 });
 
 test('the About page names who makes the site, in every language', async ({ page }) => {
-  for (const [p, h] of [['about.html', 'Who makes Discover Morocco'], ['fr/about.html', 'Qui fait Discover Morocco'], ['es/about.html', 'Quién hace Discover Morocco']]) {
+  for (const [p, h] of [['about.html', 'Who makes GoDiscoverMorocco.com'], ['fr/about.html', 'Qui fait GoDiscoverMorocco.com'], ['es/about.html', 'Quién hace GoDiscoverMorocco.com']]) {
     await page.goto(p);
     await expect(page.locator('h2#who')).toHaveText(h);
     await expect(page.locator('h2#who + p')).toContainText('Novanest ATLAS');
