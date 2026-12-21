@@ -561,9 +561,7 @@ table.data tbody th{color:var(--green)}
 .reco-partners h3{margin:0 0 10px;font-size:1.05rem}
 .reco-disclosure{margin:10px 0 0;font-size:.85rem}
 /* Partner photo cards: photo, short benefit line, a clear button per partner, visible affiliate tag */
-.reco-strip,.reco-inline{margin:22px 0 26px}
-main .reco-strip h2.reco-strip-title{margin:0 0 10px;padding:0;border:0;font:700 .8rem/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--rust)}
-main .reco-strip h2.reco-strip-title::before,main .reco-strip h2.reco-strip-title::after{content:none}
+.reco-inline{margin:22px 0 26px;max-width:640px}
 .pcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
 .pcard{position:relative;display:grid;grid-template-columns:minmax(120px,40%) 1fr;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
 .pcard::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;z-index:1;background:linear-gradient(90deg,var(--rust) 0 67%,var(--saffron) 67% 100%)}
@@ -587,7 +585,7 @@ main .reco-strip h2.reco-strip-title::before,main .reco-strip h2.reco-strip-titl
   .pcard-btn{display:block;padding:10px 12px}
   .pcard-tag{left:6px;bottom:6px;padding:2px 7px}
 }
-@media print{.reco-strip,.reco-inline,.pcards{display:none}}
+@media print{.reco-inline,.pcards{display:none}}
 .sight-photo{margin:-22px -22px 14px}
 .sight-photo img{border-radius:13px 13px 0 0;aspect-ratio:3/2;object-fit:cover}
 .sight-photo figcaption{padding:6px 22px 0;font-size:13px;color:var(--muted)}

@@ -5,11 +5,11 @@
 // data-reco-context picks the partner page through contextPlaces and each provider's placeUrls.
 //
 // Offers show as photo cards (one per kind of service, a clear button per partner, a visible
-// "Affiliate link" tag) in three places:
-//  - in the aside at the end of the guide (.reco-partners);
-//  - once near the top of the guide, after its short answer or before its first section (.reco-strip);
-//  - beside a section about that service: <div class="reco-inline no-print" data-reco-inline="transport"
-//    data-reco-context="morocco"></div> placed in the page.
+// "Affiliate link" tag), at most twice on a guide, so they never outweigh the travel information:
+//  - one card beside the section it helps with: <div class="reco-inline no-print" data-reco-inline="activity"
+//    data-reco-context="fes"></div> placed in the page (tours after the sights, car hire beside driving);
+//  - the box at the end of the guide (.reco-partners).
+// Car hire is listed in data-reco only on guides where driving genuinely helps.
 // The order of the words in data-reco is the order of the cards. data-reco-theme="desert" picks the
 // desert photo on a page whose place is not the desert itself (Agafay or Sahara).
 // Card photos are the site's own photos (credited on gallery.html), with the terracotta and saffron
@@ -132,27 +132,12 @@ function grid(list) {
   return g;
 }
 
-// Near the top: after the guide's short answer (or at-a-glance box), otherwise before its first
-// section, so the offers sit where readers decide without pushing the opening answer down.
-function topSpot(main) {
-  const area = main.querySelector('.content') || main;
-  const first = [...area.children].find((el) => el.matches('h2, section') && !el.matches('.toc, nav'));
-  if (!first) return null;
-  const ids = `${first.id} ${first.querySelector('h2')?.id || ''}`;
-  if (!/quick-answer|short-answer|glance/.test(ids)) return { parent: area, before: first };
-  if (first.tagName === 'SECTION') return { parent: area, before: first.nextElementSibling };
-  let el = first.nextElementSibling;
-  while (el && !el.matches('h2, section')) el = el.nextElementSibling;
-  return { parent: area, before: el };
-}
-
 export async function initRecommendations(root = document) {
   const slots = root.querySelectorAll('[data-reco]');
   const inline = root.querySelectorAll('[data-reco-inline]');
   if (!slots.length && !inline.length) return;
   const config = await loadConfig();
   const providers = Array.isArray(config.providers) ? config.providers : [];
-  let topDone = false;
   for (const slot of slots) {
     const kinds = (slot.dataset.reco || '').split(/\s+/).filter(Boolean);
     const list = cards(config, providers, slot, kinds);
@@ -163,23 +148,6 @@ export async function initRecommendations(root = document) {
     h.textContent = t('Book with our partners');
     box.append(h, grid(list), disclosure());
     slot.append(box);
-
-    const main = slot.closest('main');
-    const spot = !topDone && main ? topSpot(main) : null;
-    if (!spot) continue;
-    topDone = true;
-    const strip = document.createElement('section');
-    strip.className = 'reco-strip no-print';
-    strip.dataset.recoContext = slot.dataset.recoContext || '';
-    if (slot.dataset.recoTheme) strip.dataset.recoTheme = slot.dataset.recoTheme;
-    // Tours and car hire near the top; places to stay stay in the box at the end.
-    const topList = cards(config, providers, strip, kinds.filter((k) => k !== 'accommodation'));
-    if (!topList.length) continue;
-    const label = document.createElement('h2');
-    label.className = 'reco-strip-title';
-    label.textContent = t('Book with our partners');
-    strip.append(label, grid(topList), disclosure());
-    spot.parent.insertBefore(strip, spot.before || null);
   }
   for (const el of inline) {
     const list = cards(config, providers, el, (el.dataset.recoInline || '').split(/\s+/).filter(Boolean));

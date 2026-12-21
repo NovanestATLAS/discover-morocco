@@ -108,3 +108,24 @@ To report on these parameters in GA4, register them as custom dimensions
   the guide is independent. Explain that affiliate links may earn a commission and do not affect what is recommended.
 - **Partner rules:** check each programme's own rules on disclosure, link format and allowed
   placements.
+
+## Where partner cards appear (21 December 2026)
+
+Partner offers are photo cards (`assets/js/recommendations.js`), shown at most twice on a guide so
+they never outweigh the travel information:
+
+- **One card beside the section it helps with**, from a `<div class="reco-inline no-print"
+  data-reco-inline="activity|transport" data-reco-context="…">` placed in the page: tours after the
+  sights on destination guides and after the day-by-day plan on itineraries; desert trips in the
+  Sahara and Agafay guides; car hire beside the driving section (Getting around) and the airport
+  transfers (Which airport).
+- **The box at the end of the guide** (`aside.reco[data-reco]`).
+
+Car hire (`transport` in `data-reco`) is listed only where driving genuinely helps: the south,
+desert, mountains and coast, and road-trip routes. City guides and city or train routes have none.
+The visa and what-to-wear guides carry no offers. No card at the top of a page, and no card
+between individual sights.
+
+Outbound links carry the partner codes (GetYourGuide `partner_id`, Viator `pid`/`mcid`/`campaign`,
+DiscoverCars `a_aid`); `scripts/test/affiliates.test.mjs` checks every page context. Whether a
+booking is credited can only be seen in each partner's dashboard.
