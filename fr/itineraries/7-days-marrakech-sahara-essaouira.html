@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <!-- layout:head -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.googletagmanager.com; style-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; media-src 'self' https://download.quranicaudio.com; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.googletagmanager.com; style-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://api.web3forms.com; media-src 'self' https://download.quranicaudio.com; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#13294b">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
@@ -99,6 +99,25 @@
  </ol>
  </section>
 <div class="reco-inline no-print" data-reco-inline="activity" data-reco-context="7-days-marrakech-sahara-essaouira"></div>
+<section id="route-pdf" class="signup no-print" aria-labelledby="route-pdf-title">
+ <h2 id="route-pdf-title">Emportez cet itinéraire&nbsp;: PDF gratuit</h2>
+ <p>Recevez cet itinéraire de 7&nbsp;jours en PDF de 6&nbsp;pages, à imprimer ou à garder sur votre téléphone&nbsp;: l’itinéraire en un coup d’œil, le programme jour par jour, où dormir chaque nuit et que voir à chaque étape. Tout son contenu se trouve aussi sur cette page.</p>
+ <form class="signup-form" data-signup="route-7-days" novalidate>
+  <label class="signup-label" for="signup-email">Votre adresse e-mail</label>
+  <div class="signup-row">
+   <input id="signup-email" name="email" type="email" autocomplete="email" inputmode="email" required>
+   <button type="submit" class="btn" disabled>Recevoir le PDF gratuit</button>
+  </div>
+  <p class="signup-consent"><input id="signup-consent" name="consent" type="checkbox" required> <label for="signup-consent">J’accepte de recevoir ce guide et, de temps en temps, des e-mails de GoDiscoverMorocco.com pour préparer un voyage au Maroc. Je peux me désabonner à tout moment.</label></p>
+  <input class="signup-hp" name="botcheck" type="checkbox" tabindex="-1" aria-label="Laissez cette case vide" hidden>
+  <p class="signup-status" role="status" aria-live="polite"></p>
+  <p class="fineprint">Nous utilisons votre adresse uniquement pour vous envoyer ces e-mails, et nous ne la vendons ni ne la partageons jamais. Pour vous désabonner, répondez à l’un de nos e-mails ou écrivez à <a href="mailto:support@godiscovermorocco.com">support@godiscovermorocco.com</a>. Voir notre <a href="../privacy.html#route-guide">politique de confidentialité</a>.</p>
+ </form>
+ <div class="signup-done" hidden>
+  <p class="signup-msg" role="status"></p>
+  <p><a class="btn" href="../../assets/pdf/morocco-7-day-route-marrakech-sahara-essaouira.pdf" data-track-event="route_pdf_download">Télécharger le PDF</a></p>
+ </div>
+</section>
  <section id="trade-offs" aria-labelledby="trade-offs-title">
  <h2 id="trade-offs-title">Cet itinéraire est-il fait pour vous&nbsp;?</h2>
  <ul>

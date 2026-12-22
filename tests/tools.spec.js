@@ -705,3 +705,44 @@ test('transport comparison gives the coach time from Tangier to Chefchaouen', as
   await page.goto('compare-transport.html?from=tangier&to=chefchaouen');
   await expect(page.locator('#cmp-coach')).toContainText('About 2 h 30');
 });
+
+test.describe('free route guide sign-up', () => {
+  const PDF = {
+    '': 'morocco-7-day-route-marrakech-sahara-essaouira.pdf',
+    'fr/': 'maroc-itineraire-7-jours-marrakech-sahara-essaouira.pdf',
+    'es/': 'marruecos-ruta-7-dias-marrakech-sahara-essaouira.pdf',
+  };
+  for (const [prefix, file] of Object.entries(PDF)) {
+    test(`asks for consent, sends the sign-up and offers the PDF (${prefix || 'en/'})`, async ({ page, request }) => {
+      const sent = [];
+      await page.route('https://api.web3forms.com/submit', async (route) => {
+        sent.push(route.request().postDataJSON());
+        await route.fulfill({ status: 200, contentType: 'application/json', body: '{"success":true}' });
+      });
+      await page.goto(`${prefix}itineraries/7-days-marrakech-sahara-essaouira.html`);
+      const form = page.locator('form.signup-form');
+      const btn = form.locator('button[type="submit"]');
+      await expect(btn).toBeEnabled();
+      await form.locator('input[name="email"]').fill('not-an-address');
+      await btn.click();
+      await expect(form.locator('.signup-status')).not.toBeEmpty();
+      await form.locator('input[name="email"]').fill('traveller@example.com');
+      await btn.click();
+      expect(sent).toHaveLength(0); // consent box not ticked yet
+      await form.locator('input[name="consent"]').check();
+      await btn.click();
+      const link = page.locator('.signup-done a');
+      await expect(link).toBeVisible();
+      await expect(link).toHaveAttribute('href', new RegExp(`/assets/pdf/${file}$`));
+      expect(sent).toHaveLength(1);
+      expect(sent[0].email).toBe('traveller@example.com');
+      expect(sent[0].consent).toContain('Ticked');
+      expect((await request.get(`assets/pdf/${file}`)).status()).toBe(200);
+    });
+  }
+
+  test('related guides link to the sign-up', async ({ page }) => {
+    await page.goto('sahara-desert-guide.html');
+    await expect(page.locator('.pdf-promo a')).toHaveAttribute('href', 'itineraries/7-days-marrakech-sahara-essaouira.html#route-pdf');
+  });
+});

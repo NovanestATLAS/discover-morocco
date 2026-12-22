@@ -8,6 +8,13 @@ export const LOCALE = { en: 'en-US', fr: 'fr-FR', es: 'es-ES' }[LANG] || 'en-US'
 
 const STRINGS = {
   fr: {
+    // Free route guide sign-up (signup.js)
+    'The free PDF is not available yet. Everything in it is on this page.': 'Le PDF gratuit n’est pas encore disponible. Tout son contenu se trouve sur cette page.',
+    'Thank you! Your guide is ready to download.': 'Merci\u00a0! Votre guide est prêt à télécharger.',
+    'We could not save your address just now, but your guide is ready to download.': 'Nous n’avons pas pu enregistrer votre adresse pour le moment, mais votre guide est prêt à télécharger.',
+    'Please enter a valid email address.': 'Saisissez une adresse e-mail valide.',
+    'Please tick the box to agree to receive the guide and our emails.': 'Cochez la case pour accepter de recevoir le guide et nos e-mails.',
+    'Sending…': 'Envoi…',
     // Partner recommendations (recommendations.js)
     'Book with our partners': 'Réserver avec nos partenaires',
     'Places to stay': 'Hébergement',
@@ -355,6 +362,13 @@ const STRINGS = {
     'CTM and Supratours, several a day': 'CTM et Supratours, plusieurs par jour',
   },
   es: {
+    // Free route guide sign-up (signup.js)
+    'The free PDF is not available yet. Everything in it is on this page.': 'El PDF gratuito aún no está disponible. Todo su contenido está en esta página.',
+    'Thank you! Your guide is ready to download.': '¡Gracias! Tu guía está lista para descargar.',
+    'We could not save your address just now, but your guide is ready to download.': 'No hemos podido guardar tu dirección en este momento, pero tu guía está lista para descargar.',
+    'Please enter a valid email address.': 'Escribe una dirección de correo válida.',
+    'Please tick the box to agree to receive the guide and our emails.': 'Marca la casilla para aceptar recibir la guía y nuestros correos.',
+    'Sending…': 'Enviando…',
     // Partner recommendations (recommendations.js)
     'Book with our partners': 'Reserva con nuestros socios',
     'Places to stay': 'Alojamiento',

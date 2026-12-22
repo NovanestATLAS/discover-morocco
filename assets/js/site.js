@@ -40,6 +40,7 @@ import('./track.js').then((m) => m.initTracking()).catch(() => {});
 import('./feedback.js').then((m) => m.initFeedback()).catch(() => {});
 if (document.querySelector('[data-reco], [data-reco-inline]')) import('./recommendations.js').then((m) => m.initRecommendations()).catch(() => {});
 if (document.querySelector('img[data-hero-rotate]')) import('./hero-rotate.js').then((m) => m.initHeroRotation()).catch(() => {});
+if (document.querySelector('form.signup-form')) import('./signup.js').then((m) => m.initSignup()).catch(() => {});
 if (document.querySelector('[data-yt]')) import('./embed.js').then((m) => m.initEmbeds()).catch(() => {});
 
 // Language menu (<details class="langs">): close it on a click elsewhere or with Escape.

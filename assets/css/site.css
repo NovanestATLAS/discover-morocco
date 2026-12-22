@@ -756,3 +756,18 @@ a.btn.ghost:hover,a.btn.ghost:focus{color:#fff}
 .pack-list input{margin-top:5px;width:18px;height:18px;flex:none;accent-color:var(--rust)}
 .pack-list input:checked+span{color:var(--muted);text-decoration:line-through}
 @media print{.pack-lists{display:block}.pack-group{border:0;padding:0;margin:0 0 12px;break-inside:avoid}.pack-list input:checked+span{text-decoration:none;color:inherit}}
+/* Free route guide sign-up (assets/js/signup.js) */
+.signup{margin:36px 0;padding:22px 24px;border-radius:12px;background:var(--sand);border:1px solid var(--line);border-left:4px solid var(--rust)}
+.signup h2{margin-top:0}
+.signup-label{display:block;font-weight:700;margin:4px 0 6px}
+.signup-row{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
+.signup-row input{flex:1 1 240px;min-width:0;padding:12px 14px;font:inherit;border:1px solid #b9ab98;border-radius:8px;background:#fff;color:var(--ink)}
+.signup-row input:focus{outline:3px solid var(--saffron);outline-offset:1px}
+.signup-consent{display:flex;gap:10px;align-items:flex-start;margin:14px 0 0;font-size:15px}
+.signup-consent input{margin-top:4px;width:18px;height:18px;flex:none;accent-color:var(--rust)}
+.signup-status:empty{display:none}
+.signup-status{margin:10px 0 0;font-weight:600}
+.signup-status.bad{color:var(--rust)}
+.signup-done .signup-msg{font-weight:700;margin-top:0}
+.pdf-promo{margin:28px 0;padding:14px 18px;border-radius:10px;background:var(--sand);border-left:4px solid var(--rust)}
+.pdf-promo p{margin:0}

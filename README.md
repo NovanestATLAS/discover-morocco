@@ -36,6 +36,7 @@ Independent travel discovery and trip-planning website for visitors to Morocco, 
 | `in-morocco.html` | Pocket guide for travellers already in Morocco (one page, answer-first, built from the facts on the two pages above) |
 | `gallery.html` | Photo gallery and the credits/licence table for every self-hosted photo |
 | `about.html`, `privacy.html` | Editorial policy and privacy notice |
+| `assets/pdf/`, `assets/js/signup.js` | Free PDF of the 7-day Marrakech, Sahara and Essaouira route (EN/FR/ES), offered after an email sign-up on that route page (`#route-pdf`), with small promo boxes on related guides. Sign-ups go through Web3Forms to the inbox of the access key in `signup.js` (empty key = form off); the privacy notice (`privacy.html#route-guide`) describes it. The PDFs are built from the route pages by `scripts/pdf/` (Python, reportlab): rebuild them after changing that route. |
 | `search.html`, `search-index.json` | Site search (runs in the browser; the index is built by `npm run search`) |
 | `fr/`, `es/` | French and Spanish versions, **generated** from the English pages and `i18n/<lang>/` by `npm run sync`. Do not edit these files by hand |
 | `i18n/fr/*.txt`, `i18n/es/*.txt` | French and Spanish translations, one catalogue per page (`_layout.txt` for the header and footer) |

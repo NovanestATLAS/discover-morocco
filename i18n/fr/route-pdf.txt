@@ -1,0 +1,49 @@
+# Free route guide sign-up (7-day Marrakech, Sahara, Essaouira route), promo boxes and privacy notice.
+<<< Take this route with you: free PDF
+>>> Emportez cet itinéraire&nbsp;: PDF gratuit
+<<< Get this 7-day route as a 6-page PDF to print or keep on your phone: the route at a glance, the day-by-day plan, where to stay each night and what to see at each stop. Everything in it is also on this page.
+>>> Recevez cet itinéraire de 7&nbsp;jours en PDF de 6&nbsp;pages, à imprimer ou à garder sur votre téléphone&nbsp;: l’itinéraire en un coup d’œil, le programme jour par jour, où dormir chaque nuit et que voir à chaque étape. Tout son contenu se trouve aussi sur cette page.
+<<< Your email address
+>>> Votre adresse e-mail
+<<< Get the free PDF
+>>> Recevoir le PDF gratuit
+<<< I agree to receive this guide and occasional emails from GoDiscoverMorocco.com about planning a trip to Morocco. I can unsubscribe at any time.
+>>> J’accepte de recevoir ce guide et, de temps en temps, des e-mails de GoDiscoverMorocco.com pour préparer un voyage au Maroc. Je peux me désabonner à tout moment.
+<<< We use your address only to send you these emails, and we never sell or share it. To unsubscribe, reply to any of our emails or write to <a href="mailto:support@godiscovermorocco.com">support@godiscovermorocco.com</a>. See our <a href="../privacy.html#route-guide">privacy notice</a>.
+>>> Nous utilisons votre adresse uniquement pour vous envoyer ces e-mails, et nous ne la vendons ni ne la partageons jamais. Pour vous désabonner, répondez à l’un de nos e-mails ou écrivez à <a href="mailto:support@godiscovermorocco.com">support@godiscovermorocco.com</a>. Voir notre <a href="../privacy.html#route-guide">politique de confidentialité</a>.
+<<< Download the PDF
+>>> Télécharger le PDF
+<<< Leave this box empty
+>>> Laissez cette case vide
+<<< Free route guide
+>>> Guide d’itinéraire gratuit
+<<< <strong>Free PDF:</strong> our 7-day route from Marrakech to the Sahara and Essaouira, ready to print or keep on your phone. <a href="itineraries/7-days-marrakech-sahara-essaouira.html#route-pdf" data-track-event="route_pdf_promo">Get the free route guide</a>
+>>> <strong>PDF gratuit&nbsp;:</strong> notre itinéraire de 7&nbsp;jours de Marrakech au Sahara et à Essaouira, prêt à imprimer ou à garder sur votre téléphone. <a href="itineraries/7-days-marrakech-sahara-essaouira.html#route-pdf" data-track-event="route_pdf_promo">Recevoir le guide gratuit</a>
+<<< <strong>Free PDF:</strong> our 7-day route from Marrakech to the Sahara and Essaouira, ready to print or keep on your phone. <a href="../itineraries/7-days-marrakech-sahara-essaouira.html#route-pdf" data-track-event="route_pdf_promo">Get the free route guide</a>
+>>> <strong>PDF gratuit&nbsp;:</strong> notre itinéraire de 7&nbsp;jours de Marrakech au Sahara et à Essaouira, prêt à imprimer ou à garder sur votre téléphone. <a href="../itineraries/7-days-marrakech-sahara-essaouira.html#route-pdf" data-track-event="route_pdf_promo">Recevoir le guide gratuit</a>
+
+# privacy.html
+<<< GoDiscoverMorocco.com is a static information website. It has no accounts and no advertising trackers. Its only form is the optional sign-up for our free route guide. It uses Google Analytics to count visits, only if you accept it first.
+>>> GoDiscoverMorocco.com est un site d’information statique. Il n’a ni comptes ni traceurs publicitaires. Son seul formulaire est l’inscription facultative à notre guide d’itinéraire gratuit. Il utilise Google Analytics pour compter les visites, uniquement si vous l’acceptez d’abord.
+<<< <strong>Last updated:</strong> 22 December 2026
+>>> <strong>Dernière mise à jour&nbsp;:</strong> 22&nbsp;décembre 2026
+<<< The site has no server-side code of its own. Nothing you type is sent to us, except the email address you give if you sign up for our <a href="#route-guide">free route guide</a>. Google Analytics collects usage data for us, as described below.
+>>> Le site n’a pas de code côté serveur. Rien de ce que vous saisissez ne nous est envoyé, sauf l’adresse e-mail que vous donnez si vous vous inscrivez à notre <a href="#route-guide">guide d’itinéraire gratuit</a>. Google Analytics recueille pour nous des données d’utilisation, comme décrit ci-dessous.
+<<< Free route guide sign-up
+>>> Inscription au guide d’itinéraire gratuit
+<<< On our <a href="itineraries/7-days-marrakech-sahara-essaouira.html#route-pdf">7-day Marrakech, Sahara and Essaouira route</a>, you can ask for the route as a free PDF by giving your email address. Everything in the PDF is also on that page, so you do not have to sign up to read it.
+>>> Sur notre <a href="itineraries/7-days-marrakech-sahara-essaouira.html#route-pdf">itinéraire de 7&nbsp;jours Marrakech, Sahara et Essaouira</a>, vous pouvez demander l’itinéraire en PDF gratuit en donnant votre adresse e-mail. Tout le contenu du PDF se trouve aussi sur cette page&nbsp;: vous n’avez pas besoin de vous inscrire pour le lire.
+<<< <strong>What we collect:</strong> your email address, that you ticked the consent box and its wording, the guide you asked for, the language of the page and its address, and the time of your sign-up.
+>>> <strong>Ce que nous recueillons&nbsp;:</strong> votre adresse e-mail, le fait que vous avez coché la case de consentement et son texte, le guide demandé, la langue et l’adresse de la page, et l’heure de votre inscription.
+<<< <strong>Why:</strong> to give you the guide and to send you occasional emails about planning a trip to Morocco, because you agreed to receive them. We never sell your address or share it with partners or advertisers.
+>>> <strong>Pourquoi&nbsp;:</strong> pour vous remettre le guide et vous envoyer de temps en temps des e-mails pour préparer un voyage au Maroc, parce que vous avez accepté de les recevoir. Nous ne vendons jamais votre adresse et ne la partageons ni avec des partenaires ni avec des annonceurs.
+<<< <strong>Who processes it:</strong> the form is sent by Web3Forms, a form delivery service, to our mailbox hosted by Google. Web3Forms keeps a copy of each sign-up under its own privacy policy, on servers in the United States and other regions.
+>>> <strong>Qui la traite&nbsp;:</strong> le formulaire est transmis par Web3Forms, un service d’envoi de formulaires, à notre boîte mail hébergée par Google. Web3Forms conserve une copie de chaque inscription selon sa propre politique de confidentialité, sur des serveurs situés aux États-Unis et dans d’autres régions.
+<<< <strong>How long:</strong> we keep your address until you unsubscribe, then we delete it.
+>>> <strong>Combien de temps&nbsp;:</strong> nous gardons votre adresse jusqu’à votre désabonnement, puis nous la supprimons.
+<<< <strong>How to unsubscribe:</strong> reply to any of our emails, or write to <a href="mailto:support@godiscovermorocco.com">support@godiscovermorocco.com</a>, and we remove your address. You can also ask us at that address to see or correct what we hold about you.
+>>> <strong>Comment se désabonner&nbsp;:</strong> répondez à l’un de nos e-mails ou écrivez à <a href="mailto:support@godiscovermorocco.com">support@godiscovermorocco.com</a>, et nous supprimons votre adresse. Vous pouvez aussi nous demander à cette adresse de consulter ou de corriger les données que nous avons sur vous.
+<<< <strong>Analytics:</strong> only if you have accepted Google Analytics, the sign-up is counted as an event with the guide's name and the page. Your email address is never sent to Google Analytics.
+>>> <strong>Mesure d’audience&nbsp;:</strong> uniquement si vous avez accepté Google Analytics, l’inscription est comptée comme un événement, avec le nom du guide et la page. Votre adresse e-mail n’est jamais envoyée à Google Analytics.
+<<< If advertising, new partners or other forms are ever added, or analytics changes, this notice will be updated before the change goes live. Questions about this notice: <a href="mailto:support@godiscovermorocco.com">support@godiscovermorocco.com</a>.
+>>> Si de la publicité, de nouveaux partenaires ou d’autres formulaires sont un jour ajoutés, ou si la mesure d'audience change, cette politique sera mise à jour avant la mise en ligne du changement. Questions sur cette politique&nbsp;: <a href="mailto:support@godiscovermorocco.com">support@godiscovermorocco.com</a>.
