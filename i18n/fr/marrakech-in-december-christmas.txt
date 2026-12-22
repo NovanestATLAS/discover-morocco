@@ -308,3 +308,9 @@
 
 <<< The Koutoubia Mosque minaret seen from its gardens
 >>> Le minaret de la mosquée Koutoubia vu depuis ses jardins
+
+<<< In Essaouira, the Jazz sous l’Arganier festival holds its 10th edition from 27 to 29 December 2026, with 10 concerts at Dar Souiri.
+>>> À Essaouira, le festival Jazz sous l’Arganier tient sa 10<sup>e</sup>&nbsp;édition du 27 au 29&nbsp;décembre 2026, avec 10&nbsp;concerts à Dar Souiri.
+
+<<< Essaouira Mogador association, organiser of Jazz sous l’Arganier (10th edition, 27 to 29 December 2026, 10 concerts at Dar Souiri), announcement reported by Goud.ma on 21 December 2026, checked 22 December 2026.
+>>> Association Essaouira Mogador, organisatrice de Jazz sous l’Arganier (10<sup>e</sup>&nbsp;édition, du 27 au 29&nbsp;décembre 2026, 10&nbsp;concerts à Dar Souiri), annonce relayée par Goud.ma le 21&nbsp;décembre 2026, consultée le 22&nbsp;décembre 2026.
