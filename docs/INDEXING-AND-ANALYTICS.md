@@ -46,7 +46,7 @@ The site loads **Google Analytics 4** directly, with the Measurement ID **G-2FFH
 - **Ads later:** AdSense in the EEA and UK needs a Google-certified consent platform (CMP) and an `ads.txt` file. Neither exists, because the site shows no ads.
 
 **Content-Security-Policy** (`partials/head.html`) allows only Google's analytics hosts:
-- `script-src https://*.googletagmanager.com https://emrldtp.com` (Travelpayouts site script, loaded only after consent; see assets/js/analytics.js);
+- `script-src https://*.googletagmanager.com`;
 - `img-src` and `connect-src`: `https://*.google-analytics.com`, `https://*.analytics.google.com` and `https://*.googletagmanager.com`.
 
 ### If you switch back to Tag Manager
