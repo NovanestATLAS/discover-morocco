@@ -255,3 +255,22 @@
 
 <<< <strong>Which airport?</strong> Our <a href="morocco-airports.html">airports guide</a> compares the main airports by trip, distance from town and transport into the city.
 >>> <strong>Quel aéroport&nbsp;?</strong> Notre <a href="morocco-airports.html">guide des aéroports</a> compare les principaux aéroports selon le voyage, la distance de la ville et les transports vers le centre.
+
+<<< Marrakech to Casablanca airport
+>>> De Marrakech à l'aéroport de Casablanca
+<<< From Marrakech to a flight at Casablanca airport
+>>> De Marrakech à un vol depuis l'aéroport de Casablanca
+<<< Many trips start in Marrakech and fly home from Casablanca Mohammed V. The train is the simplest way, with one change:
+>>> Beaucoup de voyages commencent à Marrakech et se terminent par un vol depuis Casablanca Mohammed V. Le train est le plus simple, avec une correspondance&nbsp;:
+<<< <strong>Marrakech to Casa-Voyageurs:</strong> a regular ONCF train, about 2 hours 55 minutes, roughly every hour on the timetable in force since 14 September 2026.
+>>> <strong>Marrakech–Casa-Voyageurs&nbsp;:</strong> un train ONCF classique, environ 2 h 55, à peu près toutes les heures selon les horaires en vigueur depuis le 14 septembre 2026.
+<<< <strong>Casa-Voyageurs to the airport:</strong> change to the airport train. ONDA puts the trip between the airport and Casa-Voyageurs at about 30 minutes, and the airport station is in the basement of Terminal 1.
+>>> <strong>Casa-Voyageurs–aéroport&nbsp;:</strong> prenez le train de l'aéroport. Selon l'ONDA, le trajet entre l'aéroport et Casa-Voyageurs dure environ 30 minutes, et la gare de l'aéroport se trouve au sous-sol du terminal 1.
+<<< With the change, allow about 3 hours 30 minutes of travel, plus the wait for the airport train. For a midday flight, take an early train or spend the night before in Casablanca, so a late train does not cost you the flight.
+>>> Avec la correspondance, comptez environ 3 h 30 de trajet, plus l'attente du train de l'aéroport. Pour un vol en milieu de journée, prenez un train tôt le matin ou passez la nuit précédente à Casablanca, pour qu'un train en retard ne vous fasse pas manquer l'avion.
+<<< Check the times on the <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">ONCF website<span class="visually-hidden"> (opens in a new tab)</span></a> the day before you travel, and see there whether one ticket covers the whole trip or you buy the airport leg at Casa-Voyageurs. ONDA lists airport train tickets at 60 dirhams in second class and 80 in first; the page carries no date.
+>>> Vérifiez les horaires sur le <a class="ext" href="https://www.oncf.ma/" target="_blank" rel="noopener">site de l'ONCF<span class="visually-hidden"> (s'ouvre dans un nouvel onglet)</span></a> la veille du départ, et regardez-y si un seul billet couvre tout le trajet ou s'il faut acheter le trajet vers l'aéroport à Casa-Voyageurs. L'ONDA indique des billets de train de l'aéroport à 60 dirhams en deuxième classe et 80 en première&nbsp;; la page n'est pas datée.
+<<< ONDA, Mohammed V airport “By train” page (station in Terminal 1, stations served, about 30 minutes to Casa-Voyageurs, ticket prices), checked 22 December 2026.
+>>> ONDA, page «&nbsp;Par train&nbsp;» de l'aéroport Mohammed V (gare au terminal 1, gares desservies, environ 30 minutes jusqu'à Casa-Voyageurs, prix des billets), consultée le 22 décembre 2026.
+<<< ONCF timetables in force since 14 September 2026, via our <a href="compare-transport.html">transport comparison</a> (Casablanca to Marrakech, about 2 hours 55 minutes, every hour), read 20 December 2026.
+>>> Horaires de l'ONCF en vigueur depuis le 14 septembre 2026, via notre <a href="compare-transport.html">comparateur de transports</a> (Casablanca–Marrakech, environ 2 h 55, toutes les heures), consultés le 20 décembre 2026.
