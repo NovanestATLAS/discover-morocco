@@ -145,8 +145,8 @@
 <<< At least 4 hours for the square, the medina, Ras el Ma and, if you are quick, the Spanish Mosque viewpoint. One night lets you see the town early in the morning and at sunset.
 >>> Al menos 4 horas para la plaza, la medina, Ras el Ma y, si vas rápido, el mirador de la Mezquita Española. Una noche te permite ver la ciudad temprano y al atardecer.
 
-<<< Coach times and operators: Rome2rio’s listings of CTM and Supratours services, read in November and December 2026. Timetables change: check with the operator.
->>> Tiempos en autocar y compañías: listados de Rome2rio de los servicios de CTM y Supratours, consultados en noviembre y diciembre de 2026. Los horarios cambian: confírmalos con la compañía.
+<<< Coach times: CTM’s online timetable for 23 December 2026, read on 22 December 2026, with 5 coaches from Tangier (2 h 15 to 2 h 35) and 4 from Fes (4 h 10 to 4 h 50). Supratours from Tangier: Rome2rio’s listings, read in November and December 2026. Timetables change: check with the operator.
+>>> Tiempos en autocar: horarios en línea de CTM para el 23 de diciembre de 2026, consultados el 22 de diciembre de 2026, con 5 autocares desde Tánger (de 2 h 15 a 2 h 35) y 4 desde Fez (de 4 h 10 a 4 h 50). Supratours desde Tánger: listados de Rome2rio, consultados en noviembre y diciembre de 2026. Los horarios cambian: confírmalos con la compañía.
 
 <<< Sights, times to allow and advice on staying a night: our <a href="destinations/chefchaouen.html">Chefchaouen guide</a> and its sources. No railway, and the Al Boraq connection: our <a href="routes.html">route finder</a>.
 >>> Lugares, tiempos y consejos para pasar la noche: nuestra <a href="destinations/chefchaouen.html">guía de Chefchaouen</a> y sus fuentes. Sin tren y la conexión con Al Boraq: nuestro <a href="routes.html">buscador de rutas</a>.
@@ -163,8 +163,8 @@
 <<< Journey times to Chefchaouen (scrolls sideways on small screens)
 >>> Tiempos de viaje a Chefchaouen (se desplaza en horizontal en pantallas pequeñas)
 
-<<< Coach times between Chefchaouen and Fes or Tangier: Rome2rio’s listings of CTM and Supratours services, read in November and December 2026.
->>> Tiempos en autocar entre Chefchaouen y Fez o Tánger: listados de Rome2rio de los servicios de CTM y Supratours, consultados en noviembre y diciembre de 2026.
+<<< Coach times between Chefchaouen and Fes or Tangier: CTM’s online timetable for 23 December 2026, read on 22 December 2026; Supratours from Tangier, Rome2rio’s listings, read in November and December 2026.
+>>> Tiempos en autocar entre Chefchaouen y Fez o Tánger: horarios en línea de CTM para el 23 de diciembre de 2026, consultados el 22 de diciembre de 2026; Supratours desde Tánger, listados de Rome2rio, consultados en noviembre y diciembre de 2026.
 
 <<< Only coming for the day? Our <a href="../chefchaouen-day-trip.html">Chefchaouen day trip</a> guide gives the journey times from Fes and Tangier and a walk that fits in a few hours.
 >>> ¿Solo vienes a pasar el día? Nuestra guía <a href="../chefchaouen-day-trip.html">excursión a Chefchaouen</a> da los tiempos de viaje desde Fez y Tánger y un paseo que cabe en unas horas.
