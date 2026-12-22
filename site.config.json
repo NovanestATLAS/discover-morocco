@@ -15,7 +15,11 @@
     }
   },
   "i18nExclude": [
-    "404.html"
+    "404.html",
+    "marrakech-ticket-prices.html"
+  ],
+  "noLanguageMenu": [
+    "marrakech-ticket-prices.html"
   ],
   "localizedPaths": {
     "marrakech-in-december-christmas.html": {
