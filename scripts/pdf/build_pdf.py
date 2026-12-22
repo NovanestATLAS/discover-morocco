@@ -63,7 +63,7 @@ T = {
 PACK = {'en': 'https://godiscovermorocco.com/what-to-pack-for-morocco.html',
         'fr': 'https://godiscovermorocco.com/fr/que-mettre-dans-sa-valise-maroc.html',
         'es': 'https://godiscovermorocco.com/es/que-llevar-a-marruecos.html'}
-MAIL = 'support@novanest-atlas.net'
+MAIL = 'support@godiscovermorocco.com'
 
 def S(name, **kw):
     base = dict(fontName='DM', fontSize=9.6, leading=13.6, textColor=INK)
