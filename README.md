@@ -31,6 +31,7 @@ Independent travel discovery and trip-planning website for visitors to Morocco, 
 | `morocco-in-autumn.html`, `morocco-in-winter.html` | Seasonal guides (FR `maroc-en-automne.html`, `maroc-en-hiver.html`; ES `marruecos-en-otono.html`, `marruecos-en-invierno.html`); same NOAA tables, festival dates from their latest edition |
 | `is-morocco-safe.html` | Safety guide (FR `le-maroc-est-il-sur.html`, ES `es-seguro-marruecos.html`); US, UK and Canadian advice with dates, common problems, laws, natural hazards |
 | `morocco-in-spring.html`, `morocco-in-summer.html` | Seasonal guides (FR `maroc-au-printemps.html`, `maroc-en-ete.html`; ES `marruecos-en-primavera.html`, `marruecos-en-verano.html`); temperature tables from NOAA 1991–2020 normals, festival dates only when announced |
+| `easter-in-morocco.html` | Easter and the spring holidays 2027 (FR `paques-au-maroc.html`, ES `semana-santa-en-marruecos.html`); Holy Week from the BOE, Moroccan and French school breaks, clock change; review each year |
 | `essentials.html`, `getting-around.html` | Emergency numbers, money, plugs, SIM/eSIM, entry, laws; airports, trains, coaches, taxis |
 | `routes.html` | Route finder: pick two places to see which train or coach to take, where to board and whether you need a car (answers are written in the page; `assets/js/routes.js` only picks them and builds a Google Maps directions link) |
 | `in-morocco.html` | Pocket guide for travellers already in Morocco (one page, answer-first, built from the facts on the two pages above) |

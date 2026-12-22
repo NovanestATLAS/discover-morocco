@@ -24,6 +24,10 @@ export const LOCAL_PATHS = {
     "fr": "aeroports-maroc.html",
     "es": "aeropuertos-marruecos.html"
   },
+  "easter-in-morocco.html": {
+    "fr": "paques-au-maroc.html",
+    "es": "semana-santa-en-marruecos.html"
+  },
   "morocco-in-spring.html": {
     "fr": "maroc-au-printemps.html",
     "es": "marruecos-en-primavera.html"
