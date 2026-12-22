@@ -89,6 +89,7 @@ function card(category, providers, place, desert) {
     const a = document.createElement('a');
     a.className = i === 0 ? 'btn small pcard-btn' : 'btn small ghost pcard-btn';
     a.href = p.url;
+    a.dataset.affiliateHref = a.getAttribute('href');
     a.target = '_blank';
     a.rel = 'sponsored noopener';
     a.dataset.affiliateProvider = p.id;
