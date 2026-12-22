@@ -348,6 +348,11 @@ const STRINGS = {
     'Skip': 'À éviter',
     'Warm afternoons, around 30 °C.': 'Après-midi chauds, autour de 30\u00a0°C.',
     'Cool afternoons, under 18 °C on average.': 'Après-midi frais, moins de 18\u00a0°C en moyenne.',
+    '{n} things on your list': '{n}\u00a0éléments sur votre liste',
+    '4 to 5 hours': '4 à 5\u00a0heures',
+    'CTM, several a day': 'CTM, plusieurs par jour',
+    'About 2 h 30': 'Environ 2\u00a0h\u00a030',
+    'CTM and Supratours, several a day': 'CTM et Supratours, plusieurs par jour',
   },
   es: {
     // Partner recommendations (recommendations.js)
@@ -690,6 +695,11 @@ const STRINGS = {
     'Skip': 'Mejor evitar',
     'Warm afternoons, around 30 °C.': 'Tardes cálidas, en torno a 30 °C.',
     'Cool afternoons, under 18 °C on average.': 'Tardes frescas, menos de 18 °C de media.',
+    '{n} things on your list': '{n} cosas en tu lista',
+    '4 to 5 hours': 'De 4 a 5 horas',
+    'CTM, several a day': 'CTM, varios al día',
+    'About 2 h 30': 'Unas 2 h 30',
+    'CTM and Supratours, several a day': 'CTM y Supratours, varios al día',
   },
 };
 

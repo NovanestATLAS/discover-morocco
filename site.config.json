@@ -93,6 +93,18 @@
     "where-to-go-by-month.html": {
       "fr": "ou-partir-selon-le-mois.html",
       "es": "donde-ir-segun-el-mes.html"
+    },
+    "what-to-pack-for-morocco.html": {
+      "fr": "que-mettre-dans-sa-valise-maroc.html",
+      "es": "que-llevar-a-marruecos.html"
+    },
+    "chefchaouen-day-trip.html": {
+      "fr": "excursion-chefchaouen.html",
+      "es": "excursion-a-chefchaouen.html"
+    },
+    "sahara-from-marrakech-3-days.html": {
+      "fr": "sahara-depuis-marrakech-3-jours.html",
+      "es": "sahara-desde-marrakech-3-dias.html"
     }
   }
 }

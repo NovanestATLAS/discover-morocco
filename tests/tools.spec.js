@@ -674,3 +674,34 @@ test.describe('trip decision tools', () => {
     await expect(page.locator('#month-result tr', { hasText: 'Merzouga' }).locator('.verdict')).toHaveText('À éviter');
   });
 });
+
+test.describe('packing list', () => {
+  test('adapts to the trip and the season, and keeps the choice in the address', async ({ page }) => {
+    await page.goto('what-to-pack-for-morocco.html');
+    const crampons = page.locator('#pack-lists li', { hasText: 'Crampons' });
+    const jacket = page.locator('#pack-lists li', { hasText: 'A warm jacket for the night' });
+    await expect(crampons).toBeHidden();
+    await expect(jacket).toBeHidden();
+    await page.check('input[value="trek"]');
+    await page.check('input[value="desert"]');
+    await page.selectOption('#pack-season', 'winter');
+    await expect(crampons).toBeVisible();
+    await expect(jacket).toBeVisible();
+    await expect(page).toHaveURL(/s=winter/);
+    await page.selectOption('#pack-season', 'summer');
+    await expect(crampons).toBeHidden();
+    await expect(page.locator('#pack-count')).toContainText('things on your list');
+  });
+
+  test('opens with the choices in the address, in Spanish too', async ({ page }) => {
+    await page.goto('es/que-llevar-a-marruecos.html?t=beach&s=summer');
+    await expect(page.locator('input[value="beach"]')).toBeChecked();
+    await expect(page.locator('#pack-lists li', { hasText: 'Un bañador' })).toBeVisible();
+    await expect(page.locator('#pack-count')).toContainText('cosas en tu lista');
+  });
+});
+
+test('transport comparison gives the coach time from Tangier to Chefchaouen', async ({ page }) => {
+  await page.goto('compare-transport.html?from=tangier&to=chefchaouen');
+  await expect(page.locator('#cmp-coach')).toContainText('About 2 h 30');
+});

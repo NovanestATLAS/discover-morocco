@@ -37,6 +37,8 @@ export const TRAINS = {
 // via getting-around.html, checked 17 December 2026.
 export const COACHES = {
   'agadir|marrakech': { time: 'About 3 h 30', often: 'Supratours, roughly every hour' },
+  'chefchaouen|fes': { time: '4 to 5 hours', often: 'CTM, several a day' },
+  'chefchaouen|tangier': { time: 'About 2 h 30', often: 'CTM and Supratours, several a day' },
   'essaouira|marrakech': { time: 'About 3 hours', often: 'Every 2 to 3 hours' },
 };
 // Places with no coach line we can point to: reached by grand taxi, driver, tour or car.
