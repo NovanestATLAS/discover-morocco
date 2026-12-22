@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 
 // Partner recommendations (data/affiliates.json + recommendations.js) and consent-aware GA4 events
 // (track.js). Google's scripts are stubbed locally as in analytics.spec.js, so nothing leaves the
-// machine. GA4 loads only after "Accept analytics": the tests that need it accept first.
+// machine. GA4 loads only after "Accept cookies": the tests that need it accept first.
 const GOOGLE = /googletagmanager\.com|google-analytics\.com|analytics\.google\.com/;
 const asOrdinaryBrowser = (page) => page.addInitScript(() => Object.defineProperty(navigator, 'webdriver', { get: () => false }));
 // Clicks are tracked in the capture phase; stop the navigation afterwards so tests stay on the page.
@@ -23,6 +23,7 @@ const withTestConfig = (page) => page.route('**/data/affiliates.json', (r) => r.
 
 test.beforeEach(async ({ page }) => {
   await page.route(GOOGLE, (route) => route.fulfill({ contentType: 'text/javascript', body: 'window.__googleStubRuns = (window.__googleStubRuns || 0) + 1;' }));
+  await page.route(/emrldtp\.com/, (route) => route.fulfill({ contentType: 'text/javascript', body: '' })); // Travelpayouts site script, loaded after consent
 });
 
 // Shipped config: Viator, GetYourGuide and DiscoverCars are on (approved 20 Dec 2026), the others are off.

@@ -11,6 +11,8 @@ import fs from 'node:fs';
 const GA_ID = 'G-2FFHK3VT14';
 const GOOGLE = /googletagmanager\.com|google-analytics\.com|analytics\.google\.com/;
 const GTAG = `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`;
+const TRAVELPAYOUTS = /emrldtp\.com/;
+const TP_SCRIPT = 'https://emrldtp.com/NjIyNzAz.js?t=622703';
 
 function trackGoogle(page) {
   const hits = [];
@@ -19,13 +21,47 @@ function trackGoogle(page) {
 }
 
 const EMPTY = { cookies: [], origins: [] };
-// "Accept analytics" already chosen on an earlier visit (unless the test changes it).
+// "Accept cookies" already chosen on an earlier visit (unless the test changes it).
 const accepted = (page) => page.addInitScript(() => { if (localStorage.getItem('dm-analytics-consent') !== 'denied') localStorage.setItem('dm-analytics-consent', 'granted'); });
 const asOrdinaryBrowser = (page) => page.addInitScript(() => Object.defineProperty(navigator, 'webdriver', { get: () => false }));
 
 test.beforeEach(async ({ page }) => {
   // The stub counts how often it runs: a script blocked by the CSP is requested but never runs.
   await page.route(GOOGLE, (route) => route.fulfill({ contentType: 'text/javascript', body: 'window.__googleStubRuns = (window.__googleStubRuns || 0) + 1;' }));
+  await page.route(TRAVELPAYOUTS, (route) => route.fulfill({ contentType: 'text/javascript', body: 'window.__tpStubRuns = (window.__tpStubRuns || 0) + 1;' }));
+});
+
+test.describe('Travelpayouts site script', () => {
+  test.use({ storageState: EMPTY });
+  test('is in every page head but loads nothing before consent', async ({ page }) => {
+    await asOrdinaryBrowser(page);
+    const hits = [];
+    page.on('request', (r) => { if (TRAVELPAYOUTS.test(r.url())) hits.push(r.url()); });
+    for (const p of ['index.html', 'fr/index.html', 'es/destinations/fes.html']) {
+      await page.goto(p);
+      await expect(page.locator('head script#travelpayouts-site-script[type="text/plain"]'), p).toHaveAttribute('data-src', TP_SCRIPT);
+      await page.waitForLoadState('networkidle');
+    }
+    expect(hits).toEqual([]);
+  });
+
+  test('loads once after accepting, allowed by the CSP, and partner links stay ours', async ({ page }) => {
+    await asOrdinaryBrowser(page);
+    await page.addInitScript(() => localStorage.setItem('dm-analytics-consent', 'granted'));
+    const hits = [];
+    page.on('request', (r) => { if (TRAVELPAYOUTS.test(r.url())) hits.push(r.url()); });
+    const cspErrors = [];
+    page.on('console', (m) => { if (/Content Security Policy/i.test(m.text())) cspErrors.push(m.text()); });
+    await page.goto('destinations/ouarzazate.html');
+    await expect.poll(() => page.evaluate(() => window.__tpStubRuns)).toBe(1);
+    expect(hits).toEqual([TP_SCRIPT]);
+    expect(cspErrors).toEqual([]);
+    const link = page.locator('a[data-affiliate-href]').first();
+    await expect(link).toHaveCount(1);
+    const original = await link.getAttribute('href');
+    await link.evaluate((a) => a.setAttribute('href', 'https://example.com/rewritten'));
+    await expect(link).toHaveAttribute('href', original);
+  });
 });
 
 test('site.js uses the GA4 Measurement ID', () => {
@@ -94,7 +130,7 @@ test.describe('after accepting', () => {
     await page.getByRole('button', { name: 'Cookie settings' }).click();
     const banner = page.getByRole('region', { name: 'Cookie choice' });
     await expect(banner).toBeVisible();
-    await expect(banner.getByRole('button', { name: 'Accept analytics' })).toBeFocused();
+    await expect(banner.getByRole('button', { name: 'Accept cookies' })).toBeFocused();
     await Promise.all([page.waitForEvent('load'), banner.getByRole('button', { name: 'Decline' }).click()]); // reloads to stop the tracker
     expect(await page.evaluate(() => localStorage.getItem('dm-analytics-consent'))).toBe('denied');
     expect((await context.cookies()).filter((c) => c.name.startsWith('_ga'))).toEqual([]);
@@ -119,7 +155,7 @@ test.describe('the banner', () => {
     await page.waitForLoadState('networkidle');
     expect(hits).toEqual([]);
     expect(await page.evaluate(() => document.cookie)).not.toMatch(/_ga/);
-    await banner.getByRole('button', { name: 'Accept analytics' }).click();
+    await banner.getByRole('button', { name: 'Accept cookies' }).click();
     await expect(banner).toHaveCount(0);
     await expect.poll(() => hits).toEqual([GTAG]);
     // Remembered on the next page, in every language.
@@ -143,7 +179,7 @@ test.describe('the banner', () => {
     await expect(page.locator('.consent')).toHaveCount(0);
     expect(hits).toEqual([]);
     await page.getByRole('button', { name: 'Cookie settings' }).click();
-    await page.getByRole('button', { name: 'Accept analytics' }).click();
+    await page.getByRole('button', { name: 'Accept cookies' }).click();
     await expect.poll(() => hits).toEqual([GTAG]);
   });
 
@@ -151,7 +187,7 @@ test.describe('the banner', () => {
     await page.goto('fr/index.html');
     const fr = page.getByRole('region', { name: 'Choix des cookies' });
     await expect(fr).toContainText('Rien n\'est chargé sans votre accord');
-    await expect(fr.getByRole('button', { name: 'Accepter la mesure d\'audience' })).toBeVisible();
+    await expect(fr.getByRole('button', { name: 'Accepter les cookies' })).toBeVisible();
     await expect(fr.getByRole('link', { name: 'Politique de confidentialité' })).toHaveAttribute('href', 'privacy.html');
     await expect(page.getByRole('button', { name: 'Paramètres des cookies' })).toBeVisible();
     await page.goto('es/index.html');

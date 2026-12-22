@@ -87,7 +87,7 @@ test.describe('performance and security hygiene', () => {
       page.on('pageerror', (e) => errors.push(e.message));
       await page.goto(p);
       await expect(page.locator('meta[http-equiv="Content-Security-Policy"]'), p).toHaveCount(1);
-      expect(await page.locator('script:not([src]):not([type="application/ld+json"])').count(), `${p} inline scripts`).toBe(0);
+      expect(await page.locator('script:not([src]):not([type="application/ld+json"]):not([type="text/plain"])').count(), `${p} inline scripts`).toBe(0);
       expect(await page.locator('[style]').count(), `${p} inline styles`).toBe(0);
       const unsafe = await page.$$eval('a[target="_blank"]', (as) => as.filter((a) => !/noopener|noreferrer/.test(a.rel)).map((a) => a.href));
       expect(unsafe, p).toEqual([]);

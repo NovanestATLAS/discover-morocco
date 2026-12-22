@@ -44,10 +44,10 @@ const STRINGS = {
     'Thank you. To tell us what was missing or out of date, write to ': 'Merci. Pour nous signaler ce qui manquait ou n\'est plus à jour, écrivez à ',
     // Analytics consent banner
     'Cookie choice': 'Choix des cookies',
-    'May we use Google Analytics cookies to count visits and see which pages help travellers? Nothing is loaded unless you accept. ':
-      'Pouvons-nous utiliser les cookies de Google Analytics pour compter les visites et voir quelles pages aident les voyageurs\u00a0? Rien n\'est chargé sans votre accord. ',
+    'May we use cookies from Google Analytics, to count visits, and from our booking partner Travelpayouts, to credit bookings made through our links? Nothing is loaded unless you accept. ':
+      'Pouvons-nous utiliser les cookies de Google Analytics, pour compter les visites, et de notre partenaire de réservation Travelpayouts, pour nous attribuer les réservations faites par nos liens\u00a0? Rien n\'est chargé sans votre accord. ',
     'Privacy notice': 'Politique de confidentialité',
-    'Accept analytics': 'Accepter la mesure d\'audience',
+    'Accept cookies': 'Accepter les cookies',
     Decline: 'Refuser',
     // Budget
     'Enter valid numbers to see an estimate.': 'Saisissez des nombres valides pour obtenir une estimation.',
@@ -398,10 +398,10 @@ const STRINGS = {
     'Thank you. To tell us what was missing or out of date, write to ': 'Gracias. Para contarnos qué faltaba o qué está desactualizado, escribe a ',
     // Analytics consent banner
     'Cookie choice': 'Elección de cookies',
-    'May we use Google Analytics cookies to count visits and see which pages help travellers? Nothing is loaded unless you accept. ':
-      '¿Podemos usar las cookies de Google Analytics para contar las visitas y ver qué páginas ayudan a los viajeros? No se carga nada si no lo aceptas. ',
+    'May we use cookies from Google Analytics, to count visits, and from our booking partner Travelpayouts, to credit bookings made through our links? Nothing is loaded unless you accept. ':
+      '¿Podemos usar las cookies de Google Analytics, para contar las visitas, y de nuestro socio de reservas Travelpayouts, para atribuirnos las reservas hechas con nuestros enlaces? No se carga nada si no lo aceptas. ',
     'Privacy notice': 'Aviso de privacidad',
-    'Accept analytics': 'Aceptar la analítica',
+    'Accept cookies': 'Aceptar las cookies',
     Decline: 'Rechazar',
     // Budget
     'Enter valid numbers to see an estimate.': 'Introduce números válidos para ver una estimación.',
