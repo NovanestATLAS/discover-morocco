@@ -128,3 +128,23 @@ between individual sights.
 Outbound links carry the partner codes (GetYourGuide `partner_id`, Viator `pid`/`mcid`/`campaign`,
 DiscoverCars `a_aid`); `scripts/test/affiliates.test.mjs` checks every page context. Whether a
 booking is credited can only be seen in each partner's dashboard.
+
+## Plain affiliate text links (22 December 2026)
+
+`data/affiliates.json` also has a `links` object of plain text links that are written into the
+HTML by `npm run sync` (`scripts/stay-links.mjs`), not by a script in the browser:
+
+- `stayMarrakech`, `stayFes`, `stayEssaouira`, `stayOuarzazate`, `stayMerzouga`: Stay22 Allez
+  links (Stay22 Hub → Link Generator, "Let Stay22 optimize each click", one campaign ID per
+  area). On `where-to-stay.html` only, one sentence follows the "See the … guide" paragraph at
+  the end of each area section: the link (new tab, `rel="sponsored noopener noreferrer"`,
+  `data-affiliate-provider="stay22"` so a click counts as `affiliate_click` after consent) and
+  the disclosure in the same paragraph. The French and Spanish sentences are in
+  `i18n/*/where-to-stay.txt`; the link text and the sentence are separate catalogue entries, so
+  changing a URL needs no new translation.
+- `flights`, `cars`, `tours`: no link yet, nothing is shown.
+
+An empty value leaves the link and its sentence out, and the page goes back to what it was. Only
+a plain `https` URL is used; a value with markup, a `<script>`, an iframe or widget code is
+skipped. No Stay22 script, map widget or search form is on the site, and the Content-Security-Policy
+is unchanged. After editing a value, run `npm run sync && npm run search`.

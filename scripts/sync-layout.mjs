@@ -10,6 +10,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { STAY_PAGE, stampStayLinks } from './stay-links.mjs';
 import { LANGS, BASE, langOf, englishOf, isTranslatable, translateHtml, urlPath, catalogue, pathIn } from './i18n.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -112,6 +113,7 @@ export function stamp(html, page) {
     if (!re.test(after)) { console.error(`✖ ${page}: missing <!-- layout:${name} --> markers`); process.exitCode = 1; continue; }
     after = after.replace(re, (_, open, close) => `${open}\n${render(name, page)}\n${close}`);
   }
+  if (page === STAY_PAGE) after = stampStayLinks(after);
   return after;
 }
 

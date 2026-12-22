@@ -111,3 +111,44 @@ test('activeProviders filters by category and validity', () => {
   assert.deepEqual(activeProviders(list, 'activity').map((p) => p.url), ['https://www.getyourguide.com/']);
   assert.deepEqual(activeProviders(undefined, 'activity'), []);
 });
+
+// Hotel search links on where-to-stay.html (scripts/stay-links.mjs, data/affiliates.json "links").
+import { stampStayLinks, validStayUrl, STAY_SEARCHES } from '../stay-links.mjs';
+
+test('stay links: empty keys leave the page as it was, without any search paragraph', () => {
+  const page = fs.readFileSync('where-to-stay.html', 'utf8');
+  const bare = stampStayLinks(page, {});
+  assert.equal(bare.includes('stay-search'), false);
+  assert.equal(bare.includes('sponsored'), false);
+  assert.equal(stampStayLinks(bare, {}), bare);
+  assert.equal(stampStayLinks(bare, { stayMarrakech: '', stayFes: '' }), bare);
+});
+
+test('stay links: only plain https URLs are used, never markup or embeds', () => {
+  assert.equal(validStayUrl('https://go.stay22.com/novanestatlas/KYbXKiYrf9'), 'https://go.stay22.com/novanestatlas/KYbXKiYrf9');
+  for (const bad of ['', 'http://go.stay22.com/x', '<script src="https://x.example/a.js"></script>', 'https://x.example/"onclick="a', '<iframe src="https://x.example"></iframe>', 'https://x.example/embed?script=1', 'javascript:alert(1)', 'go.stay22.com/x'])
+    assert.equal(validStayUrl(bad), null, bad);
+  const page = stampStayLinks(fs.readFileSync('where-to-stay.html', 'utf8'), { stayFes: '<script>x</script>' });
+  assert.equal(page.includes('stay-search'), false);
+});
+
+test('stay links: shipped config puts one labelled search link at the end of each area section', () => {
+  const { links } = JSON.parse(fs.readFileSync('data/affiliates.json', 'utf8'));
+  for (const k of ['flights', 'cars', 'tours', ...STAY_SEARCHES.map((s) => s[0])]) assert.equal(typeof links[k], 'string', k);
+  for (const lang of ['', 'fr/', 'es/']) {
+    const page = fs.readFileSync(`${lang}where-to-stay.html`, 'utf8');
+    const found = [...page.matchAll(/<p class="stay-search"><a class="ext" href="([^"]+)" target="_blank" rel="sponsored noopener noreferrer" data-affiliate-provider="stay22" data-affiliate-category="accommodation" data-stay-search="(\w+)">/g)];
+    assert.deepEqual(found.map((m) => m[2]), STAY_SEARCHES.map((s) => s[0]), lang);
+    for (const m of found) assert.equal(m[1], links[m[2]], `${lang} ${m[2]}`);
+    assert.equal(/<script[^>]*stay22|<iframe/i.test(page), false, lang);
+  }
+  const en = fs.readFileSync('where-to-stay.html', 'utf8');
+  for (const [key, slug, anchor] of STAY_SEARCHES) {
+    const i = en.indexOf(`data-stay-search="${key}"`);
+    assert.ok(en.lastIndexOf(`<a href="destinations/${slug}.html">`, i) > en.lastIndexOf('<h2', i), key);
+    assert.ok(en.slice(i).startsWith(`data-stay-search="${key}">${anchor}<`), key);
+  }
+  assert.match(en, /Affiliate link\. If you book, the partner may pay us a commission, at no extra cost to you\. We do not rank the results\./);
+  assert.match(fs.readFileSync('fr/where-to-stay.html', 'utf8'), /Lien affilié\. Si vous réservez, le partenaire peut nous verser une commission, sans frais supplémentaires pour vous\. Nous ne classons pas les résultats\./);
+  assert.match(fs.readFileSync('es/where-to-stay.html', 'utf8'), /Enlace de afiliado\. Si reservas, el colaborador puede pagarnos una comisión, sin coste adicional para ti\. No ordenamos los resultados\./);
+});

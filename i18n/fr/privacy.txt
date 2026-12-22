@@ -119,3 +119,6 @@
 
 <<< If advertising, new partners or contact forms are ever added, or analytics changes, this notice will be updated before the change goes live. Questions about this notice: <a href="mailto:support@godiscovermorocco.com">support@godiscovermorocco.com</a>.
 >>> Si de la publicité, de nouveaux partenaires ou des formulaires de contact sont un jour ajoutés, ou si la mesure d'audience change, cette politique sera mise à jour avant la mise en ligne du changement. Questions sur cette politique&nbsp;: <a href="mailto:support@godiscovermorocco.com">support@godiscovermorocco.com</a>.
+
+<<< The <a href="where-to-stay.html">where to stay</a> page also has hotel search links through Stay22, each labelled as an affiliate link. Stay22 passes you on to a booking site to compare places for your dates, and the same rules apply.
+>>> La page <a href="where-to-stay.html">où dormir</a> propose aussi des liens de recherche d’hébergement via Stay22, chacun signalé comme lien affilié. Stay22 vous renvoie vers un site de réservation pour comparer les hébergements à vos dates, et les mêmes règles s’appliquent.

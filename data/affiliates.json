@@ -44,6 +44,17 @@
     } },
     {"id": "airalo", "name": "Airalo (eSIM)", "category": "transport", "label": "Mobile data", "enabled": false, "baseUrl": "", "trackingId": "", "trackingParam": "", "disclosureLabel": "Affiliate link", "domains": ["airalo.com"]}
   ],
+  "_linksReadme": "Plain affiliate text links, placed by scripts/stay-links.mjs when you run npm run sync. Paste the tracking URL exactly as the partner gives it; leave a key empty to leave its link and sentence out. Only a plain https link is used: a value with a <script> tag, an iframe or widget embed code is skipped. The stay keys are Stay22 Allez links made in the Stay22 Hub Link Generator on 22 Dec 2026 (account novanestatlas, one campaign ID per area). flights, cars and tours have no link yet.",
+  "links": {
+    "flights": "",
+    "cars": "",
+    "tours": "",
+    "stayMarrakech": "https://go.stay22.com/novanestatlas/KYbXKiYrf9",
+    "stayFes": "https://go.stay22.com/novanestatlas/SPW6XfRkho",
+    "stayEssaouira": "https://go.stay22.com/novanestatlas/01g-Ce_PLA",
+    "stayOuarzazate": "https://go.stay22.com/novanestatlas/mYJm7oP5yL",
+    "stayMerzouga": "https://go.stay22.com/novanestatlas/Ffodf7xhLc"
+  },
   "contextPlaces": {
     "marrakech": "marrakech",
     "3-days-marrakech": "marrakech",

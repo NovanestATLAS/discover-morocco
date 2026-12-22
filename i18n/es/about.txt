@@ -81,8 +81,8 @@
 <<< We check every timetable, opening hour and rule against the official source, and when we can't find one, we say so rather than guess. No business pays to appear here.
 >>> Comprobamos cada horario y cada norma en la fuente oficial y, cuando no la encontramos, lo decimos en lugar de suponer. Ninguna empresa paga por aparecer aquí.
 
-<<< GoDiscoverMorocco.com is not an official government tourism website and is not affiliated with any Moroccan public authority. Some guides include affiliate links to booking partners, such as GetYourGuide, Viator and DiscoverCars. They are always labelled, a partner may pay us a commission when you book through them, and that never decides what we recommend.
->>> GoDiscoverMorocco.com no es un sitio web oficial de turismo del Gobierno y no está afiliado a ninguna autoridad pública marroquí. Algunas guías incluyen enlaces de afiliado a socios de reserva, como GetYourGuide, Viator y DiscoverCars. Siempre están señalados, un socio puede pagarnos una comisión cuando reservas a través de ellos, y eso nunca decide lo que recomendamos.
+<<< GoDiscoverMorocco.com is not an official government tourism website and is not affiliated with any Moroccan public authority. Some guides include affiliate links to booking partners, such as GetYourGuide, Viator, DiscoverCars and Stay22. They are always labelled, a partner may pay us a commission when you book through them, and that never decides what we recommend. The labelled links are searches or comparisons, and they do not decide which place, route or warning we publish.
+>>> GoDiscoverMorocco.com no es un sitio web oficial de turismo del Gobierno y no está afiliado a ninguna autoridad pública marroquí. Algunas guías incluyen enlaces de afiliado a socios de reserva, como GetYourGuide, Viator, DiscoverCars y Stay22. Siempre están señalados, un socio puede pagarnos una comisión cuando reservas a través de ellos, y eso nunca decide lo que recomendamos. Los enlaces señalados son búsquedas o comparadores, y no deciden qué lugar, ruta o advertencia publicamos.
 
 <<< Evidence labels
 >>> Etiquetas de verificación

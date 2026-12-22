@@ -162,3 +162,21 @@
 
 <<< A riad courtyard with a star-shaped tiled fountain, carved white arches and a lemon tree
 >>> Le patio d’un riad avec une fontaine en zellige en forme d’étoile, des arcs blancs sculptés et un citronnier
+
+<<< Search riads in the Marrakech medina<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Rechercher un riad dans la médina de Marrakech<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span>
+
+<<< Search stays in Fes el-Bali<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Rechercher un hébergement à Fès el-Bali<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span>
+
+<<< Search stays in the Essaouira medina<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Rechercher un hébergement dans la médina d’Essaouira<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span>
+
+<<< Search stays in Ouarzazate<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Rechercher un hébergement à Ouarzazate<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span>
+
+<<< Search desert camps at Merzouga<span class="visually-hidden"> (opens in a new tab)</span>
+>>> Rechercher un bivouac dans le désert à Merzouga<span class="visually-hidden"> (s’ouvre dans un nouvel onglet)</span>
+
+<<< to compare places to stay for your dates. Affiliate link. If you book, the partner may pay us a commission, at no extra cost to you. We do not rank the results.
+>>> pour comparer les hébergements à vos dates. Lien affilié. Si vous réservez, le partenaire peut nous verser une commission, sans frais supplémentaires pour vous. Nous ne classons pas les résultats.
