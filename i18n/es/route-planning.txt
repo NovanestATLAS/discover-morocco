@@ -154,8 +154,8 @@
 <<< Start of the trip
 >>> Inicio del viaje
 
-<<< Tour, driver, hired car or coach. <a href="../routes.html#marrakech-ouarzazate">Route details</a>
->>> Excursión, conductor, coche de alquiler o autocar. <a href="../routes.html#marrakech-ouarzazate">Detalles del trayecto</a>
+<<< Tour, driver, hired car or coach, over the Tizi n’Tichka pass (about 2,205&nbsp;m high; allow extra time in bad weather). Aït Benhaddou visit: about two hours on site, including the climb to the granary. <a href="../routes.html#marrakech-ouarzazate">Route details</a>
+>>> Excursión, conductor, coche de alquiler o autocar, por el puerto del Tizi n’Tichka (a unos 2205 m de altitud; calcula más tiempo si hace mal tiempo). Visita a Aït Benhaddou: unas dos horas allí, con la subida al granero. <a href="../routes.html#marrakech-ouarzazate">Detalles del trayecto</a>
 
 <<< <a href="../where-to-stay.html#ouarzazate-town">Ouarzazate</a> · <a href="../where-to-stay.html#ait-benhaddou-stay">Aït Benhaddou</a> · <a href="../where-to-stay.html#skoura-dades-stay">Skoura or the Dades valley</a>
 >>> <a href="../where-to-stay.html#ouarzazate-town">Ouarzazate</a> · <a href="../where-to-stay.html#ait-benhaddou-stay">Aït Benhaddou</a> · <a href="../where-to-stay.html#skoura-dades-stay">Skoura o el valle del Dadès</a>
@@ -169,8 +169,10 @@
 <<< <a href="../where-to-stay.html#gueliz-hivernage">Gueliz and Hivernage</a> or <a href="../where-to-stay.html#marrakech-medina">the medina</a>
 >>> <a href="../where-to-stay.html#gueliz-hivernage">Gueliz e Hivernage</a> o <a href="../where-to-stay.html#marrakech-medina">la medina</a>
 
-<<< Coach or private transfer. <a href="../routes.html#marrakech-essaouira">Route details</a>
->>> Autocar o traslado privado. <a href="../routes.html#marrakech-essaouira">Detalles del trayecto</a>
+<<< Coach, about 3 hours, or private transfer: there is no railway. <a href="../routes.html#marrakech-essaouira">Route details</a>
+>>> Autocar, unas 3 horas, o traslado privado: no hay tren. <a href="../routes.html#marrakech-essaouira">Detalles del trayecto</a>
+<<< Essaouira Mogador airport, 16&nbsp;km from town.
+>>> Aeropuerto de Essaouira-Mogador, a 16 km de la ciudad.
 
 <<< <a href="../where-to-stay.html#essaouira-medina">The medina</a> · <a href="../where-to-stay.html#essaouira-beach">Along the beach</a>
 >>> <a href="../where-to-stay.html#essaouira-medina">La medina</a> · <a href="../where-to-stay.html#essaouira-beach">Junto a la playa</a>

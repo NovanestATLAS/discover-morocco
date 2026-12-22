@@ -156,8 +156,8 @@
 <<< What to see: practical details
 >>> Qué ver: información práctica
 
-<<< Prices and hours below come from each venue’s official website and were checked on 13 December 2026. Where a venue publishes no price online, we say so rather than guess. Distances are straight-line distances from Jemaa el-Fnaa; walking through the medina takes longer.
->>> Los precios y horarios de abajo proceden de la web oficial de cada lugar y se comprobaron el 13 de diciembre de 2026. Cuando un lugar no publica precio en internet, lo decimos en lugar de adivinar. Las distancias son en línea recta desde Jemaa el-Fna; a pie por la medina se tarda más.
+<<< Prices and hours below come from each venue’s official website and were checked on 13 December 2026 (all in one table: <a href="../marrakech-ticket-prices.html">Marrakech ticket prices</a>). Where a venue publishes no price online, we say so rather than guess. Distances are straight-line distances from Jemaa el-Fnaa; walking through the medina takes longer.
+>>> Los precios y horarios de abajo proceden de la web oficial de cada lugar y se comprobaron el 13 de diciembre de 2026 (todo en una tabla, en inglés: <a href="../marrakech-ticket-prices.html">precios de las entradas en Marrakech</a>). Cuando un lugar no publica precio en internet, lo decimos en lugar de adivinar. Las distancias son en línea recta desde Jemaa el-Fna; a pie por la medina se tarda más.
 
 <<< Where
 >>> Dónde

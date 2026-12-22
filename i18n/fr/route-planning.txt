@@ -154,8 +154,8 @@
 <<< Start of the trip
 >>> Début du voyage
 
-<<< Tour, driver, hired car or coach. <a href="../routes.html#marrakech-ouarzazate">Route details</a>
->>> Excursion, chauffeur, voiture de location ou car. <a href="../routes.html#marrakech-ouarzazate">Détails du trajet</a>
+<<< Tour, driver, hired car or coach, over the Tizi n’Tichka pass (about 2,205&nbsp;m high; allow extra time in bad weather). Aït Benhaddou visit: about two hours on site, including the climb to the granary. <a href="../routes.html#marrakech-ouarzazate">Route details</a>
+>>> Excursion, chauffeur, voiture de location ou car, par le col du Tizi n’Tichka (environ 2&nbsp;205&nbsp;m d’altitude&nbsp;; prévoyez plus de temps par mauvais temps). Visite d’Aït Benhaddou&nbsp;: environ deux heures sur place, montée jusqu’au grenier comprise. <a href="../routes.html#marrakech-ouarzazate">Détails du trajet</a>
 
 <<< <a href="../where-to-stay.html#ouarzazate-town">Ouarzazate</a> · <a href="../where-to-stay.html#ait-benhaddou-stay">Aït Benhaddou</a> · <a href="../where-to-stay.html#skoura-dades-stay">Skoura or the Dades valley</a>
 >>> <a href="../where-to-stay.html#ouarzazate-town">Ouarzazate</a> · <a href="../where-to-stay.html#ait-benhaddou-stay">Aït Benhaddou</a> · <a href="../where-to-stay.html#skoura-dades-stay">Skoura ou la vallée du Dadès</a>
@@ -169,8 +169,10 @@
 <<< <a href="../where-to-stay.html#gueliz-hivernage">Gueliz and Hivernage</a> or <a href="../where-to-stay.html#marrakech-medina">the medina</a>
 >>> <a href="../where-to-stay.html#gueliz-hivernage">Guéliz et Hivernage</a> ou <a href="../where-to-stay.html#marrakech-medina">la médina</a>
 
-<<< Coach or private transfer. <a href="../routes.html#marrakech-essaouira">Route details</a>
->>> Car ou transfert privé. <a href="../routes.html#marrakech-essaouira">Détails du trajet</a>
+<<< Coach, about 3 hours, or private transfer: there is no railway. <a href="../routes.html#marrakech-essaouira">Route details</a>
+>>> Car, environ 3&nbsp;heures, ou transfert privé&nbsp;: il n’y a pas de train. <a href="../routes.html#marrakech-essaouira">Détails du trajet</a>
+<<< Essaouira Mogador airport, 16&nbsp;km from town.
+>>> Aéroport d’Essaouira-Mogador, à 16&nbsp;km de la ville.
 
 <<< <a href="../where-to-stay.html#essaouira-medina">The medina</a> · <a href="../where-to-stay.html#essaouira-beach">Along the beach</a>
 >>> <a href="../where-to-stay.html#essaouira-medina">La médina</a> · <a href="../where-to-stay.html#essaouira-beach">Le long de la plage</a>
