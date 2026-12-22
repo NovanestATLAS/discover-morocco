@@ -1,7 +1,7 @@
 {
   "name": "discover-morocco",
   "private": true,
-  "description": "Discover Morocco \u2014 static travel guide and trip-planning site (GitHub Pages, no build step).",
+  "description": "GoDiscoverMorocco.com \u2014 static travel guide and trip-planning site (GitHub Pages, no build step).",
   "type": "module",
   "scripts": {
     "serve": "node scripts/serve.mjs",
