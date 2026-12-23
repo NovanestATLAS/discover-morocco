@@ -1,0 +1,32 @@
+<<< <strong>In short:</strong> Two nights in Marrakech and three days of sights, with no long journeys between towns.
+>>> <strong>En resumen:</strong> Dos noches en Marrakech y tres días de visitas, sin largos trayectos entre ciudades.
+
+<<< <strong>In short:</strong> Four nights, two in Marrakech and two in Ouarzazate, crossing the High Atlas by the Tizi n’Tichka pass by coach, on a tour, with a driver or in a hired car.
+>>> <strong>En resumen:</strong> Cuatro noches, dos en Marrakech y dos en Ouarzazate, cruzando el Alto Atlas por el puerto de Tizi n’Tichka en autobús, en excursión, con conductor o en coche de alquiler.
+
+<<< <strong>In short:</strong> Five nights, two in Rabat, one in Meknes and two in Fes, with every journey by ONCF train, starting with the airport train from Casablanca.
+>>> <strong>En resumen:</strong> Cinco noches, dos en Rabat, una en Mequinez y dos en Fez, con todos los trayectos en tren de ONCF, empezando por el tren del aeropuerto de Casablanca.
+
+<<< <strong>In short:</strong> Six nights, three in Marrakech and three in Agadir and Taghazout, with the journey to Agadir by coach, as there is no railway yet.
+>>> <strong>En resumen:</strong> Seis noches, tres en Marrakech y tres en Agadir y Taghazout, con el trayecto a Agadir en autobús, porque aún no hay tren.
+
+<<< <strong>In short:</strong> Six nights, four in Marrakech with a day in the Atlas foothills and two in Essaouira, reached by coach or private transfer, as there is no railway.
+>>> <strong>En resumen:</strong> Seis noches, cuatro en Marrakech con un día en las estribaciones del Atlas y dos en Essaouira, a la que se llega en autobús o traslado privado, porque no hay tren.
+
+<<< <strong>In short:</strong> Six nights, two each in Tangier, Chefchaouen and Al Hoceima, with the journeys by coach, private transfer or grand taxi, as there is no railway to Chefchaouen.
+>>> <strong>En resumen:</strong> Seis noches, dos en Tánger, dos en Chefchaouen y dos en Alhucemas, con los trayectos en autobús, traslado privado o grand taxi, porque no hay tren a Chefchaouen.
+
+<<< <strong>In short:</strong> Nine nights from Rabat to Tangier by Meknes, Fes and Chefchaouen, by ONCF train as far as Fes, then by coach or private transfer, as there is no railway to Chefchaouen.
+>>> <strong>En resumen:</strong> Nueve noches de Rabat a Tánger por Mequinez, Fez y Chefchaouen, en tren de ONCF hasta Fez y luego en autobús o traslado privado, porque no hay tren a Chefchaouen.
+
+<<< <strong>In short:</strong> Thirteen nights from Marrakech to Tangier by Ouarzazate, the Merzouga dunes, Fes and Chefchaouen, with the long drives through the south on a tour, with a driver or in a hired car.
+>>> <strong>En resumen:</strong> Trece noches de Marrakech a Tánger por Ouarzazate, las dunas de Merzouga, Fez y Chefchaouen, con los largos trayectos por el sur en excursión, con conductor o en coche de alquiler.
+
+<<< Without JavaScript, use the daily cost table on our <a href="../budget.html#daily-split-title">budget page</a>.
+>>> Sin JavaScript, usa la tabla de costes diarios de nuestra <a href="../budget.html#daily-split-title">página de presupuesto</a>.
+
+<<< Without JavaScript, use the daily cost table on our <a href="budget.html#daily-split-title">budget page</a>.
+>>> Sin JavaScript, usa la tabla de costes diarios de nuestra <a href="budget.html#daily-split-title">página de presupuesto</a>.
+
+<<< Without JavaScript, use the daily cost table on our <a href="#daily-split-title">budget page</a>.
+>>> Sin JavaScript, usa la tabla de costes diarios de nuestra <a href="#daily-split-title">página de presupuesto</a>.
