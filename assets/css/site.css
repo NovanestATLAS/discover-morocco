@@ -771,3 +771,6 @@ a.btn.ghost:hover,a.btn.ghost:focus{color:#fff}
 .signup-done .signup-msg{font-weight:700;margin-top:0}
 .pdf-promo{margin:28px 0;padding:14px 18px;border-radius:10px;background:var(--sand);border-left:4px solid var(--rust)}
 .pdf-promo p{margin:0}
+
+/* Photo sources list on gallery.html, closed by default (Dec 2026) */
+.credit-list summary{cursor:pointer;font-weight:700;color:var(--green);margin:8px 0}

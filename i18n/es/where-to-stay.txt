@@ -178,5 +178,5 @@
 <<< Search desert camps at Merzouga<span class="visually-hidden"> (opens in a new tab)</span>
 >>> Buscar campamentos en el desierto de Merzouga<span class="visually-hidden"> (se abre en una pestaña nueva)</span>
 
-<<< to compare places to stay for your dates. Affiliate link. If you book, the partner may pay us a commission, at no extra cost to you. We do not rank the results.
->>> para comparar alojamientos en tus fechas. Enlace de afiliado. Si reservas, el colaborador puede pagarnos una comisión, sin coste adicional para ti. No ordenamos los resultados.
+<<< to compare places to stay for your dates (affiliate link).
+>>> para comparar alojamientos en tus fechas (enlace de afiliado).

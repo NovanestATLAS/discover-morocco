@@ -23,7 +23,7 @@ export const STAY_SEARCHES = [
   ['stayMerzouga', 'merzouga', 'Search desert camps at Merzouga'],
 ];
 
-export const DISCLOSURE = 'Affiliate link. If you book, the partner may pay us a commission, at no extra cost to you. We do not rank the results.';
+export const DISCLOSURE = '(affiliate link).';
 
 // Only a plain https URL is used: no markup, quotes, spaces or embed code.
 export function validStayUrl(value) {
@@ -40,7 +40,7 @@ export function readStayLinks(file = path.join(ROOT, 'data/affiliates.json')) {
 const esc = (s) => s.replace(/&/g, '&amp;');
 
 export function stayParagraph(key, anchor, url) {
-  return `<p class="stay-search"><a class="ext" href="${esc(url)}" target="_blank" rel="sponsored noopener noreferrer" data-affiliate-provider="stay22" data-affiliate-category="accommodation" data-stay-search="${key}">${anchor}<span class="visually-hidden"> (opens in a new tab)</span></a> <!-- stay-search -->to compare places to stay for your dates. ${DISCLOSURE}</p>`;
+  return `<p class="stay-search"><a class="ext" href="${esc(url)}" target="_blank" rel="sponsored noopener noreferrer" data-affiliate-provider="stay22" data-affiliate-category="accommodation" data-stay-search="${key}">${anchor}<span class="visually-hidden"> (opens in a new tab)</span></a> <!-- stay-search -->to compare places to stay for your dates ${DISCLOSURE}</p>`;
 }
 
 // Removes any earlier search paragraphs, then adds one after each section's guide paragraph.

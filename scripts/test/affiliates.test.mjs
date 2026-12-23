@@ -148,7 +148,7 @@ test('stay links: shipped config puts one labelled search link at the end of eac
     assert.ok(en.lastIndexOf(`<a href="destinations/${slug}.html">`, i) > en.lastIndexOf('<h2', i), key);
     assert.ok(en.slice(i).startsWith(`data-stay-search="${key}">${anchor}<`), key);
   }
-  assert.match(en, /Affiliate link\. If you book, the partner may pay us a commission, at no extra cost to you\. We do not rank the results\./);
-  assert.match(fs.readFileSync('fr/where-to-stay.html', 'utf8'), /Lien affilié\. Si vous réservez, le partenaire peut nous verser une commission, sans frais supplémentaires pour vous\. Nous ne classons pas les résultats\./);
-  assert.match(fs.readFileSync('es/where-to-stay.html', 'utf8'), /Enlace de afiliado\. Si reservas, el colaborador puede pagarnos una comisión, sin coste adicional para ti\. No ordenamos los resultados\./);
+  assert.match(en, /to compare places to stay for your dates \(affiliate link\)\./);
+  assert.match(fs.readFileSync('fr/where-to-stay.html', 'utf8'), /à vos dates \(lien affilié\)\./);
+  assert.match(fs.readFileSync('es/where-to-stay.html', 'utf8'), /en tus fechas \(enlace de afiliado\)\./);
 });
