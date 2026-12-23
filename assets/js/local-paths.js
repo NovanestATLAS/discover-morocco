@@ -28,6 +28,10 @@ export const LOCAL_PATHS = {
     "fr": "paques-au-maroc.html",
     "es": "semana-santa-en-marruecos.html"
   },
+  "morocco-holidays-2027.html": {
+    "fr": "jours-feries-maroc-2027.html",
+    "es": "festivos-marruecos-2027.html"
+  },
   "morocco-in-spring.html": {
     "fr": "maroc-au-printemps.html",
     "es": "marruecos-en-primavera.html"
