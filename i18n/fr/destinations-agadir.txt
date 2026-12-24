@@ -171,8 +171,8 @@
 <<< Bargaining words for the souk
 >>> Les mots pour marchander au souk
 
-<<< <strong>Sources:</strong> Wikipedia articles on Agadir, the Kasbah of Agadir Oufella, Taghazout, Imsouane and Souss-Massa National Park (checked December 2026); UK government travel advice (beaches). Last reviewed: December 2026. Opening hours, access and timetables change; confirm them locally.
->>> <strong>Sources&nbsp;:</strong> articles de Wikipédia sur Agadir, la kasbah d’Agadir Oufella, Taghazout, Imsouane et le parc national de Souss-Massa (consultés en décembre 2026)&nbsp;; conseils aux voyageurs du gouvernement britannique (plages). Dernière vérification&nbsp;: décembre 2026. Les horaires, les accès et les horaires de transport changent&nbsp;; vérifiez-les sur place.
+<<< <strong>Sources:</strong> UK government travel advice (beaches). Last reviewed: December 2026. Opening hours, access and timetables change; confirm them locally.
+>>> <strong>Sources&nbsp;:</strong> conseils aux voyageurs du gouvernement britannique (plages). Dernière vérification&nbsp;: décembre 2026. Les horaires, les accès et les horaires de transport changent&nbsp;; vérifiez-les sur place.
 
 <<< Agadir and Taghazout guide: more than 10 km of beach and winter sun, the Kasbah of Agadir Oufella, Taghazout's surf breaks, Imsouane and Souss-Massa.
 >>> Guide d’Agadir et Taghazout&nbsp;: plus de 10 km de plage et le soleil d’hiver, la kasbah d’Agadir Oufella, les vagues de Taghazout, Imsouane et Souss-Massa.
@@ -249,9 +249,6 @@
 <<< <strong>Mission: Impossible – Rogue Nation</strong> (2015): some scenes were filmed in Agadir, as well as in Rabat, Casablanca and Marrakech.
 >>> <strong>Mission: Impossible – Rogue Nation</strong> (2015)&nbsp;: certaines scènes ont été tournées à Agadir, ainsi qu’à Rabat, Casablanca et Marrakech.
 
-<<< <strong>Sources:</strong> Wikipedia article on Mission: Impossible – Rogue Nation (checked December 2026).
->>> <strong>Sources&nbsp;:</strong> article de Wikipédia sur Mission: Impossible – Rogue Nation (consulté en décembre 2026).
-
 <<< Agadir &amp; Taghazout: winter sun and surfing | GoDiscoverMorocco.com
 >>> Agadir et Taghazout en hiver&nbsp;: soleil et surf | GoDiscoverMorocco.com
 
@@ -327,8 +324,8 @@
 <<< about 225
 >>> environ 225
 
-<<< Averages for 1991 to 2020 from the US National Oceanic and Atmospheric Administration (NOAA), as given on Wikipedia, rounded. These are averages, not a forecast: a winter day can be cooler, windier or wetter. Evenings are cool, so pack a warm layer.
->>> Moyennes 1991-2020 de l’Agence américaine d’observation océanique et atmosphérique (NOAA), reprises par Wikipédia et arrondies. Ce sont des moyennes, pas des prévisions&nbsp;: une journée d’hiver peut être plus fraîche, plus venteuse ou plus humide. Les soirées sont fraîches&nbsp;: prévoyez une couche chaude.
+<<< Averages for 1991 to 2020 from the US National Oceanic and Atmospheric Administration (NOAA), rounded. These are averages, not a forecast: a winter day can be cooler, windier or wetter. Evenings are cool, so pack a warm layer.
+>>> Moyennes 1991-2020 de l’Agence américaine d’observation océanique et atmosphérique (NOAA), arrondies. Ce sont des moyennes, pas des prévisions&nbsp;: une journée d’hiver peut être plus fraîche, plus venteuse ou plus humide. Les soirées sont fraîches&nbsp;: prévoyez une couche chaude.
 
 <<< Surfing in Taghazout for beginners
 >>> Le surf à Taghazout pour les débutants
@@ -369,8 +366,8 @@
 <<< Coach fares from Marrakech
 >>> Tarifs des autocars depuis Marrakech
 
-<<< <strong>Sources:</strong> Wikipedia articles on Agadir, the Kasbah of Agadir Oufella, Taghazout, Imsouane and Souss-Massa National Park (checked December 2026); Wikipedia, climate data for Agadir from NOAA, 1991 to 2020 (checked 17 December 2026); Lonely Planet, surfing in Morocco (beginner spots and seasons, published 8 May 2025, checked 17 December 2026); UK government travel advice (beaches). Last reviewed: December 2026. Opening hours, access and timetables change; confirm them locally.
->>> <strong>Sources&nbsp;:</strong> articles de Wikipédia sur Agadir, la kasbah d’Agadir Oufella, Taghazout, Imsouane et le parc national de Souss-Massa (consultés en décembre 2026)&nbsp;; Wikipédia, données climatiques d’Agadir de la NOAA, 1991-2020 (consultées le 17 décembre 2026)&nbsp;; Lonely Planet, le surf au Maroc (spots pour débutants et saisons, publié le 8 mai 2025, consulté le 17 décembre 2026)&nbsp;; conseils aux voyageurs du gouvernement britannique (plages). Dernière vérification&nbsp;: décembre 2026. Les horaires, les accès et les horaires de transport changent&nbsp;; vérifiez-les sur place.
+<<< <strong>Sources:</strong> Lonely Planet, surfing in Morocco (beginner spots and seasons, published 8 May 2025, checked 17 December 2026); UK government travel advice (beaches). Last reviewed: December 2026. Opening hours, access and timetables change; confirm them locally.
+>>> <strong>Sources&nbsp;:</strong> Lonely Planet, le surf au Maroc (spots pour débutants et saisons, publié le 8 mai 2025, consulté le 17 décembre 2026)&nbsp;; conseils aux voyageurs du gouvernement britannique (plages). Dernière vérification&nbsp;: décembre 2026. Les horaires, les accès et les horaires de transport changent&nbsp;; vérifiez-les sur place.
 
 <<< Agadir or Taghazout for winter sun? December to February weather, the best beaches, beginner surf spots, the Kasbah of Agadir Oufella, museums and how to get there.
 >>> Agadir ou Taghazout pour le soleil d’hiver&nbsp;? Météo de décembre à février, les plus belles plages, les spots de surf pour débutants, la kasbah d’Agadir Oufella, les musées et comment y aller.

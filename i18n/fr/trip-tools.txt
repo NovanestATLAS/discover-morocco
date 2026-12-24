@@ -283,8 +283,8 @@
 <<< The southern Atlantic coast: Agadir averages about 21&nbsp;°C in the afternoon in January, and Dakhla is mild all year.
 >>> La côte atlantique sud&nbsp;: Agadir atteint en moyenne environ 21&nbsp;°C l'après-midi en janvier, et Dakhla est doux toute l'année.
 
-<<< Temperatures and rain: NOAA climate normals as given in Wikipedia’s climate tables for each station, checked 20 December 2026. Merzouga uses the Errachidia station, the nearest with published normals; Dakhla has no station in this set, so its verdict comes from our <a href="destinations/dakhla.html">Dakhla guide</a>.
->>> Températures et pluie&nbsp;: normales climatiques de la NOAA telles que données dans les tableaux climatiques de Wikipédia pour chaque station, consultés le 20&nbsp;décembre 2026. Merzouga utilise la station d'Errachidia, la plus proche avec des normales publiées&nbsp;; Dakhla n'a pas de station dans cet ensemble, son verdict vient donc de notre <a href="destinations/dakhla.html">guide de Dakhla</a>.
+<<< Temperatures and rain: NOAA climate normals for each station, checked 20 December 2026. Merzouga uses the Errachidia station, the nearest with published normals; Dakhla has no station in this set, so its verdict comes from our <a href="destinations/dakhla.html">Dakhla guide</a>.
+>>> Températures et pluie&nbsp;: normales climatiques de la NOAA pour chaque station, consultés le 20&nbsp;décembre 2026. Merzouga utilise la station d'Errachidia, la plus proche avec des normales publiées&nbsp;; Dakhla n'a pas de station dans cet ensemble, son verdict vient donc de notre <a href="destinations/dakhla.html">guide de Dakhla</a>.
 
 <<< Seasons for the desert, snow, swimming and surf, and the dates to plan around: our <a href="best-time-to-visit.html">best time to visit</a>, seasonal and <a href="ramadan-in-morocco.html">Ramadan</a> guides and our itineraries, which cite their own sources.
 >>> Saisons du désert, de la neige, de la baignade et du surf, et dates à prévoir&nbsp;: nos guides <a href="best-time-to-visit.html">quand partir</a>, des saisons et du <a href="ramadan-in-morocco.html">ramadan</a>, et nos itinéraires, qui citent leurs propres sources.

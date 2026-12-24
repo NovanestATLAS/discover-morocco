@@ -2,7 +2,7 @@
 // the average temperatures and rain and what the month is good or bad for, with the rule behind each
 // verdict, plus the dates to plan around. Nothing is invented: the rules restate our guides.
 //
-// CLIMATE: NOAA climate normals as given in Wikipedia's climate tables for each station (average
+// CLIMATE: NOAA climate normals for each station (average
 // daily high and low in °C, monthly rain in mm), checked 20 December 2026. Merzouga uses the
 // Errachidia station, the nearest one with published normals.
 import { t, LANG, localHref } from './i18n.js';

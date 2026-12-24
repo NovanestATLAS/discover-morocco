@@ -102,8 +102,8 @@
 <<< 7-day route with the desert
 >>> Itinéraire de 7 jours avec le désert
 
-<<< <strong>Sources:</strong> Wikipedia articles on Ouarzazate, Aït Benhaddou, Kasbah Taourirt, Atlas Studios, Skoura, Tizi n&#x27;Tichka, the Todgha and Dadès gorges and Ouarzazate Airport (checked December 2026); UK government travel advice (driving, flooding). Last reviewed: December 2026. Opening hours, access and timetables change; confirm them locally.
->>> <strong>Sources&nbsp;:</strong> articles de Wikipédia sur Ouarzazate, Aït Benhaddou, la kasbah de Taourirt, les Atlas Studios, Skoura, le Tizi n'Tichka, les gorges du Todgha et du Dadès et l'aéroport de Ouarzazate (consultés en décembre 2026)&nbsp;; conseils aux voyageurs du gouvernement britannique (conduite, inondations). Dernière vérification&nbsp;: décembre 2026. Les horaires, l'accès et les grilles horaires changent&nbsp;; confirmez-les sur place.
+<<< <strong>Sources:</strong> UK government travel advice (driving, flooding). Last reviewed: December 2026. Opening hours, access and timetables change; confirm them locally.
+>>> <strong>Sources&nbsp;:</strong> conseils aux voyageurs du gouvernement britannique (conduite, inondations). Dernière vérification&nbsp;: décembre 2026. Les horaires, l'accès et les grilles horaires changent&nbsp;; confirmez-les sur place.
 
 <<< Ouarzazate and Aït Benhaddou guide: the UNESCO-listed ksar, the Taourirt Kasbah, Atlas Studios and the Skoura oasis, reached over the Tizi n'Tichka pass.
 >>> Guide de Ouarzazate et Aït Benhaddou&nbsp;: le ksar inscrit à l'UNESCO, la kasbah de Taourirt, les Atlas Studios et l'oasis de Skoura, par le col du Tizi n'Tichka.
@@ -138,9 +138,6 @@
 
 <<< <strong>Atlas Studios:</strong> founded in 1983, 5&nbsp;km west of the city, it is among the largest film studios in the world by land area. A second studio, CLA Studios, opened in 2004.
 >>> <strong>Atlas Studios&nbsp;:</strong> fondés en 1983 à 5&nbsp;km à l’ouest de la ville, ils comptent parmi les plus grands studios de cinéma du monde par la superficie. Un second studio, CLA Studios, a ouvert en 2004.
-
-<<< <strong>Sources:</strong> Wikipedia articles on Aït Benhaddou, Ouarzazate and Atlas Studios (checked December 2026).
->>> <strong>Sources&nbsp;:</strong> articles de Wikipédia sur Aït Benhaddou, Ouarzazate et Atlas Studios (consultés en décembre 2026).
 
 <<< 5 days: Marrakech, Ouarzazate and Aït Benhaddou
 >>> 5 jours&nbsp;: Marrakech, Ouarzazate et Aït Benhaddou

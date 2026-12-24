@@ -327,7 +327,6 @@ test.describe('best time to visit', () => {
       await expect(card.locator('dt')).toHaveText(['Climate', 'Good time to go']);
       expect(await card.locator('a[href^="destinations/"]').count()).toBeGreaterThan(0);
     }
-    await expect(page.locator('.sources')).toContainText('Climate of Morocco');
     await expect(page.locator('.sources')).toContainText('Last reviewed: 14 December 2026');
     for (const from of ['itineraries.html', 'travel-tips.html']) {
       await page.goto(from);

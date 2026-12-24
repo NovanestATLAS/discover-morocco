@@ -361,11 +361,8 @@
 <<< Moroccan National Tourist Office, <a class="ext" href="https://www.visitmorocco.com/en/useful-information" target="_blank" rel="noopener">useful information<span class="visually-hidden"> (opens in a new tab)</span></a>: medical emergency number, currency, communications.
 >>> Oficina Nacional Marroquí de Turismo, <a class="ext" href="https://www.visitmorocco.com/en/useful-information" target="_blank" rel="noopener">información útil<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>: número de urgencias médicas, moneda, comunicaciones.
 
-<<< Plugs and voltage: the International Electrotechnical Commission's World Plugs data for Morocco (types C and E, 220 V, 50 Hz), as cited in Wikipedia's "Mains electricity by country" (December 2026).
->>> Enchufes y voltaje: los datos «World Plugs» de la Comisión Electrotécnica Internacional para Marruecos (tipos C y E, 220 V, 50 Hz), según los cita el artículo «Mains electricity by country» de Wikipedia (diciembre de 2026).
-
-<<< Time zone: Wikipedia, "Time in Morocco" (December 2026).
->>> Huso horario: Wikipedia, «Time in Morocco» (diciembre de 2026).
+<<< Plugs and voltage: the International Electrotechnical Commission's World Plugs data for Morocco (types C and E, 220 V, 50 Hz) (December 2026).
+>>> Enchufes y voltaje: los datos «World Plugs» de la Comisión Electrotécnica Internacional para Marruecos (tipos C y E, 220 V, 50 Hz) (diciembre de 2026).
 
 <<< Last reviewed: December 2026. Information can change; confirm anything important with official sources.
 >>> Última revisión: diciembre de 2026. La información puede cambiar; confirma cualquier dato importante con fuentes oficiales.

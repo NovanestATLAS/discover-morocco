@@ -108,8 +108,8 @@
 <<< Grand taxis and petits taxis
 >>> Grands taxis y petits taxis
 
-<<< <strong>Sources:</strong> Wikipedia articles on Al Hoceima (English and French), Al Hoceima National Park and Cala Iris (checked December 2026); UK government travel advice (beaches, driving). Last reviewed: December 2026. Opening hours, access and timetables change; confirm them locally.
->>> <strong>Fuentes:</strong> artículos de Wikipedia sobre Alhucemas (en inglés y en francés), el parque nacional de Alhucemas y Cala Iris (consultados en diciembre de 2026); recomendaciones de viaje del gobierno británico (playas, conducción). Última revisión: diciembre de 2026. Los horarios, el acceso y los horarios de transporte cambian; confírmalos en el lugar.
+<<< <strong>Sources:</strong> UK government travel advice (beaches, driving). Last reviewed: December 2026. Opening hours, access and timetables change; confirm them locally.
+>>> <strong>Fuentes:</strong> recomendaciones de viaje del gobierno británico (playas, conducción). Última revisión: diciembre de 2026. Los horarios, el acceso y los horarios de transporte cambian; confírmalos en el lugar.
 
 <<< Al Hoceima guide: turquoise Mediterranean beaches such as Quemado, Tala Youssef and Cala Iris, the cliffs of Al Hoceima National Park, and when to go.
 >>> Guía de Alhucemas: playas mediterráneas de agua turquesa como Quemado, Tala Youssef y Cala Iris, los acantilados del parque nacional y cuándo ir.

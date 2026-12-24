@@ -300,9 +300,6 @@
 <<< UK Foreign Office <a class="ext" href="https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security" target="_blank" rel="noopener">travel advice<span class="visually-hidden"> (opens in a new tab)</span></a> (taxis, ride-hailing, driving permits).
 >>> <a class="ext" href="https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security" target="_blank" rel="noopener">Recomendaciones de viaje<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a> del Foreign Office británico (taxis, aplicaciones de transporte, permisos de conducción).
 
-<<< Wikipedia, "Al Boraq" (opening date, top speed).
->>> Wikipedia, «Al Boraq» (fecha de inauguración, velocidad máxima).
-
 <<< Last reviewed: December 2026. Timetables, routes and fares change; check with the operator before you travel.
 >>> Última revisión: diciembre de 2026. Los horarios, las rutas y las tarifas cambian; consúltalos con el operador antes de viajar.
 
@@ -365,9 +362,6 @@
 
 <<< Petit taxi fares are higher at night: where meters are used, fares are generally about 50% higher after 9 pm.
 >>> Los petits taxis son más caros de noche: donde se usa taxímetro, las tarifas suelen subir alrededor de un 50 % después de las 21:00.
-
-<<< Wikipedia, "Al Boraq" (opening date, top speed); "Taxis of Morocco" (grand taxi routes and seats, night fares); "Supratours" (French).
->>> Wikipedia, «Al Boraq» (fecha de apertura, velocidad máxima); «Taxis of Morocco» (recorridos y plazas de los grands taxis, tarifas nocturnas); «Supratours» (en francés).
 
 <<< Markoub: public review and app-store pages describing it as a booking platform for several coach companies (checked December 2026). We have no commercial relationship with any coach company or booking platform.
 >>> Markoub: páginas públicas de opiniones y de tiendas de aplicaciones que la describen como plataforma de reserva para varias compañías de autocares (consultadas en diciembre de 2026). No tenemos relación comercial con ninguna compañía de autocares ni plataforma de reserva.

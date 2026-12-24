@@ -249,9 +249,6 @@
 <<< UK Foreign Office <a class="ext" href="https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security" target="_blank" rel="noopener">travel advice<span class="visually-hidden"> (opens in a new tab)</span></a> (taxis, ride-hailing, driving permits).
 >>> Foreign Office britannique, <a class="ext" href="https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security" target="_blank" rel="noopener">conseils aux voyageurs<span class="visually-hidden"> (en anglais, s'ouvre dans un nouvel onglet)</span></a> (taxis, VTC, permis de conduire).
 
-<<< Wikipedia, "Al Boraq" (opening date, top speed).
->>> Wikipédia, «&nbsp;Al Boraq&nbsp;» (date d'ouverture, vitesse maximale).
-
 <<< Last reviewed: December 2026. Timetables, routes and fares change; check with the operator before you travel.
 >>> Dernière vérification&nbsp;: décembre 2026. Les horaires, les lignes et les tarifs changent&nbsp;; vérifiez auprès de l'opérateur avant de partir.
 
@@ -314,9 +311,6 @@
 
 <<< Petit taxi fares are higher at night: where meters are used, fares are generally about 50% higher after 9 pm.
 >>> Les petits taxis sont plus chers la nuit&nbsp;: là où le compteur est utilisé, les tarifs sont en général majorés d’environ 50 % après 21 h.
-
-<<< Wikipedia, "Al Boraq" (opening date, top speed); "Taxis of Morocco" (grand taxi routes and seats, night fares); "Supratours" (French).
->>> Wikipédia, «&nbsp;Al Boraq&nbsp;» (date d’ouverture, vitesse maximale)&nbsp;; «&nbsp;Taxis of Morocco&nbsp;» (trajets et places des grands taxis, tarifs de nuit)&nbsp;; «&nbsp;Supratours&nbsp;».
 
 <<< Markoub: public review and app-store pages describing it as a booking platform for several coach companies (checked December 2026). We have no commercial relationship with any coach company or booking platform.
 >>> Markoub&nbsp;: pages d’avis et de boutiques d’applications publiques qui la décrivent comme une plateforme de réservation pour plusieurs compagnies d’autocars (consultées en décembre 2026). Nous n’avons aucune relation commerciale avec une compagnie d’autocars ou une plateforme de réservation.

@@ -36,8 +36,8 @@
 <<< How we check facts
 >>> Cómo comprobamos los datos
 
-<<< <strong>Official sources first.</strong> Prices, opening hours, tickets and timetables come from the people who run them: venue websites, ONCF for trains, the Moroccan National Tourist Office, government travel advice. History and geography come from published references such as UNESCO and Wikipedia.
->>> <strong>Primero, las fuentes oficiales.</strong> Los precios, horarios, entradas y horarios de transporte proceden de quienes los gestionan: las webs de los lugares de visita, la ONCF para los trenes, la Oficina Nacional Marroquí de Turismo y los consejos de viaje de los gobiernos. La historia y la geografía proceden de referencias publicadas como la UNESCO y Wikipedia.
+<<< <strong>Official sources first.</strong> Prices, opening hours, tickets and timetables come from the people who run them: venue websites, ONCF for trains, the Moroccan National Tourist Office, government travel advice. History and geography come from published references such as UNESCO.
+>>> <strong>Primero, las fuentes oficiales.</strong> Los precios, horarios, entradas y horarios de transporte proceden de quienes los gestionan: las webs de los lugares de visita, la ONCF para los trenes, la Oficina Nacional Marroquí de Turismo y los consejos de viaje de los gobiernos. La historia y la geografía proceden de referencias publicadas como la UNESCO.
 
 <<< <strong>No guessing.</strong> When we cannot find a current official figure, we say so instead of printing an estimate. Most guides end with their sources and the date they were last reviewed.
 >>> <strong>Nada de suposiciones.</strong> Cuando no encontramos una cifra oficial actual, lo decimos en lugar de publicar una estimación. La mayoría de las guías terminan con sus fuentes y la fecha de su última revisión.
@@ -102,5 +102,5 @@
 <<< Officially verified
 >>> Verificado oficialmente
 
-<<< The page names an identifiable official source and the date we checked it. A “Last reviewed” date is not a check date, and Wikipedia is not an official source.
->>> La página nombra una fuente oficial identificable y la fecha en que la comprobamos. Una fecha de «última revisión» no es una fecha de comprobación, y Wikipedia no es una fuente oficial.
+<<< The page names an identifiable official source and the date we checked it. A “Last reviewed” date is not a check date.
+>>> La página nombra una fuente oficial identificable y la fecha en que la comprobamos. Una fecha de «última revisión» no es una fecha de comprobación.

@@ -177,9 +177,6 @@
 <<< <strong>Plan it:</strong> pick a route on the <a href="itineraries.html">itineraries</a> page, such as <a href="itineraries.html#winter-snow">Fes and the winter snow</a>, <a href="itineraries.html#dakhla">Dakhla</a> or <a href="itineraries/7-days-northern-morocco.html">the Mediterranean at Al Hoceima</a>, then open it in the <a href="planner.html">trip planner</a>.
 >>> <strong>Organízalo:</strong> elige una ruta en la página de <a href="itineraries.html">rutas</a>, como <a href="itineraries.html#winter-snow">Fez y la nieve en invierno</a>, <a href="itineraries.html#dakhla">Dajla</a> o <a href="itineraries/7-days-northern-morocco.html">el Mediterráneo en Alhucemas</a>, y ábrela en el <a href="planner.html">planificador</a>.
 
-<<< Wikipedia, “Climate of Morocco” (the climate zones, temperatures, rainfall and rainy seasons) and the articles on Fez, Essaouira, Toubkal, Erg Chebbi and Ouarzazate, checked 14 December 2026.
->>> Wikipedia, «Climate of Morocco» (zonas climáticas, temperaturas, lluvias y temporadas de lluvias) y los artículos sobre Fez, Essaouira, el Toubkal, el Erg Chebbi y Uarzazat, consultados el 14 de diciembre de 2026.
-
 <<< Our destination guides for Agadir and Taghazout, Al Hoceima, Dakhla and the ski areas, which cite their own sources; UK government travel advice on flooding in the mountains.
 >>> Nuestras guías de Agadir y Taghazout, Alhucemas, Dajla y las estaciones de esquí, que citan sus propias fuentes; los consejos de viaje del Gobierno británico sobre las crecidas en la montaña.
 

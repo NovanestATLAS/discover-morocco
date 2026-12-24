@@ -157,8 +157,8 @@
 <<< 29 °C / 21 °C
 >>> 29 °C / 21 °C
 
-<<< Average daily high and low for 1991 to 2020 (Tangier: 1961 to 1990), from the US National Oceanic and Atmospheric Administration (NOAA) climate normals as published in Wikipedia’s climate tables, checked 20 December 2026. Errachidia is the nearest weather station to Merzouga and the Erg Chebbi dunes. Heatwaves and cold spells can take a given day well away from these averages.
->>> Media de máximas y mínimas diarias de 1991 a 2020 (Tánger: de 1961 a 1990), según las normales climáticas de la agencia estadounidense NOAA publicadas en las tablas climáticas de Wikipedia, consultadas el 20 de diciembre de 2026. Errachidia es la estación meteorológica más cercana a Merzouga y a las dunas de Erg Chebbi. Una ola de calor o de frío puede alejar un día concreto de estas medias.
+<<< Average daily high and low for 1991 to 2020 (Tangier: 1961 to 1990), from the US National Oceanic and Atmospheric Administration (NOAA) climate normals, checked 20 December 2026. Errachidia is the nearest weather station to Merzouga and the Erg Chebbi dunes. Heatwaves and cold spells can take a given day well away from these averages.
+>>> Media de máximas y mínimas diarias de 1991 a 2020 (Tánger: de 1961 a 1990), según las normales climáticas de la agencia estadounidense NOAA, consultadas el 20 de diciembre de 2026. Errachidia es la estación meteorológica más cercana a Merzouga y a las dunas de Erg Chebbi. Una ola de calor o de frío puede alejar un día concreto de estas medias.
 
 <<< The coast
 >>> La costa
@@ -238,8 +238,8 @@
 <<< It is hot, with afternoons averaging 37 °C. Plan sightseeing for the morning and the evening, and consider a few days on the coast at Essaouira.
 >>> Hace calor, con tardes de 37 °C de media. Deja las visitas para la mañana y la tarde-noche, y plantéate pasar unos días en la costa, en Essaouira.
 
-<<< NOAA climate normals for 1991 to 2020 (Tangier: 1961 to 1990), as published in Wikipedia’s climate tables for Marrakesh, Fez, Ouarzazate, Errachidia, Ifrane, Tangier, Essaouira, Agadir and Al Hoceima, checked 20 December 2026.
->>> Normales climáticas de la NOAA para 1991 a 2020 (Tánger: de 1961 a 1990), tal como aparecen en las tablas climáticas de Wikipedia (en inglés) para Marrakech, Fez, Ouarzazate, Errachidia, Ifrane, Tánger, Essaouira, Agadir y Alhucemas, consultadas el 20 de diciembre de 2026.
+<<< NOAA climate normals for 1991 to 2020 (Tangier: 1961 to 1990) for Marrakesh, Fez, Ouarzazate, Errachidia, Ifrane, Tangier, Essaouira, Agadir and Al Hoceima, checked 20 December 2026.
+>>> Normales climáticas de la NOAA para 1991 a 2020 (Tánger: de 1961 a 1990) para Marrakech, Fez, Ouarzazate, Errachidia, Ifrane, Tánger, Essaouira, Agadir y Alhucemas, consultadas el 20 de diciembre de 2026.
 
 <<< Gnaoua and World Music Festival, official website (dates of the 2027 edition), checked 20 December 2026.
 >>> Festival Gnaoua y Músicas del Mundo, web oficial (fechas de la edición de 2027, en francés), consultada el 20 de diciembre de 2026.

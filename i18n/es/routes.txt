@@ -387,9 +387,6 @@
 <<< No, not for the classic route: trains link Tangier, Rabat, Casablanca, Meknes, Fes and Marrakech, and coaches reach Chefchaouen, Essaouira, Agadir and Ouarzazate. For the Atlas villages and the Sahara, a tour or private driver is usually simpler.
 >>> No, para la ruta clásica no: el tren une Tánger, Rabat, Casablanca, Mequinez, Fez y Marrakech, y los autocares llegan a Chefchaouen, Essaouira, Agadir y Ouarzazate. Para los pueblos del Atlas y el Sáhara, una excursión o un conductor privado suele ser más sencillo.
 
-<<< Wikipedia: "Rail transport in Morocco", "Al Boraq", "Marrakesh railway station", "Supratours" (French), "Agadir" (checked December 2026).
->>> Wikipedia: «Rail transport in Morocco», «Al Boraq», «Marrakesh railway station» (en inglés), «Supratours» (en francés), «Agadir» (consultados en diciembre de 2026).
-
 <<< Moroccan National Tourist Office: <a class="ext" href="https://www.visitmorocco.com/en/travel-info/getting-around-morocco" target="_blank" rel="noopener">getting around Morocco<span class="visually-hidden"> (opens in a new tab)</span></a>.
 >>> Oficina Nacional Marroquí de Turismo: <a class="ext" href="https://www.visitmorocco.com/en/travel-info/getting-around-morocco" target="_blank" rel="noopener">cómo moverse por Marruecos<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a> (en inglés).
 

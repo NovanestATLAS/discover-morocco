@@ -100,8 +100,8 @@
 <<< Light layers, a warm layer for desert nights and a waterproof for the north from October.
 >>> Des couches légères, une couche chaude pour les nuits dans le désert et un imperméable pour le nord à partir d’octobre.
 
-<<< Average daily high and low for 1991 to 2020 from NOAA climate normals, as published in Wikipedia’s climate tables, checked 20 December 2026. Canada’s travel advice gives the rainy season as usually November to March.
->>> Moyennes des températures maximales et minimales quotidiennes de 1991 à 2020, d’après les normales climatiques de la NOAA publiées dans les tableaux climatiques de Wikipédia, vérifiées le 20&nbsp;décembre 2026. Selon les conseils aux voyageurs du Canada, la saison des pluies va généralement de novembre à mars.
+<<< Average daily high and low for 1991 to 2020 from NOAA climate normals, checked 20 December 2026. Canada’s travel advice gives the rainy season as usually November to March.
+>>> Moyennes des températures maximales et minimales quotidiennes de 1991 à 2020, d’après les normales climatiques de la NOAA, vérifiées le 20&nbsp;décembre 2026. Selon les conseils aux voyageurs du Canada, la saison des pluies va généralement de novembre à mars.
 
 <<< <strong>Clothes:</strong> light, loose layers that cover the shoulders and knees, and one warm layer, such as a fleece, for evenings, the desert and the mountains.
 >>> <strong>Vêtements&nbsp;:</strong> des couches légères et amples qui couvrent les épaules et les genoux, et une couche chaude, comme une polaire, pour le soir, le désert et la montagne.
@@ -151,8 +151,8 @@
 <<< UK Foreign, Commonwealth &amp; Development Office, Morocco travel advice: safety and security (unwanted attention for women), checked 20 December 2026.
 >>> Foreign, Commonwealth &amp; Development Office du Royaume-Uni, conseils aux voyageurs pour le Maroc&nbsp;: sûreté et sécurité (attention non désirée envers les femmes), vérifiés le 20&nbsp;décembre 2026.
 
-<<< NOAA climate normals for 1991 to 2020, as published in Wikipedia’s climate tables for Marrakesh and Ifrane, checked 20 December 2026.
->>> Normales climatiques de la NOAA pour 1991 à 2020, telles que publiées dans les tableaux climatiques de Wikipédia (en anglais) pour Marrakech et Ifrane, vérifiées le 20&nbsp;décembre 2026.
+<<< NOAA climate normals for 1991 to 2020 for Marrakesh and Ifrane, checked 20 December 2026.
+>>> Normales climatiques de la NOAA pour 1991 à 2020 pour Marrakech et Ifrane, vérifiées le 20&nbsp;décembre 2026.
 
 <<< Our <a href="essentials.html">travel essentials</a>, <a href="travel-with-confidence.html">travel with confidence</a>, <a href="best-time-to-visit.html">best time to visit</a> and <a href="destinations/casablanca.html">Casablanca</a> guides (clothing, religious sites, desert nights, Atlas snow, Hassan II Mosque tours), which cite their own sources.
 >>> Nos guides <a href="essentials.html">l’essentiel du voyage</a>, <a href="travel-with-confidence.html">voyager sereinement</a>, <a href="best-time-to-visit.html">quand partir au Maroc</a> et <a href="destinations/casablanca.html">Casablanca</a> (vêtements, sites religieux, nuits dans le désert, neige dans l’Atlas, visites de la mosquée Hassan&nbsp;II), qui citent leurs propres sources.
