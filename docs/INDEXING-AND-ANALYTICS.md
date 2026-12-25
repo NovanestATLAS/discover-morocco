@@ -48,6 +48,7 @@ The site loads **Google Analytics 4** directly, with the Measurement ID **G-2FFH
 **Content-Security-Policy** (`partials/head.html`) allows only Google's analytics hosts:
 - `script-src https://*.googletagmanager.com`;
 - `img-src` and `connect-src`: `https://*.google-analytics.com`, `https://*.analytics.google.com` and `https://*.googletagmanager.com`.
+- `connect-src` also allows `https://api.web3forms.com` and `https://7112c958.sibforms.com` (the route guide sign-up: Web3Forms notice and Brevo welcome email).
 
 ### If you switch back to Tag Manager
 

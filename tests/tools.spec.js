@@ -719,6 +719,11 @@ test.describe('free route guide sign-up', () => {
         sent.push(route.request().postDataJSON());
         await route.fulfill({ status: 200, contentType: 'application/json', body: '{"success":true}' });
       });
+      const brevo = [];
+      await page.route('https://7112c958.sibforms.com/serve/**', async (route) => {
+        brevo.push({ url: route.request().url(), body: route.request().postData() || '' });
+        await route.fulfill({ status: 200, body: '' });
+      });
       await page.goto(`${prefix}itineraries/7-days-marrakech-sahara-essaouira.html`);
       const form = page.locator('form.signup-form');
       const btn = form.locator('button[type="submit"]');
@@ -737,6 +742,9 @@ test.describe('free route guide sign-up', () => {
       expect(sent).toHaveLength(1);
       expect(sent[0].email).toBe('traveller@example.com');
       expect(sent[0].consent).toContain('Ticked');
+      expect(brevo).toHaveLength(1); // one welcome-email sign-up, to the form for this language
+      expect(brevo[0].body).toContain('traveller@example.com');
+      expect(brevo[0].body).toContain(`name="locale"\r\n\r\n${prefix ? prefix.slice(0, 2) : 'en'}`);
       expect((await request.get(`assets/pdf/${file}`)).status()).toBe(200);
     });
   }
