@@ -777,7 +777,7 @@
 >>> Le minaret de la Koutoubia au-dessus des palmiers et des terrasses de riads de Marrakech, dans la lumière chaude du soir
 
 <<< A one-minute tour
->>> Une visite en une minute
+>>> La visite en vidéo
 
 <<< See what's inside<br><em>before you plan.</em>
 >>> Tout le site<br><em>en un coup d'œil.</em>
@@ -786,10 +786,22 @@
 >>> Le planificateur de voyage, les programmes jour par jour avec itinéraires à pied, les temps de route en road-trip, où partir selon le mois et l'aide pour choisir son désert, en une courte vidéo.
 
 <<< The video is in English, with captions.
->>> La vidéo est en anglais, avec sous-titres anglais.
+>>> La vidéo est en français, avec sous-titres.
 
 <<< Opening frame of the GoDiscoverMorocco.com video tour: a list of the site's free tools next to an arched doorway
 >>> Première image de la visite vidéo de GoDiscoverMorocco.com : la liste des outils gratuits du site à côté d'une porte en arc
 
 <<< Play the video tour (1:04, with sound)
->>> Lancer la visite vidéo (1:04, avec le son)
+>>> Lancer la visite vidéo (1:26, avec le son)
+
+<<< godiscovermorocco-tour-16x9.mp4
+>>> godiscovermorocco-tour-fr-16x9.mp4
+
+<<< godiscovermorocco-tour-9x16.mp4
+>>> godiscovermorocco-tour-fr-9x16.mp4
+
+<<< assets/video/tour-poster-16x9.webp
+>>> assets/video/tour-poster-fr-16x9.webp
+
+<<< assets/video/tour-poster-9x16.webp
+>>> assets/video/tour-poster-fr-9x16.webp

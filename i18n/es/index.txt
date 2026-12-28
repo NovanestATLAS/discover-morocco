@@ -777,7 +777,7 @@
 >>> El alminar de la Kutubía sobre las palmeras y las azoteas de los riads de Marrakech, con la luz cálida de la tarde
 
 <<< A one-minute tour
->>> Un recorrido de un minuto
+>>> El recorrido en vídeo
 
 <<< See what's inside<br><em>before you plan.</em>
 >>> Todo el sitio<br><em>de un vistazo.</em>
@@ -786,10 +786,22 @@
 >>> El planificador de viaje, los planes día a día con rutas a pie, los tiempos de conducción en road trip, adónde ir cada mes y la ayuda para elegir desierto, en un vídeo corto.
 
 <<< The video is in English, with captions.
->>> El vídeo está en inglés, con subtítulos en inglés.
+>>> El vídeo está en español, con subtítulos.
 
 <<< Opening frame of the GoDiscoverMorocco.com video tour: a list of the site's free tools next to an arched doorway
 >>> Primera imagen del recorrido en vídeo de GoDiscoverMorocco.com: la lista de herramientas gratuitas del sitio junto a una puerta en arco
 
 <<< Play the video tour (1:04, with sound)
->>> Ver el recorrido en vídeo (1:04, con sonido)
+>>> Ver el recorrido en vídeo (1:22, con sonido)
+
+<<< godiscovermorocco-tour-16x9.mp4
+>>> godiscovermorocco-tour-es-16x9.mp4
+
+<<< godiscovermorocco-tour-9x16.mp4
+>>> godiscovermorocco-tour-es-9x16.mp4
+
+<<< assets/video/tour-poster-16x9.webp
+>>> assets/video/tour-poster-es-16x9.webp
+
+<<< assets/video/tour-poster-9x16.webp
+>>> assets/video/tour-poster-es-9x16.webp
