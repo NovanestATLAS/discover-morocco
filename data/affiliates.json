@@ -1,8 +1,15 @@
 {
-  "_readme": "Affiliate partners for every page and language. To turn one on: paste the approved link from the partner's dashboard into baseUrl, add your partner ID in trackingId (and {trackingId} in baseUrl, or the parameter name in trackingParam), then set enabled to true. placeUrls points a provider at its own page for one place (for example Marrakech tours or car hire); the tracking parameters of baseUrl are copied onto it. label, where given, replaces the category's name beside the link (DiscoverCars is car hire only). contextPlaces maps each page's data-reco-context to one of those places. A provider is only shown when its link is https and its host is one of its domains. See docs/AFFILIATES-AND-EVENTS.md.",
+  "_readme": "Affiliate partners for every page and language. To turn one on: paste the approved link from the partner's dashboard into baseUrl, add your partner ID in trackingId (and {trackingId} in baseUrl, or the parameter name in trackingParam), then set enabled to true. placeUrls points a provider at its own page for one place (for example Marrakech tours or car hire); the tracking parameters of baseUrl are copied onto it. label, where given, replaces the category's name beside the link (DiscoverCars is car hire only). contextPlaces maps each page's data-reco-context to one of those places. A provider is only shown when its link is https and its host is one of its domains. See docs/AFFILIATES-AND-EVENTS.md. Stay22 (on since 28 Dec 2026) reuses the five Allez links from links: placesOnly shows it only on pages whose place has its own link, button replaces the card's button text, and skipContexts lists page contexts where it stays off.",
   "providers": [
     {"id": "booking", "name": "Booking.com", "category": "accommodation", "enabled": false, "baseUrl": "", "trackingId": "", "trackingParam": "", "disclosureLabel": "Affiliate link", "domains": ["booking.com"]},
     {"id": "agoda", "name": "Agoda", "category": "accommodation", "enabled": false, "baseUrl": "", "trackingId": "", "trackingParam": "", "disclosureLabel": "Affiliate link", "domains": ["agoda.com"]},
+    {"id": "stay22", "name": "Stay22", "category": "accommodation", "enabled": true, "baseUrl": "https://go.stay22.com/novanestatlas/", "trackingId": "", "trackingParam": "", "disclosureLabel": "Affiliate link", "domains": ["go.stay22.com"], "button": "Search places to stay", "placesOnly": true, "skipContexts": ["high-atlas", "ski", "meknes"], "placeUrls": {
+      "marrakech": "https://go.stay22.com/novanestatlas/KYbXKiYrf9",
+      "fes": "https://go.stay22.com/novanestatlas/SPW6XfRkho",
+      "essaouira": "https://go.stay22.com/novanestatlas/01g-Ce_PLA",
+      "ouarzazate": "https://go.stay22.com/novanestatlas/mYJm7oP5yL",
+      "merzouga": "https://go.stay22.com/novanestatlas/Ffodf7xhLc"
+    } },
     {"id": "getyourguide", "name": "GetYourGuide", "category": "activity", "enabled": true, "baseUrl": "https://www.getyourguide.com/?partner_id={trackingId}", "trackingId": "ZACR2KK", "trackingParam": "", "disclosureLabel": "Affiliate link", "domains": ["getyourguide.com"], "placeUrls": {
       "marrakech": "https://www.getyourguide.com/marrakech-l208/",
       "merzouga": "https://www.getyourguide.com/merzouga-l1002/",

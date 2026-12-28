@@ -31,10 +31,12 @@ export function affiliateUrl(p) {
  */
 export function placeUrl(p, place) {
   const base = affiliateUrl(p);
-  if (!base || !place || !p.placeUrls || !Object.hasOwn(p.placeUrls, place)) return base;
+  // placesOnly: a link made for one area (a Stay22 link for Marrakech hotels) is never shown elsewhere.
+  const fallback = p && p.placesOnly === true ? null : base;
+  if (!base || !place || !p.placeUrls || !Object.hasOwn(p.placeUrls, place)) return fallback;
   let url;
-  try { url = new URL(String(p.placeUrls[place] || '').trim()); } catch { return base; }
-  if (url.protocol !== 'https:' || !onDomains(url, p.domains)) return base;
+  try { url = new URL(String(p.placeUrls[place] || '').trim()); } catch { return fallback; }
+  if (url.protocol !== 'https:' || !onDomains(url, p.domains)) return fallback;
   for (const [k, v] of new URL(base).searchParams) url.searchParams.set(k, v);
   return url.href;
 }
@@ -45,10 +47,15 @@ export function placeFor(config, context) {
   return map && Object.hasOwn(map, context) ? map[context] : context;
 }
 
-/** Providers of one category that can be shown, each with its checked url (for a place, if given). */
-export function activeProviders(providers, category, place) {
+/**
+ * Providers of one category that can be shown, each with its checked url (for a place, if given).
+ * A provider with placesOnly needs a place, and skipContexts lists page contexts it stays off
+ * (a Marrakech hotel search does not belong on the High Atlas guide).
+ */
+export function activeProviders(providers, category, place, context) {
   return (Array.isArray(providers) ? providers : [])
     .filter((p) => p && p.category === category)
-    .map((p) => ({ ...p, url: place ? placeUrl(p, place) : affiliateUrl(p) }))
+    .filter((p) => !(context && Array.isArray(p.skipContexts) && p.skipContexts.includes(context)))
+    .map((p) => ({ ...p, url: place ? placeUrl(p, place) : (p.placesOnly === true ? null : affiliateUrl(p)) }))
     .filter((p) => p.url);
 }

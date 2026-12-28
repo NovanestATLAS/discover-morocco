@@ -6,6 +6,11 @@ There is one file for every page and every language (EN, FR and ES). Since 20 De
 **GetYourGuide, Viator and DiscoverCars are switched on** with the links from their partner dashboards.
 Booking.com, Agoda and Airalo stay off, with no link or ID, until their programmes approve the site.
 
+Since 28 December 2026, **Stay22** is switched on in the accommodation card ("Places to stay"). It reuses the
+five Allez links from `links` (Marrakech medina, Fes el-Bali, Essaouira medina, Ouarzazate, Merzouga), so it
+appears only on guides and itineraries whose place has one of those links, never elsewhere. No Stay22 script
+is loaded: these are plain links.
+
 | Field | Meaning |
 |---|---|
 | `id` | Short id, sent in analytics events as `provider` (`booking`, `agoda`, `getyourguide`, `viator`, `discovercars`, `airalo`). |
@@ -18,6 +23,9 @@ Booking.com, Agoda and Airalo stay off, with no link or ID, until their programm
 | `disclosureLabel` | Shown beside the link. It is translated for FR and ES (`Affiliate link` → `Lien affilié` / `Enlace de afiliado`). |
 | `domains` | The hosts the link may point to. A link anywhere else is ignored. |
 | `placeUrls` | Optional. The partner's own page for each place (`marrakech`, `merzouga`, `fes`…), such as its Marrakech tours or Marrakech car hire. The query parameters of the checked `baseUrl` (the tracking) are copied onto it. A page on another host, or a place with no entry, falls back to `baseUrl`. |
+| `placesOnly` | Optional, `true` or absent. With `true` the provider is shown only where `placeUrls` has a valid page for the page's place: no fallback to `baseUrl` (used for Stay22, whose links are made per area). |
+| `skipContexts` | Optional. Page contexts (`data-reco-context`) where the provider stays off even though the place matches, such as `high-atlas` for a Marrakech hotel search. |
+| `button` | Optional. English button text used in place of the card's usual "See stays on {name}"; add its FR and ES translation to `assets/js/i18n.js`. |
 
 Top level, `contextPlaces` maps each slot's `data-reco-context` (`3-days-marrakech`, `meknes`…) to one of
 those places, so the Meknes guide links to Fes tours and the Sahara route to Merzouga desert trips. A

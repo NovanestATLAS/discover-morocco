@@ -25,18 +25,21 @@ test.beforeEach(async ({ page }) => {
   await page.route(GOOGLE, (route) => route.fulfill({ contentType: 'text/javascript', body: 'window.__googleStubRuns = (window.__googleStubRuns || 0) + 1;' }));
 });
 
-// Shipped config: Viator, GetYourGuide and DiscoverCars are on (approved 20 Dec 2026), the others are off.
+// Shipped config: Viator, GetYourGuide and DiscoverCars are on (approved 20 Dec 2026), Stay22 since
+// 28 Dec 2026 on the five places that have their own Stay22 link, the others are off.
 // Each guide links to the partners' own page for its place, with the site's tracking on it. Car hire
-// shows only on guides where driving helps (null below: none on city guides).
+// shows only on guides where driving helps (null below: none on city guides). Stay22: null where the
+// page's place has no Stay22 link.
 const SHIPPED = [
-  ['destinations/marrakech.html', 'https://www.getyourguide.com/marrakech-l208/', 'https://www.viator.com/Marrakech/d5408-ttd', null],
-  ['fr/destinations/fes.html', 'https://www.getyourguide.com/fes-l829/', 'https://www.viator.com/Fez/d22151-ttd', null],
-  ['es/itineraries/7-days-morocco.html', 'https://www.getyourguide.com/morocco-l169143/', 'https://www.viator.com/Morocco/d825-ttd', 'https://www.discovercars.com/morocco'],
-  ['destinations/ouarzazate.html', 'https://www.getyourguide.com/ouarzazate-l1124/', 'https://www.viator.com/Ouarzazate/d23956-ttd', 'https://www.discovercars.com/morocco'],
+  ['destinations/marrakech.html', 'https://www.getyourguide.com/marrakech-l208/', 'https://www.viator.com/Marrakech/d5408-ttd', null, 'https://go.stay22.com/novanestatlas/KYbXKiYrf9'],
+  ['fr/destinations/fes.html', 'https://www.getyourguide.com/fes-l829/', 'https://www.viator.com/Fez/d22151-ttd', null, 'https://go.stay22.com/novanestatlas/SPW6XfRkho'],
+  ['es/itineraries/7-days-morocco.html', 'https://www.getyourguide.com/morocco-l169143/', 'https://www.viator.com/Morocco/d825-ttd', 'https://www.discovercars.com/morocco', null],
+  ['destinations/ouarzazate.html', 'https://www.getyourguide.com/ouarzazate-l1124/', 'https://www.viator.com/Ouarzazate/d23956-ttd', 'https://www.discovercars.com/morocco', 'https://go.stay22.com/novanestatlas/mYJm7oP5yL'],
 ];
+const STAY_BUTTON = { en: 'Search places to stay', fr: 'Rechercher un hébergement', es: 'Buscar alojamiento' };
 
 test.describe('shipped config (approved partners only)', () => {
-  for (const [p, gyg, viator, cars] of SHIPPED) {
+  for (const [p, gyg, viator, cars, stay] of SHIPPED) {
     test(`${p}: planning tips, then the approved partners for this place`, async ({ page }) => {
       const errors = [];
       page.on('pageerror', (e) => errors.push(e.message));
@@ -48,24 +51,35 @@ test.describe('shipped config (approved partners only)', () => {
       await expect(reco.locator(':scope > ul > li')).toHaveCount(3);
       await expect(reco).toBeVisible();
       for (const href of await reco.locator(':scope > ul a').evaluateAll((as) => as.map((a) => a.getAttribute('href')))) expect(href).toMatch(/^\.\.\/[a-z-]+\.html$/);
-      const links = page.locator('.reco-partners a');
-      await expect(links).toHaveCount(cars ? 3 : 2);
+      const lang = p.startsWith('fr/') ? 'fr' : p.startsWith('es/') ? 'es' : 'en';
+      const stayLinks = page.locator('.reco-partners a[data-affiliate-provider="stay22"]');
+      await expect(page.locator('.reco-partners a')).toHaveCount((cars ? 3 : 2) + (stay ? 1 : 0));
+      await expect(stayLinks).toHaveCount(stay ? 1 : 0);
+      if (stay) {
+        await expect(stayLinks).toHaveAttribute('href', stay);
+        await expect(stayLinks).toHaveAttribute('rel', 'sponsored noopener');
+        await expect(stayLinks).toHaveAttribute('target', '_blank');
+        expect((await stayLinks.textContent()).startsWith(STAY_BUTTON[lang])).toBe(true);
+      }
+      const links = page.locator('.reco-partners a:not([data-affiliate-provider="stay22"])');
       const got = await links.evaluateAll((as) => as.map((a) => [a.dataset.affiliateProvider, a.href, a.rel, a.target]));
       expect(got.map((g) => g[0])).toEqual(cars ? ['getyourguide', 'viator', 'discovercars'] : ['getyourguide', 'viator']);
       expect(got[0][1]).toBe(`${gyg}?partner_id=ZACR2KK`);
       expect(got[1][1]).toBe(`${viator}?pid=P00338134&mcid=42383&medium=link&medium_version=selector&campaign=godisvermorocco`);
       if (cars) expect(got[2][1]).toBe(`${cars}?a_aid=gomorocco`);
       const cards = page.locator('.reco-partners .pcard');
-      expect(await cards.evaluateAll((cs) => cs.map((c) => c.dataset.kind))).toEqual(cars ? ['activity', 'transport'] : ['activity']);
-      await expect(cards.nth(0).locator('.pcard-tag')).toHaveText(p.startsWith('fr/') ? 'Liens affiliés' : p.startsWith('es/') ? 'Enlaces de afiliado' : 'Affiliate links');
-      if (cars && !p.startsWith('fr/') && !p.startsWith('es/')) await expect(cards.nth(1).locator('.pcard-title')).toHaveText('Car hire');
+      const kinds = [...(stay ? ['accommodation'] : []), 'activity', ...(cars ? ['transport'] : [])];
+      expect(await cards.evaluateAll((cs) => cs.map((c) => c.dataset.kind))).toEqual(kinds);
+      await expect(cards.nth(kinds.indexOf('activity')).locator('.pcard-tag')).toHaveText(lang === 'fr' ? 'Liens affiliés' : lang === 'es' ? 'Enlaces de afiliado' : 'Affiliate links');
+      if (stay) await expect(cards.nth(0).locator('.pcard-tag')).toHaveText(lang === 'fr' ? 'Lien affilié' : lang === 'es' ? 'Enlace de afiliado' : 'Affiliate link');
+      if (cars && lang === 'en') await expect(cards.nth(kinds.indexOf('transport')).locator('.pcard-title')).toHaveText('Car hire');
       for (const img of await cards.locator('img').all()) expect(await img.getAttribute('src')).toMatch(/assets\/photos\/[a-z0-9-]+-480\.webp$/);
       // At most one other card on the page: tours, beside the section it helps with, never at the top.
       const inline = page.locator('.reco-inline .pcard');
       await expect(inline).toHaveCount(1);
       await expect(inline).toHaveAttribute('data-kind', 'activity');
       expect(await inline.locator('a').evaluateAll((as) => as.map((a) => a.href))).toEqual(got.slice(0, 2).map((g) => g[1]));
-      expect(await page.locator('main .pcard').count()).toBe((cars ? 2 : 1) + 1);
+      expect(await page.locator('main .pcard').count()).toBe(kinds.length + 1);
       for (const g of got) expect(g.slice(2)).toEqual(['sponsored noopener', '_blank']);
       await expect(page.locator('a[data-affiliate-provider="booking"], a[data-affiliate-provider="agoda"], a[data-affiliate-provider="airalo"]')).toHaveCount(0);
       expect(errors).toEqual([]);

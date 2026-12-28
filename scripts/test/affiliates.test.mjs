@@ -9,15 +9,20 @@ const base = { id: 'booking', name: 'Booking.com', category: 'accommodation', en
 // Viator, GetYourGuide and DiscoverCars were approved and switched on on 20 Dec 2026 with the links
 // from their partner dashboards. Every other provider stays off until its programme approves the site.
 const ON = ['getyourguide', 'viator', 'discovercars'];
+// Stay22 (28 Dec 2026): the five Allez links from links, only on pages whose place has one.
+const STAY_PLACES = { marrakech: 'stayMarrakech', fes: 'stayFes', essaouira: 'stayEssaouira', ouarzazate: 'stayOuarzazate', merzouga: 'stayMerzouga' };
 
-test('shipped config: six providers, only approved ones on', () => {
+test('shipped config: seven providers, only approved ones on', () => {
   const config = JSON.parse(fs.readFileSync('data/affiliates.json', 'utf8'));
   const { providers } = config;
-  assert.deepEqual(providers.map((p) => p.id), ['booking', 'agoda', 'getyourguide', 'viator', 'discovercars', 'airalo']);
+  assert.deepEqual(providers.map((p) => p.id), ['booking', 'agoda', 'stay22', 'getyourguide', 'viator', 'discovercars', 'airalo']);
   for (const p of providers) {
     assert.ok(['accommodation', 'activity', 'transport'].includes(p.category), p.id);
     assert.ok(p.disclosureLabel && p.domains.length, p.id);
-    if (ON.includes(p.id)) {
+    if (p.id === 'stay22') {
+      assert.equal(p.enabled, true);
+      assert.equal(p.placesOnly, true);
+    } else if (ON.includes(p.id)) {
       assert.equal(p.enabled, true, p.id);
       assert.ok(affiliateUrl(p), p.id);
     } else {
@@ -27,7 +32,12 @@ test('shipped config: six providers, only approved ones on', () => {
       assert.equal(affiliateUrl(p), null, p.id);
     }
   }
-  assert.equal(activeProviders(providers, 'accommodation').length, 0);
+  assert.equal(activeProviders(providers, 'accommodation').length, 0, 'no place: no Stay22 link');
+  assert.equal(activeProviders(providers, 'accommodation', 'chefchaouen').length, 0, 'place without its own Stay22 link');
+  assert.equal(activeProviders(providers, 'accommodation', 'marrakech', 'high-atlas').length, 0, 'skipped context');
+  for (const [place, key] of Object.entries(STAY_PLACES)) {
+    assert.deepEqual(activeProviders(providers, 'accommodation', place, place).map((p) => [p.id, p.url]), [['stay22', config.links[key]]], place);
+  }
   assert.deepEqual(activeProviders(providers, 'transport').map((p) => p.id), ['discovercars']);
   assert.deepEqual(activeProviders(providers, 'activity').map((p) => p.id), ['getyourguide', 'viator']);
   assert.equal(affiliateUrl(providers.find((p) => p.id === 'discovercars')), 'https://www.discovercars.com/?a_aid=gomorocco');
@@ -151,4 +161,15 @@ test('stay links: shipped config puts one labelled search link at the end of eac
   assert.match(en, /to compare places to stay for your dates \(affiliate link\)\./);
   assert.match(fs.readFileSync('fr/where-to-stay.html', 'utf8'), /à vos dates \(lien affilié\)\./);
   assert.match(fs.readFileSync('es/where-to-stay.html', 'utf8'), /en tus fechas \(enlace de afiliado\)\./);
+});
+
+test('placesOnly and skipContexts: an area link never shows outside its area', () => {
+  const p = { id: 'stay22', name: 'Stay22', category: 'accommodation', enabled: true, baseUrl: 'https://go.stay22.com/x/', trackingId: '', trackingParam: '', disclosureLabel: 'Affiliate link', domains: ['go.stay22.com'], placesOnly: true, skipContexts: ['ski'], placeUrls: { marrakech: 'https://go.stay22.com/x/AAA', fes: 'https://evil.example/BBB' } };
+  assert.equal(placeUrl(p, 'marrakech'), 'https://go.stay22.com/x/AAA');
+  assert.equal(placeUrl(p, 'tangier'), null);
+  assert.equal(placeUrl(p, 'fes'), null, 'wrong host: no fallback to the base link');
+  assert.deepEqual(activeProviders([p], 'accommodation'), []);
+  assert.deepEqual(activeProviders([p], 'accommodation', 'marrakech', 'ski'), []);
+  assert.deepEqual(activeProviders([p], 'accommodation', 'marrakech', '3-days-marrakech').map((x) => x.url), ['https://go.stay22.com/x/AAA']);
+  assert.equal(placeUrl({ ...p, placesOnly: false }, 'tangier'), 'https://go.stay22.com/x/', 'without placesOnly the base link stays the fallback');
 });

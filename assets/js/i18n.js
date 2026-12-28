@@ -33,6 +33,7 @@ const STRINGS = {
     'See tours on {name}': 'Voir les activités sur {name}',
     'Compare cars on {name}': 'Comparer les voitures sur {name}',
     'See stays on {name}': 'Voir les hébergements sur {name}',
+    'Search places to stay': 'Rechercher un hébergement',
     'Go to {name}': 'Aller sur {name}',
     'Affiliate link': 'Lien affilié',
     // Page feedback (feedback.js)
@@ -387,6 +388,7 @@ const STRINGS = {
     'See tours on {name}': 'Ver actividades en {name}',
     'Compare cars on {name}': 'Comparar coches en {name}',
     'See stays on {name}': 'Ver alojamientos en {name}',
+    'Search places to stay': 'Buscar alojamiento',
     'Go to {name}': 'Ir a {name}',
     'Affiliate link': 'Enlace de afiliado',
     // Page feedback (feedback.js)

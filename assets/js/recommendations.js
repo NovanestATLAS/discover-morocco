@@ -94,7 +94,7 @@ function card(category, providers, place, desert) {
     a.dataset.affiliateProvider = p.id;
     a.dataset.affiliateCategory = category;
     if (place) a.dataset.affiliatePlace = place;
-    a.textContent = t(c.button, { name: p.name });
+    a.textContent = t(p.button || c.button, { name: p.name });
     const hidden = document.createElement('span');
     hidden.className = 'visually-hidden';
     hidden.textContent = ` ${t('(opens in a new tab)')}`;
@@ -108,11 +108,12 @@ function card(category, providers, place, desert) {
 
 // One card per kind of service, in the order given.
 function cards(config, providers, el, kinds) {
-  const place = placeFor(config, el.dataset.recoContext || '');
+  const context = el.dataset.recoContext || '';
+  const place = placeFor(config, context);
   const desert = el.dataset.recoTheme === 'desert' || DESERT_PLACES.has(place);
   const list = [];
   for (const category of kinds) {
-    const ps = activeProviders(providers, category, place);
+    const ps = activeProviders(providers, category, place, context);
     if (ps.length) list.push(card(category, ps, place, desert));
   }
   return list;
