@@ -775,3 +775,21 @@
 
 <<< The Koutoubia minaret rising over palms and riad roof terraces in Marrakech, in the warm evening light
 >>> El alminar de la Kutubía sobre las palmeras y las azoteas de los riads de Marrakech, con la luz cálida de la tarde
+
+<<< A one-minute tour
+>>> Un recorrido de un minuto
+
+<<< See what's inside<br><em>before you plan.</em>
+>>> Todo el sitio<br><em>de un vistazo.</em>
+
+<<< The trip planner, day-by-day plans with walking routes, road-trip driving times, where to go each month and the desert decider, in one short video.
+>>> El planificador de viaje, los planes día a día con rutas a pie, los tiempos de conducción en road trip, adónde ir cada mes y la ayuda para elegir desierto, en un vídeo corto.
+
+<<< The video is in English, with captions.
+>>> El vídeo está en inglés, con subtítulos en inglés.
+
+<<< Opening frame of the GoDiscoverMorocco.com video tour: a list of the site's free tools next to an arched doorway
+>>> Primera imagen del recorrido en vídeo de GoDiscoverMorocco.com: la lista de herramientas gratuitas del sitio junto a una puerta en arco
+
+<<< Play the video tour (1:04, with sound)
+>>> Ver el recorrido en vídeo (1:04, con sonido)

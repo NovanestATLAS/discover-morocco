@@ -42,6 +42,7 @@ if (document.querySelector('[data-reco], [data-reco-inline]')) import('./recomme
 if (document.querySelector('img[data-hero-rotate]')) import('./hero-rotate.js').then((m) => m.initHeroRotation()).catch(() => {});
 if (document.querySelector('form.signup-form')) import('./signup.js').then((m) => m.initSignup()).catch(() => {});
 if (document.querySelector('[data-yt]')) import('./embed.js').then((m) => m.initEmbeds()).catch(() => {});
+if (document.querySelector('[data-promo]')) import('./embed.js').then((m) => m.initPromo()).catch(() => {});
 
 // Language menu (<details class="langs">): close it on a click elsewhere or with Escape.
 document.addEventListener('click', (e) => {

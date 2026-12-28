@@ -774,3 +774,16 @@ a.btn.ghost:hover,a.btn.ghost:focus{color:#fff}
 
 /* Photo sources list on gallery.html, closed by default (Dec 2026) */
 .credit-list summary{cursor:pointer;font-weight:700;color:var(--green);margin:8px 0}
+
+/* Home page video tour: a poster until Play is pressed, then a self-hosted MP4 (16:9, or 9:16 on phones) */
+.promo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:44px;align-items:center;padding-top:60px;padding-bottom:30px}
+.promo-head p{font-size:16px;line-height:1.8;color:var(--muted)}
+.promo-head .promo-note{font-size:14px;margin-top:6px}
+.promo-video{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#0e1f3a;box-shadow:var(--shadow)}
+.promo-video picture,.promo-video img{display:block;width:100%;height:100%}
+.promo-video img{object-fit:cover;filter:brightness(.82)}
+.promo-video video{position:absolute;inset:0;width:100%;height:100%;background:#000;object-fit:contain}
+.promo-play .yt-label{background:#0e1f3acc;padding:6px 14px;border-radius:999px;text-align:center}
+@media (min-width:641px){.promo-play{padding-left:56%;padding-right:2%}}
+@media (max-width:900px){.promo{grid-template-columns:1fr;gap:22px;padding-top:44px}}
+@media (max-width:640px){.promo-video{aspect-ratio:9/16;width:min(100%,calc(82vh * 9 / 16));margin:0 auto}.promo-play{justify-content:flex-end;padding:0 18px 14%}}
