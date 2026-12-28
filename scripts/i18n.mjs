@@ -260,6 +260,8 @@ export function translateHtml(src, { lang, enPage, fragment = false, missing = n
     const names = [...TEXT_ATTRS];
     if (el.tagName === 'meta' && META_TEXT.has(attr(el, 'name') || attr(el, 'property'))) names.push('content');
     if (el.tagName === 'input' && ['submit', 'button'].includes(attr(el, 'type'))) names.push('value');
+    // Language-specific media (the home-page video tour): file names are looked up in the catalogue.
+    if (attr(el, 'data-i18n-asset') != null) names.push('src', 'srcset', 'data-wide', 'data-tall');
     for (const name of names) {
       const value = attr(el, name);
       if (value == null || !loc.attrs[name]) continue;
