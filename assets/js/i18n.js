@@ -8,6 +8,12 @@ export const LOCALE = { en: 'en-US', fr: 'fr-FR', es: 'es-ES' }[LANG] || 'en-US'
 
 const STRINGS = {
   fr: {
+    // Install-the-app panel on iPhone and iPad (install.js)
+    'Add GoDiscoverMorocco.com to your Home Screen': 'Ajouter GoDiscoverMorocco.com à l’écran d’accueil',
+    'Tap the Share button (the square with an arrow) in Safari’s toolbar.': 'Touchez le bouton Partager (le carré avec une flèche) dans la barre de Safari.',
+    'Scroll down and tap “Add to Home Screen”.': 'Faites défiler et touchez «\u00a0Sur l’écran d’accueil\u00a0».',
+    'Tap “Add”. The guide opens from its own icon, like an app.': 'Touchez «\u00a0Ajouter\u00a0». Le guide s’ouvre depuis sa propre icône, comme une application.',
+    'Close': 'Fermer',
     // Free route guide sign-up (signup.js)
     'The free PDF is not available yet. Everything in it is on this page.': 'Le PDF gratuit n’est pas encore disponible. Tout son contenu se trouve sur cette page.',
     'Thank you! Your guide is ready to download.': 'Merci\u00a0! Votre guide est prêt à télécharger.',
@@ -363,6 +369,12 @@ const STRINGS = {
     'CTM and Supratours, several a day': 'CTM et Supratours, plusieurs par jour',
   },
   es: {
+    // Install-the-app panel on iPhone and iPad (install.js)
+    'Add GoDiscoverMorocco.com to your Home Screen': 'Añadir GoDiscoverMorocco.com a la pantalla de inicio',
+    'Tap the Share button (the square with an arrow) in Safari’s toolbar.': 'Toca el botón Compartir (el cuadrado con una flecha) en la barra de Safari.',
+    'Scroll down and tap “Add to Home Screen”.': 'Desliza hacia abajo y toca «Añadir a pantalla de inicio».',
+    'Tap “Add”. The guide opens from its own icon, like an app.': 'Toca «Añadir». La guía se abre desde su propio icono, como una app.',
+    'Close': 'Cerrar',
     // Free route guide sign-up (signup.js)
     'The free PDF is not available yet. Everything in it is on this page.': 'El PDF gratuito aún no está disponible. Todo su contenido está en esta página.',
     'Thank you! Your guide is ready to download.': '¡Gracias! Tu guía está lista para descargar.',

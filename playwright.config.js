@@ -17,6 +17,9 @@ export default defineConfig({
     baseURL: BASE,
     trace: 'off',
     timezoneId: 'UTC',
+    // The app's service worker (sw.js) would answer some requests before page.route() mocks see them.
+    // tests/install.spec.js allows it where it is tested.
+    serviceWorkers: 'block',
     // Every visitor is asked about analytics first. Most tests start with that question already
     // answered "no", so the banner does not cover the page; tests/analytics.spec.js and
     // tests/affiliates.spec.js start from an empty browser or an accepted choice where they need to.

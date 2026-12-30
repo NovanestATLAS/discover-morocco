@@ -168,3 +168,9 @@
 
 <<< GoDiscoverMorocco.com
 >>> GoDiscoverMorocco.com
+
+<<< Install the app
+>>> Instalar la aplicación
+
+<<< App
+>>> App

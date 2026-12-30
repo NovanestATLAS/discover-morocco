@@ -82,7 +82,9 @@ export function render(name, page) {
   const en = englishOf(page);
   let html = renderEnglish(name, en);
   if (lang !== 'en') html = translateHtml(html, { lang, enPage: en, fragment: true }).html;
-  return html.replace('{{alternates}}', alternates(page)).replace('{{langs}}', switcher(page));
+  const root = '../'.repeat(page === '404.html' ? 0 : page.split('/').length - 1);
+  const manifest = `<link rel="manifest" href="${root}manifest${lang === 'en' ? '' : `-${lang}`}.webmanifest">`;
+  return html.replace('{{alternates}}', alternates(page)).replace('{{langs}}', switcher(page)).replace('{{manifest}}', manifest);
 }
 
 function renderEnglish(name, page) {
