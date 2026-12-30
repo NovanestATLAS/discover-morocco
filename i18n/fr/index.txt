@@ -636,8 +636,6 @@
 <<< Real places, identified and credited. <a href="gallery.html">Open the photo gallery →</a> <a href="traveller-experiences/">Read real traveller experiences →</a>
 >>> De vrais lieux, identifiés et crédités. <a href="gallery.html">Ouvrir la galerie photo →</a> <a href="traveller-experiences/">Lire des expériences de voyageurs →</a>
 
-<<< Trip planner
->>> Planificateur de voyage
 
 <<< Put your stops<br><em>in order.</em>
 >>> Placez vos étapes<br><em>dans l'ordre.</em>
