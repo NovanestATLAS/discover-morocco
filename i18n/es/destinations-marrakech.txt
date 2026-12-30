@@ -12,8 +12,8 @@
 <<< Marrakech
 >>> Marrakech
 
-<<< Marrakech is one of Morocco’s best-known destinations: a lively imperial city where historic lanes, gardens, traditional workshops and contemporary cafés sit side by side. Give yourself time to explore slowly rather than trying to see everything in one day.
->>> Marrakech es uno de los destinos más conocidos de Marruecos: una animada ciudad imperial donde conviven callejuelas históricas, jardines, talleres tradicionales y cafés contemporáneos. Date tiempo para explorarla sin prisas en lugar de intentar verlo todo en un día.
+<<< Marrakech is the most common starting point for a first trip to Morocco. Two full days cover the main medina sights; three or four leave time for gardens, a hammam or a day in the Atlas.
+>>> Marrakech es el punto de partida más habitual de un primer viaje a Marruecos. Dos días completos bastan para lo principal de la medina; tres o cuatro dejan tiempo para jardines, un hammam o un día en el Atlas.
 
 <<< What to see
 >>> Qué ver
@@ -536,3 +536,7 @@
 
 <<< Officially verified. Source: Moroccan National Tourist Office, Marrakesh page. Checked: 14 December 2026.
 >>> Verificado oficialmente. Fuente: Oficina Nacional Marroquí de Turismo, página de Marrakech. Comprobado: 14 de diciembre de 2026.
+
+
+<<< The medina, souks, palaces and gardens of Marrakech, with museum hours, ticket prices and how to get around.
+>>> La medina, los zocos, los palacios y los jardines de Marrakech, con horarios de museos, precios de entrada y cómo moverse.

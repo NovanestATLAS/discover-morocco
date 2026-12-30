@@ -9,8 +9,8 @@
 <<< Essaouira port
 >>> Port d'Essaouira
 
-<<< Essaouira is a relaxed Atlantic port city with a compact historic medina, sea-facing ramparts, a working fishing harbour and a long beach. It is a good contrast to the intensity of larger inland cities.
->>> Essaouira est une ville portuaire paisible de l'Atlantique, avec une médina historique compacte, des remparts face à la mer, un port de pêche en activité et une longue plage. Elle offre un beau contraste avec l'intensité des grandes villes de l'intérieur.
+<<< Essaouira is a relaxed Atlantic port city with a compact historic medina, sea-facing ramparts, a working fishing harbour and a long beach. It is smaller and windier than the inland cities, and its medina is easier to find your way around.
+>>> Essaouira est une ville portuaire paisible de l'Atlantique, avec une médina historique compacte, des remparts face à la mer, un port de pêche en activité et une longue plage. Elle est plus petite et plus ventée que les villes de l'intérieur, et l'on s'oriente plus facilement dans sa médina.
 
 <<< Top experiences
 >>> Expériences à vivre
@@ -170,3 +170,7 @@
 
 <<< <strong>Jazz sous l’Arganier, 27 to 29 December 2026:</strong> the 10th edition of this jazz and world music festival has 10 concerts at Dar Souiri, according to its organiser, the Essaouira Mogador association (announcement reported by Goud.ma on 21 December 2026).
 >>> <strong>Jazz sous l’Arganier, du 27 au 29&nbsp;décembre 2026&nbsp;:</strong> la 10<sup>e</sup>&nbsp;édition de ce festival de jazz et de musiques du monde propose 10&nbsp;concerts à Dar Souiri, selon son organisateur, l’association Essaouira Mogador (annonce relayée par Goud.ma le 21&nbsp;décembre 2026).
+
+
+<<< Essaouira's ramparts, fishing port, medina and beach, about 2 h 30 from Marrakech.
+>>> Les remparts, le port de pêche, la médina et la plage d'Essaouira, à environ 2&nbsp;h&nbsp;30 de Marrakech.

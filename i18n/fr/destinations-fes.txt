@@ -6,8 +6,8 @@
 <<< Fes travel guide
 >>> Guide de voyage de Fès
 
-<<< Fes is a rewarding destination for travellers interested in history, architecture and traditional crafts. Its old medina is a dense network of lanes, workshops, markets and historic buildings; a local licensed guide can make the first visit easier.
->>> Fès est une destination passionnante pour les voyageurs qui s'intéressent à l'histoire, à l'architecture et à l'artisanat traditionnel. Son ancienne médina est un dense réseau de ruelles, d'ateliers, de marchés et d'édifices historiques&nbsp;; un guide local agréé peut faciliter une première visite.
+<<< Fes el-Bali, the old medina founded under the Idrisids, is a UNESCO World Heritage site of narrow lanes, workshops and markets. Plan at least two nights, and consider a licensed guide for your first morning.
+>>> Fès el-Bali, la vieille médina fondée sous les Idrissides, est inscrite au patrimoine mondial de l'UNESCO&nbsp;: ruelles étroites, ateliers et marchés. Prévoyez au moins deux nuits, et pensez à un guide officiel pour la première matinée.
 
 <<< Highlights
 >>> Incontournables
@@ -278,3 +278,7 @@
 
 <<< The medina’s highlights, national museums with their official hours and prices, and the souks are on this page. A local licensed guide can make the first visit easier.
 >>> Les incontournables de la médina, les musées nationaux avec leurs horaires et tarifs officiels, et les souks figurent sur cette page. Un guide local agréé peut faciliter une première visite.
+
+
+<<< The Fes medina, its madrasas, tanneries and souks, with museum hours, how long to stay and the train connections.
+>>> La médina de Fès, ses médersas, ses tanneries et ses souks, avec les horaires des musées, la durée conseillée et les liaisons en train.

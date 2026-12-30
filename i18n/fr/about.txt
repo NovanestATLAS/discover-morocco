@@ -30,8 +30,8 @@
 <<< This site has no advertising trackers. It uses Google Analytics to count visits. Read the <a href="privacy.html">privacy notice</a> for details and for how to opt out.
 >>> Ce site n'utilise aucun traceur publicitaire. Il utilise Google Analytics pour compter les visites. Consultez la <a href="privacy.html">politique de confidentialité</a> pour en savoir plus et pour savoir comment vous y opposer.
 
-<<< GoDiscoverMorocco.com is an independent travel guide in English, French and Spanish, helping visitors plan thoughtful, practical trips around Morocco.
->>> GoDiscoverMorocco.com est un guide de voyage indépendant, en français, en anglais et en espagnol, qui aide les visiteurs à préparer des voyages réfléchis et pratiques à travers le Maroc.
+<<< GoDiscoverMorocco.com is an independent travel guide in English, French and Spanish: routes, train and coach times, entry prices and safety advice, with the sources we checked.
+>>> GoDiscoverMorocco.com est un guide de voyage indépendant, en français, en anglais et en espagnol, avec des itinéraires, des horaires de train et de car, des prix d'entrée et des conseils de sécurité, et les sources que nous avons vérifiées.
 
 <<< How we check facts
 >>> Comment nous vérifions les faits

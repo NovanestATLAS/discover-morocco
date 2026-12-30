@@ -7,8 +7,8 @@
 <<< Morocco trip budget calculator
 >>> Calculadora de presupuesto para viajar a Marruecos
 
-<<< Choose how long you are staying, how many of you are travelling and your travel style to get an indicative total in Moroccan dirhams (MAD). Figures are rough planning ranges, not live prices or quotes.
->>> Elige cuánto tiempo te quedas, cuántas personas viajáis y tu estilo de viaje para obtener un total orientativo en dírhams marroquíes (MAD). Son rangos de planificación aproximados, no precios en tiempo real ni presupuestos.
+<<< Choose how long you are staying, how many of you are travelling and your travel style to get an indicative total in Moroccan dirhams (MAD).
+>>> Elige cuánto tiempo te quedas, cuántas personas viajáis y tu estilo de viaje para obtener un total orientativo en dírhams marroquíes (MAD).
 
 <<< The daily ranges behind the calculator
 >>> Los rangos diarios de la calculadora
